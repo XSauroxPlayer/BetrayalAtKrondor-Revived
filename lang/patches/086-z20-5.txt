@@ -1,0 +1,91 @@
+# DIAL_Z20.DDX
+@ 40330
+> \tRipensandoci, probabilmente sono troppo impulsivo. Non vorrei rovinarvi l'arma.
+@ 40440
+> \tL'uomo saggio conosce i suoi limiti, eh? Mi pare di ricordare che il Maestro di Cerimonie DeLacy ce lo diceva spesso.
+@ 40633
+> \tSe avete ritirato oggetti dai forzieri con serratura dei moredhel, allora dovete sapere come aprirli. Voglio le parole d'ordine, Isaac.
+@ 40775
+> \tSarebbe come inchiodare il coperchio della mia bara. Cercano già di farmi tacere. Hanno assassini che setacciano le montagne...
+@ 40937
+> \tDateci le parole d'ordine e cercheremo di aprirvi una strada verso sud.
+@ 41025
+> \tPerché aiutarmi? Non avete paura che mi volti dall'altra parte e dica ai moredhel dove siete?
+@ 41130
+> \tA quel problema avete già pensato voi stesso. Potrebbero invitarvi a fare due chiacchiere amichevoli con il capo, che perdonerà tutto, vi darà una bella pacca sulla schiena e poi vi taglierà la testa. Uccidere le spie. È sempre il primo passo di un'invasione.
+@ 41405
+> \tInvasione? Non siate assurdo! Le Terre del Nord sono in piena guerra civile. Sarebbero del tutto incapaci di lanciare un attacco organizzato.
+@ 41563
+> \tE allora perché tanti sforzi per ingaggiare i queghiani? Perché tanti assassini moredhel infiltrati nel Regno? Siete più intelligente di così, Isaac. Dateci solo le parole d'ordine e farò in modo che di tutto questo non si parli mai al Principe.
+@ 41806
+> \tE va bene. Erano...cinque? No, sei. Non ricordo quale vada con quale, ma erano ombra, candela, estraneo...no...morire, ragno, chiave e...cosa? \n\tOmbra...candela...estraneo...ragno...chiave... \n\tMi dispiace, ma non ricordo la sesta. So che uno dei moredhel aveva difficoltà a ricordarsi la stessa e ha inciso la parola su una delle lapidi vicino a LaMut.
+@ 42252
+> \tAvete detto che questo Nago usava una stalla come base operativa. Che cosa dobbiamo aspettarci se ci imbattiamo in lui?
+@ 42383
+> \tGuai. È un mago, ben armato, e portava con sé abbastanza oro in sovrane da ingaggiare diverse dozzine di mercenari queghiani per mesi. Rowe per poco non è svenuto quando Nago gli ha consegnato un borsellino con quattrocento sovrane d'oro...
+@ 42627
+> \tRowe?
+@ 42653
+> \tIl vecchio padrone della stalla. Se Nago è spietato anche solo la metà di quanto sospetto, potrebbe aver ingaggiato il vecchio perché lavori per lui, ma non ne sono sicuro.
+@ 42870
+> \tE dov'è questo fabbricante d'armi che fa miracoli di cui parlavate? Potrebbe valere la pena di andare a farci riparare le nostre armi.
+@ 43024
+> \tC'è una bottega a Highcastle che si chiama {f1}Le {f1}Officine {f1}di {f1}Guerra{f0}. È parecchio lontano, ma il loro lavoro è notevole.
+@ 43200
+> \tQuali sono stati i vostri ultimi ordini prima che Nago vi congedasse?
+@ 43273
+> \tMi sono congedato da solo. Avevo la sensazione che la mia utilità per i moredhel stesse per finire e ho fatto i miei piani di conseguenza. Quando mi hanno chiesto di ritirare un rubino da Keifer Alescook e di consegnarlo a un certo forziere moredhel, ho capito che progettavano di risolvere due problemi in un colpo solo. Il corriere moredhel sarebbe stato un assassino. Avevano pianificato di uccidermi e, allo stesso tempo, di cancellare ogni prova di a chi fosse stato consegnato il rubino.
+@ 43957
+> \tIn onore di quale dio avete detto che si celebra questa Festa dello Straniero?
+@ 44052
+> \tLa dea della fertilità---Portatrice dei Raccolti, la Madre Terra, Silban. Scegliete il nome che volete. Significano tutti la stessa cosa. È la sgualdrina che mamma e papà bruttone pregano per avere un bruttone in miniatura e abbastanza grano da mangiare per tutto l'inverno. Non posso dire che mi serva a molto.
+@ 44329
+> \tC'è un suo tempio qui vicino, o...
+@ 44389
+> \tDritto a ovest di Eggley, poi a nord all'incrocio. Un grande edificio bianco con le colonne, puzza come la camera da letto di una sgualdrina. Impossibile non vederlo.
+@ 44616
+> \tOra che ci penso, un uomo che conosciamo ci ha detto di aver perso a {f1}pokiir con un certo Devon, qui a Eggley. Siete per caso voi?
+@ 44740
+> \tDipende dal perché me lo chiedete, no? Se vi interessa giocare una mano o due, allora potrei dire che sono io. Se invece il vostro amico ha deciso di mandare qualche sgherro a riprendersi quello che gli ho vinto onestamente...
+@ 44993
+> \tPer quanto mi riguarda, ciò che è vostro è vostro. Mi chiedevo solo quanto foste bravo a giocare. Isaac ha detto che avevate un talento insolito.
+@ 45159
+> \tIsaac? Isaac ha detto che io avevo un talento insolito? Se questo non è il bue che dice cornuto all'asino, non l'ho mai sentito. Mentre giocavamo, era come se quel mascalzone conoscesse ogni pensiero che avevo in testa. Ogni volta che passava la mano guardava i suoi amici elfi con un gran sorriso...
+@ 45479
+> \tAmici elfi? Come Thorgath qui?
+@ 45534
+> \tA vederli potevano essere fratelli. Sì, somigliava un po' al vostro amico, ma di sicuro non era un elfo, accidenti. Portava i vestiti di uno dei soldati muschiosi di Delekhan. Un moredhel. Non c'è dubbio.
+@ 45816
+> \tConosco meglio il pashawa, ma ho giocato a pokiir qualche volta con gli uomini della guarnigione di Shamata. Giocate con regole speciali?
+@ 45966
+> \tPartita liscia. Regole della Misericordia, mazzo completo, niente jolly. L'unica regola speciale che ho è che se barate vi faccio prendere aria al fegato. Semplice. Vi interessa giocare?
+@ 46259
+> \tAh, aspettate... Non vorrei che mi deste del baro. Mi sono appena accorto di non avere oro.
+@ 46370
+> \tLa lama che vi pende dal fianco sembra robusta. Potrei mettere in gioco la mia spada e potremmo giocare lama contro lama.
+@ 46499
+> \tTroppo rischioso, adesso. Preferisco aspettare di avere qualche reale da scommettere.
+@ 46648
+> \tNon oggi. Non è niente di personale, capite, solo che al momento non sento Banath dalla mia parte.
+@ 46767
+> \tAnch'io ho avuto periodi di fortuna così. Una volta ero in gran forma mentre lavoravo per la Delfina di Palanque, avevo vinto quindici partite di fila a {f1}lin-lan in una taverna contro un vecchio lupo di mare miserabile, ma lui si rifiutava di arrendersi. A metà della sedicesima partita tira fuori un diamante grosso come mezzo pugno e dice che vuole scommetterlo. Gli dico che non ho abbastanza soldi per coprire una scommessa così, ma lui mi suggerisce di mettere in gioco la borsa che portavo per la Delfina.
+@ 47247
+> \tCome l'aveva saputo?
+@ 47297
+> \tDiciamo che glielo aveva detto il liquore...Così ho messo in gioco la borsa. Lui tira fuori una Dama Blu, un Cavaliere Rosso, due Scudieri Gialli e un Giullare del Re. Ho perso tutto. La Delfina non ne è stata per niente contenta. Ho dovuto lavorare due anni come guardia del corpo per quella strega per ripagare quello che avevo perso con la borsa.
+@ 47662
+> \tSe eravate la guardia del corpo di una Delfina, dovete essere uno spadaccino eccezionale. Forse potreste insegnarci qualcosa.
+@ 47794
+> \tHo i miei trucchi. Non si resta vivi tanto a lungo quanto me senza imparare qualcosa qua e là. Potrei darvi qualche consiglio, se siete disposti a pagare. Ottanta sovrane a lezione. Vi interessa?
+@ 48122
+> \tDevon fece cenno verso la porta.\n\tAfferrando una Salamanca tutta ammaccata da sotto il bancone, li seguì nel cortile davanti alla Taverna dello Straniero, poi li superò per fare strada attraverso un prato. Lentamente il terreno saliva, lasciando il posto a un pendio roccioso e a un ammasso di antiche lapidi rose dalla muffa.\n\t"Il cimitero di Eggley?" @0 si fermò dietro il tarchiato mercenario. "Non capisco."\n\t"Sapersi difendere non è solo saper tenere una spada. Conta anche dove metti i piedi!" Girandosi di mezzo giro, Devon menò un fendente verso il viso di @0, costringendo l'allievo colto alla sprovvista a inciampare all'indietro su una stele mezza sepolta. Lanciandosi in avanti, il mercenario puntò la lama contro il collo di @0.\n\t"Congratulazioni," ringhiò Devon. "Sei morto."\n\tDopo cinque ore di risposte, schivate e colpi mancati per un soffio, Devon fece cenno all'allievo di abbassare la guardia. "Per ora basta. È ora di mangiare. Possiamo parlare mentre preparo qualcosa."
+@ 49155
+> \tA quanto pare ho scambiato il ronzio nella mia testa per il tintinnio delle monete nella borsa. Temo di dover rifiutare la vostra offerta, dopotutto.
+@ 49305
+> \tVa bene. Non credo che dimenticherò la mia risposta prima di rivedervi.
+@ 49443
+> \tPer ora non possiamo permettercelo. Magari un'altra volta.
+@ 49517
+> \tQuando volete.
+@ 49612
+> \tUno dei fratelli dell'Abbazia di Sarth ha visto diversi mercenari in movimento nel principato, e ha detto che sembravano queghiani. Con un bel nome queghiano come Devonius, pensavo che poteste saperne qualcosa.

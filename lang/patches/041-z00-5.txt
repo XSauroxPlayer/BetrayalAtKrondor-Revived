@@ -1,0 +1,57 @@
+# DIAL_Z00.DDX
+@ 38482
+> \tC'erano guai più avanti.\n\tNon riuscendo subito a individuare la fonte della sua ansia, @4 fece segno di fermarsi. "Attenti. Potremmo essere finiti in una trappola."
+@ 38645
+> \t@4 notò un cerchio di buchi.\n\tCon l'istinto che subentrava dove il buon senso lo aveva tradito, gridò a tutti di restare immobili. "Non muovetevi. Mentre sognavamo a occhi aperti, siamo finiti dritti in una trappola."
+@ 38855
+> \tLe preoccupazioni gli avevano ottuso i sensi.\n\tAllarmato, come se qualcuno gli avesse gettato dell'acqua addosso durante un bel sogno, @4 afferrò la spalla di @0. "Non muoverti. Il terreno davanti a noi ha qualcosa che non va per niente."
+@ 39075
+> \tTirarono tutti un sospiro di sollievo.\n\t"Credo che ce l'abbiamo fatta," disse @4. "Ma state in guardia. Potrebbero esserci altre trappole."
+@ 39208
+> \tIl sangue sgorgò dalle labbra di @4.\n\t"Sconfitto," sputò, artigliando inutilmente il terreno mentre la vita lo abbandonava. "Battuto da un branco...di stupide...cose. Così stupido...così...dannatamente... stupido...".\n\tSarebbero passati giorni prima che qualcuno trovasse i loro corpi.
+@ 39463
+> \tLa battaglia era vinta.\n\t"Non so voi, ma a un certo punto non ero sicuro di come sarebbe andata a finire," disse @4 a @5, asciugandosi il sudore dalla fronte. "Rimettiamoci in cammino."
+@ 39721
+> \tLa battaglia era vinta.\n\t"Perquisite i corpi. Potrebbero avere provviste preziose," suggerì @4, poi si corresse: "e fate in fretta. Se là fuori ce ne sono altri che aspettano, non facciamoci trovare qui quando tornano."
+@ 39936
+> \tEra {f1}vivo{f0}.\n\tNon sapendo se fosse stata l'abilità o la fortuna a fargli vincere lo scontro, @4 mise da parte l'arma, pur tenendosi ben lontano dall'avversario morto mentre controllava come stava @5. Per quel giorno non gli servivano altre emozioni.
+@ 40181
+> \t@4 sbatté le palpebre.\n\tPer un lungo momento fissò l'avversario morto, con il polso che gli martellava nelle vene mentre aspettava che ne arrivasse un altro, a denti scoperti o con la lama che balenava, ma d'istinto sapeva che avevano vinto quello scontro. Per il momento erano al sicuro.
+@ 40651
+> \tLe creature erano {f1}svanite{f0}.\n\tTemendo che le creature potessero comparire alle sue spalle, @1 si girò di scatto, ma scoprì che le minacciose apparizioni erano davvero tornate da dove erano venute.\n\t"Se ne sono andate," disse, con la voce ancora roca per lo sforzo. "Rimettiamoci in cammino."
+@ 40941
+> \tLa battaglia era vinta.\n\t"Perquisite il corpo in cerca di provviste," suggerì @4, poi si corresse: "ma fate in fretta. Se là fuori ce ne sono altri che aspettano, non facciamoci trovare qui quando tornano."
+@ 41126
+> \t@4 sbatté le palpebre.\n\tAnche se la creatura era scomparsa, esitava ad abbassare la guardia, ma una rapida occhiata alla zona rivelò che non era da nessuna parte. "Credo che se ne sia andata," disse. "Rimettiamoci in cammino."
+@ 41352
+> \tIl nemico era fuggito.\n\t"Non mi piace questa sensazione," disse @4. "È possibile che ce ne siano altri in agguato. Facciamo in modo di non essere qui, se decidessero di venirci a prendere."
+@ 41546
+> \tUn gemito sfuggì dalle labbra di @ mentre si tirava su a sedere e si esaminava le ferite.\n\t"Credo che cambierò piano," disse @. "Le mie ferite sono mortali. Andate avanti senza di me..."\n\t"Nessuno resta indietro," ribatté @1 arrabbiato. "Nessuno! Prendi le tue cose e ci muoviamo. Lungo la strada troveremo un guaritore che possa aiutarti."
+@ 41898
+> \t@ rimase senza fiato.\n\tCon il dolore che gli toglieva le forze, non riuscì ad alzarsi da terra, ma intravide confusamente il suo aggressore avvicinarsi, forse per finirlo, forse per qualche altro scopo meno nobile.\n\t"Bastardo...," sussurrò @4, con la vista che cominciava a offuscarsi. "Lims-Kragma...ti...{f1}maledica{f0}..."\n\tLa morte arrivò in fretta...
+@ 42230
+> \tFuggirono.\n\t@3 maledisse la tendenza dei suoi piedi a trovare ogni gobba e ogni buca, ma continuò a correre inciampando, terrorizzato all'idea di non trovare mai la salvezza, di non avere mai più un momento della sua vita in cui qualcuno non volesse farlo a pezzi vivo. Era un pensiero paralizzante, ma andò avanti finché non raggiunse i compagni e la salvezza.
+@ 42560
+> \tProvò vergogna.\n\tPer un momento aveva accarezzato l'idea di fuggire, di voltarsi e non mettere mai più a rischio la vita per persone o cose a cui teneva. Desiderava solo allontanarsi da quello spettacolo orribile, ma il corpo immobile del compagno giaceva sanguinante a terra. Non poteva abbandonare l'amico a morte certa.
+@ 42918
+> \tErano in trappola.\n\tCon il battito del cuore che gli rimbombava nelle orecchie, @4 si costrinse a fermarsi... si costrinse a pensare con lucidità per un momento; un gesto che durò pochi secondi ma sembrò una vita intera. Valutando la situazione, capì subito che la fuga sarebbe stata inutile.\n\tLa ritirata, almeno per il momento, era fuori discussione.
+@ 43280
+> \tLa ritirata era fuori discussione.\n\tSarebbe stato fin troppo facile che altri fossero in agguato sul fianco. Presi tra due file, sarebbero stati incalzati da entrambi i lati finché le loro difese non fossero crollate.\n\t"L'unico modo è {f1}passarci attraverso," disse @4 deciso. "Anche se non c'è un altro gruppo che aspetta, forse stanno cercando di impedirci di raggiungere qualcosa."
+@ 43667
+> \t@ studiò l'avversario.\n\tAnche se era possibile che stesse sbagliando di grosso nel giudicare alcune capacità del @1, era assolutamente convinto di certi fatti:\n\t \n\t \n\t
+@ 43880
+> \t@0 si fermò e fissò lo sguardo in lontananza. Dopo alcuni secondi di riflessione si voltò e cominciò a parlare...
+@ 44026
+> \tGuardate quell'albero laggiù. I rami bassi sono stati tutti tagliati. Vuol dire che siamo vicini al confine di una proprietà, oppure che qualcuno voleva assicurarsi una vista libera sulla zona. Se continuiamo in questa direzione dovremmo procedere con grande cautela.
+@ 44444
+> \tQuella formazione di rocce non vi sembra un po' troppo naturale? E sembra anche comodamente vicina alla strada che stiamo facendo. Se qualcuno volesse tenderci un'imboscata, sarebbe il punto ideale da cui lanciare un attacco. Se continuiamo in questa direzione potremmo ritrovarci in una zuffa.
+@ 44753
+> \t@0 si fermò e fissò lo sguardo in lontananza. Dopo alcuni secondi di riflessione si voltò e cominciò a parlare...
+@ 44899
+> \tO le chele di roccia da queste parti stanno diventando molto più grosse, o qualcuno si è appena tuffato sotto le onde. Per sicurezza dovremmo stare lontani dalla riva. E se decidiamo di proseguire, propongo di farlo con grande cautela.
+@ 45155
+> \t@0 si fermò e si chinò a esaminare qualcosa per terra. Dopo alcuni secondi si alzò e cominciò a parlare...
+@ 45299
+> \tQui per terra ci sono tracce di carro, ma c'è qualcosa che non va. Sembrano piuttosto vecchie, ma i solchi sono troppo sottili. Le ruote dei carri normali sono larghe circa, diciamo, sei pollici. Queste non possono essere più larghe di tre. Più avanti potrebbe esserci un'imboscata. Se proseguiamo nella direzione in cui stiamo andando dovremmo farlo con grande cautela.
+@ 45638
+> \tLa casa era buia.\n\t"Non mi piace per niente," disse @0, valutando la situazione. "L'istinto mi dice che appena bussiamo a quella porta qualcuno o qualcosa ci salterà addosso come la puzza su un troll."

@@ -1,0 +1,51 @@
+# DIAL_Z18.DDX
+@ 33668
+> \tGlobi viola si diramavano da una vena centrale di vetro finemente soffiata, e ogni bulbo, piccolo come un acino d'uva, conteneva abbastanza antidoto da neutralizzare una doppia dose di Silverthorn. Grazie a una formula creata anni prima da Padre Nathan di Krondor, l'antidoto aveva salvato la vita di molti che lo avevano spalmato sull'armatura prima di affrontare i predoni moredhel o lo avevano bevuto per guarire dagli effetti della Silverthorn.
+@ 34122
+> \tVenduto nelle fiere e nei mercati dalla Confraternita dello Scudo di Dala, il Latte di Dala non era altro che semplice acqua di fonte, anche se acqua di fonte benedetta da un sacerdote della dea protettrice. Si diceva che aumentasse la capacità di difendersi in combattimento.
+@ 34429
+> \tFamigerata, la pozione della forza aveva in diverse occasioni scompigliato i tornei dei lancieri. Espressamente vietata per i suoi effetti sbilancianti in combattimento, spuntava comunque prezzi alti tra i soldati che cercavano di far carriera presso i signori che li assoldavano.
+@ 34753
+> \tIn innumerevoli occasioni @ aveva visto maghi portare fiale dello stesso liquido, e quasi sempre trangugiare l'intruglio prima di mettersi a lanciare incantesimi. Per un breve periodo chi lo beveva sembrava intensamente concentrato, ignaro di ciò che accadeva al di fuori del suo scopo.
+@ 35057
+> \t@ scosse la fiala. Chiamato Piscio di Tith tra i mercenari, il liquido era famoso per il disgustoso sapore metallico e il colore rossiccio, dovuti entrambi al fatto che veniva raccolto dai tubi di scolo arrugginiti del Tempio di Tith. Molti sostenevano che potesse migliorare per breve tempo l'abilità con la spada di chi lo beveva.
+@ 35384
+> \tIl tè era di un grigio nerastro. Preparato dagli elfi con radici che crescevano solo a Elvandar, l'infuso aveva un forte aroma d'erbe e veniva spesso venduto come una spezia carissima, anche se @ apprezzava di più la sua fugace capacità di acuire la vista, una qualità che un amico arciere gli aveva dimostrato una volta.
+@ 35699
+> \tUn tepore confortante avvolse @ mentre scuoteva la fiala di liquido ricostituente, i cui effetti magici si irradiavano su per il braccio e poi giù per le membra e il busto. Naturalmente avrebbe dovuto berlo per godere dei suoi poteri curativi.
+@ 35989
+> \tNon ancora convinto di dover perdere tempo a leggere il contenuto della missiva, @ studiò la pergamena ingiallita, ma non trovò niente di particolare nell'inchiostro con cui era scritta né nel taglio del foglio.
+@ 36985
+> \tCon il dorso un mosaico di pelle screpolata e cuoio lucido, e pagine nuove inserite tra antichi fogli di pergamena, il libro era stato riparato numerose volte nella sua lunga storia.
+@ 37634
+> \tAnche con un'occhiata di sfuggita capiva che il libro era pieno di errori di ortografia, a quanto pare con grande irritazione di un lettore precedente. Ampie parti del testo erano state cancellate e riscritte in una grafia più elegante nei margini del libro.
+@ 37919
+> \t@ sfogliò con crescente interesse le pagine fresche e ben scritte. Vedendo un passo che pensava potesse interessargli più avanti, fece un'orecchia all'angolo di una pagina, ma rimase sbalordito quando la pagina {f3:si raddrizzò da sola,} e la piega svanì senza lasciare traccia davanti ai suoi occhi.
+@ 38230
+> \tVisto che il libro aveva l'aspetto e l'odore di un libro nuovo, @ girò il frontespizio coperto di carta velina e vi scoprì una dedica. {f1}Questa {f1}è {f1}la {f1}copia {f1}di {f1}un'opera {f1}che {f1}fu {f1}scritta {f1}nel {f1}terzo {f1}anno {f1}del {f1}regno {f1}di {f1}Re {f1}Lyam {f1}il {f1}Primo {f1}per {f1}il {f1}Fratello {f1}Faushane, {f1}arciere {f1}e {f1}amico.
+@ 38545
+> \tLe miniature del libro raffiguravano scene diverse: un uomo che parava un affondo di spada, la dea Dala che vegliava sugli uomini sul campo di battaglia, mercenari inginocchiati davanti al Tempio di Dala vicino a Highcastle. Nel complesso il testo sembrava più un trattato religioso che un manuale di battaglia.
+@ 38876
+> \tAnche se il libro era rilegato in pelle fine, era stato maltrattato da quando aveva lasciato le mani dello scrivano. Molte pagine di pergamena avevano le orecchie, altre erano macchiate di grasso o d'olio, alcune erano strappate a metà, altre mancavano del tutto: tutti segni di un libro usato spesso.
+@ 39193
+> \t@ grugnì: il volume gli pesava in mano come piombo. Considerata la fatica che faceva a finire anche i libri più sottili che gli capitavano, era stupito che uno scrittore avesse davvero la resistenza di riempire le mille e più pagine cucite tra le copertine di cuoio.
+@ 39517
+> \t@ rimase a bocca aperta frugando nel generoso mucchio di frutta: more fresche, gonfie di succo, quasi sul punto di scoppiare; mele dorate, ancora bagnate di rugiada mattutina; uva ammucchiata in grappoli alternati verdi e viola---quasi un banchetto degno di un re. Una manciata gli sarebbe di certo bastata almeno per un giorno.
+@ 39875
+> \tFermentata nei vigneti della Delfina di Queg, l'acquavite era morbida come da tradizione, senza l'amarezza di certe annate prodotte nel Regno.
+@ 40063
+> \tIl contenuto della coppa era la tipica birra che si trova quasi ovunque nel Regno, un miscuglio marrone scuro con una schiuma piena di semi in superficie. Tutto sommato non la migliore delle bevande, ma capace di far vedere le cose con più calma quando la vita diventava troppo pesante.
+@ 40345
+> \tDiffidente della coppa che gli offriva la cameriera della taverna, @ la inclinò e annusò il contenuto scuro. Subito i sensi gli vacillarono sotto l'assalto dell'aroma inebriante, simile alla cannella. Birra keshiana!
+@ 41022
+> \t@ pregò che bastasse indossare l'anello e concentrò l'attenzione su un punto fisso davanti a sé. Nella mente cercò di immaginare---di {f3:vedere}{f0}---come sarebbe apparso ciò che lo circondava, del tutto illuminato.\n\tQualcosa nell'anello rispose...
+@ 41284
+> \tSenza lasciarsi scoraggiare dalle lenti incrinate del cannocchiale, @ si portò lo strumento nautico all'occhio e ci guardò attraverso. Anche se con la vista non vedeva nulla, era quasi come se vedesse qualcosa al di là del mondo che aveva davanti. Per qualche facoltà riusciva a vedere oggetti {f3:nascosti} alla sua vista...
+@ 41619
+> \t@ tremò sollevando la coppa ingioiellata, sentendo il potere divampare nel manufatto. In cerchi sempre più ampi la sua coscienza si allargò, sfiorò le menti di coloro con cui viaggiava, trovando stupore, confusione, paura, dolore, {f3:conoscenza}{f0}...\n\tCon una brusca scossa la mente di Owyn si unì a quella di Pug, ed entrambi rimasero storditi dall'intimità del contatto. {f1}Concentrati {f1}su {f1}ciò {f1}che {f1}sai {f1}dell'arte {f1}magica, pensò Pug. {f1}Io {f1}farò {f1}lo {f1}stesso, {f1}anche {f1}se {f1}credo {f1}ancora {f1}che {f1}ne {f1}trarrò {f1}più {f1}beneficio {f1}io {f1}di {f1}te. {f1}Quasi {f1}tutto {f1}ciò {f1}che {f1}ricordo {f1}del {f1}lanciare {f1}incantesimi {f1}è {f1}quello {f1}che {f1}tu {f1}mi {f1}hai {f1}dato. {f1}È {f1}possibile {f1}che {f1}io {f1}non {f1}recuperi {f1}mai {f1}del {f1}tutto {f1}ciò {f1}che {f1}sapevo {f1}prima...
+@ 42348
+> \t@ tremò sollevando la coppa ingioiellata, sentendo il potere divampare nel manufatto. In cerchi sempre più ampi la sua coscienza si allargò, sfiorò le menti di coloro con cui viaggiava, trovando stupore, confusione, paura, dolore, {f3:conoscenza}{f0}...\n\tCon una brusca scossa la mente di Owyn si unì a quella di Pug, ed entrambi rimasero storditi dall'intimità del contatto. {f1}Il {f1}manufatto {f1}ha {f1}risvegliato {f1}un {f1}ricordo, pensò Pug. {f1}Sto {f1}ricordando {f1}un {f1}incantesimo {f1}ora...{f1}Cercherò {f1}di {f1}trattenere {f1}il {f1}filo {f1}del {f1}pensiero...
+@ 42881
+> \t@ si riscosse e vide Gorath chino su di lui, con un'espressione preoccupata. "Ero in pensiero per la tua salute," disse.\n\t"Per quanto sono rimasto...{f1}siamo rimasti svenuti?" chiese @, mettendosi a sedere.\n\t"Per {f1}molto tempo," rispose Gorath, sorridendo della reazione sorpresa di @. "Per fortuna avete avuto tutti e due la presenza di spirito di bere l'acqua che vi ho portato."
+@ 43256
+> \t{f1}Eliaem{f0}. @ formò il nome con le labbra stringendo la pietra nel pugno e concentrandosi, sentendo il potere focale del manufatto magico raccogliersi per rispondere al suo bisogno e alla sua volontà. Una rusalki {f1}sarebbe venuta...

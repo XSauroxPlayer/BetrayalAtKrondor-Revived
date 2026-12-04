@@ -1,0 +1,91 @@
+# DIAL_Z20.DDX
+@ 31336
+> \tSe c'è una cosa che un nano nun scorda mai, è la terra dove i suoi hanno versato il sangue. Sì, ve lo posso dire dove trovare un campo di battaglia. Tyr-maledetta-Sog. È lì che la vostra gente e la mia hanno incrociato le spade l'ultima volta, ed è stata una battaglia così feroce che quella per Sethanon al confronto sembra una giornata alla fiera. \n\tSe ci tenete davvero, provate la riva ovest del fiume, proprio prima di attraversare verso Tyr-Sog. È lì che avrete più fortuna.
+@ 31872
+> \tCercavamo di scendere e ci siamo imbattuti in un pozzo di cui non riuscivamo nemmeno a vedere il fondo. C'è un modo per aggirarlo?
+@ 32029
+> \tL'unico modo per aggirarlo è passarci sopra. Vi serve un pezzo di corda prima di poter superare i pozzi di sprofondamento. Vi presterei un pezzo della nostra, ma, scusate la battuta, al momento le nostre corde sono tutte... legate.
+@ 32296
+> \tDopo aver lasciato il Mac Mordain Cadal, che strada prenderemo per Elvandar? Non ci sono mai stato.
+@ 32413
+> \tNun penserai mica che sarà così facile, eh, ragazzo? Gli elfi nun invitano proprio il resto del mondo a piacevoli tè, e credo che avranno particolarmente da ridire sul tuo amico moredhel qui.
+@ 32667
+> \tOh, lui non è un moredhel, è...
+@ 32718
+> \tUn elfo che nun conosce la strada per Elvandar? Io nun sono uno sciocco, e tu sarai un cucciolo ancora più disgraziato se ci provi con uno dei guardiaconfini del Signore della Guerra Tomas. Vi appenderanno tutti e due per le caviglie a un albero in un battito d'ali. Se è vero quello che sento da mio fratello McCannur, potrebbero perfino avere motivo di tirare al tuo amico a vista.
+@ 33085
+> \tPerché? Che cosa avrebbero contro Gorath?
+@ 33147
+> \tNun contro di lui in persona, contro i moredhel. Nun sono sicuro dei dettagli, ma ho sentito che i moredhel premono sui confini vicino a Moraelin. Sono sicuro che mio fratello McCannur ve ne può dire più di me. Se nun è più nel Cadal, potrebbe essere sulla strada per Caldara.
+@ 33621
+> \tMi pare di aver già sentito parlare di Hawk's Hollow.
+@ 33688
+> \tSe ne avete sentito parlare di recente, immagino che fosse l'avvertimento di non passarci la notte. Era un bel paesino finché non ci si è stabilito un ladro notturno che hanno chiamato Ditafumo. Non c'è serratura in paese che non abbia trovato il modo di superare.
+@ 34010
+> \tPer qualche motivo, qualcuno si è dato un gran da fare per assicurarsi che restiamo lontani dal lato orientale delle Orseinne. Abbiamo trovato trappole sulla strada verso est.
+@ 34204
+> \tDate per scontato che quelle trappole fossero per voi. Forse erano state messe lì per impedire a qualcuno a est di scivolare verso ovest. Non vedo nessun vero vantaggio nel tenere qualcuno lontano da Hawk's Hollow o da Loriel, ma vedo un vantaggio ben preciso nel tenere qualcuno lontano da LaMut. Credo che fareste meglio a spostarvi a sud e a ovest, lontano da chiunque le stia piazzando.
+@ 34656
+> \tQueste strade sembrano piene di gente ansiosa di prevedere le nostre mosse. Conoscete qualcuno da queste parti che sembri avere abilità insolite? Qualcuno che sembri conoscere i vostri pensieri?
+@ 34868
+> \tNo...A dire il vero non direi, ma mi viene in mente un certo giocatore di pokiir con cui ho perso un sacco di soldi a Eggley. Si chiamava {f1}Devon{f0}, mi pare. Mi ci è voluto un bel po' per rimettere insieme i fondi che ho perso in una sola notte giocando contro di lui. Per poco non mi ha preso ogni sovrana che avevo guadagnato in un mese.
+@ 35264
+> \tSono appena tornato da un incarico militare ed è indispensabile che vada a sud il prima possibile e senza dare nell'occhio. Ci sono posti che pensate dovremmo evitare?
+@ 35459
+> \tA ogni costo, dovete evitare la strada da Eggley a Tanneurs. A Eggley ci sarà una festa ed è probabile che il vostro compagno elfo venga notato subito.
+@ 35655
+> \tChe cosa vi fa pensare che siamo diretti a Krondor?
+@ 35718
+> \tGli elfi non escono molto da Elvandar, e quando si mettono in viaggio è ancora meno probabile che viaggino in compagnia di un ragazzo e di un seigneur. Qualunque cosa stiate facendo voi tre, ho immaginato che riguardasse il bene del Regno. Krondor sarebbe l'unico posto logico dove andare.
+@ 36127
+> \tAbbiamo incontrato il vostro amico giocatore di pokiir a Eggley e ci ha raccontato qualcosa della partita che ha giocato con voi. Ci ha parlato degli amici elfi che erano con voi, ma come avete fatto notare voi stesso, gli elfi escono di rado da Elvandar e difficilmente andrebbero di paese in paese a giocare a pokiir. Parlate, Isaac. Perché lavorate con i moredhel, Isaac? Che cosa fanno nel Regno?
+@ 36547
+> \tNon mi pare di essere l'unico a frequentarli, seigneur.
+@ 36636
+> \tNon sono dell'umore di farmi prendere in giro, Isaac. Parlate!
+@ 36707
+> \tVisto che hanno ritenuto opportuno congedarmi, non vedo che male possa fare. Operano da una stalla vicino a Yellow Mule. Lì ho trovato un vecchio contadino che non andava tanto per il sottile su chi gli affittava la terra e non era fedele né al suo signore né al Principe. Un moredhel di nome Nago si è stabilito lì e la usa come base operativa per ingaggiare mercenari queghiani.
+@ 37105
+> \tHa senso. I mercenari possono muoversi nel Regno senza essere notati. Che cosa stanno progettando?
+@ 37234
+> \tMi sono fatto una regola di non saperlo. Sapere tende ad accorciarti la vita, soprattutto quando lavori con dei pazzi. Pensate quello che volete, ma era un semplice affare. Mi pagavano e io facevo i ritiri e le consegne ai forzieri con serratura dei moredhel. È tutto quello che ho fatto per loro.
+@ 37609
+> \tPer caso avete comprato un rubino da Keifer Alescook a Loriel? Ci ha detto di averlo venduto a un tale di nome Isaac, e la descrizione che ci ha dato sembrava la vostra.
+@ 37793
+> \tPerché? Volete comprarlo da me? Non è mica l'unico rubino al mondo, sapete.
+@ 37902
+> \tIl rubino che vi ha venduto è stato rubato a un mago tsurani di passaggio a LaMut. La Guarnigione vorrebbe riavere la pietra. Speravamo di convincervi almeno a restituirla a Keifer per riavere i vostri soldi...
+@ 38145
+> \tMi dispiace per il vostro dilemma, ma non avevo idea che la pietra fosse rubata quando ho pagato il prezzo di Keifer, e ho un mio piccolo problema. Mi serve la pietra per pagare un fabbricante di spade e farmi riparare la lama.
+@ 38380
+> \tNon potete pagarlo in oro?
+@ 38429
+> \tLui commercia solo in gemme, e il rubino coprirà le mie spese e qualcosa di più. Dovrebbe avanzarmene abbastanza per mangiare per un mese o più.
+@ 38593
+> \tE se vi riparassimo noi la spada?
+@ 38655
+> \tCosa, qui? In mezzo alla strada?
+@ 38714
+> \tVisto che non ho una bottega, non vedo dove altro potremmo farlo.
+@ 38810
+> \tBe'...immagino di sì. La mia lama è piuttosto costosa e non vorrei vederla danneggiata ancora di più. Potreste fare più male che bene, quindi, a meno che non siate davvero abili nel lavorare le armi...be'...Pensate davvero di essere così bravi?
+@ 39151
+> \tAbbastanza. La vostra lama?
+@ 39196
+> \tVi prego, fate attenzione, l'ho pagata parecchio.
+@ 39302
+> \tBe', devo dirlo, sembra che sappiate quello che fate. Ha un aspetto molto migliore di prima. E terrà il filo?
+@ 39447
+> \tPotreste fare a pezzi tutti i ranger muschiosi di Delekhan e sarebbe ancora affilata per un mese.
+@ 39564
+> \tBe'...pare che abbiate rispettato la vostra parte dell'accordo. Ricordatemi di darvi il rubino prima che ve ne andiate.
+@ 39741
+> \tNon sono male.
+@ 39774
+> \tVi prego, fate...attenzione, l'ho pagata parecchio.
+@ 39862
+> \tSiete sicuri di sapere quello che fate? Il filo sembra...non credo che...Sembra...Potreste ridarmi la spada, per favore?
+@ 40040
+> \tCredo che stessi giusto prendendoci la mano. Se mi lasciate riprovare...
+@ 40133
+> \tAvete fatto più che abbastanza, grazie. Per fortuna ho ancora il rubino. Speriamo che il fabbricante d'armi possa riparare anche i vostri miglioramenti.

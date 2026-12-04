@@ -1,0 +1,91 @@
+# DIAL_Z15.DDX
+@ 8277
+> Ingresso delle fogne.
+@ 8320
+> \t@4 trasse un respiro profondo e li guidò nell'oscurità puzzolente...
+@ 8401
+> #All'Insegna dell'Aquila#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 8614
+> All'Insegna dell'Aquila.
+@ 8659
+> \t@0 sbuffò.\n\t"Il quartiere del mercato di Krondor?" disse, trattenendo il divertimento. "Perché invece non prendiamo tutto quello che abbiamo e lo REGALIAMO? I Beffardi lì sono fitti come la polenta e i mercanti del posto alzano i prezzi di conseguenza. Faremmo meglio a comprare FUORI città."
+@ 8980
+> \t@0 studiò la stradina.\n\tSeguendola con lo sguardo, la vide salire e scendere, girare di qua e di là mentre scendeva in lontananza verso una grande città.\n\t"Malac's Cross," disse @0. "Pensi che dovremmo entrare a procurarci provviste?"
+@ 9260
+> \tDissero addio a Malac's Cross.\n\tPer un po' sembrò che i suoni e gli odori del paese li inseguissero, ma lentamente quei resti svanirono nel pomeriggio mentre continuavano a salire...
+@ 9471
+> #Malac's Cross#\tMalac's Cross era una città tumultuosa, ingrassata dalla prosperità di secoli. Ninnoli esotici gonfiavano le vetrine delle botteghe, ciascuno una minima frazione della ricchezza che ogni giorno scorreva per quella vivace città di commerci. Su tutto incombeva la mole imponente dell'Abbazia di Ishap, un tempio antico quasi quanto il Regno delle Isole.
+@ 9836
+> #Locanda del Viale della Regina#\tAnche se la luce era fioca e si raccoglieva solo negli angoli, l'atmosfera all'interno sembrava allegra mentre il taverniere raccontava animato storie di birbonate, strappando scrosci di risate a persone che probabilmente le avevano sentite decine di volte.
+@ 10126
+> La Locanda del Viale della Regina.
+@ 10166
+> Alla Cappella di Ishap.
+@ 10209
+> #Cappella di Ishap#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 10510
+> \tIl barile puzzava in modo orribile.\n\t"A volte la gente butta via le cose più strane," disse @4, smuovendo il coperchio del barile dei rifiuti. "Forse c'è qualcosa che possiamo usare."
+@ 10715
+> Sembra un grosso barile.
+@ 10767
+> \t@4 cercò di guardare dentro.\n\t"Qualcuno ha inchiodato delle assi dall'interno," brontolò. "Non si vede niente."
+@ 11001
+> \t@4 provò la porta.\n\tVisto che non si apriva, alzò le spalle. "È sbarrata dall'interno," disse. "Credo che per ora il conferenziere non abbia altro da dire."
+@ 11174
+> \tUn uomo li fermò.\n\t"Biglietto," latrò tra i denti radi. Quando @4 non rispose abbastanza in fretta, si chinò più vicino e gridò. "Sei {f3:sordo}{f0}!? Mi serve il biglietto per la conferenza."\n\t"E se non abbiamo il biglietto?" rispose @4.\n\tL'uomo sorrise in modo sgradevole. Indicando col pollice quattro soldati estremamente ben piantati che sembravano far parte della guardia cittadina di Malac's Cross, strizzò gli occhi. "Avete i biglietti per la conferenza di stasera o no?"\n\t"No," disse @4, indietreggiando in strada. "Non vogliamo guai. Ce ne andiamo subito."\n\tLa porta sbatté...
+@ 11758
+> \tUn uomo prese il loro biglietto alla porta.\n\tScacciando il fumo dal viso, @4 fu sorpreso dal numero di giovani nobili seduti nella sala delle conferenze, quasi tutti con l'aria di chi avrebbe preferito bere birra nella taverna dall'altra parte della strada. Si fece strada tra spalle e gomiti, trovando panche per Owyn e Gorath prima di sedersi accanto a un soldato mingherlino con una sopravveste su cui spiccava un picco di pietra rossa---i colori di Highcastle.\n\tContro la parete di fondo era stato allestito un piccolo palco, circondato da candele tremolanti che gettavano un inquietante bagliore giallastro sui volti del Barone Troville e dei due uomini che lo assistevano. Quando ebbero infine sistemato il leggio di legno duro, il barone si alzò e guardò la sala.\n\t"Vorrei poter pronunciare questo discorso in circostanze più liete, ma a nord i Fratelli Oscuri si stanno radunando per un altro assedio contro di noi," cominciò lentamente il barone. "Sono qui non su richiesta del vostro Abate, ma perché attendo l'arrivo di volontari da Darkmoor e Salador che si uniranno alle mie forze a Highcastle. Abbiamo saputo che il nuovo principe dei moredhel, Delekhan, ha spiegato gli stendardi di guerra di {f3:Murmandamus}{f0}."\n\tUn mormorio percorse l'assemblea dei nobili: il peso di quel vecchio nome moredhel non sfuggiva agli studenti. Guardando i volti nella sala, @4 sapeva che la maggior parte dei presenti erano solo bambini quando Murmandamus aveva guidato le sue truppe a Sethanon, e probabilmente avevano perso padri o zii in quella battaglia mortale.\n\t"Credo quindi che questa lezione sarà un po' più pratica per i nostri scopi e si concentrerà sulle difese di Highcastle," continuò Troville. "Paggio, per favore, prendi le mie mappe..."\n\tPer cinque ore il barone tenne lezione sulle tecniche difensive e sulle tattiche essenziali note per essere utili nelle Terre del Nord. Quando infine le energie cominciarono a venirgli meno, rispose a qualche domanda prima di chiudere l'incontro e uscire dalla sala da un'uscita sul retro.
+@ 13756
+> \tUn uomo prese il loro biglietto alla porta.\n\tScacciando il fumo dal viso, @4 fu sorpreso dal numero di giovani nobili seduti nella sala delle conferenze, quasi tutti con l'aria di chi avrebbe preferito bere birra nella taverna dall'altra parte della strada. Nonostante ciò si dimostrarono cordiali e offrirono posti a sedere a James e ai suoi compagni.\n\t"Tutti in piedi per Guy di Rillanon, Primo Consigliere del Trono del Regno delle Isole," annunciò un paggio dal fondo della sala.\n\tDopo un'attesa imbarazzante, due uomini con sopravvesti viola avanzarono ai piedi del rozzo palco e presero posizione, con espressioni severe e vigili. Subito dietro di loro c'era un uomo vestito tutto di nero, dalla tunica ai calzoni alla benda sull'occhio sinistro. Salendo sul palco tra le sue scorte, guardò l'assemblea come se fossero tutti suoi soldati sul campo. Vedendo James, il Primo Consigliere sorrise.\n\t"Sembra che io non sia l'unico primo consigliere qui, James di Krondor," disse Guy, facendo cenno a tutti di sedersi. "Mi sorprende che il Principe Arutha possa fare a meno della tua compagnia." James alzò le spalle e si coprì con una rapida bugia che sembrò soddisfare tutti i presenti, ansiosi quanto gli altri che la lezione cominciasse.\n\tPassarono le ore. Dopo una lunga discussione sulle battaglie di Deep Taunton e sull'assedio della guarnigione di Shamata, il Primo Consigliere concluse la lezione e congedò gli studenti sbalorditi, scendendo dal podio per parlare con James. Sul volto di Guy c'era un'espressione grave mentre afferrava la spalla del Seigneur.\n\t"Sei fortunato che la maggior parte degli uomini in questa sala non conosca Arutha," sussurrò Guy, guardando Owyn. "Se lo conoscessero, nessuno crederebbe che ti abbia mandato a Romney a prendere questo scudiero mingherlino. E sono curioso anche di sapere perché viaggi in compagnia di un Fratello Oscuro." Vedendo il fuoco che ardeva nell'occhio buono del Consigliere, James capì che il vecchio faceva quelle domande con mortale serietà e che le sue due scorte gli stavano vicine per motivi che non erano di facciata. "Non permetterò che Arutha sia tradito."\n\tAspettando che il resto degli studenti fosse spinto fuori dalla porta, James cominciò in fretta a spiegare la situazione, lasciando che Gorath completasse i dettagli che conosceva solo in parte. Quando nominò i Falchi Notturni e Romney, il Primo Consigliere annuì.\n\t"Il Principe Arutha fa bene a mandarvi a Romney," disse Guy. "{f3:C'è} un gruppo di uomini del Regno laggiù. Li ho fatti mandare dal Duca de Sevigny qualche mese fa, quando abbiamo sentito dei guai che covavano tra le gilde. Sospettavamo che fosse coinvolta la Gilda della Morte." Afferrando il mantello, il Primo Consigliere fece cenno alle scorte di controllare le strade. "Se qualcuno nel Regno può trovare i Falchi Notturni, sono quegli uomini di Bas-Tyra. In questi ultimi anni sono stati di grande aiuto alla causa del Regno. Vi avverto però che lungo la strada si sono fatti parecchi nemici. Attenti a dove mettete i piedi da qui alla Taverna della Pecora Nera."\n\tQuando le guardie indicarono che la strada era libera, Guy se ne andò e il custode dell'edificio li accompagnò fuori...
+@ 16870
+> \tLa strada era sassosa e solcata.\n\tGuardando in lontananza, vide che la strada serpeggiava verso un'imponente città fortezza. "Sar-Sargoth," disse @0. "Pensi che dovremmo entrare a procurarci provviste?"
+@ 17107
+> \tDissero addio a Sar-Sargoth.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 17225
+> #Sar-Sargoth#\tAnche se un vento gelido sollevava turbini di polvere intorno alla roccaforte moredhel di Sar-Sargoth, sui suoi antichi bastioni non si formavano né neve né ghiaccio. C'era solo un ululato solitario che sussurrava tra mille picche disposte a ventaglio in ogni direzione intorno alla fortezza, ciascuna adorna di una testa mozzata.
+@ 17559
+> #Sala comune#\tSolo entrando nella stanza @4 si accorse di essere infreddolito, e fu contento di chiudersi alle spalle la solida porta di quercia. Anche gli altri all'interno sembravano soddisfatti mentre chiacchieravano sottovoce tra loro, badando poco ai nuovi arrivati.
+@ 17849
+> Alla sala comune.
+@ 17884
+> Alle segrete.
+@ 17920
+> Era un teschio.\nAnche se non poteva raggiungerlo direttamente, scosse la picca su cui era infilzato e fu soddisfatto di sentirlo tintinnare debolmente...
+@ 18087
+> \t@4 fece cadere il teschio.\n\tCadendo a terra come un calice di vino rovesciato da un tavolo, ne sparse il contenuto sul suolo moredhel. In fretta @4 si chinò a esaminarlo prima di rimetterlo a posto...
+@ 18305
+> \tIl sentiero piegava.\n\tDopo qualche minuto di viaggio la strada cominciò a salire con costanza, girando a spirale intorno alla base di una collina a picco dalle pareti rocciose.\n\t"Sarth," disse @4. "Probabilmente abbiamo il tempo per una breve visita, e potrebbe spezzare la monotonia della strada. Volete dare un'occhiata in giro?"
+@ 18642
+> \tDissero addio a Sarth.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 18754
+> #Sarth#\tDa lontano l'Abbazia di Ishap di Sarth sembrava una fortezza, il cortile dalle mura a picco dominato da un antico mastio a un solo piano. Ma più da vicino si vedeva che dove un tempo un fabbro forgiava spade ora prosperava una bottega, e che delicati fiori sbocciavano dove un tempo si radunavano i soldati.
+@ 19074
+> Alla biblioteca.
+@ 19109
+> #Biblioteca#\tUn silenzio soprannaturale regnava nelle cripte sotto Sarth, un'immobilità perfetta che non si spezzava nemmeno quando un sacerdote lasciava cadere per sbaglio un libro cercando sugli scaffali, o quando qualcuno starnutiva aprendo un volume polveroso. Era come se il tempo stesso si fosse fermato lì, intrappolato tra gli scaffali di legno come le pagine di un libro.
+@ 19482
+> Al Tempio di Ishap.
+@ 19525
+> #Tempio di Ishap#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 19826
+> \t@4 strizzò gli occhi.\n\tPer quanto guardasse l'immagine, non sembrava rappresentare niente di particolare.
+@ 19952
+> #Succursale di Stardock#\tOwyn sgranava gli occhi mentre frugava nell'assortimento di oggetti magici disposti nella bottega improvvisata. Molti oggetti avevano cartellini che indicavano che erano stati mandati dall'Accademia di Magia diretta da Pug di Stardock.
+@ 20224
+> Alla Succursale di Stardock.
+@ 20262
+> \tUna luce accecò @4.\n\tUrlando, si ritrasse dalla porta che stava per spingere e si coprì gli occhi, come per evitare un grande orrore. Indietreggiando barcollante contro @5, tremava tra le braccia del guerriero.\n\t"Magia," ansimò infine @4. "Una magia terribile, terribile. Era come... come guardare dentro un {f3:incubo.} Qualcuno ha protetto la porta con un sortilegio."\n\tLasciando andare il ragazzo, @5 fissò la porta dubbioso. "C'è un modo per scacciarlo?"\n\t@4 scosse la testa. "No, no. È troppo potente. Se vogliamo entrare in questo posto dovremo trovare un'altra via."
+@ 20847
+> \tIl sentiero piegava.\n\tSeguendo il corso simile a un fiume della stradina polverosa, @0 vide che scorreva intorno a diverse collinette, scendendo infine verso una grande città. "Romney," disse. "Pensi che dovremmo entrare a procurarci provviste?"
+@ 21119
+> \tDissero addio a Romney.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 21232
+> #Romney#\tConosciuta come la Città delle Gilde, Romney aveva strade lastricate {f3:aggrovigliate}{f0}, un labirinto di vicoli e viuzze che spesso non portavano da nessuna parte o finivano in vicoli ciechi popolati da bettole dall'aria poco raccomandabile. Solo la buia via principale chiamata Miglio Torbido sembrava in qualche modo invitante per chi visitava la strana città.
+@ 21574
+> #Taverna della Pecora Nera#\tDentro, l'alloggio era modesto. Diversi tavoli scheggiati erano stati stipati nella sala comune e disposti per accogliere forse venticinque uomini, trenta se la fame li spingeva. Macchie unte coprivano panche e pareti, prova di passate giornate selvagge.
+@ 21875
+> Alla Taverna della Pecora Nera.
+@ 21921
+> #Borsa del Porto#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 22130
+> Alla Borsa del Porto.

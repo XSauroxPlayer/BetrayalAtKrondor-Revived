@@ -1,0 +1,119 @@
+# DIAL_Z30.DDX
+@ 200232
+> \tMi...mi portate via?
+@ 200299
+> \tPerché dovremmo farlo?
+@ 200350
+> \tPerché quando rompevo le cose il padrone mi diceva sempre che qualcuno sarebbe venuto a portarmi in un posto brutto e buio dove non mi avrebbero mai dato da mangiare e non avrei mai più visto la luce del giorno. Quando hanno ucciso tutta quella gente qui dentro, sapevo che qualcuno sarebbe venuto a prendermi per portarmi nel posto brutto.
+@ 200671
+> \tNon hai niente di cui avere paura, Jason. Non sei stato tu a uccidere quegli uomini. Non è colpa tua.
+@ 200787
+> \tIl padrone dice che chiunque sta sotto il nostro tetto è nostra respon...respos...responsabilità, e io ero qui quando li hanno uccisi! Vuol dire che è colpa mia.
+@ 200961
+> \tAllora hai visto gli omicidi?
+@ 201007
+> \tNo, ma sono entrati e mi hanno detto di andarmene o mi avrebbero fatto tanto male. Non mi hanno detto che cosa volevano fare.
+@ 201145
+> \tCom'erano gli uomini che ti hanno detto di andartene?
+@ 201215
+> \tErano grossi e avevano degli uccelli sul petto, come aquile. E avevano un odore strano, come a volte i marinai del Kesh. Come di fiori...
+@ 201387
+> \tFalchi sul petto. Almeno questo conferma che c'entrano i Falchi Notturni...Sai qualcosa di un ragno d'argento o di un cannocchiale d'ottone che uno degli uomini uccisi poteva avere con sé? È molto importante. Pensaci bene.
+@ 201644
+> \tIo...non so niente del ragno, ma mi ricordo che uno degli Uomini del Re aveva un tubo d'ottone con dei pezzetti di vetro alle estremità, e con quello potevo vedere le cose lontane. Ha detto che lui e un altro degli uomini l'avevano portato da Silden.
+@ 201938
+> \tHa detto dove l'ha preso, a Silden?
+@ 201996
+> \tNo...solo a Silden.
+@ 202037
+> \tTi viene in mente qualcos'altro? È entrato qualcun altro nella Pecora Nera prima degli assassini?
+@ 202153
+> \tUn facchino ha portato del vino dalla Botte Rovesciata per i soldati. Mi ha detto che era stato mandato apposta, ma a parte questo non mi viene in mente niente...
+@ 202328
+> \tGrazie, Jason. Potremmo tornare più tardi a farti altre domande, quindi non andare da nessuna parte.
+@ 202462
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Jason
+@ 202722
+> \tSalve. Adesso mi fate altre domande?
+@ 202803
+> \tHai sentito qualcos'altro sull'omicidio?
+@ 202870
+> \tSolo che il mio padrone dice che sarà un male per gli affari e che dobbiamo tirare le carote per far tornare la gente.
+@ 203005
+> \tTirare le carote? Questa è un'espressione nuova da mettere agli atti. Be', siamo qui e immagino che dovremmo fare quel che possiamo per la gente del posto. C'è qualcosa da mangiare qui?
+@ 203187
+> \tNiente di fresco, ma abbiamo razioni normali, se avete i soldi.
+@ 203313
+> \tCredo che rinunceremo alle razioni. Magari un'altra volta.
+@ 203417
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Jason_DONT_BUY
+@ 203530
+> \tNe prendiamo un po'. Abbiamo parecchia strada da fare.
+@ 203608
+> \tVe le prendo dal retro.
+@ 203717
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Jason_ENOUGH_GOLD
+@ 203833
+> \tPare che abbia parlato troppo presto. Sono a corto di fondi. Magari la prossima volta.
+@ 203926
+> \tLa prossima volta. Va bene. Arrivederci.
+@ 203970
+> \tArrivederci, Jason. Abbi cura di te.
+@ 204058
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Jason_NOT_ENOUGH_GOLD
+@ 204362
+> \tVi serve qualcosa?
+@ 204430
+> \tCiao, Jason. Come vanno gli affari? So che l'ultima volta che ti ho visto eri preoccupato che i clienti tornassero.
+@ 204575
+> \tIl padrone è arrabbiato e dice che dovrà chiudere la bottega e liberarsi di me perché a Romney hanno tutti paura. Niente affari.
+@ 204722
+> \tDi che cosa hanno paura?
+@ 204767
+> \tNon lo so, ma il padrone dice che hanno paura e che non sa che farsene di un ragazzo stupido se non riesce a pagare i debiti. Però credo che abbia ragione, perché sono stupido e gli costo soldi...
+@ 204973
+> \tMi...dispiace davvero sentirlo, Jason. Vorrei che potessimo fare qualcosa.
+@ 205078
+> \tForse se compraste un po' di cibo aiuterebbe.
+@ 205182
+> \t@4 fece cenno alla figura dall'altra parte della stanza.\n\tIl ragazzo venne a raggiungerli...
+@ 205292
+> \tAbbiamo ancora qualche pacco di razioni nel magazzino, se le volete. Volete che ve le prenda?
+@ 205476
+> \tVorrei che potessimo aiutarti, ma credo che rinunceremo alle razioni. Mi dispiace, Jason.
+@ 205574
+> \tNon fa niente. Magari potete comprarne un po' la prossima volta.
+@ 205639
+> \tArrivederci, Jason. Abbi cura di te.
+@ 205715
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Jason_DONT_BUY
+@ 205825
+> \tQualunque cosa possiamo fare. Ne prendiamo un po'.
+@ 205882
+> \tVe le prendo dal magazzino.
+@ 205995
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Jason_ENOUGH_GOLD
+@ 206108
+> \tVorrei che potessimo aiutarti, ma siamo a corto di fondi. Mi dispiace, Jason.
+@ 206258
+> \tAbbi cura di te, Jason.
+@ 206337
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Jason_NOT_ENOUGH_GOLD
+@ 206493
+> \tSenza distogliere lo sguardo dallo sconosciuto sulla strada, Locklear sussurrò sottovoce: "È vestito alla maniera keshiana---potrebbero esserci guai. Siate pronti a muovervi in un istante se do il segnale."
+@ 206724
+> \tÈ una giornata calda per starsene in ozio sotto il sole senza un po' d'ombra. Posso supporre che aspettiate qualcuno?
+@ 206842
+> \tCosì è. Un mercante di spezie partito da Malac's Cross e diretto a Silden. Devo supporre che il suo viaggio sia rimandato per un po'. Berremo a sazietà per una quindicina di giorni o due alla Locanda dell'Imperatrice.
+@ 207046
+> \tTemete che questo mercante possa subire del male a Silden?
+@ 207121
+> \tAh! Con occhio d'aquila vedete il problema---Il pericolo che attende laggiù non è destinato a lui, né a nessun uomo da solo. Gli stranieri che entrano a Silden vivono vite brevi quando lo Strisciante ha convocato una riunione segreta dei suoi aiutanti.
+@ 207380
+> \tE questo Strisciante ha convocato una riunione del genere?
+@ 207444
+> \tProprio così. Al tramonto di due notti fa un corvo è stato inchiodato allo stipite della Taverna dell'Ancora, il segnale che chiunque non abbia affari a Silden deve lasciare la città, e in fretta. Così è da diversi anni.
+@ 207671
+> \tE il conestabile della città? Non fa niente contro questo criminale?
+@ 207756
+> \tNel Kesh si dice che non vede l'uomo che ha l'oro negli occhi, non guarda l'uomo che ha il peccato nel cuore.

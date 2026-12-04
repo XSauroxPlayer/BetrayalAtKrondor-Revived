@@ -1,0 +1,5 @@
+# LBL_SAVE.DAT
+
+@ 0
+< Save Game
+> Salva partita

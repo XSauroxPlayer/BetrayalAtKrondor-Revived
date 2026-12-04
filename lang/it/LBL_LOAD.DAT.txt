@@ -1,0 +1,13 @@
+# LBL_LOAD.DAT
+
+@ 0
+< Restore Game
+> Carica partita
+
+@ 13
+< Directories
+> Cartelle
+
+@ 25
+< Games
+> Partite

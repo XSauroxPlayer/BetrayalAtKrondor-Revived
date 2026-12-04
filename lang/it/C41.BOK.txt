@@ -1,0 +1,85 @@
+# C41.BOK
+
+@ p0.0
+< {s1}he war drums had begun at dawn.
+> {s1}amburi di guerra rullavano fin dall'alba.
+
+@ p0.1
+< {s1}Stalking quietly the corridors of the ancient fortress, Narab carried a witchlight to illumine his way. As he approached the doors to the Great Hall, two moredhel guards dressed in full battle regalia stood away. They made no sound as he whisked past nor blinked at the sight of him.
+> {s1}Aggirandosi in silenzio per i corridoi dell'antica fortezza, Narab reggeva una luce magica per illuminarsi il cammino. Quando si avvicinò alle porte della Grande Sala, due guardie moredhel in completa tenuta da battaglia si fecero da parte. Non emisero un suono mentre lui passava veloce, né batterono ciglio alla sua vista.
+
+@ p0.2
+< {s1}"Greetings, Narab," a cold voice called from the throne. "It has long been since I have seen your face in Sar-Sargoth. Have you grown bolder or more the fool?"
+> {s1}"Salute, Narab," lo chiamò una voce gelida dal trono. "È da molto che non vedo il tuo volto a Sar-Sargoth. Sei diventato più audace o più stolto?"
+
+@ p0.3
+< {s1}Narab knelt at the base of the throne and kissed Delekhan's foot. "That is for you to decide. If my words are not to your liking, then my life is yours."
+> {s1}Narab si inginocchiò ai piedi del trono e baciò il piede di Delekhan. "Sta a te deciderlo. Se le mie parole non saranno di tuo gradimento, la mia vita è tua."
+
+@ p0.4
+< {s1}"It is already mine." Delekhan's wolfish eyes blazed in the darkness. "Speak," he commanded.
+> {s1}"È già mia." Gli occhi lupeschi di Delekhan fiammeggiarono nell'oscurità. "Parla," ordinò.
+
+@ p0.5
+< {s1}"I have just returned from a journey into the Kingdom. I bring a prize."
+> {s1}"Sono appena tornato da un viaggio nel Regno. Porto un trofeo."
+
+@ p0.6
+< {s1}"I have no interest in valueless baubles..."
+> {s1}"Non mi interessano i ninnoli senza valore..."
+
+@ p0.7
+< {s1}"This is no bauble," Narab said, cutting off Delekhan, "and I think you will find it is of great value."
+> {s1}"Questo non è un ninnolo," disse Narab, interrompendo Delekhan, "e credo che lo troverai di grande valore."
+
+@ p0.8
+< {s1}"And would it have name, this thing?"
+> {s1}"E avrebbe un nome, questa cosa?"
+
+@ p0.9
+< {s1}"Yes, my lord. Its name is Gorath!" Narab sneered pridefully as he awaited his leader's praise, awaited the words that would restore his place in moredhel favor and rescind the order of death on his head. Perhaps he would even have a place among the new lords...
+> {s1}"Sì, mio signore. Il suo nome è Gorath!" Narab sogghignò orgoglioso, in attesa della lode del suo capo, delle parole che gli avrebbero restituito il suo posto nel favore dei moredhel e revocato la condanna a morte che pendeva sul suo capo. Forse avrebbe avuto perfino un posto tra i nuovi signori...
+
+@ p0.10
+< {s1}Delekhan lunged from his throne, his razor edged gauntlet tilling a bloody seam across Narab's face as he lashed him backwards.
+> {s1}Delekhan balzò dal trono, e il suo guanto affilato come un rasoio tracciò un solco sanguinoso sul volto di Narab mentre lo scagliava all'indietro.
+
+@ p0.11
+< {s1}"You've wrecked everything you dog!" Delekhan bellowed.
+> {s1}"Hai rovinato tutto, cane!" ruggì Delekhan.
+
+@ p0.12
+< {s1}"But...I have brought back the enemy of the Northlands!" Narab sputtered, blood dripping from his torn lips. "With Gorath captive we can proceed with our..."
+> {s1}"Ma...ho riportato il nemico delle Terre del Nord!" balbettò Narab, il sangue che gli gocciolava dalle labbra lacerate. "Con Gorath prigioniero possiamo procedere con il nostro..."
+
+@ p0.13
+< {s1}"You...know...nothing!"
+> {s1}"Tu...non...sai...niente!"
+
+@ p0.14
+< {s1}Narab retreated, suddenly aware that his efforts were wasted, that his oath of loyalty meant nothing to his hateful lord. Resolutely he stifled a flash of pain as the moredhel leader thundered towards the doors.
+> {s1}Narab indietreggiò, capendo d'un tratto che i suoi sforzi erano stati vani, che il suo giuramento di lealtà non significava nulla per il suo odioso signore. Risoluto, soffocò una fitta di dolore mentre il capo moredhel si precipitava tuonando verso le porte.
+
+@ p0.15
+< {s1}"And what of my life?" Narab whispered.
+> {s1}"E la mia vita?" sussurrò Narab.
+
+@ p0.16
+< {s1}Halting, Delekhan turned and hissed, "It is forfeit!"
+> {s1}Fermandosi, Delekhan si voltò e sibilò: "È perduta!"
+
+@ p0.17
+< {s1}Owyn didn't want to be awake.
+> {s1}Owyn non voleva svegliarsi.
+
+@ p0.18
+< {s1}Perhaps it was the drugs they had given him or the endless walking that he'd done in the past month and a half. All he could think about was sleeping now, that restful non-existence that interrupted the beatings and the hauling and the exhaustion. He just wanted to sleep but that irritating jangle wouldn't let him. Where was it coming from?
+> {s1}Forse erano le droghe che gli avevano dato, o l'interminabile camminare dell'ultimo mese e mezzo. Ora riusciva a pensare solo a dormire, a quella quieta non-esistenza che interrompeva le percosse, le fatiche e lo sfinimento. Voleva soltanto dormire, ma quel fastidioso tintinnio non glielo permetteva. Da dove veniva?
+
+@ p0.19
+< {s1}"Gorath?" Owyn asked. "Are you there?"
+> {s1}"Gorath?" chiese Owyn. "Sei lì?"
+
+@ p0.20
+< {s1}Suddenly the jangle rattled louder, this time accompanied by a loud creak and a flood of torchlight as bright as the sun. Out of that glowing corona lumbered the largest moredhel he had yet seen...
+> {s1}D'improvviso il tintinnio si fece più forte, questa volta accompagnato da un forte cigolio e da un'ondata di luce di torce luminosa come il sole. Da quella corona splendente avanzò pesante il moredhel più grosso che avesse mai visto...

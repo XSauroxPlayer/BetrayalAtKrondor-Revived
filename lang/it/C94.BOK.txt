@@ -1,0 +1,153 @@
+# C94.BOK
+
+@ p0.0
+< {s1}he battle was against them.
+> {s1}utto, nella battaglia, era contro di loro.
+
+@ p0.1
+< {s1}Enraged, Warleader Moraeulf growled orders to his terror stricken lieutenants as he reviewed their weakening lines from the safety of an elm shaded hill, watched with fury as his forward ranks of pikemen retreated under an unexpectedly heavy rain of Kingdom longbow fire. In a short while, the combined mass of Prince Arutha's relief forces and the garrison at Sethanon would be in a position to push them into the only quarter of the city where they would be unable to retreat, and then it would only be a matter of hours before they would be forced to surrender or die in a blaze set to flush them out.
+> {s1}Furibondo, il Signore della Guerra Moraeulf ringhiava ordini ai suoi luogotenenti terrorizzati mentre osservava le loro linee sempre più deboli dalla sicurezza di una collina all'ombra degli olmi, e guardava con rabbia le prime file di picchieri ritirarsi sotto una pioggia inaspettatamente fitta di frecce degli archi lunghi del Regno. Entro poco tempo le forze di soccorso del Principe Arutha, unite alla guarnigione di Sethanon, sarebbero state in grado di spingerli nell'unico quartiere della città da cui non avrebbero potuto ritirarsi, e allora sarebbe stata questione di ore prima di essere costretti ad arrendersi o a morire in un incendio appiccato per stanarli.
+
+@ p0.2
+< {s1}"Warleader Moraeulf, you must come quickly!" Hearing a commotion to his left, he muttered a silent curse on Delekhan's head for leading them on this fool's errand, then snapped his attention to a small group of moredhel who were advancing towards him, faces flushed with excitement. Their leader, a scar faced whelp of twenty summers, knelt reverently at his feet before breathlessly delivering his message. "At the Keep! Your father has taken Prince Arutha! And I believe the marked one is with him! The tide of the battle turns!"
+> {s1}"Signore della Guerra Moraeulf, dovete venire subito!" Sentendo trambusto alla sua sinistra, lanciò una maledizione silenziosa su Delekhan per averli trascinati in quell'impresa da stolti, poi rivolse l'attenzione a un gruppetto di moredhel che avanzava verso di lui, i volti accesi dall'eccitazione. Il loro capo, un cucciolo sfregiato di venti estati, si inginocchiò con reverenza ai suoi piedi prima di consegnare il messaggio senza fiato. "Alla Fortezza! Vostro padre ha preso il Principe Arutha! E credo che con lui ci sia il Marchiato! Le sorti della battaglia cambiano!"
+
+@ p0.3
+< {s1}Stalking skeptically after his messengers, he progressed through a ruined avenue and into a cobbled central square filled with conversing moredhel warriors. Above them, Delekhan mounted the fire blackened parapet walk of the keep, preceded by a mysterious robed figure and the Prince of Krondor, the later bound hand and foot, unable to do anything but follow where he was lead.
+> {s1}Seguendo scettico i messaggeri, attraversò un viale in rovina ed entrò in una piazza centrale lastricata, piena di guerrieri moredhel che parlottavano. Sopra di loro, Delekhan salì sul cammino di ronda annerito dal fuoco della fortezza, preceduto da una misteriosa figura in tunica e dal Principe di Krondor, legato mani e piedi, che non poteva far altro che seguire dove lo conducevano.
+
+@ p0.4
+< {s1}"Brethren!" Silence fell over the square as the robe clad figure stepped past Arutha and Delekhan and into an archer's turret, a hand placed over his right breast. Ripping open his white garment, he revealed a body made gaunt with hunger, but bearing an unmistakable curling purple birthmark which resembled a dragon and was the mark of legend. Instantly, a chant rose among the moredhel warriors, many of them falling to their knees in ecstatic reverence.
+> {s1}"Fratelli!" Il silenzio calò sulla piazza mentre la figura in tunica oltrepassava Arutha e Delekhan ed entrava in una torretta da arcieri, una mano posata sul petto, a destra. Strappandosi la veste bianca, rivelò un corpo scavato dalla fame, ma con un'inconfondibile voglia purpurea arricciata che somigliava a un drago ed era il marchio della leggenda. Subito tra i guerrieri moredhel si levò un canto, e molti caddero in ginocchio in estatica venerazione.
+
+@ p0.5
+< {s1}"I have returned, O my children!" Murmandamus shouted from the battlements, revealing a glittering sword of gold, its hilt set with stones of lapis. "Hidden deep in the chambers of earth below our feet, Prince Arutha sought to keep this{s5}{s5} sword{s1}{s1} from me, from us, the key to our future! For ten years he imprisoned me in the bowels of this hell against my will, but you have freed me," he said, sweeping the air with the sword. "Ten years ago I promised you the dawning of a new age. I was repaid with abandonment. But today I am free, because{s5}{s5} you{s1}{s1} who followed Delekhan believed in our dream. You have demonstrated your worthiness and loyalty, and as a reward you shall all bear witness to the death of the Lord of the West and the final fulfillment of the Prophesy!"
+> {s1}"Sono tornato, figli miei!" gridò Murmandamus dai bastioni, mostrando una scintillante spada d'oro con l'elsa incastonata di lapislazzuli. "Nascosta nel profondo delle camere della terra sotto i nostri piedi, il Principe Arutha cercava di tenere questa{s5}{s5} spada{s1}{s1} lontana da me, da noi: è la chiave del nostro futuro! Per dieci anni mi ha imprigionato contro la mia volontà nelle viscere di questo inferno, ma voi mi avete liberato," disse, fendendo l'aria con la spada. "Dieci anni fa vi promisi l'alba di una nuova era. Fui ripagato con l'abbandono. Ma oggi sono libero, perché{s5}{s5} voi{s1}{s1} che avete seguito Delekhan avete creduto nel nostro sogno. Avete dimostrato il vostro valore e la vostra lealtà, e come ricompensa sarete tutti testimoni della morte del Signore dell'Occidente e del compimento finale della Profezia!"
+
+@ p0.6
+< {s1}A dark cheer rippled through the crowd as Murmandamus held the sword aloft and faced Arutha, his lips curled back in a wicked smile as he advanced on the dazed prince. Considering the things that had been done to him, the crowd thought it likely their former leader would execute Arutha slowly, and they were ripe for the spectacle.
+> {s1}Un'ovazione cupa percorse la folla mentre Murmandamus sollevava la spada e si voltava verso Arutha, le labbra tirate in un sorriso malvagio mentre avanzava sul principe stordito. Considerando quello che gli era stato fatto, la folla riteneva probabile che il suo antico capo avrebbe giustiziato Arutha lentamente, ed era pronta per lo spettacolo.
+
+@ p0.7
+< {s1}Abruptly Murmandamus halted. Beneath him, the stones of the keep began to tremble, as if the entirety of the structure were being shaken by an invisible hand. His look of proud defiance suddenly turned to outrage.
+> {s1}All'improvviso Murmandamus si fermò. Sotto di lui le pietre della fortezza cominciarono a tremare, come se l'intera struttura fosse scossa da una mano invisibile. Il suo sguardo di orgogliosa sfida si mutò di colpo in indignazione.
+
+@ p0.8
+< {s1}"What treachery is this?" Murmandamus screamed. "Who meddles with the Prophesy?"
+> {s1}"Che tradimento è questo?" urlò Murmandamus. "Chi osa intromettersi nella Profezia?"
+
+@ p0.9
+< {s1}As if in answer, thunder pealed overhead, announcing the arrival of a great dragon and rider, the pair seemingly having formed from the very air itself. Floating down from dizzying heights, they descended to a point level with the keep's rooftops, the dragon's wings beating great gales of wind against the crowd.
+> {s1}Come in risposta, un tuono rimbombò sopra di loro, annunciando l'arrivo di un grande drago e del suo cavaliere, sorti a quanto pareva dall'aria stessa. Scendendo da altezze vertiginose, si abbassarono fino al livello dei tetti della fortezza, mentre le ali del drago scagliavano violente raffiche di vento contro la folla.
+
+@ p0.10
+< {s1}"The Prophesy is false, Murmandamus, as are you!" Pug shouted from the dragon's back. "You have betrayed the folk of the Kingdom and those of your own people for a lie! It is time for your terror to come to an end!"
+> {s1}"La Profezia è falsa, Murmandamus, come lo sei tu!" gridò Pug dalla groppa del drago. "Hai tradito la gente del Regno e quella del tuo stesso popolo per una menzogna! È tempo che il tuo terrore abbia fine!"
+
+@ p0.11
+< {s1}At Pug's command Arutha ducked, narrowly averting death as the dragon skimmed low overhead, lashing the battlements with its titanic whip-like tail, hurling both Murmandamus and Delekhan, screaming like babes, into the horrified hordes who watched far below. Fanning away from the impact of the two, bystanders hastened to escape, fearing a possible second attack from the flying dragon and its equally menacing rider.
+> {s1}Al comando di Pug, Arutha si abbassò, sfuggendo per un soffio alla morte mentre il drago gli passava rasente sopra la testa e sferzava i bastioni con la sua titanica coda a frusta, scagliando Murmandamus e Delekhan, che strillavano come neonati, tra le orde inorridite che guardavano molto più in basso. Allontanandosi a ventaglio dal punto dell'impatto, gli astanti si affrettavano a fuggire, temendo un secondo attacco del drago volante e del suo cavaliere, altrettanto minaccioso.
+
+@ p0.12
+< {s1}Standing in the midst of the crowd, Moraeulf looked on, void of pain or fear, his voice calm and clear as he addressed a goblin lieutenant who stood near him. "Gather your kin and call the retreat."
+> {s1}In mezzo alla folla, Moraeulf osservava senza dolore né paura, la voce calma e chiara mentre si rivolgeva a un luogotenente goblin che gli stava accanto. "Raduna i tuoi e suona la ritirata."
+
+@ p0.13
+< {s1}"Lord Moraeulf, we may still win!{s5}{s5} Lead{s1}{s1} us!"
+> {s1}"Signore Moraeulf, possiamo ancora vincere!{s5}{s5} Guidateci{s1}{s1}!"
+
+@ p0.14
+< {s1}Collaring the green skinned creature, Moraeulf lifted him off his feet. "I now lead the Nations of the North and my first command is that I shall lead us{s5}{s5} home.{s1}{s1} Call the retreat," Moraeulf spat, hurling the goblin backwards. "The day is theirs, but I must see to something first."
+> {s1}Afferrando per il collo la creatura dalla pelle verde, Moraeulf la sollevò da terra. "Ora sono io a guidare le Nazioni del Nord, e il mio primo comando è che vi guiderò a{s5}{s5} casa.{s1}{s1} Suona la ritirata," sputò Moraeulf, scagliando indietro il goblin. "La giornata è loro, ma prima devo occuparmi di una cosa."
+
+@ p0.15
+< {s1}Disregarding the panicked warriors who sought egress from the square, Moraeulf picked his way over the burning rubble to where his father lay dead, his wolfish eyes reflecting only the clouds of smoke which drifted through Sethanon. For all his father's grand schemes, for all the things he had thought to accomplish, he was nothing now, nothing but a hulk of dead flesh. He had been a fool to trust the Tsurani magician.
+> {s1}Ignorando i guerrieri in preda al panico che cercavano una via d'uscita dalla piazza, Moraeulf si fece strada tra le macerie in fiamme fin dove giaceva morto suo padre, gli occhi lupeschi che riflettevano solo le nubi di fumo che vagavano su Sethanon. Con tutti i suoi grandiosi progetti, con tutto ciò che aveva pensato di compiere, suo padre ora non era nulla, nulla più che un ammasso di carne morta. Era stato uno stolto a fidarsi del mago tsurani.
+
+@ p0.16
+< {s1}Leaning over the dead body, Moraeulf snatched up the golden sword which Murmandamus had retrieved from the caverns below. Although he knew very little of the Prophesy which had inspired both his father and Murmandamus to their deaths, he had no intention of wasting what little they had gained in the battle. Perhaps when he returned to the Northlands he could still find a way to harness the power of the artifact, assuming it had any powers at all...{s5}
+> {s1}Chinandosi sul cadavere, Moraeulf raccolse la spada d'oro che Murmandamus aveva recuperato dalle caverne sottostanti. Benché sapesse ben poco della Profezia che aveva spinto alla morte sia suo padre sia Murmandamus, non aveva alcuna intenzione di sprecare il poco che avevano guadagnato nella battaglia. Forse, una volta tornato nelle Terre del Nord, avrebbe ancora trovato il modo di imbrigliare il potere del manufatto, ammesso che ne avesse...{s5}
+
+@ p0.17
+< {s5}"Moraeulf!"{s1}
+> {s5}"Moraeulf!"{s1}
+
+@ p0.18
+< {s1}Turning, the moredhel Warleader had no time to react before the lightning-quick assassin was upon him, driving a knife skillfully through his left eye and deep into his brain, killing him instantly. Without a sound, he crumpled to the ground across his dead father, dropping the sword even before he could raise it.
+> {s1}Voltandosi, il Signore della Guerra moredhel non ebbe il tempo di reagire prima che l'assassino, rapido come il fulmine, gli fosse addosso e gli piantasse con abilità un coltello nell'occhio sinistro, fino in fondo al cervello, uccidendolo all'istante. Senza un suono crollò a terra sopra il padre morto, lasciando cadere la spada prima ancora di poterla sollevare.
+
+@ p0.19
+< {s1}Smiling coldly, Narab withdrew his knife and wiped clean the grey flesh from its bone blade, then snatched Murmandamus' prized sword from where it lay abandoned on the ground. One by one he had borne witness to the destruction of his rivals; Gorath of the Ardanien, his own brother Nago, Delekhan and his son Moraeulf, all destroyed by their own greed or inaction. Now there would be the matter of dealing with the bitch Liallan who had been Delekhan's mate, and then he might even claim the throne of Sar-Sargoth for himself, assuming no bastard get of the former warleader claimed the right. It would be of small consequence, however, for now he possessed what they had all sought. Assuming he lived, he would learn to exploit his new found advantage.
+> {s1}Sorridendo gelido, Narab estrasse il coltello, ripulì la lama d'osso dalla carne grigia, poi afferrò la preziosa spada di Murmandamus da dove giaceva abbandonata a terra. Uno dopo l'altro aveva assistito alla distruzione dei suoi rivali: Gorath degli Ardanien, suo fratello Nago, Delekhan e suo figlio Moraeulf, tutti distrutti dalla propria avidità o inerzia. Ora restava da sistemare quella cagna di Liallan, la compagna di Delekhan, e poi avrebbe potuto perfino reclamare per sé il trono di Sar-Sargoth, sempre che nessun bastardo dell'ex signore della guerra ne rivendicasse il diritto. Sarebbe comunque stata una questione di poco conto, perché ora possedeva ciò che tutti avevano cercato. Se fosse sopravvissuto, avrebbe imparato a sfruttare il suo nuovo vantaggio.
+
+@ p0.20
+< {s1}Resheathing his knife in his boot, he spotted a slow moving band of moredhel limping towards the Dimwood, and he hurried to join them, blending in with the crowd in the same manner in which he had come to Sethanon, as an unrecognizable face in a mob of the beaten and the angry.
+> {s1}Rinfoderato il coltello nello stivale, scorse una lenta banda di moredhel che zoppicava verso il Dimwood e si affrettò a unirsi a loro, confondendosi tra la folla così come era arrivato a Sethanon: un volto irriconoscibile in una massa di sconfitti e di rabbiosi.
+
+@ p0.21
+< {s1}Arutha watched with mild wonder as Pug conjured the Prince's duplicate into nonexistence, then just as quickly eliminated the remarkably life-like illusions of Delekhan and Murmandamus who lay crumpled on the ground below the Keep. The corpse of Delekhan's son would have to be removed later by less arcane means.
+> {s1}Arutha guardò con lieve meraviglia Pug dissolvere nel nulla il sosia del Principe, e poi, con la stessa rapidità, cancellare le illusioni incredibilmente realistiche di Delekhan e Murmandamus che giacevano accartocciate a terra ai piedi della Fortezza. Il cadavere del figlio di Delekhan avrebbe dovuto essere rimosso più tardi con mezzi meno arcani.
+
+@ p0.22
+< {s1}"A shame we didn't have you with us at Armengar, cousin Pug," Arutha said. "A performance such as that before Murmandamus' troops might have won us the battle."
+> {s1}"Peccato non averti avuto con noi ad Armengar, cugino Pug," disse Arutha. "Uno spettacolo come questo davanti alle truppe di Murmandamus avrebbe potuto farci vincere la battaglia."
+
+@ p0.23
+< {s1}Pug shook his head. "Spectacle won't win your battles, but at least it may prevent the Dark Brothers from plotting another attack against Sethanon. With the dozen or more moredhel witnesses you've left alive on the battlefield, most of them should return alive to the Northlands. Having seen their leaders die and possessing the object Murmandamus sought, they'll have little reason to return here."
+> {s1}Pug scosse la testa. "Gli spettacoli non vincono le battaglie, ma almeno potrebbero impedire ai Fratelli Oscuri di tramare un altro attacco contro Sethanon. Con la dozzina e più di testimoni moredhel che hai lasciato in vita sul campo, la maggior parte dovrebbe tornare viva nelle Terre del Nord. Avendo visto morire i loro capi e possedendo l'oggetto che Murmandamus cercava, avranno pochi motivi per tornare qui."
+
+@ p0.24
+< {s1}"Let us hope," Arutha said. "I have little desire to do this again."
+> {s1}"Speriamo," disse Arutha. "Non ho alcuna voglia di rifarlo."
+
+@ p0.25
+< {s1}"What about the artifact?" Owyn asked.
+> {s1}"E il manufatto?" chiese Owyn.
+
+@ p0.26
+< {s1}"A useless sword," Pug replied with a grin. "The Oracle of Aal indicated a hidden room where I might find it when I asked for assistance with the plan. Shortly after that moredhel gentleman who picked it up returns to Sar-Sargoth, he will discover it useless and curse the names of both of them for having spilled so much moredhel blood on false prophesies."
+> {s1}"Una spada inutile," rispose Pug con un sorriso. "L'Oracolo di Aal mi ha indicato una stanza segreta dove trovarla, quando gli ho chiesto aiuto per il piano. Poco dopo che quel gentiluomo moredhel che l'ha raccolta sarà tornato a Sar-Sargoth, scoprirà che è inutile e maledirà il nome di entrambi per aver versato tanto sangue moredhel su false profezie."
+
+@ p0.27
+< {s1}Seeing James and Locklear poking about in the ruins near the keep, Arutha scowled. "I have a feeling those two are going to keep me busy for months with their questions about this place. Fortunately they're loyal---if I tell them the subject is closed, they'll both trust me enough to leave the issue alone."
+> {s1}Vedendo James e Locklear frugare tra le rovine vicino alla fortezza, Arutha si accigliò. "Ho la sensazione che quei due mi terranno occupato per mesi con le loro domande su questo posto. Per fortuna sono leali---se dico loro che l'argomento è chiuso, si fideranno di me abbastanza da lasciar perdere."
+
+@ p0.28
+< {s1}"You can always tell them the sword was truly what was buried here," Owyn suggested. "The answer is good enough for the moredhel."
+> {s1}"Potete sempre dir loro che era davvero la spada a essere sepolta qui," suggerì Owyn. "Come risposta basta ai moredhel."
+
+@ p0.29
+< {s1}Arutha shook his head. "Locklear will probably forget the matter once he sees a pretty young face in Krondor, but Jimmy is different. He won't accept it, though he will never ask anything more. I don't like that I will have to lie to him. He's as loyal a subject as I've ever had."
+> {s1}Arutha scosse la testa. "Locklear probabilmente dimenticherà la faccenda appena vedrà un bel visetto a Krondor, ma Jimmy è diverso. Non lo accetterà, anche se non chiederà mai nient'altro. Non mi piace doverlo ingannare. È il suddito più leale che abbia mai avuto."
+
+@ p0.30
+< {s1}"What about the Tsurani?" Owyn asked. Nodding, Arutha seemed equally concerned with Pug's answer.
+> {s1}"E i Tsurani?" chiese Owyn. Annuendo, Arutha sembrava altrettanto interessato alla risposta di Pug.
+
+@ p0.31
+< {s1}"I shall have to talk with them. A well-respected member of the Assembly of Magicians named Hochopeppa already knows something of the event and he will help me assuage their fears," Pug said. "Thankfully they have their hands tied with another bothersome individual at the moment."
+> {s1}"Dovrò parlare con loro. Un rispettato membro dell'Assemblea dei Maghi di nome Hochopeppa sa già qualcosa dell'accaduto e mi aiuterà a placare i loro timori," disse Pug. "Per fortuna al momento hanno le mani legate con un altro individuo molesto."
+
+@ p0.32
+< {s1}Satisfied, Arutha said his farewells and moved off to be of assistance in evacuating the remaining soldiers from the area, fearing that some might become too curious and discover things best left unfound. While watching the Prince depart, Pug smiled quietly to himself, gaining Owyn's attention.
+> {s1}Soddisfatto, Arutha si congedò e si allontanò per aiutare a sgomberare la zona dai soldati rimasti, temendo che qualcuno diventasse troppo curioso e scoprisse cose che era meglio non trovare. Guardando il Principe allontanarsi, Pug sorrise tra sé, attirando l'attenzione di Owyn.
+
+@ p0.33
+< {s1}"You seem pleased about something," Owyn said. "What is it?"
+> {s1}"Sembrate contento di qualcosa," disse Owyn. "Di che si tratta?"
+
+@ p0.34
+< {s1}"You will note that the Prince said nothing about{s5}{s5} your{s1}{s1} silence," Pug said. "You know the secret of Sethanon. In all of Midkemia, only Prince Arutha, King Lyam, Duke Martin, Tomas of Elvandar and myself truly know what lies beneath our feet." As if to reinforce the point, Pug tapped his staff at Owyn's feet.
+> {s1}"Avrai notato che il Principe non ha detto nulla sul{s5}{s5} tuo{s1}{s1} silenzio," disse Pug. "Tu conosci il segreto di Sethanon. In tutta Midkemia, solo il Principe Arutha, Re Lyam, il Duca Martin, Tomas di Elvandar e io sappiamo davvero che cosa giace sotto i nostri piedi." Come per sottolinearlo, Pug batté il bastone davanti ai piedi di Owyn.
+
+@ p0.35
+< {s1}"What are you saying?"
+> {s1}"Che cosa intendete dire?"
+
+@ p0.36
+< {s1}Smiling, Pug began to lead him down the winding path towards the city's smashed southern gate. "What that{s5}{s5} means{s1}{s1} is the Prince expects me to guarantee your silence. That will be difficult to do. With you in Tiburn and me at my Academy of Magicians at Stardock, it will require that I make a number of long and tiresome journeys for the sole purpose of ensuring you keep your silence. It seems a waste of time." Stopping to look into the sunset, Pug seemed lost in thought. "Of course, it is possible I{s5}{s5} could{s1}{s1} take you on as a student of magic, your living expenses paid in full by Prince Arutha. Are you interested in becoming a true magician, Owyn?"
+> {s1}Sorridendo, Pug cominciò a guidarlo giù per il sentiero tortuoso verso la porta meridionale della città, distrutta. "Quello che{s5}{s5} significa{s1}{s1} è che il Principe si aspetta che io garantisca il tuo silenzio. Sarà difficile. Con te a Tiburn e io alla mia Accademia dei Maghi a Stardock, dovrei fare tanti viaggi lunghi e faticosi al solo scopo di assicurarmi che tu taccia. Mi sembra una perdita di tempo." Fermandosi a guardare il tramonto, Pug parve perso nei suoi pensieri. "Certo, è possibile che io{s5}{s5} possa{s1}{s1} prenderti come allievo di magia, con le spese di mantenimento interamente pagate dal Principe Arutha. Ti interessa diventare un vero mago, Owyn?"
+
+@ p0.37
+< {s1}Laughing for the first time in a great while, Owyn twirled his staff in his hands. "I've never wanted anything{s5}{s5} else{s1}{s1}..."
+> {s1}Ridendo per la prima volta dopo tanto tempo, Owyn fece roteare il bastone tra le mani. "Non ho mai desiderato{s5}{s5} altro{s1}{s1}..."

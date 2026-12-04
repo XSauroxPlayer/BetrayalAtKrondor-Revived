@@ -1,0 +1,21 @@
+# C45.BOK
+
+@ p0.0
+< {s1}t was too much to absorb.
+> {s1}mpossibile assimilare tutto.
+
+@ p0.1
+< {s1}Even if the events unfurling before him weren't openly damning, Owyn had seen enough to keep him swimming in a sea of doubts, all of them centering on the loyalty of his friend and traveling companion. Worse still, he had to deliver the message to Prince Arutha outside the Dimwood and he would need Gorath's help to do it. Desperately he wished he had time to sort things out, but time was the one commodity he didn't have.
+> {s1}Anche se gli eventi che si dispiegavano davanti a lui non erano apertamente compromettenti, Owyn aveva visto abbastanza da restare a nuotare in un mare di dubbi, tutti incentrati sulla lealtà del suo amico e compagno di viaggio. Peggio ancora, doveva consegnare il messaggio al Principe Arutha fuori dal Dimwood, e per farlo avrebbe avuto bisogno dell'aiuto di Gorath. Desiderò disperatamente di avere il tempo per chiarirsi le idee, ma il tempo era proprio l'unica cosa che non aveva.
+
+@ p0.2
+< {s1}"Enjoy your deaths. I know I shall." Delekhan's scratchy voice snatched Owyn out of his thoughts, directed his attention to where the moredhel stood in the doorway gesturing to someone in the dungeon corridor. From nowhere a monolithic door swung into place and once again the room was a land of shadows.
+> {s1}"Godetevi la morte. Io di certo me la godrò." La voce stridula di Delekhan strappò Owyn ai suoi pensieri e attirò la sua attenzione sul moredhel, ritto sulla soglia, che faceva cenno a qualcuno nel corridoio della prigione. Dal nulla una porta monolitica ruotò al suo posto, e la stanza tornò a essere un regno di ombre.
+
+@ p0.3
+< {s1}Experimentally, Owyn struck the bars of his cage, knowing full well the corroded structure was too solid to yield. But even as his fingertips came away from the metal, the bars began a keening vibration, the iron harmonies evocative of distant temple bells.
+> {s1}Per prova, Owyn colpì le sbarre della gabbia, ben sapendo che la struttura corrosa era troppo solida per cedere. Ma proprio mentre staccava le dita dal metallo, le sbarre cominciarono a vibrare con un lamento acuto, armonie di ferro che evocavano lontane campane di un tempio.
+
+@ p0.4
+< {s1}Someone was working magic...{s5}{s5} and it wasn't him.{s1}
+> {s1}Qualcuno stava facendo una magia...{s5}{s5} e non era lui.{s1}

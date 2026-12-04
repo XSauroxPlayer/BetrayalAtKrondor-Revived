@@ -1,0 +1,13 @@
+# REQ_HEAL.DAT
+
+@ 0
+< Cure player
+> Cura personaggio
+
+@ 12
+< Next player
+> Prossimo
+
+@ 24
+< Done
+> Fatto

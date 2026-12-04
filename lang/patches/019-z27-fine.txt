@@ -1,0 +1,19 @@
+# DIAL_Z27.DDX
+@ 22738
+> \tScesero rumorosamente.\n\tPiù volte @3 per poco non mise un piede in fallo sui gradini di pietra, ma per fortuna si riprese prima di farli ruzzolare tutti giù per la scala.\n\tInfine sbucarono in un ampio corridoio...
+@ 23536
+> \tDavanti a loro si stendeva un lungo corridoio.\n\t"Dev'essere il passaggio per salire," osservò @3. "Se andiamo da questa parte ci vorrà qualche ora per arrivare in fondo. Ce la sentiamo di salire adesso?"
+@ 23751
+> \tPassarono le ore.\n\tProprio quando @4 cominciava a chiedersi se avrebbero mai rivisto la luce del giorno, le pareti della scala si allargarono, illuminate da fiochi raggi di luce che trafiggevano il buio attraverso una porta di quercia...
+@ 23994
+> \tDall'alto filtrava la luce del giorno.\n\t"Di qui si torna sulla strada principale," disse @4. "Sei sicuro di essere pronto a rimetterti in marcia, @3?"
+@ 24166
+> \tLa luce li guidava.\n\tSeguendo il pozzo in salita fino alla luce del giorno, sbucarono infine su un sentiero che portava a sud...
+@ 24306
+> \tOwyn rabbrividì.\n\tNon sapendo quanto tempo lui e Gorath avessero passato nell'oscurità della stanza più in là, resi entrambi impotenti dalle droghe che annebbiavano la mente somministrate dagli aiutanti di Delekhan, non aveva alcuna fretta di tornare nelle gabbie. "Credo che sappiamo già che cosa c'è da quella parte," disse a Gorath. "Proviamo un'altra strada."
+@ 24632
+> \tLa scala era ingombra di pietre.\n\tSalendo qualche gradino, @4 si accorse che il passaggio era del tutto ostruito dai detriti. "È inutile," disse con un sospiro. "Non riusciremo a passare in mezzo a tutto questo."
+@ 24848
+> \t@5 guardò su per la scala stretta.\n\tEra di sicuro una via per salire, ma si chiedeva se fosse la direzione giusta da prendere in quel momento. "Siamo venuti da qui," disse, guardando Pug. "Saliamo all'altro livello?"
+@ 25120
+> \t@3 per poco non si ruppe l'osso del collo.\n\tMeno agile di @5 e per giunta impacciato dal suo ingombrante bastone, faticava di continuo a restare in piedi mentre risalivano i gradini muschiosi...

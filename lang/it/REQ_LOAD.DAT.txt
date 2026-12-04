@@ -1,0 +1,9 @@
+# REQ_LOAD.DAT
+
+@ 0
+< Restore
+> Carica
+
+@ 8
+< Cancel
+> Annulla

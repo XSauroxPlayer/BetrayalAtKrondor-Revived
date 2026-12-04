@@ -1,0 +1,61 @@
+# DIAL_Z18.DDX
+@ 16448
+> \t@ sciolse i lacci che chiudevano il sacchetto e frugò nella polvere color cenere che conteneva. Sepolto sotto c'era un foglietto di pergamena su cui era stato scritto con mano tremante: {f1}Gettare {f1}in {f1}faccia {f1}alla {f1}vittima. {f1}Lornus, {f1}Artefice {f1}di {f1}Palanque.
+@ 16727
+> \t@ batté il congegno metallico contro il ginocchio, trasalendo mentre emetteva la sua nota acuta. "Detesto sempre quando i giullari accordano gli strumenti," disse, smorzando la nota che ancora risuonava. "È quella {f3:altezza.} Se avessi l'udito un po' più sensibile, credo che mi sanguinerebbero le orecchie."
+@ 17046
+> \tNon coniate, le monete d'oro erano una scelta saggia da portare con sé. Senza l'effigie di un re o di un imperatore in particolare, non avrebbero creato problemi con i mercanti ambulanti, che altrimenti avrebbero potuto temere di accettare valute straniere.
+@ 17309
+> \tAnche se valevano meno delle sovrane d'oro, una moneta per l'altra, i pezzi d'argento sarebbero stati comunque un'aggiunta gradita alle loro ricchezze comuni. Certo, il loro compito non era arricchirsi, ma avere i mezzi per non morire di fame o di freddo era in cima ai suoi pensieri.
+@ 17628
+> \t@ sorrise. Se c'erano molti ladri keshiani pronti a sventrarli dalla gola alla pancia per avere quello splendido diamante a taglio pieno, immaginava che ci fossero altrettante dame di corte pronte a fare lo stesso, anche se con armi di genere più persuasivo.
+@ 17925
+> \tDa quel poco che aveva imparato dai mercanti di gemme alle fiere, lo smeraldo era stato tagliato a {f3:navetta}. A parte questo, non sapeva quale fosse il valore reale della gemma finché non avesse provato a venderla.
+@ 18176
+> \tComune come un sassolino sulla spiaggia, il rubino a goccia era usato nel Regno occidentale quasi quanto le sovrane d'oro quando i mercanti facevano grandi acquisti. Il valore dipendeva dalla qualità, ma quasi mai un mercante di gemme ne dava più di quattrocento sovrane.
+@ 18504
+> \tSfumature d'azzurro e d'alabastro si rincorrevano sulla superficie della conchiglia a spirale, avvolgendosi sempre più strette finché verso il centro i colori diventavano una macchia indistinta. Anche se conchiglie simili non erano proprio uniche, a volte i contadini poveri le raccoglievano e le vendevano.
+@ 18820
+> \tA vederla, la spilla di malachite e argento doveva servire a fermare un mantello o essere la montatura di un gioiello più grande. Rozza per i gusti del Regno, la spilla moredhel poteva comunque spuntare un buon prezzo nelle botteghe giuste.
+@ 19097
+> \t@ capiva perché il baratto delle materie prime stesse cominciando a scomparire ora che il Regno delle Isole aveva cominciato a battere moneta propria. Portarsi dietro grano per fare acquisti era decisamente troppo {f3:scomodo.}
+@ 19343
+> \tCosì piccola che sembrava di poterla spezzare tra le dita, la chiave del contadino era di rame opaco, e il colore ne tradiva l'origine modesta. Le bave grezze rimaste sui bordi suggerivano che fosse solo una di diverse centinaia di chiavi fatte allo stesso modo.
+@ 19656
+> \t"Questa è una chiave della virtù, o io sono lo zio di un gwali," disse @ sorridendo, battendo sulla testa a forma di pinna. "In origine queste chiavi si facevano solo per le cinture di castità, ma negli ultimi cent'anni circa il modello si è diffuso. Le serrature che apre proteggono oggetti molto preziosi."
+@ 19974
+> \tAnche un artigiano inesperto sarebbe stato considerato uno sciocco se non avesse riconosciuto la chiave elfica delle stirpi. Tre triangoli intrecciati formavano la testa della lunga chiave d'acciaio, a rappresentare le antiche tribù di Midkemia degli eledhel, dei moredhel e dei glamredhel.
+@ 20281
+> \t@ guaì quando il bordo seghettato della chiave di stagno gli si piantò nella parte carnosa del palmo. Arrabbiato, alzò la chiave per esaminarla meglio. Evidentemente era stata fatta in fretta, con i bordi lasciati frastagliati e la faccia decorata solo da un piccolo sigillo a forma di onda. Chi l'aveva fatta non intendeva usarla tutti i giorni.
+@ 20645
+> \tFusa in ottone, la chiave era di un tipo sconosciuto, anche se le dimensioni suggerivano che servisse ad aprire una porta piuttosto che un forziere. Sul rovescio c'era un sigillo reale, sopra il quale erano incise tre righe: Prop. di Nivek; Sgr. Min. d. Fnz., Rm. Occ.; Krndr.
+@ 20937
+> \tSull'impugnatura della chiave ghignava un teschio. "Una chiave dell'interdittore," disse @, battendosi la chiave sul palmo. "Queste chiavi sono l'{f1}unico modo per aprire le serrature benedette dalla Dea della Morte. Non so se voglio trovare la porta che apre..."
+@ 21235
+> \tLa chiave d'oro gli pesava nel palmo, carica dell'arroganza nobiliare che riteneva necessaria un'ostentazione di ricchezza così sfacciata. Noto a tutti come il passe-partout del nobile, quel tipo di chiave era leggendario per la tendenza a spezzarsi nelle serrature nei momenti meno opportuni.
+@ 21527
+> \t@ pulì un po' di sporcizia dalla chiave. Fatto d'argento puro, il passe-partout della gilda era un pezzo d'artigianato splendido. Sembrava un sacrilegio sprecare un lavoro così bello per dei semplici attrezzi.
+@ 21748
+> \t@ rifletté perplesso sulla chiave di legno pesantemente laccata. "Potrei sbagliarmi, ma credo che sia una Spina di Guildis," disse. "A quanto ne so, ai nani faceva ridere che i mercanti tsurani usassero il legno invece del metallo per fabbricare la loro merce, e il nome nanico per le chiavi tsurani è rimasto."
+@ 22069
+> \tAnche senza guardare la chiave, @ sentiva che aveva qualcosa di anormale. "La chiave...pulsa," disse. "Le iscrizioni sull'impugnatura hanno aspetti che sembrano elfici, ma alcune parti sembrano anche moredhel. Qualunque cosa sia, ho la sensazione che sia più antica del Regno, delle Terre del Nord o persino della stessa Elvandar."
+@ 22407
+> \t@ rigirò la chiave a forma di lacrima. "Lo stendardo del Principe di Krondor," disse, indicando il bassorilievo di un'aquila che volava alta sopra la cima di una montagna. "Capisco perché i ladri potrebbero voler mettere le mani su una chiave che apre ogni porta del palazzo del Principe."
+@ 22715
+> \tMettendo da parte il pacchetto marrone, @ sciolse con cura il pezzetto di spago che lo legava. Anche se le razioni normali contenevano {f3:di solito} carne salata, panini duri, mele a fette e crostate di fragole, non vedeva l'ora di arrivare al cibo che c'era dentro.
+@ 23009
+> \tMettendo da parte il pacchetto, @ sciolse con cura lo spago che lo legava. Dentro c'era un assortimento di carne salata, panini duri, mele a fette e crostate di fragole, ogni porzione avvolta e sigillata con la cera, anche se alcune sembravano manomesse.
+@ 23341
+> \tUn tempo le razioni forse erano state commestibili o persino appetitose, ma il fetore che usciva dal pacchetto aperto bastava a rivoltare lo stomaco di @. Non si potevano mangiare.
+@ 23547
+> \t@ fece roteare più volte il martello da armaiolo, riprendendolo prima che cadesse a terra. Come arma sarebbe stato del tutto inutile, troppo leggero per ferire, ma era un attrezzo utilissimo per riparare le piastre dell'armatura che si allentavano durante il combattimento.
+@ 23867
+> \tMolte volte più spessa di quelle fatte per le balestre comuni, la corda pesante era stata fabbricata avvolgendo diversi trefoli di canapa intorno a un'anima centrale e facendo un occhiello alle estremità per montarla facilmente su una balestra pesante.
+@ 24130
+> \tInfilando i pollici negli occhielli della corda di seta, @ tirò più forte che poteva per saggiarne l'elasticità. Anche se sembrava abbastanza robusta da reggere lo sforzo di tiri ripetuti, sperava che non lo deludesse quando avesse preso la mira su un avversario malintenzionato.
+@ 24450
+> \tUn forte odore medicinale si levò dall'impacco di erbe mentre @ lo esaminava. Senza aprirlo, era certo che contenesse i soliti ingredienti: allume e alcol da guaritore. Anche se non poteva aiutare a recuperare le forze perdute, avrebbe accelerato di molto la guarigione.
+@ 24765
+> \tCon la curiosità ormai stuzzicata, @ stappò il barilotto da mezzo gallone e inspirò a fondo. Subito i sensi gli vacillarono sotto l'assalto dell'aroma inebriante, simile alla cannella. Birra keshiana!
+@ 24976
+> \tInfilando la mano nel sacchetto di velluto, @ ne tirò fuori un grimaldello d'argento puro. Lo studiò con attenzione, meravigliandosi della precisione impareggiabile della sua fattura.

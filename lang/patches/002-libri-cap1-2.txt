@@ -1,0 +1,67 @@
+# C12.BOK
+@ p0.0
+> {s1}ra mille cigolii il cancello si aprì.
+@ p0.1
+> {s1}Disgustato dal tanfo denso di escrementi che riempiva la camera, Locklear si affrettò verso la scala fissata alla parete opposta e ne salì i pioli viscidi di sporcizia. Dietro di lui, Gorath e Owyn lo imitarono controvoglia, soffocando nei vapori nauseabondi del condotto.
+@ p0.2
+> {s1}"Questo è niente," grugnì Locklear, spingendo verso l'alto una grata. "In questo periodo tutte le finestre del palazzo sono aperte. Dovreste sentirla in{s5}{s5} inverno{s1}{s1}."
+@ p0.3
+> {s1}Furono avvolti dall'oscurità mentre strisciavano fuori dalla latrina; l'unica idea che potevano farsi della stanza veniva dal debole tremolio di un fuoco lontano. Dieci iarde davanti a loro il corridoio sboccava in un elaborato colonnato che si allungava in entrambe le direzioni.
+@ p0.4
+> {s1}"Chissà perché, la mia prima visita a Krondor non me l'ero immaginata così," sospirò Owyn, mettendosi alla cieca al passo dietro Gorath e il Seigneur.
+@ p0.5
+> {s1}"Cosa, non ti è piaciuto il giro{s5}{s5} romantico{s1}{s1}?" ridacchiò Locklear. "Non sono in molti a entrare nel palazzo da quella parte."
+@ p0.6
+> {s1}Fermandosi di colpo, Locklear si illuminò in volto vedendo avvicinarsi due figure immerse nella conversazione. Consapevole del suo aspetto malconcio, si sistemò l'uniforme e si schiarì la gola con aria solenne.{s5}
+@ p0.7
+> {s5}"Salute a voi, Principe Arutha e Maestro Mago Pug!"
+
+# C21.BOK
+@ p0.0
+> {s1}ttraverso la follia lo guidava un sussurro.
+@ p0.1
+> {s1}Avanzò barcollando su piedi estranei, dieci volte troppo piccoli per appartenere a un guerriero. C'erano luci sulle colline intorno a lui, fuochi, voci che gridavano in un diluvio di zoccoli nel fango. Cercò la spada, poi ricordò che quella notte non aveva una spada. Era solo un ragazzo di dodici estati. Solo un ragazzo, eppure guidava i resti laceri della tribù di suo padre.{s5}
+@ p0.2
+> {s5}Chi guida i moredhel?{s1}{s1} insisteva la voce sussurrante nella sua testa.{s5}{s5} Devo vedere di più.{s1}
+@ p0.3
+> {s1}Anni. Un fiume di uomini scorreva insieme in una marea di sangue e lui era in mezzo a loro. Risuonavano urla. Una figura ululante si stagliò contro la luna e levò in alto una spada insanguinata. La figura lupesca gridava parole di collera e dannazione mentre si apriva la strada a colpi di spada tra i suoi fratelli moredhel. Era Delekhan, già generale di Murmandamus, capo delle tribù unite delle Terre del Nord, ed era il nemico...{s5}
+@ p0.4
+> {s5}Gorath!\n{s1}
+@ p0.5
+> {s1}Il ricordo esplose in un milione di pensieri evanescenti, ciascuno in fuga dietro gli echi tenui di un debole sussurro. Davanti a lui ora c'era un'immagine nuova, il volto di una giovane fanciulla dalla pelle chiara, i cui occhi azzurri lo osservavano con stanco interesse. C'erano anche altri, tutti seduti come lui intorno a un lucido tavolo del consiglio, tutti intenti a studiarlo, a sezionarlo. E Gorath era l'oggetto del loro esame.
+@ p0.6
+> {s1}"Non riesco a trovare la verità, mio Principe," sussurrò infine la ragazza stanca, a bassa voce. "La sua mente è...caotica. Trovo delle immagini, ma non riesco a trattenerle abbastanza a lungo da capirle."
+@ p0.7
+> {s1}Socchiudendo gli occhi scuri, il Principe Arutha fissò Gorath con ira. "Nasconde i suoi pensieri?"
+@ p0.8
+> {s1}"Gorath è un moredhel." Pug intervenne subito in difesa della figlia esausta. "Anche con lo straordinario talento di Gamina nel percepire i pensieri, la sua mente potrebbe avere molte difese psichiche innate. Forse dovrò mandare a chiamare uno dei miei allievi più avanzati..."
+@ p0.9
+> {s1}"Non c'è bisogno di disturbare gli studi, maestro mago Pug. Il moredhel dice il vero."
+@ p0.10
+> {s1}I membri del consiglio si scambiarono occhiate sorprese, poi rivolsero l'attenzione all'anziano mago seduto accanto a Pug. Abbassando lo sguardo, l'uomo fece un gesto noncurante.
+@ p0.11
+> {s1}"Perdonatemi, non intendo essere presuntuoso, ma anch'io ho guardato nella sua mente," proseguì Makala. "Una guerra nel Regno avrebbe conseguenze di vasta portata, non ultima un'interruzione dei commerci tra i nostri due mondi. Il mio Imperatore di Tsuranuanni sarebbe assai contrariato se i nostri segreti per aprire le fenditure cadessero in mano ai barbari durante una guerra."
+@ p0.12
+> {s1}Gorath guardò torvo il mago tsurani. "Accordi commerciali a parte, i moredhel sorvegliano i vostri confini, i Falchi Notturni spiano i vostri cugini imperiali e prima delle nevi un esercito giungerà nel Regno! Ascolta le mie parole, Principe di Krondor! Devi preparare le tue truppe!"
+@ p0.13
+> {s1}La collera balenò nelle nubi tempestose degli occhi di Arutha mentre si alzava in piedi...
+
+# C23.BOK
+@ p0.0
+> {s1}utta la pergamena sapeva di polvere.
+@ p0.1
+> {s1}Tracciate con una grafia da gallina e da ragno, minuscole linee barcollavano sulla carta rosicchiata dalle tarme, indicando i percorsi delle strade principali del Regno.
+@ p0.2
+> {s1}Bacchetta in mano, Arutha si chinò sulla mappa e indicò un grosso punto nero. "Noi siamo qui, a Krondor. Domani all'alba uscirai dalla porta principale e ti riunirai alla tua scorta, il Seigneur James. So che forse avresti preferito la compagnia di Locklear, ma lui ha da fare altrove.
+@ p0.3
+> {s1}"Ti dirigerai a Romney. Sempre che uno degli assassini di Delekhan non ti tagli prima la gola, dovresti raggiungere Ursine Ford entro un mese. A Romney ti unirai a uno speciale distaccamento di soldati di Re Lyam che alloggia alla Taverna della Pecora Nera. Potranno esserti utili."
+@ p0.4
+> {s1}Annuendo, Gorath accolse il consiglio di Arutha, ascoltando con attenzione mentre il Principe riesaminava i dettagli. "Se troverai le prove, agirò solo quando James me le avrà riferite. È chiaro? Solo quando riceverò la parola di James. Fino ad allora, aspetto."
+@ p0.5
+> {s1}"Inteso," rispose Gorath.
+@ p0.6
+> {s1}"Bene," rispose Arutha, battendo il palmo sul tavolo. Guardandosi intorno nella sala del consiglio, notò le espressioni stanche di tutti quelli seduti attorno alla mappa. "Perché non lasciate che Gamina e Makala vi mostrino Krondor? Ho alcune cose su cui devo riflettere da solo."
+@ p0.7
+> {s1}Prendendo l'offerta per un cortese congedo, gli stanchi membri del consiglio cominciarono a uscire in fila dalla porta, quasi tutti lieti di rimettersi in piedi dopo l'estenuante seduta. Quando Pug gli passò accanto, però, Arutha lo trattenne per la manica e lo riportò al tavolo. "Se non ti dispiace, vorrei un tuo consiglio, cugino Pug."
+@ p0.8
+> {s1}"Certamente," rispose Pug, tornando a sedersi. "Sono tutto orecchi."

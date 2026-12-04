@@ -1,0 +1,55 @@
+# DIAL_Z00.DDX
+@ 10944
+> \t@0 sentì un forte rumore.\n\tAfferrando l'unico mezzo di difesa che aveva, piantò saldamente i piedi e attese mentre lo stomaco gli si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+@ 11249
+> \tIl @1, sorpreso, si voltò ad affrontarli.\n\tVedendo il bagliore malvagio negli occhi della creatura, @4 fece una smorfia, ma non volendo sprecare il vantaggio momentaneo si lanciò in avanti, pronto alla battaglia.
+@ 11462
+> \tIl @1 si voltò ad affrontarli.\n\tEra chiaro che il loro attacco era previsto, e @4 imprecò ad alta voce chiedendosi se convenisse continuare la carica o ripiegare un momento per riorganizzarsi. In ogni caso sapeva che li aspettava un combattimento.
+@ 11742
+> \tLa bava colava dalla bocca del @1.\n\t"Avevo un cane che sbavava così," scherzò @4. Poi, con tono più serio, disse: "Di solito voleva dire che aveva fame e sentiva odore di qualcosa da {f1}mangiare{f0}..."
+@ 12008
+> \tLe creature ulularono.\n\tSorprese dall'assalto improvviso, si agitarono furiose mentre lo stomaco di @4 si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+@ 12262
+> \tAvevano perso il vantaggio.\n\tAlzando una mano per fermare l'avanzata, @4 valutò un nuovo piano d'azione mentre lo stomaco gli si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+@ 12541
+> \t@4 sentì un rumore.\n\tSapendo che stavano per essere attaccati, piantò saldamente i piedi e attese mentre lo stomaco gli si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+@ 12850
+> \tLa loro presenza era inattesa.\n\tContento che sembrasse esserci un solo avversario e che fosse stato colto alla sprovvista dalla loro avanzata, @4 gridò: "Possiamo passare?"\n\tPer tutta risposta il @1 cercò goffamente l'arma.
+@ 13082
+> \tIl @1 li aspettava.\n\t"Nessuno mi prende alle spalle," gridò, avanzando a passo di danza. "Difendetevi o morite!"
+@ 13210
+> \tIl @1 davanti a loro non voleva sentire ragioni.\n\t"Difenditi!" gridò, avanzando a passo di danza. "Difenditi o muori!"
+@ 13395
+> \t@4 gridò alla folla.\n\tApprofittando del vantaggio, continuò con calma: "Non vogliamo guai. Di sicuro possiamo arrivare a un accordo pacifico, non credete..."\n\tPurtroppo la folla non {f1}credeva{f0}...
+@ 13631
+> \tEra una folla minacciosa.\n\tDisposti a semicerchio, agitavano i pugni furiosi mentre @4 cercava di calmare le acque. "Sentite, non credo di capire quale sia il problema, ma sono sicuro che possiamo risolverlo," disse con calma. "Di sicuro possiamo arrivare a un accordo pacifico, non credete..."\n\tLa folla non {f1}credeva{f0}...
+@ 14326
+> \t@5 si svegliò.\n\tSeccato che il suo sonno tranquillo fosse stato disturbato, si mise a sedere sul pagliericcio e allungò la mano verso la bisaccia...\n\t...proprio mentre un'altra mano ne usciva!\n\t"Brigante!" gridò @5, svegliando il compagno. "Sta scappando dalla finestra. Prendete le armi! Dietro di lui!"
+@ 15283
+> \tColsero il @1 di sorpresa.\n\tMentre si lanciavano in avanti, @3 cercò disperatamente di ricordare quel poco che sapeva della magia dei templi. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi furono addosso alla creatura dal volto cinereo.
+@ 15592
+> \tUn brivido gelido percorse la schiena di @3.\n\tIl @1 non era stato sorpreso dal loro attacco, e ora lui cercava disperatamente di ricordare quel poco che sapeva della magia dei templi. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi la creatura dal volto cinereo fu in mezzo a loro, a fissarli con occhi da tempo privi di vita...
+@ 15992
+> \tUn brivido gelido percorse la schiena di @3.\n\tCercò disperatamente di ricordare quel poco che sapeva della magia dei templi mentre un @1 avanzava verso di loro. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi la creatura dal volto cinereo fu in mezzo a loro, a studiarli con occhi da tempo privi di vita...
+@ 16400
+> \tColsero gli avversari di sorpresa.\n\tLanciandosi in avanti, @3 cercò disperatamente di ricordare quel poco che sapeva della magia dei templi. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi furono addosso alle creature dal volto cinereo.
+@ 16712
+> \tUn brivido gelido percorse la schiena di @3.\n\tIl nemico aspettava il loro attacco, e ora lui cercava disperatamente di ricordare quel poco che sapeva della magia dei templi, rimpiangendo di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi ebbero in mezzo a loro creature dal volto cinereo, che li fissavano con occhi da tempo privi di vita...
+@ 17107
+> \tUn brivido gelido percorse la schiena di @3.\n\tCercò disperatamente di ricordare quel poco che sapeva della magia dei templi mentre il nemico avanzava verso di loro. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi ebbero in mezzo a loro creature dal volto cinereo, che li studiavano con occhi da tempo privi di vita...
+@ 17553
+> \tAvanzarono in silenzio.\n\tAvvicinandosi, @4 si rese conto che la figura davanti a lui era senza dubbio femminile, seducente in un modo che trovava un po' inquietante.\n\t"Mi avete spaventata," disse lei, con le labbra piene che si incurvavano in un sorriso. "Forse, se non vi uccido, Ruthia si divertirà con voi."\n\t@4 capì d'un tratto che avevano davanti una seguace del culto di Ruthia, una dea che a volte sapeva essere gentile, ma che spesso era crudele per capriccio...
+@ 18003
+> \tIl @1 non era pronto.\n\tContento che non li avessero notati, @4 sfruttò il vantaggio mentre si avvicinavano, con i sensi all'erta per eventuali altri aggressori. Sicuro che quel nemico fosse solo, presero posizione per il combattimento.
+@ 18279
+> \tL'uomo si lanciò contro di loro.\n\tEvidentemente la loro avanzata a sorpresa era fallita. Agitando una spada sopra la testa come un pazzo furioso, l'uomo gridò: "Difendetevi! Difendetevi o morite!"
+@ 18486
+> \tL'uomo li vide avvicinarsi.\n\tIncredibilmente agile, menava fendenti a ripetizione contro un avversario invisibile, poi gridò: "Mi alleno, lungo la strada ci sono stati parecchi saccheggi. Voglio essere sicuro di essere pronto."\n\t@4 annuì. "Mi sembra una mossa saggia. Chi è che crea tutti questi guai?"\n\tRigirando l'arma, l'uomo la fece guizzare verso @4. "Io!"
+@ 18912
+> \tL'uomo sorrise loro.\n\tIncredibilmente agile, menava fendenti a ripetizione contro un avversario invisibile, poi gridò: "Mi alleno, lungo la strada ci sono stati parecchi saccheggi...Voglio essere sicuro di essere in esercizio."\n\t@4 annuì. "Mi sembra una mossa saggia. Chi è che crea tutti questi guai?"\n\tRigirando l'arma, l'uomo la fece guizzare verso @4. "Io!"
+@ 19300
+> \t@4 fiutò guai.\n\tUn tizio dall'aria stolida avanzava barcollando verso di loro, e l'andatura spavalda era un buon segno che si era goduto troppo una botte di birra keshiana o di acquavite queghiana. Alzando lo sguardo con gli occhi socchiusi, l'ubriaco fissò intensamente @4, poi portò la mano alla spada. "Tu! Sei {f1}tu{f0}! Mi hai lasciato a morire in quell'inferno keshiano, eh?! Be', ora te la faccio pagare, culo di scrofa!"
+@ 19704
+> \tSi avvicinò un uomo.\n\t"Sono venuto a parlarvi," cominciò. "C'è gente che paga per sapere dove siete. Potrei lasciarmi convincere a {f1}dimenticare di avervi visti, se offrite più di loro."\n\t"Spione!" Furioso, @4 avanzò verso l'uomo. "Che cosa gli hai detto?"\n\t"Non gli ho detto molto...cioè, non {f1}ancora{f0}," guaì l'uomo, capendo troppo tardi che l'avidità aveva avuto la meglio sul buon senso. Disperato, sguainò la spada...
+@ 20202
+> \tGli avversari erano sorpresi.\n\tIl capo della piccola banda urlava ordini ai compagni, con un misto di paura e rabbia evidente nella voce. Cogliendo l'occasione di colpire per primo, @4 abbaiò alcuni ordini rapidi e la battaglia ebbe inizio.

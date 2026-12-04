@@ -1,0 +1,95 @@
+# DIAL_Z20.DDX
+@ 82952
+> \tRipensandoci, forse dovrei risparmiare i miei soldi. Ho parecchie spese da considerare.
+@ 83067
+> \tSpero proprio che il vostro oro sia digeribile, allora. Non vi impedirà di morire di fame per strada.
+@ 83227
+> \tL'Abbazia si sta facendo proprio una bella reputazione, vero? Ho sentito parecchie storie.
+@ 83334
+> \tDubito che abbiate sentito le storie che ho sentito io su quel posto. Lì escono alcune menti brillanti, sì, ma è anche una discarica per i nobili che vogliono togliersi i figli dai piedi. Per la maggior parte sono dei mezzi uomini.
+@ 83578
+> \tE i pochi che non lo sono?
+@ 83623
+> \tQuelli speciali sono ottimi uomini. Se Ishap vorrà, diventeranno ottimi duchi e baroni e via dicendo. Sono diventati tutti tattici eccellenti. È la specialità dell'Abbazia.
+@ 83880
+> \tPrima abbiamo trovato una cosa stranissima. Era una statua di un drago in mezzo al nulla. Se ne stava lì in un fossatello senza niente intorno.
+@ 84067
+> \tAvete trovato la preda del vecchio Malac, eh? Non è sempre stato in mezzo al nulla. Una volta era a due passi dalla via principale di Malac's Cross, ma quando il paese si è spostato hanno lasciato il povero vecchio Malac a cavarsela da solo.
+@ 84315
+> \tPerché l'hanno lasciato lì?
+@ 84366
+> \tL'unico che abbia mai pensato che Malac fosse un eroe era Malac. La gente umile lo odiava apertamente. Comunque, quando il paese cominciò a subire nuove scorrerie di predoni keshiani saliti dal Mare dei Sogni, decisero di spostare il centro del paese dentro la sede dell'Abbazia di Ishap. Dopo di allora i predoni non toccarono più il paese, visto che i fratelli di Ishap venivano in origine dal Kesh. Più tardi, quando le cose si furono un po' calmate, decisero di lasciare la statua là fuori e lasciare che la natura se la riprendesse. La cosa strana è che chi ci è andato di recente ne ha dette parecchie di strane...ha detto che gli parlava.
+@ 85067
+> \tTenete qui le cose che la gente ha perso?
+@ 85134
+> \tA volte, se mi interessano, o se sembra che torneranno a prenderle. Perché, avete perso qualcosa qui in passato?
+@ 85279
+> \tNo, mi chiedevo solo se aveste trovato qualcosa di interessante che pensate difficilmente il proprietario tornerà a prendere. In tal caso, potrebbe interessarmi togliervelo dalle mani.
+@ 85506
+> \tProbabilmente non mi farebbe male sgombrare la roba sotto il bancone. Credo che ci siano un po' di cose. Facciamo così: ve le vendo tutte a scatola chiusa per...diciamo...cinquanta sovrane. Affare fatto?
+@ 85833
+> \tVenduto, oste. Le prendo tutte.
+@ 85886
+> \tPrima devo raccoglierle. Ve le darò prima che partiate e metterò la vendita sul vostro conto.
+@ 86054
+> \tImmagino che sotto quel vostro bancone non ci siano per caso anche un po' di sovrane d'oro in più?
+@ 86187
+> \tAvete perso i soldi, eh? Be', sono sicuro che nessuno tornerà a prendere questa roba entro domani. Riprovate più tardi.
+@ 86371
+> \tTroppo da spendere per una scommessa. No, grazie.
+@ 86440
+> \tAh, la voce della ragione. Non diventerete mai un vero giocatore di scacchi finché non imparerete a mettere in conto una perdita.
+@ 86622
+> \tVi andrebbe una partita a scacchi?
+@ 86692
+> \tNon gioco se non scommettendo. Rende il gioco interessante.
+@ 86779
+> \tChe posta? Trenta, quaranta sovrane?
+@ 86846
+> \tNon gioco se la posta non è piuttosto alta. Smeraldi, niente di meno. Pensate di essere abbastanza bravo per una posta così?
+@ 87088
+> \tLa partita fu breve.\n\tAlzando una mano sicura per muovere il sacerdote, Ivan fece cadere la regina nera di @0. "Scacco matto. In cinque mosse, se ricordo bene." Accarezzandosi il mento, trattenne un sorriso arrogante. "Vi avevo avvertito che ero bravo. Mi pare che mi dobbiate uno smeraldo?"
+@ 87421
+> \tIvan restò a bocca aperta, inorridito.\n\tSulla scacchiera, il suo attacco ben organizzato si era sfaldato in un caos confuso, mentre @0 era in qualche modo riuscito a trasformare una ritirata tattica in un'offensiva vera e propria. Lo scacco matto era inevitabile.\n\t"Vi arrendete?" chiese @0, con la mano sospesa su un cacciatore. "O continuiamo?"\n\tIvan scosse la testa. "No, no. Non credo che serva. La partita è vostra."\n\t"Come il vostro smeraldo," rispose @0. "Sempre che intendiate onorare la partita."
+@ 87936
+> \tAspettate, io...io {f1}pensavo di avere uno smeraldo...
+@ 87997
+> \tGià. E io pensavo di possedere il Kesh. Ma ci passo sopra, visto che non sembrate il tipo disonesto.
+@ 88159
+> \tL'istinto mi dice che sarebbe una cattiva scommessa, tanto più che non conosco il vostro gioco. Niente scommessa.
+@ 88269
+> \tTornerete a prendervi la vostra batosta. Me lo dice la pancia.
+@ 88471
+> \tNon sono sicuro che vorreste giocare contro di me. Ho appena imparato qualche mossa nuova da un libro che mi sono fatto prestare dall'Abbazia.
+@ 88613
+> \tDitemi la posta, poi vi dirò se mi interessa o no.
+@ 88703
+> \tSmeraldi. Pensate di esserne all'altezza?
+@ 88853
+> \tIvan giocò bene.\n\tTamburellando nervoso con le dita sul bancone, @0 cercava una via d'uscita dalla trappola in cui si trovava, ma le sue possibilità non sembravano buone. Nel migliore dei casi, il resto della sua partita sarebbe stato difensivo, a meno che l'oste non facesse una mossa gravemente sbagliata, e la cosa non sembrava affatto probabile.\n\t"La Regina Nera prende il Cacciatore Bianco," disse Ivan. "Scacco matto in due mosse."\n\tCome per magia, @0 vide d'un tratto l'obiettivo dell'avversario e capì che non poteva in alcun modo impedirgli di dargli scacco matto.\n\t"Lo smeraldo è vostro," disse @0, facendo cadere il suo re. "Avete vinto."
+@ 89487
+> \tL'oste non si accorgeva di niente.\n\tMentre martellava le posizioni difensive di sinistra di @0, Ivan non aveva notato i sottili aggiustamenti del seigneur alla formazione di destra, con un pedone, un sacerdote e la regina.\n\tIvan sorrise togliendo un pedone dalla scacchiera. "Pare che sia dentro la vostra linea. Pronto ad arrendervi?"\n\t"Non proprio," rispose @0, facendo scivolare il cacciatore dall'altra parte della scacchiera. "Avete mai sentito parlare della Svolta di Abbar?"\n\tDi colpo l'oste impallidì studiando i pezzi. "Non potevate. E invece sì." Per le tre mosse successive fece deboli tentativi di riprendere forza nella sua posizione, ma alla fine ci rinunciò come a una vana speranza. "Mi arrendo."
+@ 90200
+> \tPerdonatemi, ma pare che non {f3:abbia} uno smeraldo...Ero sicuro di averne uno con me...
+@ 90304
+> \t{f3:Probabile,} capita sempre anche a me...Per questa volta vi lascio andare. Almeno non avete fatto questo scherzo dopo che avevamo giocato, se no avrei sospettato che non foste un uomo d'onore.
+@ 90806
+> \tScusate, ma avete stuzzicato la mia curiosità: che cos'è un {f1}en {f1}passah? Ho visto parecchie varianti degli scacchi, ma non credo di aver mai sentito parlare di quella mossa.
+@ 90979
+> \tÈ keshiana. Una sera giocavo con un tizio di Durbin. Avevo la partita appesa a un pedone in particolare e il gioco era a mio favore. E lui che fa? Muove il suo pedone nella casella proprio dietro il mio, poi sostiene di aver catturato il mio pezzo!
+@ 91249
+> \tÈ una mossa illegale.
+@ 91293
+> \tÈ quello che ho detto io. Lui continua a dirmi che è una delle mosse più fondamentali del gioco. Abbiamo discusso per tre ore finché uno studente non è corso dal Viale della Regina all'Abbazia a scovare un vecchio libro. Ed eccola lì. In fondo al testo, scritte in keshiano, le regole originali del gioco. L'{f1}en {f1}passah mi è costato due diamanti e per poco il Viale della Regina stesso. Inutile dire che qui dentro quella regola non la lascio più giocare. L'ultimo che ha provato a usarla con me era un tale di nome Navon Du Sandau e l'ho messo in riga, anche se mi ha mostrato una mossa incredibile che aveva inventato, chiamata la Ritirata di Sandau. Adesso però non ricordo bene come funzionava.
+@ 92023
+> \tNon c'è un'altra mossa come il Gambetto di Abbar, ma un po' diversa?
+@ 92112
+> \tSì, c'è la Svolta di Abbar. È il gambetto di un uomo coraggioso. Al posto giusto è forse la struttura più potente che si possa mettere in campo, ma al posto sbagliato può costarvi cara.
+@ 92311
+> \tCome funziona?
+@ 92349
+> \tQuella mossa non ve la insegno. Se sapeste davvero come usarla, dovrei smettere di giocare a scacchi contro di voi. Il solo fatto che conosciate quella mossa mi dice che conoscete il gioco fin troppo bene.
+@ 92629
+> \tCon tutti i commerci che passano di qui, immagino che parliate con parecchi mercanti.
+@ 92747
+> \tParlo con la mia parte. Per lo più il Viale della Regina è un rifugio per gli studenti dell'Abbazia.

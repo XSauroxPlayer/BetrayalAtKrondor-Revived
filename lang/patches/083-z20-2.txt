@@ -1,0 +1,91 @@
+# DIAL_Z20.DDX
+@ 9671
+> \tSe intendete il congegno magico, sì, anche se né io né Wilindi siamo riusciti a scoprire a che cosa serve. Speravamo di poterlo usare in qualche modo contro i moredhel.
+@ 9866
+> \tBah! Nessuna strega infilzarospi riuscirebbe a capire come! È tsurani e probabilmente è uno di quegli infernali og-get-ti del Sentiero Superiore. Quei piccoli pomposi si sono inventati una magia nuova di zecca solo per farmi prudere il fegato!
+@ 10082
+> \tAnche se forse l'avrebbe detto in altro modo, credo che Wilindi sarebbe d'accordo. Lo sta ancora studiando a fondo. Ve lo vado a prendere prima che partiate.
+@ 10290
+> \tSono piuttosto nuovo del Dimwood, quindi qualunque cosa ne sappiate...
+@ 10374
+> \tNon c'è molto da dire, almeno non sul Dimwood. Non è molto oscuro, e quanto a essere un bosco, be'...credo che chiamarla foresta sia un po' esagerato, ma immagino che alla gente del posto piaccia pensarla così. È grande. Non ci vive molta gente, a parte gli scorpioni e qualche piccolo possidente libero che cerca di farci crescere qualcosa. I mercanti girano alla larga. Che io sappia, Il Piffero era...è l'unica attività aperta dentro il Dimwood.
+@ 10914
+> \tImmagino che non sappiate dove potremmo procurarci un sacco di grano grezzo?
+@ 11008
+> \tMa perché mai ne vorreste? Non si può mangiare, sapete, o almeno non senza fargli cose disgustose. Vi prego, non ditemi che vi state prendendo il gusto della zuppa d'avena...
+@ 11206
+> \tNo, niente di così orribile. I sacerdoti di Dala hanno avuto più poveri meritevoli di quanti ne possano gestire in questa stagione e hanno bisogno di grano per il mugnaio. Abbiamo pensato di dare una mano.
+@ 11412
+> \tMi sembra una cosa degna. Potreste provare da Hailey Betencourt, che abita a sud di Highcastle Cross. Ci ho già fatto affari per conto di mio padre. Potrebbe essere disposto a fare uno scambio.
+@ 11665
+> \tSe lo zio e io andassimo a est, potremmo fermarci un po' a Highcastle a vedere le bellezze del posto.
+@ 11785
+> \tNon c'è molto da vedere. È una tipica città di confine e l'unica cosa interessante è il castello stesso. Mi risulta che il Principe Arutha abbia pagato alcune delle fortificazioni più nuove dopo la Guerra della Fenditura, ma tutto sommato non mi ha impressionato molto. Però devo ammettere che avevano una bella armeria. Tengono alcune delle spade più belle che abbia mai visto.
+@ 12364
+> \tHo sentito che il portale permanente della fenditura verso Kelewan si trova qui vicino. Speravo che potessimo darci un'occhiata...
+@ 12502
+> \tAl momento ci sarebbe poco da vedere. Nell'Impero è sorto un conflitto interno tra la Casata Acoma e la Casata Anasati. L'Assemblea dei Maghi ha ordinato un'interruzione temporanea dei viaggi tra l'Impero e il Regno delle Isole finché il conflitto non sarà risolto. Mi è stato assicurato che la misura è temporanea.
+@ 12931
+> \tMa perché avete deciso di venire su Midkemia ad aprire una locanda? Di sicuro su Kelewan fareste affari migliori.
+@ 13064
+> \tNon sono sempre stato un oste. Ero un soldato al servizio della Casata Shinzawai sotto il Conte Kasumi, e sono rimasto intrappolato qui quando il portale della fenditura è crollato alla fine della Guerra della Fenditura. Credevamo che non avremmo mai più rivisto le nostre famiglie a Tsuranuanni né i cieli verdi di Kelewan.
+@ 13367
+> \tMa per tradizione i guerrieri tsurani si uccidono se rischiano di cadere prigionieri del nemico...
+@ 13494
+> \tÈ vero, signore, ma il Conte ci ha informati che ci era proibito toglierci la vita finché un Grande non ce ne avesse dato licenza---credo che su Midkemia una persona simile la chiamereste mago. Fino ad allora, mi accontento di gestire la Locanda della Ruota Blu.
+@ 13834
+> \tAvete detto di essere stato un soldato delle forze tsurani. Vi interesserebbe insegnarci qualcuna delle vostre tecniche di combattimento?
+@ 13978
+> \tSarebbe un onore per me, signore, ma per i miei servigi chiederò un piccolo compenso. Se la mia armatura venisse danneggiata, altrimenti non sarei in grado di pagarne la riparazione.\n\t\n\tSettantacinque sovrane dovrebbero coprire ogni possibile danno. Il compenso è accettabile?
+@ 14346
+> \tMi sembra abbastanza ragionevole. Affare fatto.
+@ 14404
+> \tVi raggiungerò vicino al fiume tra cinque minuti. Devo però avvertirvi che a volte sembro molto diverso quando sono armato per la battaglia. Mi scuso in anticipo per qualunque danno dovessi farvi.
+@ 14629
+> \t@0 restò a bocca aperta.\n\tDalla stretta porta della Taverna della Ruota Blu scendeva a grandi passi una figura che non somigliava più per niente a un modesto oste. Evidentemente preso il suo tempo per riequipaggiarsi, Sumani aveva indossato un'armatura laminata blu tutta ammaccata, con schinieri, corazza e gambali fatti di un legno leggero che scricchiolava mentre avanzava pesantemente verso di loro.\n\t"Un'armatura tsurani?" chiese @0.\n\tSumani si sistemò l'elmo dal pennacchio blu sugli occhi. "Ero un Capo Pattuglia. Il Conte Kasumi ha insistito perché tenessi l'armatura che mi aveva dato la Casata Shinzawai. Anche se non servo più nella guarnigione, il mio giuramento di fedeltà è ancora verso il Conte. Siete pronti per le lezioni?"\n\t"Sì, credo di sì."\n\tUn lampo malizioso brillò negli occhi del tsurani. "Allora difendetevi."
+@ 15476
+> \t@0 fece cenno di interrompere le lezioni mentre si tirava fuori per la terza volta dal gelido fiume di LaMut. "Va bene, pietà, basta, quello che dite voi dannati tsurani quando volete arrendervi."\n\t"Come desiderate, signore," ridacchiò Sumani, già pronto a riprendere il suo modesto ruolo di oste. "Vi aspetto dentro la Ruota Blu quando vi sarete asciugati."
+@ 15912
+> \tVorrei tanto, ma pare che siamo a corto di fondi.
+@ 15992
+> \tÈ un peccato. Se foste disposti a parlare con il Conte Kasumi alla guarnigione, sono certo che potreste farvi pagare una paga, e poi potreste tornare per le mie lezioni. Credo che ne varrebbe la pena.
+@ 16285
+> \tChiedete un po' più di quanto pensassi. Quanto può costare riparare un'armatura?
+@ 16388
+> \tLa mia armatura è tsurani e, più precisamente, avrei bisogno di qualcuno della Casata Shinzawai per ripararla. È l'usanza del mio mondo.
+@ 16596
+> \tNon so quanto ancora dureranno le nostre armature. Sapete dove potremmo farle riparare?
+@ 16714
+> \tSe la vostra armatura fosse come la mia, vi suggerirei di provare alla guarnigione, ma le armature del Regno sono fatte in modo diverso. Penserei che i nani del Mac Mordain Cadal potrebbero esservi d'aiuto. Parlando con Dubal ho capito che i piccoletti sono dotati quando si tratta di fabbricare armi e armature.
+@ 17105
+> \tA Krondor abbiamo incontrato un tsurani di nome Makala. Sapete qualcosa di lui?
+@ 17199
+> \tÈ un Grande dell'Assemblea dei Maghi. Oltre a questo so poco, perché i Grandi non parlano con la gente inferiore.
+@ 17353
+> \tLa gente inferiore?
+@ 17386
+> \tChi non è dell'Assemblea o chi non è Signore o Signora dell'Impero tsurani. Sarebbe sconveniente che una persona come me parlasse a uno del suo rango, a meno che non fosse lui a farmi una domanda. È l'usanza del mio antico popolo.
+@ 17705
+> \tDubal mi dice che siete un gran intrattenitore. Potrei sentire qualche volta una delle vostre barzellette tsurani?
+@ 17830
+> \tDubal dice molte cose a molta gente. Alcune delle cose che dice sono vere, altre...non così vere. Io ripeto solo ciò che ho sentito da quelli della Guarnigione.
+@ 18021
+> \tVa benissimo. Mi accontento facilmente.
+@ 18074
+> \tCome desiderate, signore, anche se devo avvertirvi che c'è un'...come dire...estetica diversa nell'umorismo tsurani. Potreste trovarlo...sconcertante. Ma visto che lo chiedete, cercherò di divertirvi.
+@ 18290
+> \tDurante il regno dell'Imperatore Hidjucama, quarantaquattro volte imperatore, i signori delle casate minori degli Omatu, degli Xudumakal e degli Hebatoki furono convocati nella Città Santa per un'udienza con il Signore della Guerra. Gli Omatu, sapendo che il Signore della Guerra era alleato del Partito del Pugno d'Ebano, decisero di presentargli una donna della Vita del Giunco. Gli Xudumakal però erano più ricchi e decisero di comprargli una pregiata spada di legno dall'alveare cho-ja nei possedimenti dei Kenu. Ma gli Hebatoki pagarono il prezzo più alto della giornata ed entrarono nella tenuta del Signore della Guerra in groppa a un feroce harulth. Subito l'harulth divorò la prostituta della Vita del Giunco e cominciò a distruggere la tenuta del Signore della Guerra. Con la lama donata dagli Xudumakal, egli decapitò la bestia, ma nel farlo spezzò la lama. Quando vide che cosa era stato dei suoi bei doni, esclamò: "Sia lodato Turakamu! L'Imperatore adorerà le sue scarpe nuove!"
+@ 19234
+> \tAh...Era...be'... A essere sincero, non ho capito niente di quello che avete detto dopo la parola regno, ma di sicuro l'avete raccontata bene.
+@ 19431
+> \tHo la sensazione che questo furto di rubini non sia un caso isolato.
+@ 19513
+> \tAscoltate tra le mie parole. È il sesto furto del genere nell'ultimo anno. Due volte sono state rubate gemme vicino all'Assemblea dei Maghi, al seguito del Grande Makala. Non sarebbe un'impresa semplice, nemmeno per un maestro ladro. Chiunque sia il responsabile, deve temere poco se non teme l'ira di un Grande. \n\tStarei attento a seguire questo ladro, amico. Sento che è molto pericoloso.
+@ 20010
+> \tPrima eravamo alla Guarnigione e ci hanno detto che un gruppo di guerrieri grigi ha rubato un paio di rubini. I guerrieri grigi sono una specie di forza armata speciale su Kelewan?
+@ 20203
+> \tSpeciale, sì, ma non nel senso che immaginate. I guerrieri grigi sono uomini senza onore, uomini le cui casate sono state distrutte da una casata nemica. Uomini simili devono vivere di ciò che offre la terra finché non muoiono, anche se ho sentito che Mara degli Acoma ha accolto molti di loro nella sua tenuta. Altri hanno saputo che potrebbero ottenere la libertà se raggiungono il Regno. Molti muoiono nel tentativo.
+@ 20600
+> \tDove andrebbero uomini simili una volta arrivati qui?
+@ 20664
+> \tLontano da LaMut, ovunque possano andare. Anche se i membri della Guarnigione qui sono vincolati dalla legge del Regno, molti soldati vivono ancora secondo l'usanza tsurani, come me. Non è facile combattere ciò che proviamo verso i grigi.\n\tSe davvero questi guerrieri grigi hanno rubato dei rubini, vi suggerisco di cercare un uomo dall'onore macchiato...Keifer Alescook, nel paese di Loriel. Lì fa il mercante di gemme, in casa sua.

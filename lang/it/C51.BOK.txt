@@ -1,0 +1,29 @@
+# C51.BOK
+
+@ p0.0
+< {s1}ames' breath emerged from his lips as a frosty white cloud.
+> {s1}ames emise il fiato in una nuvola bianca e gelida.
+
+@ p0.1
+< {s1}Below him, Seigneur Locklear negotiated scrub brush as he worked his way up the winding mountain path. He cursed expansively as a thorn bush caught in the chinks of his leg guards and he paused to throw his friend an exasperated frown. James smiled, then turned to look out over the snowy peaks that marked the boundary of moredhel territory.
+> {s1}Più in basso, il Seigneur Locklear si districava tra gli arbusti risalendo il tortuoso sentiero di montagna. Imprecò abbondantemente quando un cespuglio di rovi gli si impigliò nelle giunture degli schinieri, e si fermò per lanciare all'amico un'occhiata esasperata. James sorrise, poi si voltò a contemplare le cime innevate che segnavano il confine del territorio moredhel.
+
+@ p0.2
+< {s1}Five hours after arriving at Northwarden, Baron Gabot had called both he and Locklear into his meeting room. While worried about James' story of Nighthawks, he was far more concerned that his magical adviser had not reported back from investigating possible moredhel activity. With a large band of the Dark Brothers approaching his castle, he feared that the old magician might have fallen into enemy hands, and so, reluctantly, he had asked the two Seigneurs to finish Patrus' job.
+> {s1}Cinque ore dopo il loro arrivo a Northwarden, il Barone Gabot aveva convocato lui e Locklear nella sua sala delle riunioni. Benché preoccupato dal racconto di James sui Falchi Notturni, lo era molto di più perché il suo consigliere magico non era tornato a riferire dopo aver indagato su una possibile attività dei moredhel. Con una grossa banda di Fratelli Oscuri in marcia verso il castello, temeva che il vecchio mago fosse caduto in mano al nemico, e così, a malincuore, aveva chiesto ai due Seigneur di portare a termine il lavoro di Patrus.
+
+@ p0.3
+< {s1}Locklear arrived puffing, his face haloed by mist.
+> {s1}Locklear arrivò ansimando, il volto avvolto da un alone di nebbia.
+
+@ p0.4
+< {s1}"I thought I was going to have to come down there and carry you up," James said grinning. "You shouldn't have stayed up all night with that serving girl."
+> {s1}"Pensavo di dover scendere a prenderti in braccio," disse James sogghignando. "Non avresti dovuto restare sveglio tutta la notte con quella servetta."
+
+@ p0.5
+< {s1}"I didn't expect to have to get up at the crack of dawn," Locklear growled, yanking a twig from his chain mail. "Mountain climbing and armor do not mix."
+> {s1}"Non mi aspettavo di dovermi alzare alle prime luci dell'alba," ringhiò Locklear, strappandosi un rametto dalla cotta di maglia. "Scalare montagne e indossare un'armatura non vanno d'accordo."
+
+@ p0.6
+< {s1}Suddenly, the two Seigneurs wheeled to the sound of a horrible mewling...
+> {s1}All'improvviso i due Seigneur si voltarono di scatto verso un orribile miagolio lamentoso...

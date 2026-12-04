@@ -1,0 +1,13 @@
+# DIAL_Z10.DDX
+
+@ 18
+< \tDaylight filtered in from the cave mouth.\n\t"This will be the way back to the main road," @0 said. "Do you think we should leave?"
+> \tDall'imboccatura della caverna filtrava la luce del giorno.\n\t"Di qui si torna sulla strada principale," disse @0. "Pensi che dovremmo andarcene?"
+
+@ 178
+< \tLight guided them.\n\tFollowing the ascending shaft of the Mac Mordain Cadal into daylight, they emerged at last on a road leading to the east and the King's Highway.
+> \tLa luce li guidava.\n\tSeguendo il pozzo in salita del Mac Mordain Cadal fino alla luce del giorno, sbucarono infine su una strada che portava a est, verso la Strada Maestra del Re.
+
+@ 353
+< "Death will come quickly to those who trespass here. Leave now, or your suffering will be a thousand times worse than that of the one now buried beneath this marker."
+> "La morte coglierà presto chi si introduce qui. Andatevene ora, o le vostre sofferenze saranno mille volte peggiori di quelle di colui che è sepolto sotto questa lapide."

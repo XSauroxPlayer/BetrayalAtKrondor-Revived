@@ -1,0 +1,77 @@
+# C94.BOK
+@ p0.0
+> {s1}utto, nella battaglia, era contro di loro.
+@ p0.1
+> {s1}Furibondo, il Signore della Guerra Moraeulf ringhiava ordini ai suoi luogotenenti terrorizzati mentre osservava le loro linee sempre più deboli dalla sicurezza di una collina all'ombra degli olmi, e guardava con rabbia le prime file di picchieri ritirarsi sotto una pioggia inaspettatamente fitta di frecce degli archi lunghi del Regno. Entro poco tempo le forze di soccorso del Principe Arutha, unite alla guarnigione di Sethanon, sarebbero state in grado di spingerli nell'unico quartiere della città da cui non avrebbero potuto ritirarsi, e allora sarebbe stata questione di ore prima di essere costretti ad arrendersi o a morire in un incendio appiccato per stanarli.
+@ p0.2
+> {s1}"Signore della Guerra Moraeulf, dovete venire subito!" Sentendo trambusto alla sua sinistra, lanciò una maledizione silenziosa su Delekhan per averli trascinati in quell'impresa da stolti, poi rivolse l'attenzione a un gruppetto di moredhel che avanzava verso di lui, i volti accesi dall'eccitazione. Il loro capo, un cucciolo sfregiato di venti estati, si inginocchiò con reverenza ai suoi piedi prima di consegnare il messaggio senza fiato. "Alla Fortezza! Vostro padre ha preso il Principe Arutha! E credo che con lui ci sia il Marchiato! Le sorti della battaglia cambiano!"
+@ p0.3
+> {s1}Seguendo scettico i messaggeri, attraversò un viale in rovina ed entrò in una piazza centrale lastricata, piena di guerrieri moredhel che parlottavano. Sopra di loro, Delekhan salì sul cammino di ronda annerito dal fuoco della fortezza, preceduto da una misteriosa figura in tunica e dal Principe di Krondor, legato mani e piedi, che non poteva far altro che seguire dove lo conducevano.
+@ p0.4
+> {s1}"Fratelli!" Il silenzio calò sulla piazza mentre la figura in tunica oltrepassava Arutha e Delekhan ed entrava in una torretta da arcieri, una mano posata sul petto, a destra. Strappandosi la veste bianca, rivelò un corpo scavato dalla fame, ma con un'inconfondibile voglia purpurea arricciata che somigliava a un drago ed era il marchio della leggenda. Subito tra i guerrieri moredhel si levò un canto, e molti caddero in ginocchio in estatica venerazione.
+@ p0.5
+> {s1}"Sono tornato, figli miei!" gridò Murmandamus dai bastioni, mostrando una scintillante spada d'oro con l'elsa incastonata di lapislazzuli. "Nascosta nel profondo delle camere della terra sotto i nostri piedi, il Principe Arutha cercava di tenere questa{s5}{s5} spada{s1}{s1} lontana da me, da noi: è la chiave del nostro futuro! Per dieci anni mi ha imprigionato contro la mia volontà nelle viscere di questo inferno, ma voi mi avete liberato," disse, fendendo l'aria con la spada. "Dieci anni fa vi promisi l'alba di una nuova era. Fui ripagato con l'abbandono. Ma oggi sono libero, perché{s5}{s5} voi{s1}{s1} che avete seguito Delekhan avete creduto nel nostro sogno. Avete dimostrato il vostro valore e la vostra lealtà, e come ricompensa sarete tutti testimoni della morte del Signore dell'Occidente e del compimento finale della Profezia!"
+@ p0.6
+> {s1}Un'ovazione cupa percorse la folla mentre Murmandamus sollevava la spada e si voltava verso Arutha, le labbra tirate in un sorriso malvagio mentre avanzava sul principe stordito. Considerando quello che gli era stato fatto, la folla riteneva probabile che il suo antico capo avrebbe giustiziato Arutha lentamente, ed era pronta per lo spettacolo.
+@ p0.7
+> {s1}All'improvviso Murmandamus si fermò. Sotto di lui le pietre della fortezza cominciarono a tremare, come se l'intera struttura fosse scossa da una mano invisibile. Il suo sguardo di orgogliosa sfida si mutò di colpo in indignazione.
+@ p0.8
+> {s1}"Che tradimento è questo?" urlò Murmandamus. "Chi osa intromettersi nella Profezia?"
+@ p0.9
+> {s1}Come in risposta, un tuono rimbombò sopra di loro, annunciando l'arrivo di un grande drago e del suo cavaliere, sorti a quanto pareva dall'aria stessa. Scendendo da altezze vertiginose, si abbassarono fino al livello dei tetti della fortezza, mentre le ali del drago scagliavano violente raffiche di vento contro la folla.
+@ p0.10
+> {s1}"La Profezia è falsa, Murmandamus, come lo sei tu!" gridò Pug dalla groppa del drago. "Hai tradito la gente del Regno e quella del tuo stesso popolo per una menzogna! È tempo che il tuo terrore abbia fine!"
+@ p0.11
+> {s1}Al comando di Pug, Arutha si abbassò, sfuggendo per un soffio alla morte mentre il drago gli passava rasente sopra la testa e sferzava i bastioni con la sua titanica coda a frusta, scagliando Murmandamus e Delekhan, che strillavano come neonati, tra le orde inorridite che guardavano molto più in basso. Allontanandosi a ventaglio dal punto dell'impatto, gli astanti si affrettavano a fuggire, temendo un secondo attacco del drago volante e del suo cavaliere, altrettanto minaccioso.
+@ p0.12
+> {s1}In mezzo alla folla, Moraeulf osservava senza dolore né paura, la voce calma e chiara mentre si rivolgeva a un luogotenente goblin che gli stava accanto. "Raduna i tuoi e suona la ritirata."
+@ p0.13
+> {s1}"Signore Moraeulf, possiamo ancora vincere!{s5}{s5} Guidateci{s1}{s1}!"
+@ p0.14
+> {s1}Afferrando per il collo la creatura dalla pelle verde, Moraeulf la sollevò da terra. "Ora sono io a guidare le Nazioni del Nord, e il mio primo comando è che vi guiderò a{s5}{s5} casa.{s1}{s1} Suona la ritirata," sputò Moraeulf, scagliando indietro il goblin. "La giornata è loro, ma prima devo occuparmi di una cosa."
+@ p0.15
+> {s1}Ignorando i guerrieri in preda al panico che cercavano una via d'uscita dalla piazza, Moraeulf si fece strada tra le macerie in fiamme fin dove giaceva morto suo padre, gli occhi lupeschi che riflettevano solo le nubi di fumo che vagavano su Sethanon. Con tutti i suoi grandiosi progetti, con tutto ciò che aveva pensato di compiere, suo padre ora non era nulla, nulla più che un ammasso di carne morta. Era stato uno stolto a fidarsi del mago tsurani.
+@ p0.16
+> {s1}Chinandosi sul cadavere, Moraeulf raccolse la spada d'oro che Murmandamus aveva recuperato dalle caverne sottostanti. Benché sapesse ben poco della Profezia che aveva spinto alla morte sia suo padre sia Murmandamus, non aveva alcuna intenzione di sprecare il poco che avevano guadagnato nella battaglia. Forse, una volta tornato nelle Terre del Nord, avrebbe ancora trovato il modo di imbrigliare il potere del manufatto, ammesso che ne avesse...{s5}
+@ p0.17
+> {s5}"Moraeulf!"{s1}
+@ p0.18
+> {s1}Voltandosi, il Signore della Guerra moredhel non ebbe il tempo di reagire prima che l'assassino, rapido come il fulmine, gli fosse addosso e gli piantasse con abilità un coltello nell'occhio sinistro, fino in fondo al cervello, uccidendolo all'istante. Senza un suono crollò a terra sopra il padre morto, lasciando cadere la spada prima ancora di poterla sollevare.
+@ p0.19
+> {s1}Sorridendo gelido, Narab estrasse il coltello, ripulì la lama d'osso dalla carne grigia, poi afferrò la preziosa spada di Murmandamus da dove giaceva abbandonata a terra. Uno dopo l'altro aveva assistito alla distruzione dei suoi rivali: Gorath degli Ardanien, suo fratello Nago, Delekhan e suo figlio Moraeulf, tutti distrutti dalla propria avidità o inerzia. Ora restava da sistemare quella cagna di Liallan, la compagna di Delekhan, e poi avrebbe potuto perfino reclamare per sé il trono di Sar-Sargoth, sempre che nessun bastardo dell'ex signore della guerra ne rivendicasse il diritto. Sarebbe comunque stata una questione di poco conto, perché ora possedeva ciò che tutti avevano cercato. Se fosse sopravvissuto, avrebbe imparato a sfruttare il suo nuovo vantaggio.
+@ p0.20
+> {s1}Rinfoderato il coltello nello stivale, scorse una lenta banda di moredhel che zoppicava verso il Dimwood e si affrettò a unirsi a loro, confondendosi tra la folla così come era arrivato a Sethanon: un volto irriconoscibile in una massa di sconfitti e di rabbiosi.
+@ p0.21
+> {s1}Arutha guardò con lieve meraviglia Pug dissolvere nel nulla il sosia del Principe, e poi, con la stessa rapidità, cancellare le illusioni incredibilmente realistiche di Delekhan e Murmandamus che giacevano accartocciate a terra ai piedi della Fortezza. Il cadavere del figlio di Delekhan avrebbe dovuto essere rimosso più tardi con mezzi meno arcani.
+@ p0.22
+> {s1}"Peccato non averti avuto con noi ad Armengar, cugino Pug," disse Arutha. "Uno spettacolo come questo davanti alle truppe di Murmandamus avrebbe potuto farci vincere la battaglia."
+@ p0.23
+> {s1}Pug scosse la testa. "Gli spettacoli non vincono le battaglie, ma almeno potrebbero impedire ai Fratelli Oscuri di tramare un altro attacco contro Sethanon. Con la dozzina e più di testimoni moredhel che hai lasciato in vita sul campo, la maggior parte dovrebbe tornare viva nelle Terre del Nord. Avendo visto morire i loro capi e possedendo l'oggetto che Murmandamus cercava, avranno pochi motivi per tornare qui."
+@ p0.24
+> {s1}"Speriamo," disse Arutha. "Non ho alcuna voglia di rifarlo."
+@ p0.25
+> {s1}"E il manufatto?" chiese Owyn.
+@ p0.26
+> {s1}"Una spada inutile," rispose Pug con un sorriso. "L'Oracolo di Aal mi ha indicato una stanza segreta dove trovarla, quando gli ho chiesto aiuto per il piano. Poco dopo che quel gentiluomo moredhel che l'ha raccolta sarà tornato a Sar-Sargoth, scoprirà che è inutile e maledirà il nome di entrambi per aver versato tanto sangue moredhel su false profezie."
+@ p0.27
+> {s1}Vedendo James e Locklear frugare tra le rovine vicino alla fortezza, Arutha si accigliò. "Ho la sensazione che quei due mi terranno occupato per mesi con le loro domande su questo posto. Per fortuna sono leali---se dico loro che l'argomento è chiuso, si fideranno di me abbastanza da lasciar perdere."
+@ p0.28
+> {s1}"Potete sempre dir loro che era davvero la spada a essere sepolta qui," suggerì Owyn. "Come risposta basta ai moredhel."
+@ p0.29
+> {s1}Arutha scosse la testa. "Locklear probabilmente dimenticherà la faccenda appena vedrà un bel visetto a Krondor, ma Jimmy è diverso. Non lo accetterà, anche se non chiederà mai nient'altro. Non mi piace doverlo ingannare. È il suddito più leale che abbia mai avuto."
+@ p0.30
+> {s1}"E i Tsurani?" chiese Owyn. Annuendo, Arutha sembrava altrettanto interessato alla risposta di Pug.
+@ p0.31
+> {s1}"Dovrò parlare con loro. Un rispettato membro dell'Assemblea dei Maghi di nome Hochopeppa sa già qualcosa dell'accaduto e mi aiuterà a placare i loro timori," disse Pug. "Per fortuna al momento hanno le mani legate con un altro individuo molesto."
+@ p0.32
+> {s1}Soddisfatto, Arutha si congedò e si allontanò per aiutare a sgomberare la zona dai soldati rimasti, temendo che qualcuno diventasse troppo curioso e scoprisse cose che era meglio non trovare. Guardando il Principe allontanarsi, Pug sorrise tra sé, attirando l'attenzione di Owyn.
+@ p0.33
+> {s1}"Sembrate contento di qualcosa," disse Owyn. "Di che si tratta?"
+@ p0.34
+> {s1}"Avrai notato che il Principe non ha detto nulla sul{s5}{s5} tuo{s1}{s1} silenzio," disse Pug. "Tu conosci il segreto di Sethanon. In tutta Midkemia, solo il Principe Arutha, Re Lyam, il Duca Martin, Tomas di Elvandar e io sappiamo davvero che cosa giace sotto i nostri piedi." Come per sottolinearlo, Pug batté il bastone davanti ai piedi di Owyn.
+@ p0.35
+> {s1}"Che cosa intendete dire?"
+@ p0.36
+> {s1}Sorridendo, Pug cominciò a guidarlo giù per il sentiero tortuoso verso la porta meridionale della città, distrutta. "Quello che{s5}{s5} significa{s1}{s1} è che il Principe si aspetta che io garantisca il tuo silenzio. Sarà difficile. Con te a Tiburn e io alla mia Accademia dei Maghi a Stardock, dovrei fare tanti viaggi lunghi e faticosi al solo scopo di assicurarmi che tu taccia. Mi sembra una perdita di tempo." Fermandosi a guardare il tramonto, Pug parve perso nei suoi pensieri. "Certo, è possibile che io{s5}{s5} possa{s1}{s1} prenderti come allievo di magia, con le spese di mantenimento interamente pagate dal Principe Arutha. Ti interessa diventare un vero mago, Owyn?"
+@ p0.37
+> {s1}Ridendo per la prima volta dopo tanto tempo, Owyn fece roteare il bastone tra le mani. "Non ho mai desiderato{s5}{s5} altro{s1}{s1}..."

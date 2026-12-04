@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 137534
+> \tAlmeno l'ultima volta avevamo un esercito da mettergli di traverso. Anche a marce forzate, gli uomini del Principe Arutha non possono arrivare qui prima di qualche giorno, e una volta arrivati saranno sfiniti e...
+@ 137742
+> \t...ora che ci penso, perché Delekhan porta un esercito? Se si aspettava di arrivare a Sethanon alle spalle delle nostre linee, potrebbe semplicemente entrare, prendersi quello che vuole, poi voltarsi e ripassare da quel portale della fenditura senza un graffio, a meno che non si aspettasse di trovarci qualcun altro! Chi pensa che ci sarà a Sethanon? Che cosa significa?
+@ 138093
+> \tSignifica che l'ultima volta che hanno fatto la loro incursione non hanno ottenuto quello per cui erano venuti. Significa anche che Delekhan sorveglia Sethanon da parecchio tempo, forse fin dalla fine dell'ultima battaglia. Sa che gli uomini dello Scudiero Phillip saranno di mezzo...
+@ 138355
+> \tGli uomini dello Scudiero Phillip? Che cosa ci farebbe uno {f1}scudiero alla guida di un contrattacco?
+@ 138453
+> \tCi vorrebbe troppo a spiegartelo adesso. Basti dire che non credo che Delekhan e i suoi uomini passeranno una bella giornata una volta arrivati a Sethanon. Se siamo fortunati, saranno trattenuti abbastanza a lungo perché Arutha cominci a rosicchiargli i fianchi.
+@ 138787
+> \tL'unico grande vantaggio a nostro favore che vedo è che noi e i moredhel siamo in pari svantaggio. Nessuno dei due avrà rifornimenti sicuri, e loro dovranno tenere da parte una parte dei loro per potersi ritirare nelle Terre del Nord quando sarà il momento.
+@ 139066
+> \tSe intendono ritirarsi. L'ultima volta che sono venuti non sembravano molto interessati a farlo. Però un consiglio. Se trovate del cibo, vi suggerisco di tenervelo stretto. Abbiamo trovato parecchi dei loro depositi di cibo e li abbiamo avvelenati come abbiamo fatto a Northwarden, e con due eserciti che marciano di qui nello stesso momento, immagino che il cibo stia per scarseggiare. Per quanto sgradevole possa sembrare, potreste dover ricorrere a prendere il cibo dai moredhel morti.
+@ 139606
+> \tComincio ad avere nostalgia dei giorni in cui facevamo i turni di servizio a Krondor per il Maestro deLacy. Era da un bel pezzo che non facevo tanto esercizio.\n\tAllora, dove sono questi goblin di cui ci hai parlato?
+@ 139828
+> \tE Tamney? L'avete trovato?
+@ 139885
+> \tSì, anche se ci è voluto un po' di lavoro in più per rimetterlo sulla strada per Northwarden. Ha promesso diligentemente di tornare e credo che lo farà. Abbiamo fatto una lunga chiacchierata.
+@ 140066
+> \tOra capisco perché Arutha vi stima tanto. Personalmente non l'avrei creduto possibile. Ma, stando così le cose, come si dice, abbiamo ancora un bel pezzo di strada da fare. Una compagnia di arcieri goblin è già entrata nel passo e cerca di trincerarvisi. Se prendono piede, potrebbe essere impossibile sradicarli quando arriveranno i moredhel. Dobbiamo scoprire come si schiereranno quando comincerà la battaglia.
+@ 140515
+> \tD'accordo, allora prendiamo il loro capo e gli facciamo assaggiare l'attizzatoio rovente nelle segrete sotto Northwarden. Dicci dove trovarlo ed è tuo.
+@ 140678
+> \tNon va bene. Appena scoprono che manca, cambieranno tattica. No, quello che mi serve è il piano generale, e scommetto che è ancora a Raglam.
+@ 140862
+> \tQuanti esploratori ti ha prestato il Barone?
+@ 140922
+> \tAl momento ho una ventina di uomini là fuori. Perché?
+@ 140990
+> \tAllora noi tre non ti mancheremo molto. Andiamo a Raglam e troveremo il modo di procurarti quel piano.
+@ 141121
+> \tHai intenzione di attraversare una compagnia di arcieri goblin fino alla città dove si ammassano i moredhel, andare dritto dal capo nemico e dire: {f1}Scusate, {f1}potrei {f1}prendere {f1}in {f1}prestito {f1}i {f1}vostri {f1}piani {f1}di {f1}guerra, {f1}per {f1}favore?
+@ 141346
+> \tSe ricordo bene, ho fatto uscire di nascosto da Krondor il futuro Duca di Crydee, il Principe e la Principessa e l'Ammiraglio della Flotta Occidentale mentre era assediata da Jocko Radburn e Guy du Bas-Tyra. Credo di poter sgraffignare uno stupido pezzo di carta.
+@ 141595
+> \tCredo che se il Principe Arutha non volesse farti un giorno Duca di Krondor, probabilmente ti farebbe uccidere come pazzo. D'accordo, allora, procurami quel foglio, ma stai attento. Ti aspetterò.
+@ 141872
+> \tAbbiamo avvelenato il cibo in tutti i forzieri moredhel che siamo riusciti a trovare. Là fuori non ce n'erano molti.
+@ 142000
+> \tProbabilmente avete trovato quasi tutti, quindi non me ne preoccuperei. Ho un'altra cosa che dovete fare per me.\n\tC'era un menestrello che il Barone teneva qui a Northwarden, di nome Tamney. Quando ci è giunta voce che i moredhel cominciavano a scendere da Raglam verso il Passo di Northwarden, ha preso tutta la sua roba ed è sparito nel cuore della notte. Il barone insiste perché venga riportato indietro.
+@ 142428
+> \tIl Barone ci ha parlato anche lui di questo Tamney, ma perché è così indispensabile che torni? Certo, gli uomini potrebbero sentirsi un po' traditi, ma se il loro morale è così fragile...
+@ 142620
+> \tPoco fa il Barone ha fatto sapere che stamattina è stato scoperto un Falco Notturno dentro le mura del castello e ci sono prove che potrebbero essercene altri. Naturalmente la voce si è sparsa e gli uomini sono nervosi per tutta la faccenda. Non aiuta il fatto che a Tamney non sia mai stato fatto prestare giuramento di fedeltà.
+@ 142945
+> \tE può darsi che fosse legato ai Falchi Notturni. Capisco.
+@ 143035
+> \tTrovatelo e riportatelo a Northwarden, se potete, ma non fategli capire che sospettate di lui. Potrebbe scappare.\n\tUno degli esploratori di Gabot mi ha detto che potrebbe esserci attività goblin a nord, quindi tornate in fretta quando avete finito. Potrei aver bisogno del vostro aiuto.
+@ 143358
+> \tAllora...Il Barone Gabot ci ha detto di metterci ai tuoi ordini finché non comincia l'assedio. Dove ci vuoi?
+@ 143474
+> \tStavo giusto progettando un po' di divertimento...Patrus, come va il tuo moredhel?
+@ 143558
+> \tQuale dei due, Duca? Quello che c'ho sotto er letto o quello che me fa colazione la mattina?
+@ 143692
+> \tIncredibile. Jimmy, sono io o Patrus ti ricorda un certo Ammiraglio che conosciamo tutti e due?
+@ 143803
+> \tCredo che lui e Amos Trask o si adorerebbero o si impiccherebbero a vicenda a una forca...\n\tCredo che il Duca intendesse quanto bene parli il moredhel, Patrus.
+@ 143980
+> \tL'avevo capito benissimo che voleva di', topo de corte...So' leggerlo, ma nun me chiede de pronuncià quell'ululato da cani.
+@ 144131
+> \tPer quello che ho in mente non ce ne sarà bisogno. Qui vicino ci sono delle casse con piastre moredhel. Voglio che ne decifriate i codici. Immagino che quelle casse conterranno provviste di razioni per i moredhel quando cominceranno l'assedio, ma dubito che sospetteranno che le abbiamo manomesse. Se ci sono razioni, trovate il modo di avvelenarle, poi rimettetele nelle casse. Tornate a cercarmi quando avete finito.
+@ 144651
+> \tTi abbiamo procurato i piani, Martin. Peccato che tu non sia venuto con noi, ci siamo divertiti parecchio.
+@ 144772
+> \tTra poco non ci sarà molto tempo per quello. L'istinto mi dice che cominceranno l'assalto nei prossimi giorni. \n\tPrima di tornare al castello, c'è una cosa che vorrei che voi tre controllaste per me. Ho ricevuto un biglietto misterioso da qualcuno che diceva che una compagnia di illusionisti moredhel si è infilata alle spalle di Northwarden. Ho pensato che Patrus sapesse come trattarli al meglio.
+@ 145175
+> \tProprio da quei mangiagigli con l'orecchie a punta, rubbamme le idee! Er Barone Gabot m'aveva messo a lavorà su 'na cosa così, ma nun so' mai riuscito a sistemà li difetti...Lo sapevo che la lingua me prudeva pe' quarche motivo...Ma se li incontramo, c'ho 'na cosetta che je sistema er deretano in un peto de pipistrello.
+@ 145488
+> \tChi ha scritto il biglietto non dice dove dovrebbero trovarsi, quindi se voi tre faceste un giro a sud-ovest per vedere che cosa trovate. Quando avete finito, tornate e andremo tutti insieme al castello.
+@ 145781
+> \tUn gruppo di maghi moredhel in meno. Li abbiamo trovati, Duca.
+@ 145863
+> \tBene. Voglio che voi tre andiate avanti in fretta al castello. Oggi hanno già respinto un assalto di disturbo e credo che il Barone possa avere bisogno del vostro aiuto adesso. Devo scoprire che cosa è successo a uno dei nostri esploratori che è scomparso. Vi raggiungerò appena possibile.
+@ 146330
+> \tAllora, quando arriverà un pretendente a portarti via? Ce n'è qualcuno che sia almeno ben visto?
+@ 146441
+> \tCe ne sono due, e a papà non piace nessuno dei due, ma d'altra parte non gli piace mai nessuno che piace a me. Uno è Myron, il procuratore di papà, che abita appena fuori Cavall Keep con sua figlia Ami. Ha un piccolo diritto alla nobiltà perché suo fratello è Conte da qualche parte, ma papà pensa che i suoi legami siano troppo deboli perché possiamo prenderlo in considerazione.
+@ 146797
+> \tE il secondo pretendente?
+@ 146851
+> \tÈ un uomo d'affari di Kenting Rush di nome Navon du Sandau. A me piace, anche se a volte può essere un po' troppo intenso. Ci piace parlare e mi chiede sempre qualcosa sulla mitologia. Non gli dispiace una ragazza che legge.
+@ 147147
+> \tDov'è tuo padre? Mi sorprende che non cerchi di comandare lui stesso questa adunata.
+@ 147251
+> \tNon lo so...le nostre strade si sono divise. Non so quando lo rivedrò. Credo che possa essere con la Dama Boswich nella zona dell'adunata, ma non ne sono sicura. Credo di non essere più sicura di niente.
+@ 147485
+> \tPerché? Che cosa c'è che non va?
+@ 147524
+> \tNon so più di chi fidarmi. Non so chi mi dice la verità e chi mi mente. \n\tTi ricordi quando mio fratello fu ucciso nell'incidente della cantina, tanti anni fa?
+@ 147733
+> \tSì...Ugyne, io...
+@ 147771
+> \tNon è morto, Owyn. Papà scoprì che Neville era un bastardo e così organizzò l'incidente, ma Neville non morì. E poi Neville fu trovato da uomini cattivi che volevano chiedere un riscatto, ma Neville sapeva che papà non avrebbe pagato. Poi trovò il modo di usare il suo cannocchiale contro di loro e...Owyn, è tornato come uno dei miei pretendenti! Non lo vedevo da quando ero bambina ed era cambiato tanto. Come avrei potuto riconoscerlo? Si faceva chiamare Navon e io pensavo...pensavo...non lo so...
+@ 148304
+> \tSssh. Stai farneticando, cugina. Magari potrai spiegarmi tutto questo un'altra volta, quando ti sarai calmata un po'. Credo che tu abbia bisogno di riposo.
+@ 148524
+> \tNon ricordo molto di come morì Neville. È stato tanto tempo fa.

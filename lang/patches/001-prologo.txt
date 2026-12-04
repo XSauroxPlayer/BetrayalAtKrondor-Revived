@@ -1,0 +1,61 @@
+# C11.BOK
+@ p0.0
+> {s1}ende intrise di sangue si ammucchiavano ai piedi del ragazzo.
+@ p0.1
+> {s1}Una dopo l'altra curò le ferite violacee del soldato, che sussultava: le ricucì, le unse, le fasciò, fece quel poco che poteva nel guizzante alone dorato del fuoco. Per fortuna del suo paziente di strada, lui poteva fare più della maggior parte della gente.
+@ p0.2
+> {s1}Con le dita unte di unguento all'allume, lavorò con fervore per annodare un filo di budello, poi sfiorò la ferita con un tocco leggero che a un occhio inesperto sarebbe sembrato solo una pacca amichevole---altri avrebbero riconosciuto in quel gesto della mano un sigillo magico contro l'infezione.
+@ p0.3
+> {s1}"Fatto," sospirò Owyn, pulendosi la mano in uno straccio color ruggine. "Però niente garanzie. I punti potrebbero reggere fino a LaMut, ma se ti sforzi troppo potresti sanguinare come un maiale sgozzato a Mezza Estate..."
+@ p0.4
+> {s1}"Hai fatto---bene," rispose il Seigneur Locklear, sorridendo con approvazione prima di riabbassarsi la manica. "Resterà la cicatrice, ma fa bene alla reputazione di un nobile. Fa sapere alla gente del regno che non dorme sugli allori, e fa colpo sulle dame. Se mai avrò ancora bisogno di qualche punto, verrò di sicuro a cercarti a Tiburn."
+@ p0.5
+> {s1}Il ragazzo accolse il complimento con un umile cenno del capo mentre riponeva il resto delle sue medicine, ma i suoi pensieri erano rivolti a un terzo uomo, accasciato nell'ombra di fronte a loro. Nonostante i ceppi che legavano le mani dello straniero e la distanza che li separava, il ragazzo si sentiva terribilmente esposto, con poche vie di fuga se il prigioniero dall'aspetto elfico di Locklear avesse deciso di liberarsi.
+@ p0.6
+> {s1}"Che cosa ha fatto?" sussurrò Owyn, indicando l'uomo con un cenno della testa.
+@ p0.7
+> {s1}"Gorath? Diciamo solo che ha avuto lo svantaggio di trovarsi nel posto sbagliato al momento sbagliato," disse Locklear con cautela. Tirò fuori dallo zaino una mela verdognola e ne offrì una a Owyn. "Devo portarlo a Krondor."
+@ p0.8
+> {s1}"Ha ucciso qualcuno?" chiese Owyn.
+@ p0.9
+> {s1}"No."
+@ p0.10
+> {s1}"Ti ha aggredito."
+@ p0.11
+> {s1}Il Seigneur si pulì il succo di mela dalla bocca e scosse la testa. "No, no, non proprio."
+@ p0.12
+> {s1}"Be', allora chi ti ha conciato così?"
+@ p0.13
+> {s1}Prima che Locklear potesse rispondere...
+
+# DIAL_Z16.DDX
+@ 1506
+> \tGorath sembrava assente.\n\tAnche se il guerriero moredhel non pareva addolorato per aver ucciso l'assassino che li aveva seguiti dalle Terre del Nord, nei suoi occhi c'era uno sguardo torvo, qualcosa tra l'odio e la rabbia. Più volte si voltò a guardare il cadavere che giaceva dietro di loro nella polvere, i pensieri indecifrabili sul suo volto...
+@ 1890
+> \tVuoi seppellirlo? Potremmo farlo.
+@ 1963
+> \tNon è nostra usanza. Mi turba soltanto che sia venuto a cercare me. Era...un {f3:consanguineo.} Ci sono anche altre cose che mi preoccupano...\n\tGli scagnozzi di Delekhan sono lenti, ma non del tutto stupidi. Un altro come Haseth e avrai soltanto il mio {f3:cadavere} da trascinare davanti al tuo Principe Arutha.
+@ 2280
+> \tMi dispiace, non te la cavi così facilmente. Finché sei ai miei ordini ti è proibito morire, moredhel. Mi sono dato fin troppo da fare per tenerti in vita, per seppellirti adesso.\n\tÈ ora di toglierti le catene. Ti sarà molto più facile difenderti se avrai di nuovo le mani libere per brandire una spada.
+@ 2618
+> \tNon vorrai liberarlo così, vero? Credevo avessi detto che era tuo prigioniero.
+@ 2726
+> \tÈ mio prigioniero, Owyn, ma la situazione è terribilmente complicata. Anche se decidesse di svignarsela, sarebbe fortunato ad arrivare vivo alla prossima città. È il terzo assassino di questo genere che incontriamo da quando abbiamo lasciato le Terre del Nord, e ho la sensazione che altri ci stiano aspettando. Lui sarà molto più al sicuro con me, e io con lui.
+@ 3076
+> \tCome lo sarebbe il ragazzo. Se sussurrasse la parola sbagliata all'orecchio sbagliato, potrebbe facilmente essere la nostra morte.
+@ 3208
+> \tIo? E con chi dovrei parlare? Non vado nemmeno nella vostra direzione.
+@ 3303
+> \tNon sarebbe questione di con chi parli, Owyn. Ci saranno orecchie in ascolto, pronte a cogliere voci di un moredhel che viaggia con un nobile. Maledizione. Avrei dovuto pensarci quando sei entrato nell'accampamento...\n\tPer il momento sei il mio scudiero. Una volta arrivati sani e salvi a palazzo, sarai libero di andare per la tua strada.
+@ 3632
+> \tMa ho affari urgenti a Tiburn...
+@ 3694
+> \tNon se ne discute! {f3:Dobbiamo arrivare a Krondor.} La mia missione è di importanza vitale e non ho tempo di improvvisare una soluzione comoda. L'unica altra possibilità sarebbe tagliarti la gola e lasciarti morire. Non ne ho la minima voglia. Ora muoviamoci, prima che gli assassini di Delekhan ritrovino le nostre tracce. Verranno probabilmente a cercarci quando Haseth non tornerà dalla sua missione.
+@ 4122
+> \t...Gorath balzò in avanti, le catene che si torcevano tra i suoi polsi come vipere di metallo.
+@ 4228
+> #Gorath#\n\tLevati di mezzo, Owyn! C'è un assassino nell'accampamento!
+@ 4309
+> #Gorath#\n\tNon dibatterti così, Haseth. Voglio tenerti in vita.
+@ 4392
+> #Gorath#\n\tMa sii lieto che io {f3:non} lo faccia. La dea della morte ti mostrerà più pietà.

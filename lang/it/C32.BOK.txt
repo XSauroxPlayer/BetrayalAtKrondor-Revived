@@ -1,0 +1,73 @@
+# C32.BOK
+
+@ p0.0
+< {s1}piders scurried out of the opened chest.
+> {s1}ciami di ragni sgusciarono fuori dal forziere aperto.
+
+@ p0.1
+< {s1}Careful to avoid the miniature albino menaces, James snatched a fresh-looking scroll out of the box and unrolled it on the floor. As his dark eyes darted across the page, his lips moved in an incantation of places, names, figures and dates.
+> {s1}Attento a evitare quelle minacce albine in miniatura, James afferrò dalla cassa una pergamena dall'aria recente e la srotolò sul pavimento. Mentre i suoi occhi scuri scorrevano la pagina, le sue labbra si muovevano in una litania di luoghi, nomi, cifre e date.
+
+@ p0.2
+< {s1}"Northwarden," James whispered. "The attack will come at Northwarden very soon. But...this is all wrong..."
+> {s1}"Northwarden," sussurrò James. "L'attacco arriverà a Northwarden, e molto presto. Ma...è tutto sbagliato..."
+
+@ p0.3
+< {s1}"What is it?" Gorath asked, also bending to see the page.
+> {s1}"Che cosa c'è?" chiese Gorath, chinandosi anche lui a guardare la pagina.
+
+@ p0.4
+< {s1}"These figures. If Delekhan takes a force this small to Northwarden, he hasn't a hope of taking the castle. Far too few soldiers. Baron Gabot will maul him unless Delekhan can bring something serious to bear. What could the moredhel have?"
+> {s1}"Queste cifre. Se Delekhan porta a Northwarden una forza così piccola, non ha alcuna speranza di prendere il castello. Troppo pochi soldati. Il Barone Gabot lo farà a pezzi, a meno che Delekhan non metta in campo qualcosa di serio. Che cosa potrebbero avere i moredhel?"
+
+@ p0.5
+< {s1}"Maybe the Nighthawks have infiltrated the castle." Owyn said. "Why else would they be so helpful to the moredhel unless their own necks were on the line too?"
+> {s1}"Forse i Falchi Notturni si sono infiltrati nel castello," disse Owyn. "Perché altrimenti sarebbero così disponibili con i moredhel, se non ne andasse anche del loro collo?"
+
+@ p0.6
+< {s1}Paling, James suddenly snatched an ink horn from his pack and began to scribble an addendum to the Nighthawk note.
+> {s1}Impallidendo, James estrasse di colpo un corno d'inchiostro dalla sacca e cominciò a scarabocchiare un'aggiunta al messaggio dei Falchi Notturni.
+
+@ p0.7
+< {s1}"It is very important that this note reach Arutha. Although you were not told this, he has stationed an army outside of the Dimwood to await my word about the attack," James said, finishing his note. Fixing his gaze on Gorath, he handed it firmly over. "I want you to make sure that it gets there. I'm going to have to trust you."
+> {s1}"È molto importante che questo messaggio arrivi ad Arutha. Anche se non ve l'hanno detto, ha schierato un esercito fuori dal Dimwood ad aspettare mie notizie sull'attacco," disse James, finendo di scrivere. Fissando Gorath, glielo consegnò con fermezza. "Voglio che tu ti assicuri che arrivi a destinazione. Dovrò fidarmi di te."
+
+@ p0.8
+< {s1}Owyn gaped. "But what about..."
+> {s1}Owyn rimase a bocca aperta. "Ma che ne è di..."
+
+@ p0.9
+< {s1}"I've got to go to Northwarden. If there are Nighthawks in Baron Gabot's castle, we stand a good chance of losing it in an attack. I have to ensure that doesn't happen.
+> {s1}"Devo andare a Northwarden. Se ci sono Falchi Notturni nel castello del Barone Gabot, rischiamo seriamente di perderlo in un attacco. Devo impedire che succeda.
+
+@ p0.10
+< {s1}"Remember, Arutha is outside the Dimwood forest near Sethanon. When you give him the note, tell him there's a party at Mothers."
+> {s1}"Ricordate, Arutha è fuori dalla foresta del Dimwood, vicino a Sethanon. Quando gli darete il messaggio, ditegli che c'è una festa da Mother's."
+
+@ p0.11
+< {s1}"What?" Owyn sputtered.
+> {s1}"Cosa?" balbettò Owyn.
+
+@ p0.12
+< {s1}"Just do it. I haven't got time to explain. Good luck, the both of you."
+> {s1}"Fatelo e basta. Non ho tempo di spiegare. Buona fortuna, a tutti e due."
+
+@ p0.13
+< {s1}In a moment the Seigneur was gone, his shadows chasing after him down the long dark tunnel.
+> {s1}In un attimo il Seigneur era sparito, inseguito dalle sue ombre lungo la galleria buia.
+
+@ p0.14
+< {s1}An hour later, Owyn yawned expansively, his vision growing dim with each step taken further down the road. Next to him, Gorath trudged without complaint, his eyes fixed on the dusty cow track.
+> {s1}Un'ora più tardi Owyn sbadigliò sonoramente, la vista sempre più offuscata a ogni passo lungo la strada. Accanto a lui Gorath arrancava senza lamentarsi, gli occhi fissi sul polveroso sentiero delle vacche.
+
+@ p0.15
+< {s1}"Enough, enough." Owyn murmured. "I think my legs are going to crumble. We can't reach Arutha tonight. Let's stop for a while."
+> {s1}"Basta, basta," mormorò Owyn. "Credo che le gambe mi stiano per cedere. Stanotte non riusciremo a raggiungere Arutha. Fermiamoci un po'."
+
+@ p0.16
+< {s1}"Quiet," Gorath snapped, seizing Owyn by the arm. Beneath his hood, his feral eyes glowed like blood tinged emeralds. "Someone's near..."
+> {s1}"Silenzio," sibilò Gorath, afferrando Owyn per il braccio. Sotto il cappuccio, i suoi occhi ferini brillavano come smeraldi venati di sangue. "C'è qualcuno qui vicino..."
+
+@ p0.17
+< {s1}Abruptly patches of darkness detached themselves from the woods, ambled into the pale moonlight, huddled onto the roadbed. In the shadows, arrow points gleamed, aligned in deadly sights, quivered...
+> {s1}All'improvviso macchie di oscurità si staccarono dal bosco, avanzarono nella pallida luce della luna, si raccolsero sulla strada. Nell'ombra brillavano punte di freccia, allineate in mire letali, fremevano...

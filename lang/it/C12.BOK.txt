@@ -1,0 +1,33 @@
+# C12.BOK
+
+@ p0.0
+< {s1}he gate swung open.
+> {s1}ra mille cigolii il cancello si aprì.
+
+@ p0.1
+< {s1}Revolted by the thick scent of excrement in the chamber, Locklear hastened to the ladder affixed on the far wall and ascended its filth slick rungs. Behind him, Gorath and Owyn reluctantly did likewise, gaffing on the noxious vapors in the shaft.
+> {s1}Disgustato dal tanfo denso di escrementi che riempiva la camera, Locklear si affrettò verso la scala fissata alla parete opposta e ne salì i pioli viscidi di sporcizia. Dietro di lui, Gorath e Owyn lo imitarono controvoglia, soffocando nei vapori nauseabondi del condotto.
+
+@ p0.2
+< {s1}"This is nothing," Locklear grunted, shoving upwards against a grating. "All the windows in the palace are open right now. You ought to smell it in the{s5}{s5} winter{s1}{s1}."
+> {s1}"Questo è niente," grugnì Locklear, spingendo verso l'alto una grata. "In questo periodo tutte le finestre del palazzo sono aperte. Dovreste sentirla in{s5}{s5} inverno{s1}{s1}."
+
+@ p0.3
+< {s1}Darkness surrounded them as they slithered out of the privy, their only impressions of the chamber provided by the faint flicker of distant firelight. Ten yards before them the hall joined with an elaborate colonnade stretching in either direction.
+> {s1}Furono avvolti dall'oscurità mentre strisciavano fuori dalla latrina; l'unica idea che potevano farsi della stanza veniva dal debole tremolio di un fuoco lontano. Dieci iarde davanti a loro il corridoio sboccava in un elaborato colonnato che si allungava in entrambe le direzioni.
+
+@ p0.4
+< {s1}"Somehow I hadn't pictured my first visit to Krondor like this," Owyn sighed, falling blindly into step behind Gorath and the Seigneur.
+> {s1}"Chissà perché, la mia prima visita a Krondor non me l'ero immaginata così," sospirò Owyn, mettendosi alla cieca al passo dietro Gorath e il Seigneur.
+
+@ p0.5
+< {s1}"What, you didn't like the{s5}{s5} romantic{s1}{s1} tour?" Locklear chuckled. "Not many people get to see that way into the palace."
+> {s1}"Cosa, non ti è piaciuto il giro{s5}{s5} romantico{s1}{s1}?" ridacchiò Locklear. "Non sono in molti a entrare nel palazzo da quella parte."
+
+@ p0.6
+< {s1}Drawing up short, Locklear's features brightened as he observed a pair of approaching figures lost in conversation. Self-conscious of his bedraggled condition he straightened his uniform and cleared his throat with a stentorian air.{s5}
+> {s1}Fermandosi di colpo, Locklear si illuminò in volto vedendo avvicinarsi due figure immerse nella conversazione. Consapevole del suo aspetto malconcio, si sistemò l'uniforme e si schiarì la gola con aria solenne.{s5}
+
+@ p0.7
+< {s5}"Greetings Prince Arutha and Master Magician Pug!"
+> {s5}"Salute a voi, Principe Arutha e Maestro Mago Pug!"

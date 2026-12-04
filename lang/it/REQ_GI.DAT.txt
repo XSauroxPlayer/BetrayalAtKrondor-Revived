@@ -1,0 +1,5 @@
+# REQ_GI.DAT
+
+@ 0
+< Exit
+> Esci

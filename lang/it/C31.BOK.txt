@@ -1,0 +1,25 @@
+# C31.BOK
+
+@ p0.0
+< {s1}he coppery smell of burning flesh filled the air.
+> {s1}anfo ramato di carne bruciata riempiva l'aria.
+
+@ p0.1
+< {s1}Embers leapt from the funeral pyre into the growing dusk, joined the winking points of light that would later become a blaze of crystalline stars. Around the flames villagers gathered in dark clots, their faces overwritten with blank, unreadable expressions. Like moths to a candle they drifted near and mourned and thought and sniffed. They had come to watch the flames feed.
+> {s1}Dalla pira funebre le braci balzavano nel crepuscolo che avanzava, unendosi ai punti di luce ammiccanti che più tardi sarebbero diventati uno sfavillio di stelle cristalline. Intorno alle fiamme gli abitanti del villaggio si radunavano in grumi scuri, i volti coperti da espressioni vuote, indecifrabili. Come falene attorno a una candela si avvicinavano e piangevano e pensavano e tiravano su col naso. Erano venuti a guardare le fiamme nutrirsi.
+
+@ p0.2
+< {s1}Gorath's fathomless green eyes nictitated in the firelight as he turned and gazed at Owyn who flinched uncomfortably at his side.
+> {s1}Gli insondabili occhi verdi di Gorath sbatterono alla luce del fuoco mentre si voltava a guardare Owyn, che trasalì a disagio al suo fianco.
+
+@ p0.3
+< {s1}"There can be no uneasier sleep than a warrior murdered in his cups," Gorath said, his voice only slightly louder than the spitting hiss of scorched bone. "They nipped at the heels of the Nighthawks, be certain of that."
+> {s1}"Non c'è sonno più inquieto di quello di un guerriero assassinato mentre beve," disse Gorath, la voce appena più forte del sibilo crepitante delle ossa bruciate. "Stavano alle calcagna dei Falchi Notturni, puoi starne certo."
+
+@ p0.4
+< {s1}"So you think we're getting close?" Owyn asked.
+> {s1}"Allora pensi che ci stiamo avvicinando?" chiese Owyn.
+
+@ p0.5
+< {s1}Gorath began to speak, but his words congealed on his lips as his eyes locked with the burning gaze of Seigneur James.
+> {s1}Gorath fece per parlare, ma le parole gli si rappresero sulle labbra quando i suoi occhi incrociarono lo sguardo ardente del Seigneur James.

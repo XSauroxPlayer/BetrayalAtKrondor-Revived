@@ -1,0 +1,69 @@
+# DIAL_Z19.DDX
+@ 104515
+> \t"Passate. Ma svelti, prima che io decide di infilzarvi, cani di Queg!"
+@ 104643
+> \tUn uomo spaventato aprì la porta.\n\tGuardando oltre l'uomo nella stanza aperta, @4 vide che aveva preparato diversi fagotti, come se stesse per partire.\n\t"Non ho tempo di parlare adesso," disse l'uomo. "Me ne vado, e vi consiglio di fare lo stesso. Sono arrivati i goblin e i moredhel... è ora che io me ne vada!"\n\t"Dove li avete visti?" chiese @0.\n\tLottando per ficcare una camicia di cotone in un grosso sacco, rispose: "Andavano a nord-ovest... verso la casetta di quella strega di Wilindi. Non mi stupirei se quella vecchia cornacchia c'entrasse qualcosa. Ora dovete proprio lasciarmi fare i bagagli. Buona giornata."
+@ 105389
+> \tFrugarono nel forziere.\n\t"Non c'è," esclamò @4. "Questo è il forziere di cui ci ha parlato Moraeulf, ma il waani non c'è! Come facciamo a trovarlo adesso?"\n\t"Ci ha fregati, probabile," sputò Patrus. "Nun ci si può aspettà che 'n moredhel dica 'a verità, manco quando te spiega come baciargli er deretano!"\n\t"Non credo che sia così," rispose @4. "Forse c'è qualcos'{f3:altro} qui che può dirci che fine ha fatto il waani..."
+@ 105824
+> \t"Non so che cosa abbia in mente questo Phillip, ma intendo scoprirlo," disse @4. "Sembra quasi che cerchi di {f3:attirare} verso nord, a casa sua, chiunque trovi quel biglietto."
+@ 106052
+> \t@3 cominciava a impallidire.\n\t@4 si sentiva un po' in colpa per essersi trascinato dietro il consigliere magico in una missione così lunga, ma visto che lui di magia non sapeva assolutamente nulla, il Principe Arutha aveva ritenuto saggio fargli almeno dare un'occhiata alla macchina aliena della fenditura. Ciò su cui nessuno di loro aveva contato era che gran parte del viaggio l'avrebbero fatto a {f3:piedi.}\n\tPer giorni avevano cavalcato a un ritmo forsennato, in sella a tre dei migliori destrieri prestati dalle scuderie di Northwarden. Spinti troppo e troppo a lungo, i cavalli erano morti tutti a poche ore l'uno dall'altro, molto prima di raggiungere il margine esterno della foresta del Dimwood. Da lì erano stati costretti a camminare, sgusciando oltre una pattuglia di goblin che stava prendendo una posizione difensiva sulla strada che usciva dal Dimwood verso nord.\n\tOra, ben dietro le posizioni nemiche e senza mezzi rapidi per spostarsi, avevano davanti un compito molto difficile...
+@ 107010
+> \t"Quindi...niente di {f3:che}. Trovare una cosa grande quanto un uomo in tutto il Dimwood. Non dovrebbe essere troppo difficile."
+@ 107157
+> \t"Non è la cosa {f3:più} difficile che Arutha ci abbia mai fatto fare. Ti ricordi quella caccia alle bacche dopo la Guerra della Fenditura? Per poco non le trovavamo, se non ci fossimo accorti che quell'anno aveva piovuto di più. Mi dispiace solo che ci siamo dovuti trascinare dietro il povero vecchio Patrus, stavolta."
+@ 107452
+> \t"Pensate alla vostra pelle, cuccioli. Io so corre co' i mejo, e voi due nun fate eccezione. Se me fate i mocciosi, ve spacco 'a testa a tutt'e due."
+@ 107641
+> \t"Meglio dargli retta, Jimmy. È un assassino."
+@ 107708
+> \t"Mmh. Credo che tu abbia ragione. Allora, da dove pensi che dovremmo cominciare a cercare questa macchina della fenditura? Le tue ipotesi valgono quanto le mie."
+@ 107867
+> \t"Visto che veniamo da nord, direi che è una buona scommessa che lassù non c'è. Restano est, ovest, sud e tutto ciò che sta in mezzo. Facile come pescare in un barile."
+@ 108072
+> \t"Stando così le cose, immagino che dobbiamo essere il più sistematici possibile. Io dico di fare un giro a est, poi magari spostarci a sud o a ovest."
+@ 108240
+> \t"A est? Perché? Ovest mi sembra una direzione altrettanto buona."
+@ 108305
+> \t"Non lo so. Ma l'istinto che mi dice est è lo stesso che mi ha tenuto in vita finora, e ho imparato a non ignorarlo. Se hai un'idea migliore, ti seguo..."
+@ 108523
+> \t@4 si fermò.\n\tGuardò la banda che sorvegliava il passo più avanti e gridò: "Ci concederete di passare sani e salvi?"\n\tLa risposta arrivò rapida e con grande autorità: "Per ordine del Principe Arutha, vi proibiamo di proseguire."\n\tPortandosi una mano alla bocca, @4 gridò di rimando: "Siamo in missione ufficiale per il Regno. Dovete lasciarci passare."\n\t"Abbiamo l'ordine tassativo di non lasciar passare nessuno più a nord," fu la risposta.\n\t@0 si fece avanti e si mise accanto a @4. "Che facciamo?"\n\t"Sono molto più numerosi di noi, dovremmo andarcene."
+@ 109083
+> \t@3 si schiarì la voce.\n\tAttirò l'attenzione di @5, poi si fermò...
+@ 109179
+> \t"Come mai i moredhel hanno esploratori nel Dimwood? E a quale scopo?"
+@ 109274
+> \t"I moredhel che abbiamo visto finora fanno tutti parte della tribù guerriera di Delekhan, anche se anch'io sono perplesso per il numero e lo scopo di questi guerrieri."
+@ 109428
+> \t@4 si fermò.\n\tGuardò la banda che sorvegliava il passo più avanti e gridò: "Ci concederete di passare sani e salvi?"\n\tUna guardia dall'aria presuntuosa alzò gli occhi da ciò che stava facendo e rispose, squadrandoli con grande disprezzo: "Abbiamo l'ordine che nessuno entri o esca dal Dimwood."\n\t"Ordine di chi?" lo sfidò @4.\n\t"Da chi venga in origine non ne ho la minima idea, ma quando il mio ufficiale comandante dà un ordine, io lo eseguo," rispose. Prendendo la spada e piantandone la punta nel terreno davanti a sé, li fissò minaccioso. "Naturalmente, se volete mettere in discussione la saggezza dell'ordine, siete più che liberi di mettervi alla prova con noi."\n\t@5 si fece avanti e si mise accanto a @4. "Che senso ha battersi con i nostri?" disse, vedendo che l'amico stava perdendo la pazienza. "Va contro ciò che vogliamo ottenere. Una volta che li attacchiamo, potrebbero dimenticare con chi stanno combattendo..."\n\t@4 scosse la testa. "È l'{f3:atteggiamento} di questo tizio che mi dà sui nervi. Allora, combattiamo o ce ne andiamo?"
+@ 110480
+> \t@5 si avvicinò al capo.\n\t"Vi prenderemo a calci nel sedere fino alle Terre del Nord," si vantò.\n\tIn fretta, @4 si fece avanti per consultarsi con @5. "Hai finalmente perso quel poco di senno che hai? Vuoi farci {f1}ammazzare{f0}?" chiese. "E poi questo sentiero ci porta {f1}LONTANO dalla macchina della fenditura che siamo venuti a distruggere."\n\t"{f1}Fidati," lo rassicurò @5. "Credo che possiamo farcela."\n\tMentre si preparavano alla battaglia, la guardia goblin chiamò altri nascosti nel passo. @5 rabbrividì vedendo i guerrieri uscire da dietro gli alberi, e capì che il passo era {f1}davvero bloccato. "{f1}Ripensandoci, forse {f1}non dovresti fidarti di me," disse a @4 mentre affrontavano le prime file della torma che avanzava.
+@ 111198
+> \t@4 si accigliò.\n\t"Torniamo indietro," disse. "Da questa parte si esce dal Dimwood e ci si {f3:allontana} dalla macchina della fenditura. Arutha ci ha affidato il compito di trovarla e distruggerla, e che io sia dannato se lo deludo su questo."
+@ 111456
+> \t"Comincio a sentirmi...{f3:strano.} Ho voglia di sdraiarmi e fare un sonnellino proprio qui..."
+@ 111597
+> \t"Dobbiamo essere vicini alle radure del sonno di cui parlava il Principe Calin. Ricordo che ha detto di restare vicini alle montagne dopo aver superato a nord la biforcazione di un fiume. Se ha detto il vero, dovremmo riuscire a evitare gli effetti dell'incantesimo..."
+@ 111846
+> \t@4 si sentì d'un tratto molto stanco.\n\tIl bisogno di dormire lo sopraffece, lo consumò. Si voltò per gridare un avvertimento, ma prima che un suono potesse uscirgli dalle labbra il suo mondo divenne buio.\n\tImmagini da incubo lo tormentarono, gli corsero nella mente come fiamme che si precipitano su uno straccio imbevuto di cherosene.\n\tQuando si svegliò il giorno dopo, fu con la consapevolezza che gli era appena stato rubato un giorno intero della sua vita. Scuotendo il torpore dalle membra, vide @0 fare lo stesso. Prese lo zaino e si preparò a riprendere il viaggio.
+@ 112426
+> \t@0 si sentì di nuovo molto stanco.\n\tAncora una volta il sonno arrivò in fretta...
+@ 112517
+> \tGorath fece cenno a Owyn di raggiungerlo.\n\tFissando lontano, poi voltandosi a guardare dall'altra parte, il moredhel cominciò infine a parlare...
+@ 112684
+> \t"Se gli avversari che abbiamo affrontato sono un indizio, avvicinandoci a Elvandar possiamo aspettarci nemici agguerriti. Forse dovremmo cercare un sentiero meno battagliero."
+@ 112903
+> \tLa rusalki cercava di comunicare.\n\tIn una strana lingua che in qualche modo riuscivano a capire, la rusalki parlò loro...
+@ 113059
+> \t"Non abbiate paura di me... Vedo che i vostri cuori sono sinceri, e perciò non vi farò alcun male."
+@ 113178
+> \t"Come fai a sapere queste cose di noi?"
+@ 113238
+> \t"So {f1}molte cose. Siete in cerca di qualcosa, non è vero?"
+@ 113314
+> \t"Sì, è così. Puoi aiutarci?"
+@ 113366
+> \t"Non direttamente, no. Solo se sarete disposti a trovare il mago moredhel che ha piegato la volontà dei miei simili con uno strano congegno, e a riprendere da quell'uomo un oggetto che mi è stato rubato. Tiene un oggetto che porta il mio nome... il cuore di Eliaem. Tornate con quello, e farò ciò che posso per aiutarvi."
+@ 113841
+> \t"Siete tornati...Avete il manufatto di cui abbiamo parlato?"

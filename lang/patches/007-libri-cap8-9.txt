@@ -1,0 +1,105 @@
+# C71.BOK
+@ p0.0
+> {s1}e campane suonavano su Northwarden.
+
+# C81.BOK
+@ p0.0
+> {s1}occe di sudore dorato gli rigavano la mascella.
+@ p0.1
+> {s1}A disagio in quel caldo implacabile, si arrotolò le maniche della camicia e notò con un lampo di umorismo i progressi delle sue scottature. Entro un mese, pensava, nemmeno i suoi parenti più stretti lo avrebbero riconosciuto: la pelle pallida come la luna si era tinta di un leggero color mandorla e i capelli castani si erano striati di riflessi dorati. Tutto sommato si sentiva molto diverso ora, più consapevole che al mondo c'erano problemi più grandi dei suoi. Eppure era difficile non pensare alla sua improvvisa...menomazione.
+@ p0.2
+> {s1}Owyn pensò di riprendere le meditazioni che lo avevano occupato per tutta la mattina, ma concluse che in quattro ore non aveva imparato nulla che non avesse già intuito. Per qualche ragione le sue capacità magiche erano inutili in quell'ambiente alieno, e la prospettiva lo spaventava quasi oltre ogni ragione.
+@ p0.3
+> {s1}"Un'altra settimana sotto questo strano sole e accanto a te sembrerò pallido," gridò Gorath risalendo il sentiero, le ciocche scure dei capelli che danzavano nella brezza calda. "Questo mago Pug deve camminare senza lasciare impronte! Non trovo alcuna traccia di lui. Come vanno le tue meditazioni?"
+@ p0.4
+> {s1}Owyn alzò le spalle. "Niente. Ho provato di tutto, dai trucchetti del sentiero minore agli incantesimi del sentiero superiore. Non funziona niente. È quasi come se qui non ci fosse mana."
+@ p0.5
+> {s1}Inarcando le sopracciglia con aria interrogativa, Gorath fece cenno al ragazzo di continuare.
+@ p0.6
+> {s1}"Quasi tutti fraintendono il modo in cui funziona la magia," spiegò Owyn. "Come mago, io non ho il potere dentro di me. Conosco solo una serie di parole e gesti che mi aiutano a raccogliere il potere, il mana, dal mondo naturale. Ma se non c'è mana da raccogliere, tutto il mio addestramento magico è inutile. Sono impotente."
+@ p0.7
+> {s1}"Varrebbe lo stesso per Pug?"
+@ p0.8
+> {s1}Owyn annuì. "Sarebbe indifeso quanto me, forse peggio. Se fossi abituato ad avere il dominio che ha lui e d'un tratto lo perdessi..."
+@ p0.9
+> {s1}"Potrebbe essere in grave pericolo," disse Gorath, finendo il pensiero. Chinandosi, raccolse il bastone di Owyn da dove giaceva abbandonato nella sabbia. "Credo che questo renda il nostro viaggio ancora più urgente."
+
+# C83.BOK
+@ p0.0
+> {s1}ug strinse Gamina tra le braccia.
+@ p0.1
+> {s1}Gli occhi lucidi di lacrime di sollievo, si strinse forte la ragazza al petto e per un lungo momento si limitò a tenerla, la testa posata sulla sua chioma bianco argento, mentre ripensava agli ultimi eventi. Infine le mise un dito sotto il mento, glielo sollevò con delicatezza e lasciò che i loro sguardi si incontrassero mentre avviavano lo speciale linguaggio mentale che era il dono di Gamina fin dalla nascita.{s5}
+@ p0.2
+> {s5}Mentiva, padre, per tutto il tempo,{s1}{s1} pensò Gamina.{s5}{s5} Anche quando mi ha portata qui. Cercava di allontanarti da Krondor!
+@ p0.3
+> {s5}Lo so, lo so,{s1}{s1} rispose Pug col pensiero, rimettendole a posto una ciocca ribelle.{s5}{s5} In futuro dovrò farti proteggere meglio. Avevo sempre creduto che i tuoi doni ti avrebbero tenuta al sicuro, ma vedo che il mio orgoglio per te a volte confina con un'arroganza pericolosa. Dobbiamo essere più prudenti. D'accordo?
+@ p0.4
+> {s5}D'accordo.{s1}{s1} Di nuovo lei si strinse a lui. Sentendola annuire appena, la lasciò andare e la baciò sulla fronte, poi guardò verso Owyn e Gorath, fermi all'imboccatura della caverna. Curiosamente lo scudiero era piegato in due, il volto tra le mani, scosso da violenti colpi di tosse.
+@ p0.5
+> {s1}"Sto bene," ansimò Owyn, agitando le mani e lanciando di tanto in tanto occhiate furtive a Gamina. "Davvero, mi passerà."
+@ p0.6
+> {s1}Pug sorrise. La recita del ragazzo era scadente, ma era chiarissimo che desiderava essere presentato prima che gli scoppiassero i polmoni. "Gamina, questo giovane furfante che tossisce è lo Scudiero Owyn Beleforte di Tiburn. Sia lui che Gorath sono stati decisivi per ritrovarti. Forse un giorno dovremmo invitarli a cena a Stardock."
+@ p0.7
+> {s1}"Stardock?" La recita di Owyn vacillò sentendo nominare l'Accademia di Magia di Pug. Accorgendosi della svista, tossicchiò incerto nella mano. "Intendete{s5}{s5} quella{s1}{s1} Stardock?"
+@ p0.8
+> {s1}"Proprio quella." Pug si accigliò mentre estraeva dalle pieghe della veste una piccola pietra sfaccettata. "Questa speciale pietra del disegno dovrebbe portarci là, ma prima di occuparci dei nostri affari dobbiamo lasciare Gamina."
+@ p0.9
+> {s1}"Andremo a raggiungere il Principe Arutha?" chiese Gorath.
+@ p0.10
+> {s1}"No," rispose Pug, battendo le mani sopra la testa. "Andiamo a{s5}{s5} Sethanon!{s1}{s1}"
+
+# C91.BOK
+@ p0.0
+> {s1}o sguardo di Locklear si indurì.
+@ p0.1
+> {s1}In una parte di sé voleva credere di aver visto qualcosa nell'istante in cui il portale era crollato. Era irrazionale, senza dubbio una visione che si era creato da solo per attutire il colpo della morte di Patrus. Da uomo che aveva affrontato molti eserciti, Locklear conosceva fin troppo bene le visioni dell'ultimo istante sul campo di battaglia. Non c'era alcuna possibilità che Patrus fosse sopravvissuto all'esplosione. Nessuna.
+@ p0.2
+> {s1}Per una forza che sfuggiva al suo controllo, respinse la malinconia che minacciava di sopraffarlo, e la ragione tenne a freno il dolore per il mago perduto. C'era ancora un esercito da affrontare, ancora moredhel da uccidere, ancora un Regno da difendere. Ci sarebbe stato tempo per il lutto quando tutto fosse finito.
+@ p0.3
+> {s1}"Un modo così stupido di morire," disse Locklear, troncando le parole con amarezza.
+@ p0.4
+> {s1}Il Seigneur James annuì. "È morto bene, Locky. Non avrei voluto che se ne andasse, ma è morto per salvare altri."
+@ p0.5
+> {s1}"Lo dici sempre, James, ma non esiste un buon modo di morire. Sono tutti brutti."
+@ p0.6
+> {s1}James fissò il vecchio amico e vide la freddezza che brillava nello sguardo di Locklear. Aveva imparato a conoscere quell'espressione negli anni; si era mostrata per la prima volta alla Battaglia di Armengar, anni prima, quando la ragazza di Locklear, Bronwynn, era stata uccisa da un troll. Allora una parte di Locky era morta, e al suo posto era cresciuto il seme che era fiorito in un cavaliere letale e superiore. Ma in tutto quel tempo non si era mai perdonato di aver lasciato morire la ragazza.
+@ p0.7
+> {s1}"Non sei furioso perché Patrus è morto," disse infine James. "Sei arrabbiato perché non sei morto tu al suo posto."
+@ p0.8
+> {s1}Gli occhi di Locklear lampeggiarono di protesta, ma d'un tratto lui portò la mano alla spada mentre tre lampi comparivano nel bosco.{s5}
+@ p0.9
+> {s5}"Tessitori di incantesimi!"{s1}{s1} gridò Locklear.
+
+# C92.BOK
+@ p0.0
+> {s1}iepida, la Pietra della Vita pulsava.
+@ p0.1
+> {s1}Raggi di luce smeraldo sfioravano i lineamenti solenni di Owyn, scavandogli il volto mentre si avvicinava alla zolla devastata dove pochi istanti prima si era scatenata l'immensa furia di Makala. Lì vicino Pug parlava piano, la voce che si diffondeva sulle pareti della caverna in mille sussurri rimbalzanti.
+@ p0.2
+> {s1}"Potrà essere difficile," disse Pug, "ma non giudicarlo troppo duramente, Owyn. Anch'io ho compiuto atti quasi altrettanto mostruosi in nome del bene comune."
+@ p0.3
+> {s1}"Mi riesce difficile crederlo," rispose Owyn. "Voi siete un uomo buono."
+@ p0.4
+> {s1}"Anche lui lo era, a modo suo. La lealtà a volte può sviare perfino il migliore degli uomini..."
+@ p0.5
+> {s1}Entrambi i maghi trasalirono all'unisono quando colpi di spada attutiti esplosero nei corridoi fuori dalla sala. Con rapidità sorprendente i suoni si avvicinarono, sciogliendosi in passi disperati e affrettati e in imprecazioni urlate a metà.
+@ p0.6
+> {s1}"Attento!" gridò Pug attraverso la caverna. "Sta arrivando qualcuno!"
+@ p0.7
+> {s1}Incalzato da un assalitore nell'ombra, Gorath indietreggiò nella sala, la spada che volava in un arco difensivo davanti a lui. Più volte pugni affilati come rasoi saettarono dall'oscurità a sfidarlo, ma lui volse abilmente gli attacchi a proprio vantaggio. Trovato il ritmo dell'avversario, finse a destra quando ci si aspettava che si muovesse a sinistra, e un guerriero gli passò accanto travolgendo l'aria.
+@ p0.8
+> {s1}"Delekhan!" esclamò Owyn.
+@ p0.9
+> {s1}Sgambettato da Gorath, il capo moredhel crollò a terra, ringhiando senza sosta con furia schiumante. Tentando di rialzarsi, colpì verso l'alto con il pugno guantato, ma Gorath entrò brutalmente nella sua guardia e lo tempestò di calci pesanti finché il guerriero più anziano non si fermò.
+@ p0.10
+> {s1}"Ti consiglio di stare fermo," sibilò Gorath, asciugandosi rivoli di sangue dal volto. "Potrei ancora decidere di ucciderti."
+@ p0.11
+> {s1}"{s5}{s5}Ti sento{s1}{s1}," gracchiò Delekhan con voce debole. Per un lungo momento rimase raggomitolato, il respiro che gli usciva a strappi dalla gola mentre stringeva e allentava i pugni. Con uno sforzo estremo voltò la testa e guardò la luce ipnotica della Pietra della Vita... e si irrigidì.
+@ p0.12
+> {s1}"No!" Pug scosse la testa, l'apprensione che gli saliva dentro come un lago nero mentre coglieva l'espressione del moredhel. Avanzando barcollante, cercò di mettersi in mezzo, ma le forze che gli mancavano lo abbandonarono.{s5}{s5} "No!"{s1}
+@ p0.13
+> {s1}Scansando Gorath senza sforzo mentre si alzava, Delekhan aveva negli occhi il riflesso di quel bagliore. Come una marionetta appesa ai fili, cominciò ad avanzare barcollando, con passi quasi infantili nella loro goffaggine. Senza dubbio qualcosa controllava la sua mente...
+@ p0.14
+> {s1}Stordito ma vivo, Gorath si lanciò all'attacco e urtò con forza il capo moredhel; il colpo mal calcolato li trascinò entrambi non a terra ma{s5}{s5} in avanti,{s1}{s1} in avanti, dentro la Pietra della Vita...
+@ p0.15
+> {s1}Insieme cercarono di afferrare la spada.

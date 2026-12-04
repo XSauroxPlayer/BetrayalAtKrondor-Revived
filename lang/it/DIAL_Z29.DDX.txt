@@ -1,0 +1,101 @@
+# DIAL_Z29.DDX
+
+@ 111
+< \tIt is much the same as the magical perimeters the Timirianyan gods use. Makala must have learned their nature while he was there...
+> \tÈ molto simile ai perimetri magici usati dagli dei di Timirianya. Makala deve averne appreso la natura mentre era là...
+
+@ 263
+< \tCan you disassemble it?
+> \tPotete smontarlo?
+
+@ 307
+< \tNot directly. We will have to go to the source of its generation and eliminate the problem there.
+> \tNon direttamente. Dovremo andare alla fonte che lo genera ed eliminare il problema là.
+
+@ 425
+< \tSo if we find Makala, we'll be able to remove it...
+> \tQuindi se troviamo Makala riusciremo a rimuoverlo...
+
+@ 497
+< \tNo. Makala is already within, investigating the Lifestone as we speak. He will have spell weavers scattered through this location to maintain a shield of this power. I don't think he was absolutely certain that I would have found the cup.
+> \tNo. Makala è già dentro, a studiare la Pietra della Vita mentre parliamo. Avrà sparso tessitori di incantesimi in questo luogo per mantenere uno scudo di questa potenza. Non credo che fosse del tutto certo che avrei trovato la coppa.
+
+@ 756
+< \tSo he {f3:knew} you were going to find it?
+> \tQuindi {f3:sapeva} che l'avreste trovata?
+
+@ 815
+< \tAbout two years ago, he was absent from Midkemia for a number of months---shortly after I informed him that I would divulge no more about this chamber and the events at the end of the Great Uprising of the moredhel. When he reappeared, he dismissed his absence saying that he had been travelling.
+> \tCirca due anni fa è rimasto lontano da Midkemia per diversi mesi---poco dopo che gli avevo detto che non avrei rivelato altro su questa sala e sugli eventi della fine della Grande Insurrezione dei moredhel. Quando è ricomparso, ha liquidato la sua assenza dicendo che era stato in viaggio.
+
+@ 1132
+< \tSo you think he ran across the cup himself?
+> \tQuindi pensate che abbia trovato lui stesso la coppa?
+
+@ 1196
+< \tAmong other things. Its the only way he could have known about its powers and left it for me to discover. It is also probably about the time he decided to make contact with the moredhel...It's time we found the Six.
+> \tTra le altre cose. È l'unico modo in cui poteva conoscerne i poteri e lasciarla perché la trovassi io. Ed è probabilmente anche il periodo in cui decise di mettersi in contatto con i moredhel...È ora di trovare i Sei.
+
+@ 1432
+< \tDelekhan's magical assistants?
+> \tGli aiutanti magici di Delekhan?
+
+@ 1483
+< \tNot having seen them, I can't be certain whether they are native or not, but I suspect they aren't moredhel spellweavers, despite whatever appearance they may be using. Makala has played your ruler for a fool. Delekhan won't stand to benefit in the slightest from this raid, despite anything Makala might have indicated... Enough speculation...The sooner we find the Six, the sooner we can get this shield down.
+> \tNon avendoli visti, non posso essere certo se siano di questo mondo o no, ma sospetto che non siano tessitori di incantesimi moredhel, qualunque aspetto assumano. Makala ha preso in giro il tuo signore. Delekhan non ricaverà il minimo vantaggio da questa incursione, qualunque cosa Makala gli abbia fatto credere... Basta congetture...Prima troviamo i Sei, prima potremo abbattere questo scudo.
+
+@ 1934
+< \tI don't know what it was you were thinking, Owyn, but as you see, the barrier is still here. We will have to find the Six and convince them to drop this shield.
+> \tNon so che cosa avessi in mente, Owyn, ma come vedi la barriera è ancora qui. Dovremo trovare i Sei e convincerli ad abbassare questo scudo.
+
+@ 2115
+< \tYou mean kill them?
+> \tVolete dire ucciderli?
+
+@ 2155
+< \tIf they are Tsurani as I suspect, it is very probable. Let's get to finding them...
+> \tSe sono Tsurani come sospetto, è molto probabile. Mettiamoci a cercarli...
+
+@ 2268
+< \tThe hallway widened.\n\tIn a few moments the path turned, opening into a large chamber where a dragon lay curled on the ground...
+> \tIl corridoio si allargò.\n\tPochi istanti dopo il passaggio svoltava, aprendosi su una grande sala dove un drago giaceva raggomitolato a terra...
+
+@ 2406
+< \tMakala raised his staff.\n\tNot wanting to strike down the Tsurani, but realizing the choice was being made for him, Pug summoned what resources were left to him after the Timirianyan cup had blanked his spellcasting ability. Perhaps between he and the boy, they could still defeat Makala...
+> \tMakala alzò il bastone.\n\tNon volendo abbattere il Tsurani, ma capendo che la scelta veniva fatta per lui, Pug raccolse le risorse che gli restavano dopo che la coppa timirianyana aveva annullato la sua capacità di lanciare incantesimi. Forse, insieme al ragazzo, poteva ancora sconfiggere Makala...
+
+@ 2725
+< \tBefore we move any further, I am of a mind to prepare you for what we are going to encounter. Located in these chambers is an artifact known as the Lifestone, crafted by the ancient Valheru. It has powers beyond even my comprehension, but we know that it was crafted for the purpose of great destruction. It was this that the false Murmandamus sought to achieve during the Great Uprising...
+> \tPrima di proseguire, vorrei prepararvi a ciò che incontreremo. In queste sale si trova un manufatto noto come la Pietra della Vita, forgiato dagli antichi Valheru. Ha poteri che vanno oltre la mia stessa comprensione, ma sappiamo che fu creato a scopo di grande distruzione. Era questo che il falso Murmandamus cercava di ottenere durante la Grande Insurrezione...
+
+@ 3136
+< \tFalse Murmandamus? What do you mean?
+> \tIl falso Murmandamus? Che cosa intendete?
+
+@ 3193
+< \tHe was not truly moredhel. He was a Pantathian who took on the semblance of a moredhel so he could achieve his goal. The point is irrelevant. What he sought was to activate the Lifestone. If that had happened, the devastation of Timirianya would seem a garden compared to what would be left of Midkemia.
+> \tNon era davvero un moredhel. Era un Pantathiano che aveva assunto l'aspetto di un moredhel per raggiungere il suo scopo. Ma non ha importanza. Ciò che cercava era attivare la Pietra della Vita. Se ci fosse riuscito, la devastazione di Timirianya sembrerebbe un giardino in confronto a ciò che resterebbe di Midkemia.
+
+@ 3517
+< \tIf the Valheru are dead, what does it matter? If no one knows how to use it, then it can't be of any danger to us.
+> \tSe i Valheru sono morti, che importa? Se nessuno sa come usarla, non può essere un pericolo per noi.
+
+@ 3652
+< \tNot so. The souls of the Valheru are bound to the stone and it may be that tampering with it may allow them to emerge once more, perhaps even to inhabit a living body. Even in a symbiotic state, we have no certain way of knowing what destruction they would be capable of.
+> \tNon è così. Le anime dei Valheru sono legate alla pietra, e manometterla potrebbe permettere loro di emergere di nuovo, forse perfino di abitare un corpo vivente. Anche in uno stato simbiotico, non abbiamo modo di sapere con certezza quale distruzione potrebbero scatenare.
+
+@ 3944
+< \tSo Makala wants to destroy everything?
+> \tQuindi Makala vuole distruggere tutto?
+
+@ 4003
+< \tHe is not mad, but his curiosity may lead to more trouble than he imagines. Hopefully, we can find and stop him before he can do anything catastrophic.
+> \tNon è pazzo, ma la sua curiosità potrebbe causare più guai di quanto immagini. Speriamo di trovarlo e fermarlo prima che possa fare qualcosa di catastrofico.
+
+@ 4175
+< \tBut why tell {f3:us} about any of this? I'm a squire from Tiburn and Gorath is a renegade from the Northlands. Isn't that dangerous?
+> \tMa perché raccontare tutto questo a {f3:noi}? Io sono uno scudiero di Tiburn e Gorath è un rinnegato delle Terre del Nord. Non è pericoloso?
+
+@ 4324
+< \tYour stations are unimportant. I was once a kitchen boy in the court of Crydee. I trust you because apparently Macros {f3:prefigured} your involvement in this and did nothing to warn me before he left Midkemia. For whatever reason, I think he believes it necessary you be involved in these events and he invariably acts for the greater good, however mysterious his reasons may be.
+> \tIl vostro rango non ha importanza. Un tempo io ero uno sguattero alla corte di Crydee. Mi fido di voi perché a quanto pare Macros aveva {f3:previsto} il vostro coinvolgimento in tutto questo e non ha fatto nulla per avvertirmi prima di lasciare Midkemia. Per qualche ragione credo che ritenga necessario che voi siate coinvolti in questi eventi, e lui agisce sempre per il bene superiore, per quanto misteriose siano le sue ragioni.

@@ -1,0 +1,153 @@
+# INVSPELL.DAT
+
+@ 4
+< Bane of Black Slayers
+> Flagello Sicari Neri
+
+@ 30
+< Evil Seek
+> Cerca il Male
+
+@ 56
+< Fetters of Rime
+> Ceppi della Brina
+
+@ 82
+< Flamecast
+> Getto di Fiamma
+
+@ 108
+< Life Drain
+> Prosciuga Vita
+
+@ 134
+< Skyfire
+> Fuoco del Cielo
+
+@ 164
+< Despair Thy Eyes
+> Dispera dei Tuoi Occhi
+
+@ 190
+< Grief of 1000 Nights
+> Dolore di 1000 Notti
+
+@ 216
+< Mad God's Rage
+> Furia del Dio Folle
+
+@ 242
+< Mind Melt
+> Fondimente
+
+@ 268
+< Thoughts Like Clouds
+> Pensieri come Nuvole
+
+@ 294
+< Touch of Lims-Kragma
+> Tocco di Lims-Kragma
+
+@ 320
+< Unfortunate Flux
+> Flusso Sfortunato
+
+@ 346
+< Wrath of Killian
+> Ira di Killian
+
+@ 376
+< Final Rest
+> Ultimo Riposo
+
+@ 402
+< Firestorm
+> Tempesta di Fuoco
+
+@ 428
+< Gambit of the Eight
+> Gambetto degli Otto
+
+@ 454
+< Invitation
+> Invito
+
+@ 480
+< Nightfingers
+> Ditanotte
+
+@ 506
+< River Song
+> Canto del Fiume
+
+@ 532
+< Steelfire
+> Acciaiofuoco
+
+@ 558
+< Thy Master's Will
+> Volere del Tuo Padrone
+
+@ 588
+< Black Nimbus
+> Nembo Nero
+
+@ 614
+< Dannon's Delusions
+> Illusioni di Dannon
+
+@ 640
+< Gift of Sung
+> Dono di Sung
+
+@ 666
+< Hocho's Haven
+> Rifugio di Hocho
+
+@ 692
+< Mirrorwall
+> Muro Specchio
+
+@ 718
+< Skin of the Dragon
+> Pelle del Drago
+
+@ 744
+< Winds of Eortis
+> Venti di Eortis
+
+@ 774
+< And the Light Shall Lie
+> E la Luce Mentirà
+
+@ 800
+< Candle Glow
+> Luce di Candela
+
+@ 826
+< Dragon's Breath
+> Soffio del Drago
+
+@ 852
+< Stardusk
+> Crepuscolo Stellato
+
+@ 878
+< Union
+> Unione
+
+@ 908
+< Eyes of Ishap
+> Occhi di Ishap
+
+@ 934
+< Nacre Cicatrix
+> Cicatrice di Madreperla
+
+@ 960
+< Scent of Sarig
+> Odore di Sarig
+
+@ 986
+< The Unseen
+> L'Invisibile

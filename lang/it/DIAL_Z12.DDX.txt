@@ -1,0 +1,17 @@
+# DIAL_Z12.DDX
+
+@ 34
+< The Six
+> I Sei
+
+@ 61
+< "Delekhan united the clans of the north at this spot. All who visit here should kneel and praise the gods for his grand power and wisdom."
+> "In questo luogo Delekhan unì i clan del nord. Chiunque venga qui si inginocchi e lodi gli dei per il suo grande potere e la sua saggezza."
+
+@ 219
+< Latham McCann "Loved the mines. Never wanted to leave."
+> Latham McCann "Amava le miniere. Non avrebbe mai voluto lasciarle."
+
+@ 343
+< \tThoughts filled his mind.\n\tSlowing in recollection, Gorath focused on his surroundings. The caverns themselves appeared unremarkable, yet this was a ruin of things ancient... What had been written in the Abbot's Journal? A chest... shell... Might it be?
+> \tI pensieri gli riempirono la mente.\n\tRallentando per ricordare, Gorath si concentrò su ciò che lo circondava. Le caverne in sé non sembravano niente di speciale, eppure erano rovine di cose antiche... Che cosa c'era scritto nel Diario dell'Abate? Un forziere... una conchiglia... Possibile?

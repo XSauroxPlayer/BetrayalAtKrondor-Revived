@@ -1,0 +1,51 @@
+# DIAL_Z15.DDX
+@ 31113
+> \tDissero addio a Silden.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 31226
+> #Silden#\tImpregnati da secoli del profumo rancido di squame di pesce e sale marino, i moli di Silden sembravano più adatti a una razza di uomini-pesce che ai marinai dalla pelle di cuoio che ne calcavano le banchine di assi. Da sempre rifugio della gente meno rispettabile, era nota per i suoi loschi traffici con i mercanti di schiavi del Grande Kesh.
+@ 31578
+> #Taverna della Testa d'Ancora#\tLa conversazione nella stanza si interruppe per un attimo mentre @4 si faceva strada all'interno, ricambiando il cenno di una coppia di mercenari dall'aria rude che per il resto sembravano impegnati in una disputa su una scommessa persa.
+@ 31815
+> La Taverna della Testa d'Ancora.
+@ 31857
+> \tLa nave era all'ancora.\n\tAnche se vedeva diversi marinai affaccendarsi sul ponte, non riuscì a trovare il nome della nave dipinto sullo scafo.
+@ 32075
+> \t@4 gridò verso la nave.\n\tComparendo al parapetto della nave, un uomo dai capelli dorati li salutò con la mano, avvertendoli di stare lontani dalla rete che stava calando dal fianco.\n\t"Che nave è questa?" gridò @4.\n\t"Il {f3:Diavolo della Nebbia}{f0}, è questa," rispose fiero il marinaio, battendo il pugno sul parapetto. "L'unica nave tanto veloce da sfuggire al Capitano Trenchard! Ci stiamo preparando a salpare per l'Isola di Eortis."\n\t@4 rifletté un momento. "Quanto per un passaggio fino all'Isola?"\n\t"30 sovrane d'oro," gridò il marinaio. "Vi interessa fare il viaggio? Se sì, salite dalla passerella."
+@ 32760
+> \tSalirono a bordo.\n\tPochi minuti dopo aver levato l'ancora, il {f3:Diavolo della Nebbia} sfrecciò attraverso lo stretto canale che separava l'Isola di Eortis dalla terraferma. Dopo un'eternità in cui l'orizzonte lontano sembrava non avvicinarsi mai, attraccarono infine con l'aiuto di un pilota fluviale...
+@ 33076
+> \t@4 scosse la testa.\n\t"Anche se ci piacerebbe salpare con voi, purtroppo non abbiamo il denaro," disse @4. "Magari un'altra volta."
+@ 33224
+> \t@4 scosse la testa.\n\t"È troppo," disse @4. "Magari un'altra volta."
+@ 33318
+> \t@4 gridò verso la nave.\n\tComparendo al parapetto della nave, un uomo dai capelli dorati li salutò con la mano, poi si portò le mani a coppa intorno alla bocca. "A meno che uno di voi non abbia bisogno di andare dalla sacerdotessa sull'Isola di Eortis, non posso aiutarvi," gridò. "Devo preparare il {f3:Diavolo della Nebbia} a salpare entro la settimana. Qualcuno di voi è gravemente malato?"\n\t"No, ma..." balbettò @4, ma fu interrotto dal primo ufficiale.\n\t"Spiacente, compari," gridò l'uomo allontanandosi e suonando una campana sul ponte. "Devo far muovere questi mozzi..."
+@ 34720
+> #Isola di Eortis#\tMisteriose come le sterne e i pivieri che facevano il nido sulle scogliere dell'isola, le origini del Tempio di Eortis erano avvolte nel mito. Abitato da una fazione scissionista del Tempio di Killian, le sacerdotesse che si erano stabilite sull'isola desolata credevano che un giorno le loro preghiere avrebbero richiamato dall'oblio l'antico dio del mare.
+@ 35096
+> \tL'incenso turbinava.\n\t@4 si diresse verso le pesanti porte di legno, sigillate per proteggere la riservatezza delle cerimonie in corso. Tirando una corda con le nappe che pendeva accanto alla porta, attese la risposta del portinaio.
+@ 35343
+> #Tempio di Eortis#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. Solo i suoni lontani dell'oceano che lambiva l'esterno davano a @4 un po' di conforto.
+@ 35715
+> \tLa strada davanti a loro era strana.\n\tAnche se @0 non sapeva che cosa lo inquietasse, c'era qualcosa di sinistro in tutta la zona, e non era molto sicuro di voler seguire ancora a lungo quella strada polverosa. "Più avanti c'è Sethanon," disse. "Proseguiamo e diamo un'occhiata in giro?"
+@ 36050
+> \tDissero addio a Sethanon.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 36165
+> #Sethanon#\tPresente nei miti e nelle leggende di Midkemia quanto le storie degli dei narrate dai sacerdoti nei templi, Sethanon non era ora altro che una triste vecchia città fantasma. Passando accanto a un basso muro di mattoni coperto d'edera, furono colpiti dalle parole che vi erano state dipinte con sangue di pecora: {f3:RICORDATECI.}
+@ 36520
+> Alle rovine.
+@ 36553
+> \t@4 fissò la fenditura.\n\tIn piedi sulle macerie dell'antico mastio di Sethanon, fu scosso alla vista delle migliaia di ossa moredhel usate per riempire il varco verso i sotterranei. Per quanto gli interessasse scoprire che cosa ci fosse sotto, non aveva alcuna voglia di scavare tra i corpi in decomposizione.
+@ 36880
+> \tLe macerie ingombravano il terreno.\n\tAvvicinandosi, @4 cercò di vedere che cosa ci fosse tra le crepe della pietra caduta, ma solo guardando non riusciva a capire di più.
+@ 37056
+> \tLa curiosità ebbe la meglio.\n\tMettendosi carponi, @4 cominciò a spostare le pietre nella speranza di trovare qualcosa di interessante...
+@ 37248
+> \tLocklear fece una smorfia scuotendo le sbarre.\n\tDopo tutti i guai che aveva passato per portarli vivi a Krondor, i cancelli chiusi del palazzo erano la beffa dopo il danno. Chiamando con rabbia il guardiano della porta, picchiò l'elsa della spada contro la saracinesca.\n\tScosso dal baccano, un giovane con la livrea dei Lancieri di Krondor uscì dal suo casotto di guardia e li guardò strizzando gli occhi, afferrando l'alabarda appoggiata alla parete interna.\n\t"Potresti aprire questo cancello, per favore?" disse Locklear. "Abbiamo affari con il Principe."\n\t"Non posso aiutarvi, Seigneur," rispose la guardia. "Il meccanismo del cancello è rotto, da tre notti. A meno che voi e i vostri compagni non abbiate voglia di scalare le mura, non si passerà di qui finché non troveremo i disegni della saracinesca. L'ingegnere del castello è furioso."\n\tLocklear accolse la notizia con irritazione, ma non vedeva che altro si potesse fare. "Allora potresti andare a chiamarmi il Principe Arutha? È una faccenda piuttosto urgente."\n\tDi nuovo la guardia scosse la testa. "È a colloquio con Pug di Stardock e un tizio tsurani di nome Makala. Ha dato ordini precisi di non essere disturbato a meno che il castello non stia bruciando intorno a loro."\n\t"Potresti almeno trovare il Seigneur James..."\n\tLa guardia lo interruppe scuotendo la testa arruffata. "È sparito da due giorni. Nessuno sa bene dove sia andato, ma {f3:sapete} com'è James."\n\tLocklear annuì. "Fin troppo bene. Il mio fiuto per i guai mi dice che sta cercando chi ha sabotato il cancello."\n\t"Sabotato?" La guardia parve perplessa, come se l'idea non gli fosse venuta in mente. "Perché qualcuno dovrebbe farlo?"\n\t"Non ne sono sicuro, ma se l'idea è venuta a me, posso garantirti che è venuta anche al Seigneur James." Rinfoderando la spada, Locklear salutò la guardia e fece cenno ai compagni di seguirlo.\n\t"Ho la sensazione che l'unico modo per risolvere entrambi i problemi sia passare per le fogne che corrono sotto la città," sussurrò Locklear, guidandoli in fretta verso la porta settentrionale. "C'è un passaggio segreto che porta dentro il palazzo, e sospetto anche che laggiù potremmo imbatterci nel Seigneur James."
+@ 39456
+> \tIl cancello era rotto.\n\t"Ancora una {f1}volta{f0}," insistette Locklear, "ho la sensazione che l'unico modo per risolvere entrambi i problemi sia passare per le fogne che corrono sotto la città. C'è un passaggio segreto che porta dentro il palazzo, e sospetto anche che laggiù potremmo imbatterci nel Seigneur James."
+@ 39783
+> \t@4 fissò @0.\n\t"Dopo tutta la fatica che abbiamo fatto per non farci notare, non pensi che sarebbe un po' stupido ripassare tranquillamente dai cancelli?" sbottò @4. "Andiamo verso Romney prima che ci vedano."
+@ 40012
+> \t@4 socchiuse gli occhi.\n\tTroppe volte lungo la strada aveva scoperto che niente era come sembrava, ed era naturale che avesse sviluppato l'istinto di scrutare chi lo ospitava. Questa volta, però, non trovò nulla di insolito.
+@ 40315
+> \tUn nano tatuato li fissava.\n\tSorridendo, mostrò una bocca piena di denti limati a punta come quelli di uno squalo, e i suoi occhi neri sembravano altrettanto letali. "{f3:Sa a'kai, enconsi}{f0}," disse con una spiccata cadenza keshiana. Indicò un tavolo lì vicino. "Prego, signori. La partita vi attende."\n\tNon avendo voglia di cominciare una discussione con lo strano cannibale skashakan, @4 si lasciò accompagnare a un tavolo dove era posato un mazzo di carte da pokiir...

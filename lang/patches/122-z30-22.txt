@@ -1,0 +1,119 @@
+# DIAL_Z30.DDX
+@ 207891
+> \tCredo di capire.\n\tAllora credo che ci rimetteremo in cammino, e grazie per le notizie su Silden.
+@ 208008
+> \tRicordate, date retta ai cartelli. Non avvicinatevi a Silden più del necessario, perché gli aiutanti dello Strisciante hanno un grande cajunlo---un grande potere.
+@ 208162
+> \tGrazie, Abuk. Ci ricorderemo del tuo avvertimento.
+@ 208259
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Abuk
+@ 208625
+> \tAspetti ancora il tuo amico?
+@ 208684
+> \tProprio così. Anche se ho vesciche sulla lingua e foruncoli ai piedi, aspetterò finché il sole non mi farà bollire la carne e i vermi non mi rosicchieranno il cervello, e anche allora aspetterò finché non avrò notizie di lui.
+@ 208897
+> \tForse gli è successo qualcosa.
+@ 208954
+> \tAspetterò! Grazie per la vostra premura, ma non posso venir meno al mio dovere verso un amico. Buon viaggio, signore.
+@ 209074
+> \tCerto. Buona fortuna.
+@ 209149
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Abuk
+@ 209543
+> \tScusate, signori. Vi tratterrò solo qualche momento. Potete indicarmi la strada per Lyton? Mi dicono che c'è qualcuno laggiù che richiede i miei servigi per scassinare una serratura Webber. La lettera che ho ricevuto da laggiù sembrava molto urgente...
+@ 209804
+> \tImpossibile. Una serratura Webber non si può scassinare.
+@ 209868
+> \tForse non da voi, ma chi è esperto nelle arti della sottigliezza può sapere come penetrare anche le serrature più difficili. È questione di pazienza.
+@ 210040
+> \tNon m'importa quanto siate paziente, una serratura Webber non si può scassinare. Vi state vantando a vuoto.
+@ 210153
+> \tE che cosa ci guadagnerebbe Abuk a dire a degli sconosciuti una cosa non vera, eh? Dico queste cose solo per farmi pubblicità, così un giorno potrete servirvi di me. Dico un semplice fatto. Non c'è serratura in questo vostro Regno che Abuk non sappia scassinare. Nessuna.
+@ 210435
+> \tDavvero? Forse potreste insegnarci a scassinare le serrature Webber.
+@ 210520
+> \tCi vorrebbe più tempo di quanto credo vogliate spendere. Ho passato cinque anni ai piedi del mio maestro Caliphad, all'ombra del monte Ashunta, a imparare l'arte. Ma forse potrei migliorare l'abilità che già possedete. Un piccolo compenso di settanta sovrane d'oro dovrebbe pagare il mio tempo.
+@ 210835
+> \tSettanta monete d'oro per una lezione di scasso? È una rapina bella e buona.
+@ 210937
+> \tSiete saggio. Non dovrei imbrogliare me stesso in questo modo. Ottanta sovrane, ma non posso alzare il prezzo più di così, nonostante la grande deferenza che mostrate alla mia persona. Concludiamo l'accordo?
+@ 211186
+> \tCi sono molte cose che mi piacciono nella vita, ma sprecare denaro guadagnato con fatica non è tra queste. Chiunque dica di saper scassinare una serratura Webber è senza dubbio un imbroglione.
+@ 211372
+> \tForse avete ragione. Ci rifletterò mentre ne apro una a Lyton. Se però cambierete idea e ci rivedremo, sarò disposto a insegnarvi le cose che per me è impossibile sapere. Buon viaggio.
+@ 211632
+> \tCerto. Buona giornata.
+@ 211705
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Abuk_LESSON_NO
+@ 212081
+> \tCari amici! Venite, Abuk vi insegnerà a scassinare le serrature. Credo che al nostro ultimo incontro abbiamo fissato il mio prezzo a ottanta sovrane. Vi do una lezione adesso?
+@ 212299
+> \tCome vi ho detto l'ultima volta, chiunque dica di saper scassinare una serratura Webber è un imbroglione. Non butterò via i miei soldi.
+@ 212447
+> \tSe cambierete idea e ci rivedremo, cercherò ancora una volta di dimostrarvi che vi sbagliate. Buon viaggio.
+@ 212656
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Abuk_LESSON_NO
+@ 212828
+> \tD'accordo, keshiano. Ottanta sovrane, ma vi avverto...dubito che possiate insegnarmi qualcosa.
+@ 212953
+> \tDovete aprirvi alle cose nuove. Questo è il primo insegnamento. Senza questa apertura non sarete completo. Aprire se stessi è come aprire una serratura. Se non riuscite ad aprirvi, la serratura potrebbe non aprirsi. Dovete capire che non c'è differenza tra voi e la serratura che scassinate. Tutte queste cose ve le dimostrerò con una serratura di prova che porto con me. Ora voglio che osserviate...
+@ 213374
+> \tChiacchiere...keshiane. Un momento...come avete fatto? Non ho visto...Rifatelo.
+@ 213487
+> \tEcco. Avete ricevuto la vostra prima lezione, occhi scuri.
+@ 213567
+> \tTroppo veloce. Non sono riuscito a capire che cosa facevate.
+@ 213644
+> \tCol tempo capirete che cosa è stato fatto. Nella vostra mente gli eventi si apriranno, e così si apriranno anche le vostre mani. Ora devo andare. Addio.
+@ 213807
+> \tAspettate...
+@ 213864
+> \tFINE DEL PERCORSO DI DIALOGO :LESSON1_FROM_Abuk_ENOUGH_GOLD
+@ 213985
+> \tSe avessi i soldi vi metterei in imbarazzo, keshiano, ma purtroppo pare che non avessi tante sovrane quante pensavo.
+@ 214130
+> \tÈ davvero un peccato, perché un giorno desidero essere messo in imbarazzo. Forse quando avrete più denaro potrete venire e ci metteremo alla prova a vicenda. Fino ad allora, vi auguro buon viaggio.
+@ 214336
+> \tNon vedo l'ora del giorno in cui ci rivedremo. Addio.
+@ 214435
+> \tFINE DEL PERCORSO DI DIALOGO :LESSON1_FROM_Abuk_NOT_ENOUGH_GOLD
+@ 214851
+> \tAbuk, maestro delle serrature, al vostro servizio. In che modo posso esservi d'aiuto?
+@ 214948
+> \tPare che siate maestro di qualcosa di più delle serrature. Che cosa sapete di Prank's Stone, a nord di Romney?
+@ 215074
+> \tA Silden c'è una lingua che si muove troppo. Vedo che le mie imprese potrebbero essere messe a tacere.
+@ 215163
+> \tMi interessa solo un cannocchiale d'ottone che avete venduto a Joftaz a Silden. Raccontatemi di quello e sceglierò di dimenticare qualunque altro furto a cui possiate aver partecipato. Come ve lo siete procurato?
+@ 215381
+> \tUn anno e venti giorni fa comprai una cassa a Silden da un mercante. Mi disse che mi avrebbe portato grande fortuna, ma io volevo solo un forziere robusto per tenerci le mie cose e gli dissi che sarebbe stato uno sciocco a vendere una cassa simile. Contrattammo e alla fine la comprai per dieci sovrane, un prezzo che il venditore sembrò ben felice di ricevere. Anch'io ero contento dello scambio, ma cominciai a chiedermi di che natura fosse ciò che avevo comprato. Il forziere possedeva il {f3:cajunlo.}
+@ 215872
+> \t{f3:Cajunlo?} Che cosa significa?
+@ 215923
+> \tEra una cassa di inganni, di magia. Nella cassa comparivano oggetti, cose che non ci avevo messo io. Poi un giorno conobbi un uomo di Romney che mi spiegò la vera natura del mio forziere. Quando le cose venivano perse in un certo posto, arrivavano nella mia cassa e noi potevamo vendere quegli oggetti. Decidemmo naturalmente che non ci saremmo mai detti di più l'uno dell'altro, così che i nostri affari fossero al sicuro se uno di noi fosse finito nei guai.
+@ 216364
+> \tE voi due vi dividevate i guadagni di qualunque cosa comparisse nella cassa. Deduco che il cannocchiale d'ottone fosse uno degli oggetti che lui aveva fatto in modo che trovaste?
+@ 216537
+> \tEra una delle tante cose.
+@ 216584
+> \tIl giorno in cui avete avuto il cannocchiale, nella cassa è comparso qualcos'altro?
+@ 216672
+> \tQualche cosa. Tengo gli oggetti di cui non conosco il valore, quindi quelli arrivati insieme al cannocchiale sono ancora lì. Credo che ci fosse un biglietto di cui non ricordo il contenuto.
+@ 216884
+> \tDov'è questa cassa? È qui vicino?
+@ 216940
+> \tSi trova dietro una montagna, con altre due casse, vicino a Silden, ed è chiusa con una serratura speciale. Dovrete comporre Spina perché si apra. Se non capite di che cosa parlo, lo capirete quando troverete la cassa.
+@ 217188
+> \tSpina? Ci ricorderemo della vostra gentilezza. Grazie.
+@ 217287
+> \tFINE DEL PERCORSO DI DIALOGO : C3_Abuk_HASMET_JOFTAZ
+@ 217663
+> \tIl sole vi sorride, viaggiatore. Sono Abuk di Silden, maestro delle serrature, figlio di Kardeji e allievo di Caliphad, maestro tra i maestri delle serrature...
+@ 217847
+> \tRisparmiate il fiato. Al momento non mi serve un fabbro. Mi servono informazioni su una compagnia di soldati del Regno che potrebbe essere passata da Silden di recente.
+@ 218029
+> \tMolti soldati passano da Silden. Alcuni scendono dalle navi che attraccano lì, altri vengono da Lyton o da posti più lontani. Che cosa distinguerebbe gli uomini che cercate da qualunque altro uomo?
+@ 218224
+> \tSe li avete notati, dovevano sembrare vistosamente discreti. Avranno bevuto poco e pagato qualunque cosa chiedessero i bottegai, per quanto oltraggioso fosse il prezzo. Avranno evitato di combattere a meno che non vi fossero costretti, e allora sarebbe stato evidentissimo che erano combattenti esperti...
+@ 218562
+> \tSo di questi uomini. Sono venuti a Silden per ingaggiare degli assassini, ma Abuk ha detto loro che non hanno bisogno di assassini.

@@ -1,0 +1,119 @@
+# DIAL_Z30.DDX
+@ 330373
+> \tSiamo i tuoi allievi obbedienti, musicista. So già dove trovare le note sul liuto, ma a parte questo sono completamente all'oscuro...
+@ 330530
+> \tNe sono sicuro. Troverete un liuto lì dietro di voi.\n\tSuonate tutte le note della scala dal Do centrale al Sol in semiminime, suonando solo le note coronanti, poi tornate giù di nuovo fino al Do centrale.
+@ 330745
+> \tBene. Questa è la scala reale. Ora voglio che suoniate la stessa scala, ma invece del Mi coronante suonate il Mi abdicante. Tutte le altre note sono uguali.
+@ 330941
+> \tEsatto. Questa è la scala dei nobili. Insieme, la scala reale e la scala dei nobili sono la base di quasi tutta la nostra musica, anche se ogni tanto usiamo la scala dell'imperatrice, o keshiana. La scala dell'imperatrice si suona così: Do coronante, Re abdicante, Mi abdicante, poi Fa coronante, Sol coronante, La abdicante, Si coronante e infine Do coronante. So che sembra complicato, ma provate...
+@ 331351
+> \tForse riuscirete a padroneggiare il liuto, dopotutto. Voglio che ripetiate ciò che vi ho insegnato per un'ora al giorno. Quando saprete suonarlo con disinvoltura, potremo fare un'altra lezione.\n\tPerdonatemi, ma devo andare a preparare alcune canzoni per la cena del Barone Gabot di domani sera. Abbiate cura di voi e continuate a esercitarvi con il liuto.
+@ 331695
+> \tLo faremo. Grazie per la lezione.
+@ 331767
+> \tFINE DEL PERCORSO DI DIALOGO :Tamney_the_Minstrel_LESSON_1
+@ 331887
+> \tSiamo ai tuoi ordini, musicista.
+@ 331941
+> \tUsate pure il mio liuto di riserva. È lì dietro di voi.\n\tFatemi un favore e pizzicate le corde...
+@ 332056
+> \tAh, è come pensavo. Oggi non ho ancora avuto il tempo di accordarlo. Va bene, pizzicate la corda più alta. Visto che la settimana scorsa qualcuno mi ha rubato il diapason, dovremo chiamare quella corda Mi. Ora mettete il dito sul quinto tasto della prima corda e pizzicate insieme la prima e la seconda corda.
+@ 332377
+> \tBene, così va bene. La seconda corda è accordata. Provate a fare la stessa cosa con la seconda e la terza corda.
+@ 332515
+> \tLa terza corda è un po' abdicante. Girate il pirolo della terza corda finché le due corde non sono in armonia...
+@ 332662
+> \tOra provate la quarta corda...
+@ 332721
+> \tBene. La quinta corda è un po' particolare. Invece di mettere il dito sul quinto tasto, mettetelo sul quarto tasto della quarta corda e pizzicate la quarta e la quinta.
+@ 332926
+> \tE l'ultima corda si accorda come la seconda. Dito sul quinto tasto, quinta corda, e pizzicate la quinta e la sesta.
+@ 333079
+> \tOttimo...purtroppo non ho tempo di insegnarvi altro, ma almeno ora saprete accordare il vostro strumento---dopotutto, se il liuto è scordato, come farà qualcuno a capire che state suonando bene la canzone?\n\tVi prego di perdonarmi, ma devo mettere insieme un arrangiamento prima dell'ora di cena di domani sera, quindi devo andare. Continuate a esercitarvi. Promettete davvero bene.
+@ 333574
+> \tFINE DEL PERCORSO DI DIALOGO :Tamney_the_Minstrel_LESSON_2
+@ 333713
+> \t@4 fece cenno alla figura dall'altra parte della stanza.\n\tL'uomo venne a raggiungerli. Si fermò davanti a loro, agitandosi nervosamente.
+@ 333863
+> \tNon mi aspettavo di vedere...Non pensavo che qualcuno sarebbe...ehm...
+@ 333954
+> \t...venuto a cercatte! Pah! Avrei dovuto immaginallo. Arrivi tutto impettito a Northwarden co' quella scatoletta che strimpella e canti a squarciagola de onore e de gloria, ma quando se arriva ar dunque, nun hai capito niente. Invece c'hai 'sta striscia gialla sulla schiena---nun guardi mai in faccia li problemi tua, te fai sballottà dall'artri. Un giorno quarcuno te butterà la vita giù da 'na rupe...
+@ 334389
+> \tSono io quello che mi dice di lasciare Northwarden. Io. È una decisione di Tamney il Menestrello, non di qualcun altro. Ho deciso di vivere.
+@ 334550
+> \tLi moredhel t'hanno fatto scappà e manco so' arrivati. T'hanno conciato mejo de qualunque duca o barone co' cui hai incrociato la spada prima. Tanto io in un castello co' un vigliacco come te nun ce starei.
+@ 334772
+> \tNon è giusto. Sono un menestrello! A che servirei...Non so usare una spada, non so curare le ferite né dirigere una battaglia...Sarei solo d'intralcio. A che servirei? Sono solo...un...{f3:uomo...insignificante.}
+@ 335019
+> \tNon così insignificante, Tamney. Prima che andassi a servire a Krondor, mio padre mi consigliava: quando ti sarai guadagnato il titolo, assicurati che il tuo menestrello sia ben pagato. Non avevo idea di che cosa volesse dire finché non ho visto le battaglie di Armengar, Highcastle, Sethanon e altre da allora. Quando gli uomini siedono ad ascoltare canzoni su grandi battaglie, ricordano che uomini come loro hanno affrontato pericoli terribili e ne sono usciti vivi, e questo dà loro {f3:speranza.} A volte è l'unica cosa di cui un esercito ha bisogno.
+@ 335531
+> \tMa perché devono dipendere tutti da me? Perché il destino ha voluto che fossi io il menestrello che si trovava a Northwarden?
+@ 335676
+> \tNon ti costringeremo ad andare, Tamney. È la tua vita, la tua decisione. Se scegli di andartene...sono affari tuoi.
+@ 335822
+> \tPotrei chiedervi un favore prima di prendere una decisione definitiva?
+@ 335905
+> \tQualunque cosa, se ti rimetterà sulla strada per Northwarden.
+@ 335993
+> \tNon lontano da qui c'è una grotta conosciuta come le Sale dell'Indovino. Dentro ci sono diverse pietruzze---i geomanti le chiamano pietre del disegno---che possono predire il futuro di un uomo. Se tornate con una, prenderò la mia decisione.
+@ 336252
+> \tGeomanzia! Dovevo immaginallo che te piacevano 'ste fregnacce...Solo un antro modo pe' fà prenne a quarcos'antro le decisioni difficili ar posto tuo!
+@ 336406
+> \tZitto, Patrus. Vedremo che cosa possiamo fare, Tamney.
+@ 336506
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C5_Tamney_the_Minstrel
+@ 336895
+> \tSiete andati alle Sale dell'Indovino? Avete portato una pietra del disegno?
+@ 336986
+> \tNun te agità, Tamney. Li sassi tua scemi li abbiamo presi...Mo' torni a Northwarden coi piedi tua o te ce dovemo trascinà?
+@ 337131
+> \tTornerò da solo dopo...aver studiato la pietra. Dite al Barone Gabot che sarò lì presto. Credo che sarà più sollevato di quanto possiate immaginare.
+@ 337314
+> \tAh sì? E perché?
+@ 337355
+> \tPrima di lasciare il castello, mi ero messo in testa di non andarmene finché non avessi preso almeno qualche provvedimento per sopravvivere. Anche ammesso di sgattaiolare fuori dal castello senza essere notato, restava il problema di come pagarmi il viaggio fino a un rifugio sicuro. Così, dopo una piccola indagine, ho trovato la tesoreria. Era sorvegliata da un tale di nome Corbi, un tipo di cui negli ultimi mesi ho avuto il piacere indiretto di orchestrare gli incontri segreti con una certa ragazza di nome Thea. Una volta convinto che lei lo aspettava, è stato facile infilarmi dentro e afferrare un sacchetto.
+@ 338020
+> \tNon che al Barone manchino poche sovrane d'oro. Credo che al momento abbia altro per la testa.
+@ 338149
+> \tEsattamente quello che pensavo anch'io, ma pare che quello che ho preso al buio valesse parecchio più di qualche dozzina di sovrane. Parecchie {f1}centinaia di più...Quando ho capito che cosa avevo fatto, ho avuto il terrore di tornare.
+@ 338384
+> \tCapisco perché, ma quando il Barone ci ha detto di venire a prenderti non ha fatto parola di denaro scomparso. È del tutto possibile che nessuno si sia ancora accorto dei fondi mancanti. Puoi riportarglieli...
+@ 338612
+> \tNon posso. Anche se li restituisco, il Barone capirà che Corbi ha lasciato il suo posto incustodito perché io facessi razzia. Anche se non posso dire di essermi comportato granché da amico con lui, non voglio tradirlo due volte con lo stesso crimine...A dire il vero, devo farvi una specie di confessione. È lui il motivo per cui vi ho chiesto di recuperarmi le pietre della geomanzia. Non valgono molto, nemmeno per un mercante di gemme, ma si possono usare per farne una bella pietra per una fede nuziale...
+@ 339095
+> \tPer Corbi. Ma certo. Quindi per tutto questo tempo hai pensato di tornare, ma volevi aspettare di poter coprire ogni possibilità.
+@ 339253
+> \tTutte tranne una. Mi chiedevo se poteste prendere il sacchetto di diamanti e tenerlo fino alla fine della battaglia. Così nessuno si fa male e possiamo tutti fare ciò che dobbiamo. Ditegli che li avete presi da un Falco Notturno morto o qualcosa del genere...
+@ 339518
+> \tQuando tornerai al castello è possibile che ti perquisiscano, visto che ti sei comportato in modo un po' strano. Prenderò i diamanti, ma a come dirglielo penserò più tardi. Mi importa solo che torni subito. Abbiamo altre cose da fare per il Duca Martin.
+@ 339830
+> \tFatto. Ci vediamo tutti al castello.
+@ 339893
+> \tNun fà tanto er contento, Tamney. Io e te c'avemo un conto grosso da regolà più tardi. Nun te fà ammazzà mentre torni.
+@ 340083
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C5_Tamney_the_Minstrel_WITH_STONE
+@ 340383
+> \tAvete portato una pietra del disegno?
+@ 340434
+> \tNon le abbiamo ancora trovate. E poi, che cosa pensi di scoprire da questi sassi?
+@ 340540
+> \tSe sopravviverò alla battaglia di Northwarden o no. Se no, devo mandare un messaggio ai miei parenti.
+@ 340659
+> \tE credi davvero che fissare un sasso te lo dirà? È quasi la cosa più stupida che abbia mai sentito.
+@ 340798
+> \tC'ha diritto alle idee stupide. Se vole solo stassene qui ad aspettà che un sasso je dica che pò uscì alla luce der giorno, a me me sta bene. Io dico lasciamolo marcì.
+@ 341002
+> \tNon mi costringerete a decidere umiliandomi, quindi potete anche smetterla, voi due. Sarete anche Seigneur, ma in questo momento ho più rispetto per i sassi che per qualunque cosa abbiate da dire voi due. Addio.
+@ 341240
+> \tTamney, aspetta...
+@ 341305
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C5_Tamney_the_Minstrel_WITHOUT_STONE
+@ 341637
+> \tIl ragazzo ha l'aria di un mago. Ha ricevuto...un'istruzione?
+@ 341737
+> \tDa piccolo ho avuto alcuni precettori---mio padre li faceva venire nel nostro maniero---una volta ho avuto un insegnante di nome Patrus a Tib...
+@ 341881
+> \tAh ah. Un passato notevole, giovane amico.
+@ 341948
+> \tOwyn...ti prego, non dovresti vantarti così. La gente potrebbe pensare che tu sia qualcuno che non sei.\n\tPerché vi interessa l'istruzione di mio nipote, oste? Cercate un precettore per i vostri figli?

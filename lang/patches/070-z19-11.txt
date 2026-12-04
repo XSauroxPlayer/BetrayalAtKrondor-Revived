@@ -1,0 +1,47 @@
+# DIAL_Z19.DDX
+@ 155809
+> \t"Mi sento come una vacca guidata dal mandriano. Gira di qua e di là..."
+@ 155890
+> \t"C'è sempre la possibilità di andare avanti. A parte il dolore, non sembra esserci niente che ci impedisca di proseguire in questa direzione. Ma d'altra parte, potrebbe essere solo un avvertimento di ciò che ci aspetta."
+@ 156117
+> \t"La scelta è tua, Owyn. Possiamo proseguire a sud o tornare indietro. A me è indifferente."
+@ 156237
+> \t"È una specie di perimetro {f3:magico}. Qualcuno vuole impedirci di proseguire in questa direzione..."
+@ 156670
+> \t"La scelta è tua, Owyn. Possiamo proseguire a sud o tornare indietro. A me è indifferente..."
+@ 156773
+> \tOwyn urlò.\n\tUn'ondata di dolore lo martellò, costringendolo in ginocchio. Accanto a lui, Gorath sembrava altrettanto colpito dalla forza magica.
+@ 156961
+> \t"È ancora più...{f3:acuto}{f0}...di ciò che ho provato nel nostro viaggio a Elvandar. Il potere è...{f3:immenso."}
+@ 157085
+> \t"Anche se fosse...{f3:la metà} così doloroso...non so come tu l'abbia sopportato. Sono propenso a tornare indietro..."
+@ 157192
+> \tUna luce esplose nella mente di @4.\n\t{e3:Sfidate gli editti degli dei di Timirianya e mettete in pericolo il bene di tutti. Ora pagherete entrambi per la vostra eresia, savani di un altro mondo...}\n\tPer un momento un'immagine abbagliante gli si formò nella mente---sette colonne di cristallo che scintillavano al sole---e poi il dolore lo attraversò come un fiume, trascinandolo via in un oblio mortale...
+@ 157770
+> \t"Non intendo essere scortese, ma {f1}dove siamo diretti?"
+@ 157862
+> \t"Dobbiamo trovare mia figlia, Gamina! Nelle mie condizioni attuali non riesco a raggiungere la sua mente. Non so dei {f1}vostri viaggi, ma io non sono riuscito a completare la mia ricerca."
+@ 158041
+> \t"Allora continueremo a vagare a casaccio?!"
+@ 158110
+> \t"Non desidero che la nostra ricerca sia a casaccio. Un aiuto potrebbe trovarsi a nord, presso il pilastro di Dhatsavan, Signore dei Portali. Mentre ero prigioniero, la mia mente si concentrava lì..."
+@ 158306
+> \t"Conosciamo il pilastro di cui parlate."
+@ 158367
+> \t"Allora fate strada, amico mio..."
+@ 158440
+> \t"{e3:'Cerca gli antichi tesori dei Valheru?'} Non capisco..."
+@ 158560
+> \t"Immagino che tu {f1}capisca che questo luogo non è {f1}sempre stato com'è ora. A un certo punto, quando Gamina sarà al sicuro, chiedi pure di più.\n\tPer ora basta sapere che quando i Valheru lasciarono questa terra, si lasciarono dietro anche qualcos'{f1}altro. Qualunque cosa sia, sarà sepolta, come le loro rovine. Per essere rimasta intatta per tanti anni, dev'essere stata protetta da una qualche difesa magica... forse prodotta dai Pilastri."
+@ 159043
+> \t"Owyn e io abbiamo avuto la {f1}sfortuna di imbatterci in una strana difesa concentrata nell'angolo sud-occidentale dell'isola."
+@ 159185
+> \t"Non giudicare in fretta, forse avete avuto {f1}fortuna. Ora sappiamo qual è il luogo che dobbiamo raggiungere presto. Questa volta le difese non ci faranno del male."
+@ 159357
+> \t"Gorath e io non ci siamo mai imbattuti in difese del genere, qui."
+@ 159439
+> \t"Nella mia ricerca sono riuscito a coprire tutta l'isola tranne l'estremità meridionale. Dovremmo cominciare da lì..."
+@ 159557
+> \t"Abbiamo esplorato l'estremità sud-orientale dell'isola, quindi resta solo..."
+@ 159648
+> \t"Preparatevi. Andiamo verso sud-ovest."

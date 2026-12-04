@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 114826
+> \tMagnifico. Quando comincio?
+@ 114881
+> \tTenente Aaron! Ho una nuova recluta che vorrei assegnaste...
+@ 114974
+> \tEra tardi.\n\tSoffiandosi calore nelle mani a coppa, James camminava avanti e indietro sulle lastre di pietra velate di brina tra la postierla e le porte del cortile, guardando nel buio oltre il castello. Nella nebbia non si muoveva niente. Come il mondo dentro le mura, le cose sembravano estremamente ordinate. Troppo ordinate. Perfino a Krondor il controllo del Principe era tutt'altro che completo, con l'Uomo Retto che comandava nelle fogne e furfanti di ogni risma che dettavano legge nei quartieri più poveri. Qui, era come se il mondo fuori Northwarden semplicemente non esistesse se non come lo dettava il Barone Gabot ai suoi uomini. Sarebbe stato fin troppo facile per una forza esterna approfittare della rigidità con cui comandava i suoi uomini.\n\t"È ora che Jimmy Manolesta faccia qualcosa fuori orario," borbottò James, scalando senza fatica il muro del cortile. Sistemandosi in una macchia d'ombra, fissò lo sguardo sul cortile sottostante e incrociò le braccia sul petto. Ora era il momento del vero turno di guardia...
+@ 116015
+> \tSarei molto interessato a sapere perché hai ritenuto necessario farmi svegliare nel cuore della notte.
+@ 116144
+> \tSarebbe stato meglio se fossi venuto quando ti ho chiamato. I tuoi turni di guardia sono del tutto inadeguati, Barone. Ieri notte, mentre ero di guardia, ho deciso di cambiare un po' l'orario per vedere che cosa succedeva. Quando ho sorvegliato la porta del cortile mentre avrei dovuto essere dall'altra parte del castello, ho notato un soldato che passava un biglietto a un altro uomo che aspettava fuori dalla porta del castello. Qualche minuto dopo, quando mi sono spostato dal lato opposto, ho visto di nuovo qualcuno che cercava di rubare un portadolore dall'armeria del castello. L'ho fermato, naturalmente. Ci sono stati diversi altri casi.
+@ 116763
+> \tE il biglietto passato dalla porta del cortile?
+@ 116828
+> \tInnocuo. Una lettera d'amore di un soldato acquartierato qui, di nome Corbi, a una ragazza di nome Thea.\n\tQui sei diventato troppo irreggimentato. I tuoi turni si conoscono fuori dal castello, molto probabilmente rivelati da una spia che lavora dentro queste stesse mura. Ti esorto a prendere maggiori precauzioni e a riesaminare il tuo personale. Potrebbe essere la rovina di questo castello.
+@ 117192
+> \tLo...prenderò in considerazione.\n\tNel frattempo, ti chiedo di accettare qualcosa in segno di gratitudine. C'è un'Armatura Euliliko che non mi serve più. Se vuoi, puoi prenderla. Per me non fa differenza.
+@ 117470
+> \tVisto che non sembri volere il mio aiuto, ritiro l'offerta.
+@ 117547
+> \tPrendo nota, Seigneur.
+@ 117805
+> \tSapete qualcosa sul lanciare incantesimi?
+@ 117867
+> \tNe so un pochino, anche se Fratello Dominic ne sa più di me. Appena avrà finito i suoi studi sui codici civili queghiani, sono certo che sarà felicissimo di sedersi a parlarne con te. Credo che gli ci vorranno solo altri due o tre mesi...
+@ 118167
+> \tTemo che non abbiamo due o tre mesi da aspettare. Perché non lasciamo in pace il fratello, nipote?
+@ 118287
+> \tSu, su, su! Non scoraggiate il ragazzo dal fare domande, o avrà paura di chiedere qualunque cosa. Credo di poter trovare un po' di tempo per insegnargli qualcosa sulla concentrazione, se potete spendere qualche sovrana, diciamo cinquanta. Va bene a tutti?
+@ 118659
+> \tPiù che bene. Da dove cominciamo?
+@ 118720
+> \tAh, uno studente entusiasta! Delizioso. Sarà un piacere insegnargli...
+@ 118817
+> \tOwyn impallidì.\n\tGli era stato assegnato un compito abbastanza semplice: lanciare un incantesimo telecinetico per avvicinare la sua sacca. Invece la sacca era rimasta ostinatamente ferma, mentre Fratello Marc era stato scagliato all'indietro tra i suoi raccolti ben curati.\n\t"State bene?" ansimò Owyn. "Non volevo che succedesse."\n\t"Ti affidi ancora agli occhi." Fratello Marc sospirò, togliendosi dal viso uno stelo di granturco mentre si rimetteva in piedi a fatica. "Concentrati. Se mai ti trovassi in una situazione in cui non puoi vedere ciò su cui agisci, tutti gli incantesimi del mondo non ti servirebbero a niente. Invece di cercare di vedere il bersaglio, cerca di sentirlo. Ora riproviamo. So che prima o poi lo imparerai..."\n\t"Non abbiamo più tempo da perdere," disse @0. "Perché non raccogli le tue cose, Owyn, così ci prepariamo a partire?"\n\tDi nuovo in piedi, Fratello Marc andò a consolare l'allievo avvilito, dandogli pacche rassicuranti sulla spalla. "Ricorda, senti il bersaglio. È questa la chiave. Fino ad allora, ti suggerisco di fare una buona scorta di Concentrato di Lewton per aiutarti negli esercizi."
+@ 119985
+> \tÈ un'offerta più che generosa, Fratello Marc, ma mio nipote spesso parla quando non è il suo turno. Al momento non possiamo davvero permettercelo.
+@ 120150
+> \tAh, be'. Magari un'altra volta.
+@ 120240
+> \tDavvero, abbiamo altre cose da fare. Apprezziamo comunque l'offerta.
+@ 120339
+> \tSe cambiate idea, l'offerta resta valida.
+@ 120463
+> \tCi sono pericoli sulla strada da qui a sud verso Krondor? Abbiamo una certa fretta e non vorrei incappare in ritardi inattesi.
+@ 120628
+> \tNon ho sentito lamentele dai viaggiatori passati di qui nelle ultime settimane. Non credo che i mercenari che si sono fermati a parlare con Fratello Dominic ne abbiano detto qualcosa.
+@ 120845
+> \tMercenari? Non sono mica di qualche squadra di arruolamento queghiana, vero?
+@ 120923
+> \tNon che io sappia, no. Questi sono sbarcati appena a sud di Questor's View da una nave chiamata Foamspinner. Visto quanto vanno su e giù per la strada, ho pensato che fossero in licenza a terra.
+@ 121135
+> \tErano in molti?
+@ 121180
+> \tIn molti? Se li metteste in fila testa contro piedi, immagino che potreste attraversare gli Stretti dell'Oscurità senza bagnarvi i piedi. Pare che una di quelle galee queghiane possa trasportare un villaggio intero da un posto all'altro!
+@ 121470
+> \tE quando arriverà la tempesta? Ci preoccupa un po' trovare un posto dove stare per non inzupparci.
+@ 121604
+> \tTempesta? È la prima volta che sento parlare di una simile perturbazione meteorologica. Fratello Gierom non me ne ha parlato prima che lasciassi l'abbazia stamattina.
+@ 121775
+> \tStrano. Abbiamo incontrato un signore di nome Rowe che ha detto che i fratelli dell'Abbazia avevano previsto una tempesta.
+@ 121907
+> \tMi chiedo perché vi abbia detto una cosa simile. Certo, da quando gli è morta la moglie si comporta in modo strano. Una tragedia terribile, e capitata proprio quando ha dovuto rinunciare alla sua fattoria. Mi dispiace proprio per quella povera vecchia anima.
+@ 122212
+> \tMio nonno mi raccontava storie sulle camere sotto Sarth che, diceva, un tempo facevano parte di una ricca miniera dei nani. La chiamava Mac Boogalan...Borgu...
+@ 122397
+> \tMac Bourgalan Dok, credo che si chiamasse, sì. Un tempo era una miniera di smeraldi davvero impressionante.
+@ 122522
+> \tDiceva che potrebbero esserci ancora gallerie collegate a quelle proprio sotto l'Abbazia. Se avete qualcuna delle vecchie mappe o degli atti dei nani, potremmo riuscire a entrare dalla vecchia miniera.
+@ 122740
+> \tPurtroppo al momento quelle mappe non sono nelle mani dei Fratelli di Sarth. Le abbiamo date all'esattore aggiunto che abita a Eggley, un tale di nome Stellan. Mi risulta che ci fosse una certa confusione su quanto si potesse tassare l'Abbazia per via del suo legame con quelle vecchie miniere.\n\tSe gli parlate, sono certo che potrebbe mostrarvi quei documenti. Almeno sembra un modo per poter rientrare nell'abbazia!
+@ 123260
+> \tA dire il vero speravo che poteste scovare qualcosa sulla magia, un rotolo magari...
+@ 123371
+> \tL'altro giorno stavo catalogando un rotolo che potrebbe interessarvi. Mi pare che si intitolasse {f1}Fuoco del Cielo. Posso andare a scovarvelo, per un ragionevole compenso di 100 sovrane per il ritrovamento. Devo correre a cercarlo?
+@ 123696
+> \tD'accordo. Dobbiamo aspettare qui o...
+@ 123750
+> \tA Fratello Anthony non piace avere troppa gente nelle Cripte allo stesso tempo. Disturba chi cataloga e trascrive. Ci metterò poco...
+@ 123938
+> \tAttesero.\n\tQuando ormai sembrava che il sacerdote non sarebbe mai tornato, comparve che scendeva ondeggiando dalla collina, con una pergamena legata da nastri infilata sotto un braccio. Riscosso da Owyn il denaro che gli spettava, consegnò allegramente il rotolo.
+@ 124264
+> \tMi dispiace, sono un po' corto. Temo che non potrò comprare il rotolo, dopotutto.
+@ 124348
+> \tNon vedo proprio che cosa c'entri la vostra statura con la possibilità di comprare! \n\tEhm...perdonatemi, gioco di parole insopportabile. A volte non riesco a trattenermi.
+@ 124550
+> \tBe', non pensavo proprio di pagare. Pensavo che, visto che siete dediti al sapere, be'...
+@ 124684
+> \tAnche i Fratelli di Ishap devono mangiare, anche se tutti noi siamo d'accordo con l'idea che il sapere dovrebbe essere gratuito per tutti. Forse quando avrete messo insieme qualche sovrana potremo riparlarne.
+@ 124934
+> \tAvreste qualcosa all'Abbazia sulla Gilda della Morte? Per quel che ricordo di quando visitai la vostra abbazia anni fa, la vostra collezione di libri era molto vasta. Volevo scoprire come mai alcuni di loro diventano Sicari Neri.
+@ 125191
+> \tNon serve cercare nelle cripte. Molti di loro adorano Kahooli, che a volte concede loro uno stato quasi immortale in cambio della totale dedizione al dio della vendetta. Ci è voluto molto tempo per imparare gli incantesimi che impediscono a un Falco Notturno di risorgere dalla morte.
+@ 125475
+> \tC'è un incantesimo? Pensavamo che bisognasse fare a pezzi il corpo e bruciarlo fino in fondo...
+@ 125575
+> \tUna soluzione sgradevole, e lunga. Dopo la fine della Grande Insurrezione, quando i moredhel tornarono a casa, riuscimmo a lavorare con i sacerdoti di Lims-Kragma per creare un incantesimo che impedisse a un Falco Notturno di diventare un Sicario Nero, o che tenesse a terra un Sicario Nero una volta ucciso. Se volete, probabilmente posso scovarvi l'incantesimo nelle Cripte. Vi interessa? Il compenso sarà di cento sovrane.
+@ 126083
+> \tVisto che potrei imbattermi presto nella Gilda della Morte, credo che sarebbe un investimento saggio.
+@ 126201
+> \tFarò il più in fretta possibile. Vi prego, aspettate qui.

@@ -1,0 +1,29 @@
+# C61.BOK
+
+@ p0.0
+< {s1}ug concentrated on the storm.
+> {s1}ug si concentrò sulla tempesta.
+
+@ p0.1
+< {s1}Whitecaps curled on the face of the Bitter Sea as furious jags of lightning slashed down from a darkening sky. Far off, the wobbling sails of ships leapt in the troughs of grey waves, struggling desperately against winds that threatened to shear them into ragged scraps. Fishermen and frenzied ship masters busied themselves along Krondor's docks as they raced to batten down flapping hatches and prevent unsecured goods from pitching into the churning seas. Everywhere there were planks and hammers and ropes, but among the workers not a soul dared utter a word.
+> {s1}Creste di schiuma si arricciavano sulla superficie del Mare Amaro mentre furiosi zigzag di fulmini squarciavano un cielo sempre più scuro. In lontananza le vele traballanti delle navi balzavano tra gli avvallamenti delle onde grigie, lottando disperatamente contro venti che minacciavano di ridurle a brandelli. Pescatori e capitani frenetici si affannavano lungo i moli di Krondor, correndo a chiudere i boccaporti che sbattevano e a impedire che le merci non legate finissero nel mare in tumulto. Ovunque c'erano assi, martelli e funi, ma tra i lavoratori nessuno osava dire una parola.
+
+@ p0.2
+< {s1}Wrongness. Pug sensed it as clearly as he smelled the salt in the air, and felt the hardwood railing under his hand. What had begun three days ago as a seemingly weak summer squall was intensifying into a threshing eye of violence. Within hours it would make landfall, doubtless bruising the livelihoods of many coastal towns, Krondor among them.{s5}
+> {s1}Qualcosa di sbagliato. Pug lo avvertiva con la stessa chiarezza con cui sentiva il sale nell'aria e il legno duro della ringhiera sotto la mano. Quella che tre giorni prima era cominciata come un debole temporale estivo si stava trasformando in un occhio vorticoso di violenza. Entro poche ore avrebbe toccato terra, colpendo senza dubbio i mezzi di sostentamento di molte città costiere, Krondor compresa.{s5}
+
+@ p0.3
+< {s5}Perhaps it can be tamed{s1}{s1}, Pug thought, his face twisting into a frown.{s5}{s5} More of a Lesser Path affair but it should be simple enough...{s1}
+> {s5}Forse si può domare{s1}{s1}, pensò Pug, il volto contratto in una smorfia.{s5}{s5} È più una faccenda del Sentiero Minore, ma dovrebbe essere abbastanza semplice...{s1}
+
+@ p0.4
+< {s1}Even as he extended his hand the image of another storm formed in his mind unbidden, a terrifying storm that had raged over his head as he came into the greatness of his power in a far distant Empire called Tsuranuanni, a storm that had tested his right to be a member of the alien Assembly of Magicians, a storm that had rent open the heavens and forever set him apart from other mortal men.
+> {s1}Proprio mentre tendeva la mano, nella sua mente si formò, non richiesta, l'immagine di un'altra tempesta, una tempesta terrificante che aveva infuriato sopra la sua testa quando era giunto alla pienezza del suo potere in un lontanissimo Impero chiamato Tsuranuanni, una tempesta che aveva messo alla prova il suo diritto di essere membro dell'aliena Assemblea dei Maghi, una tempesta che aveva squarciato i cieli e lo aveva separato per sempre dagli altri uomini mortali.
+
+@ p0.5
+< {s1}Energy leapt from Pug's outstretched fingers into the heart of the storm, exploding within it a glorious rainbow pattern that illuminated the clouds in a throbbing elemental display. Greenish bands of color danced the sky as the wind began to abate, the torrential rains quickly softening to a mild patter as blue blasts of energy moved between sea and sky. Gently the ocean stilled of its own accord.
+> {s1}L'energia balzò dalle dita tese di Pug nel cuore della tempesta, facendovi esplodere un glorioso disegno iridato che illuminò le nubi in uno spettacolo elementale pulsante. Bande di colore verdastro danzarono nel cielo mentre il vento cominciava a calare, e la pioggia torrenziale si addolcì presto in un lieve picchiettio mentre lampi azzurri di energia correvano tra mare e cielo. Dolcemente l'oceano si placò da sé.
+
+@ p0.6
+< {s1}Satisfied the threat was reduced, Pug discontinued the spell with a slicing gesture and stepped back to watch the storm's progress. The sight eased his mind and allowed him time to mull over a series of issues, not the least of which was the ruined vacation that he, his wife Katala and daughter Gamina, had intended on making in Krondor, but like a lodestone to metal he found his thoughts returning again and again to recollections of the Empire...
+> {s1}Soddisfatto che la minaccia fosse ridotta, Pug interruppe l'incantesimo con un gesto tagliente e fece un passo indietro per osservare l'evolversi della tempesta. Quella vista gli calmò la mente e gli concesse il tempo di rimuginare su varie questioni, non ultima la vacanza rovinata che lui, sua moglie Katala e la figlia Gamina avevano progettato di fare a Krondor; ma come metallo attratto da una calamita, i suoi pensieri tornavano ancora e ancora ai ricordi dell'Impero...

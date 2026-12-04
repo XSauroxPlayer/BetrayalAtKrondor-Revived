@@ -1,0 +1,17 @@
+# REQ_SAVE.DAT
+
+@ 0
+< Remove Directory
+> Elimina cartella
+
+@ 17
+< Remove Game
+> Elimina partita
+
+@ 29
+< Save
+> Salva
+
+@ 34
+< Cancel
+> Annulla

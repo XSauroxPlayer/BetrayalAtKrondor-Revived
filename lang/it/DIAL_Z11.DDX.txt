@@ -1,0 +1,5 @@
+# DIAL_Z11.DDX
+
+@ 10
+< Transport through these sewers is strictly prohibited!  Official Kingdom business only! - Swordmaster Corby -
+> Il transito in queste fogne è severamente vietato! Solo per affari ufficiali del Regno! - Maestro d'armi Corby -

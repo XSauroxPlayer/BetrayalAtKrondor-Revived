@@ -1,0 +1,381 @@
+# DIAL_Z27.DDX
+
+@ 450
+< \tThis is {f1}not the direction we should be going. Let's head back the other way.
+> \tQuesta {f1}non è la direzione giusta. Torniamo dall'altra parte.
+
+@ 538
+< \tThe pass was empty.\n\t"It's a five day journey if the sign is to be believed," @4 remarked. "It would also be an excellent place to stage an ambush. Think we should take the chance?"
+> \tIl passo era deserto.\n\t"Se c'è da credere al cartello, sono cinque giorni di viaggio," osservò @4. "Sarebbe anche un posto eccellente per un'imboscata. Pensi che dovremmo rischiare?"
+
+@ 750
+< \tDays passed.\n\tDisliking the exposed feeling created by the defile, they moved quickly during the nights and left the days to resting under rocky overhangs and listening for assassin's footsteps. At last, foot sore and road weary, they emerged near the coast of the Bitter Sea.
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino alla costa del Mare Amaro.
+
+@ 1047
+< \tThe pass ahead was empty.\n\t"It's a two day journey if the sign is to be believed," @5 remarked. "Think we should attempt it?"
+> \tIl passo davanti a loro era deserto.\n\t"Se c'è da credere al cartello, sono due giorni di viaggio," osservò @5. "Pensi che dovremmo tentare?"
+
+@ 1203
+< \tThe trip was {f3:dull.}\n\tWith only the occasional cold draft to chill their bones as they moved through the pass, it was a relief to finally feel the more temperate winds typical to the southern reaches of the Kingdom...
+> 
+
+@ 1440
+< \t@5 stared down the pass.\n\t"If I recall my geography, this road skirts between the High Wold and the Teeth of the World," he said. "Ultimately it leads past the northern garrisons at Highcastle and Northwarden. What do you think? Do we take this path?"
+> \t@5 guardò giù per il passo.\n\t"Se ricordo bene la geografia, questa strada passa tra l'High Wold e i Denti del Mondo," disse. "Alla fine porta oltre le guarnigioni settentrionali di Highcastle e Northwarden. Che ne pensi? Prendiamo questa strada?"
+
+@ 1722
+< \tDays passed.\n\tTo the north the mountains undulated like the scales of a great dragon, sloping ever higher as the Thunderhell Steppes gave way to the even more majestic range of the Teeth of the World. To the south, the mountains flattened out, becoming eventually a wide plain called the High Wold, which stretched south and curled at the feet of a minor range of hills...
+> \tPassarono i giorni.\n\tA nord i monti ondeggiavano come le scaglie di un grande drago, sempre più alti mentre le Steppe di Thunderhell lasciavano il posto alla catena ancora più maestosa dei Denti del Mondo. A sud i monti si appiattivano, diventando infine un'ampia pianura chiamata High Wold, che si stendeva verso sud e si arricciava ai piedi di una catena minore di colline...
+
+@ 2115
+< \t@4 shook his head.\n\t"The cold will kill us if the moredhel don't," he said, "It's like Finn said, we'll have to consider the Inclindel blocked for the time being."
+> \t@4 scosse la testa.\n\t"Se non ci uccidono i moredhel, ci ucciderà il freddo," disse. "Come diceva Finn, per ora dovremo considerare chiuso l'Inclindel."
+
+@ 2289
+< \tA sulphurous stench was in the wind.\n\t"This must be the Mac Mordain Cadal," @4 said, his eyes glazing as he lost himself in thought. "I knew that it was somewhere close. As I recall {f1}Mac is dwarven for mine or cave or something like that. Now considering the dwarves are no friends of the moredhel, they might be of some assistance to us, assuming they don't take exception to Gorath here. Do we investigate or not?"
+> \tNel vento c'era un fetore di zolfo.\n\t"Questo dev'essere il Mac Mordain Cadal," disse @4, lo sguardo perso nei suoi pensieri. "Sapevo che era qui vicino. Se ricordo bene, {f1}Mac in nanico vuol dire miniera o caverna o qualcosa del genere. Visto che i nani non sono amici dei moredhel, potrebbero esserci d'aiuto, sempre che non abbiano niente da ridire su Gorath. Andiamo a vedere o no?"
+
+@ 2736
+< \tThe tunnels were damp.\n\tThough the silver seamed earthen roof which stretched over their heads was tall enough that they didn't have to crouch, @4 felt hemmed in by the shaft. He was privately thankful the dwarves were larger than they were often given credit for in the legends...
+> \tLe gallerie erano umide.\n\tAnche se la volta di terra venata d'argento sopra le loro teste era abbastanza alta da non doversi chinare, @4 si sentiva soffocare nel cunicolo. Dentro di sé era grato che i nani fossero più alti di quanto si dicesse nelle leggende...
+
+@ 3038
+< \t@4 shook his head.\n\t"The cold will kill us if the moredhel don't," he said, "It's like Finn said, we'll have to consider the Inclindel blocked for the time being."
+> 
+
+@ 3212
+< \tThe road was littered with rocks.\n\tInstinctively he knew that they had simply fallen from the sides of the rocky defile which now faced them, but a part of him entertained the notion that perhaps they had fallen onto the roadbed when someone had scrambled {f1}up the cliffs to await their party.\n\t"If we head to the north, there's always the possibility the moredhel will have more assassins waiting for us," @4 said. "Do we risk it?"
+> \tLa strada era disseminata di sassi.\n\tD'istinto sapeva che erano semplicemente caduti dai fianchi della gola rocciosa che ora avevano davanti, ma una parte di lui considerava l'idea che fossero finiti sulla strada mentre qualcuno si arrampicava {f1}su per le pareti ad aspettare il loro gruppo.\n\t"Se andiamo a nord, c'è sempre la possibilità che i moredhel abbiano altri assassini ad aspettarci," disse @4. "Rischiamo?"
+
+@ 3674
+< \tDays passed.\n\tDisliking the exposed feeling created by the defile, they moved quickly during the nights and left the days to resting under rocky overhangs and listening for assassin's footsteps. At last, foot sore and road weary, they emerged near the town of Zun.
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino al paese di Zun.
+
+@ 3959
+< \tThe road was littered with rocks.\n\tInstinctively he knew that they simply fallen from the sides of the rocky defile which now faced them, but a part of him entertained the notion that perhaps they had fallen onto the roadbed when someone had scrambled {f1}up the cliffs to await them.\n\t"If we head to the north, there's always the possibility the moredhel will have more assassins waiting for us," @4 said. "Do we risk it?"
+> \tLa strada era disseminata di sassi.\n\tD'istinto sapeva che erano semplicemente caduti dai fianchi della gola rocciosa che ora avevano davanti, ma una parte di lui considerava l'idea che fossero finiti sulla strada mentre qualcuno si arrampicava {f1}su per le pareti ad aspettarli.\n\t"Se andiamo a nord, c'è sempre la possibilità che i moredhel abbiano altri assassini ad aspettarci," disse @4. "Rischiamo?"
+
+@ 4410
+< \tDays passed.\n\tDisliking the exposed feeling created by the defile, they moved quickly during the nights and left the days to resting under rocky overhangs and listening for assassin's footsteps. At last, foot sore and road weary, they emerged near the town of Hawk's Hollow.
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino al paese di Hawk's Hollow.
+
+@ 4705
+< \tThe road lead east.\n\tHalting for a moment to ponder his options, @4 stared off in the direction of the Kingdom's populated heartland. "We'll pass through Malac's Cross or Sethanon if we head this way. Think that's the best idea?"
+> \tLa strada portava a est.\n\tFermandosi un momento a valutare le possibilità, @4 guardò verso il cuore popoloso del Regno. "Se andiamo da questa parte passeremo per Malac's Cross o Sethanon. Pensate che sia l'idea migliore?"
+
+@ 4965
+< \tThe landscape flattened.\n\tSlowly the hills and trees began to thin, far more sparse in the grassy midlands of the Kingdom...
+> \tIl paesaggio si fece pianeggiante.\n\tA poco a poco colline e alberi cominciarono a diradarsi, molto più radi nelle erbose terre centrali del Regno...
+
+@ 5110
+< \tThe passage was blocked.\n\t"Let's move back the other way," @4 said. "Looks as if this entrance is closed for good."
+> \tIl passaggio era bloccato.\n\t"Torniamo dall'altra parte," disse @4. "Sembra che questo ingresso sia chiuso per sempre."
+
+@ 5236
+< \tThe road lead west.\n\t"Krondor's another 4 days from here by my guess," @4 said, thinking aloud. "Anyone think of a good reason {f1}not to go this way?"
+> \tLa strada portava a ovest.\n\t"A occhio e croce Krondor è a altri 4 giorni da qui," disse @4, pensando ad alta voce. "Qualcuno ha un buon motivo per {f1}non andare da questa parte?"
+
+@ 5415
+< \tThe trip was {f3:dull.}\n\tWith only the occasional cold draft to chill their bones as they moved through the pass, it was a relief to finally feel the more temperate winds typical to the southern coastal reaches of the Kingdom...
+> 
+
+@ 5660
+< \tOwyn was whistling.\n\tSuddenly aware his travelling companion had grown irrepressibly cheerful over the last few miles, @0 turned and favored the squire with an inquisitive stare. "Why the sudden lift in your spirits?"\n\t"Unless I'm mistaken, we're heading towards my uncle Corvalis' estates in Cavall Keep, assuming we keep heading this way. We {f3:are} going that direction aren't we?"
+> \tOwyn fischiettava.\n\tAccorgendosi d'un tratto che il compagno di viaggio era diventato irrefrenabilmente allegro nelle ultime miglia, @0 si voltò e rivolse allo scudiero uno sguardo interrogativo. "Come mai questo improvviso buonumore?"\n\t"Se non sbaglio, stiamo andando verso le terre di mio zio Corvalis a Cavall Keep, se continuiamo da questa parte. {f3:Stiamo} andando da quella parte, vero?"
+
+@ 6082
+< \tOwyn talked as they travelled.\n\tPointing out familiar geographical features, he related a good deal of history about the region's history as they attempted to ford a small river. Soon, they found themselves back upon a major road...
+> \tOwyn chiacchierava durante il viaggio.\n\tIndicando luoghi a lui familiari, raccontò un bel po' della storia della regione mentre cercavano di guadare un fiumiciattolo. Presto si ritrovarono su una strada principale...
+
+@ 6335
+< \tThe road lead south.\n\tHalting for a moment to ponder his options, @4 stared off in the direction of the Kingdom's populated heartland. "We'll pass through Malac's Cross or Sethanon if we head this way. Think that's the best idea?"
+> \tLa strada portava a sud.\n\tFermandosi un momento a valutare le possibilità, @4 guardò verso il cuore popoloso del Regno. "Se andiamo da questa parte passeremo per Malac's Cross o Sethanon. Pensate che sia l'idea migliore?"
+
+@ 6596
+< \tThe landscape flattened.\n\tSlowly the hills and trees began to thin, far more sparse in the grassy midlands of the Kingdom than in the region from which they'd just come...
+> \tIl paesaggio si fece pianeggiante.\n\tA poco a poco colline e alberi cominciarono a diradarsi, molto più radi nelle erbose terre centrali del Regno che nella regione da cui erano appena arrivati...
+
+@ 6788
+< \t@4 legs ached.\n\tIt seemed that he'd been walking for eternity, and the long stretch of road which led to the north did nothing for his enthusiasm. "We can keep going this way, or we can turn about. Keep going?"
+> \tA @4 dolevano le gambe.\n\tGli sembrava di camminare da un'eternità, e il lungo tratto di strada che portava a nord non faceva nulla per il suo entusiasmo. "Possiamo andare avanti o tornare indietro. Proseguiamo?"
+
+@ 7029
+< \tSnow capped the mountains.\n\t@4 motioned for a temporary halt as they came through the pass into their new surroundings. Vaguely he could sense the cold that was coming down from the north and could imagine it would be even colder on the other side of the Teeth of the World...
+> \tLa neve copriva le cime dei monti.\n\t@4 fece cenno di fermarsi un momento mentre uscivano dal passo nel nuovo paesaggio. Sentiva vagamente il freddo che scendeva da nord e immaginava che dall'altra parte dei Denti del Mondo sarebbe stato ancora più gelido...
+
+@ 7326
+< \tThe road was littered with rocks.\n\tInstinctively he knew that they simply fallen from the sides of the rocky defile which now faced them, but a part of him entertained the notion that perhaps they had fallen onto the roadbed when someone had scrambled {f1}up the cliffs to await their party.\n\t"If we head to the west, there's always the possibility the moredhel will have more assassins waiting for us," @4 said. "Do we risk it?"
+> \tLa strada era disseminata di sassi.\n\tD'istinto sapeva che erano semplicemente caduti dai fianchi della gola rocciosa che ora avevano davanti, ma una parte di lui considerava l'idea che fossero finiti sulla strada mentre qualcuno si arrampicava {f1}su per le pareti ad aspettare il loro gruppo.\n\t"Se andiamo a ovest, c'è sempre la possibilità che i moredhel abbiano altri assassini ad aspettarci," disse @4. "Rischiamo?"
+
+@ 7783
+< \tDays passed.\n\tDisliking the exposed feeling created by the defile, they moved quickly during the nights and left the days to resting under rocky overhangs and listening for assassin's footsteps. At last, foot sore and road weary, they emerged near the town of Tyr-Sog.
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino al paese di Tyr-Sog.
+
+@ 8072
+< \tOwyn was whistling.\n\tSuddenly aware his travelling companion had grown irrepressibly cheerful over the last few miles, @0 turned and favored the squire with an inquisitive stare.\n\t"Why the sudden lift in your spirits?" @0 asked.\n\t"We're heading towards my uncle Corvalis' estates in Cavall Keep, assuming we keep heading this way. We {f3:are} going that direction aren't we?"
+> \tOwyn fischiettava.\n\tAccorgendosi d'un tratto che il compagno di viaggio era diventato irrefrenabilmente allegro nelle ultime miglia, @0 si voltò e rivolse allo scudiero uno sguardo interrogativo.\n\t"Come mai questo improvviso buonumore?" chiese @0.\n\t"Stiamo andando verso le terre di mio zio Corvalis a Cavall Keep, se continuiamo da questa parte. {f3:Stiamo} andando da quella parte, vero?"
+
+@ 8484
+< \tOwyn talked as they travelled.\n\tPointing out familiar geographical features, he related a good deal of history about the region's history as they pushed through a hedgerow. Soon, they found themselves back upon a major road...
+> \tOwyn chiacchierava durante il viaggio.\n\tIndicando luoghi a lui familiari, raccontò un bel po' della storia della regione mentre si facevano strada attraverso una siepe. Presto si ritrovarono su una strada principale...
+
+@ 8731
+< \tThe wind howled.\n\tEyeing the gap which was the mouth of Northwarden pass, James turned to Locklear and clapped him on the back. "So, how about a little fun old friend?"\n\t"You know, I've lost friends every time I've gone into the Northlands," Locklear replied coldly. "Bronwynn, Captain Moyiet..."\n\tJames nodded. "Sounds to me you've got something to pay them back for then. What do you say we go stir up trouble with Delekhan's troops in the Northlands?"
+> \tIl vento ululava.\n\tGuardando la gola che segnava l'imbocco del passo di Northwarden, James si voltò verso Locklear e gli diede una pacca sulla spalla. "Allora, che ne dici di divertirci un po', vecchio mio?"\n\t"Sai, ogni volta che sono andato nelle Terre del Nord ho perso degli amici," rispose freddo Locklear. "Bronwynn, il capitano Moyiet..."\n\tJames annuì. "Allora mi sembra che tu abbia qualche conto da regolare. Che ne dici se andiamo a dare fastidio alle truppe di Delekhan nelle Terre del Nord?"
+
+@ 9216
+< \tThey marched in silence.\n\tFearing that the sound of their Kingdom speech would carry in the cold, they moved as quickly as possible through the treacherous Northwarden pass, each steeling himself for the difficulties that lay ahead as they surveyed the snow covered landscape...
+> \tMarciavano in silenzio.\n\tTemendo che il suono della loro lingua del Regno si propagasse nel freddo, attraversarono il più in fretta possibile l'insidioso passo di Northwarden, ciascuno preparandosi alle difficoltà che li attendevano mentre osservavano il paesaggio coperto di neve...
+
+@ 9515
+< \t@4 shook his head.\n\t"The freezing snow will kill us if the moredhel don't," he said, "We'll have to consider Cutter's Gap blocked for the time being."
+> \t@4 scosse la testa.\n\t"Se non ci uccidono i moredhel, ci ucciderà la neve gelata," disse. "Per ora dovremo considerare chiuso il Cutter's Gap."
+
+@ 9676
+< \tMist floated in the pass.\n\t"This road leads through the Dimwood forest," @4 said. "It might be a good way to keep our passage concealed from prying eyes. Think we should go this way?"
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada attraversa la foresta del Dimwood," disse @4. "Potrebbe essere un buon modo per nascondere il nostro passaggio agli occhi indiscreti. Pensi che dovremmo andare da questa parte?"
+
+@ 9890
+< \tThey moved south.\n\tFor days they moved in mist, the moisture soaking into their clothes and chilling them by night. When at last the mountains sloped downward, the fog lifted and they found themselves standing at the edge of a great wood...
+> \tAndarono verso sud.\n\tPer giorni camminarono nella nebbia, con l'umidità che inzuppava gli abiti e li gelava di notte. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+
+@ 10151
+< \tThe door was unlocked.\n\tCracking it open, @4 peered into the formless darkness of the shaft. When no one replied to his shouted greetings, he turned to @0. "No one down there," @4 said. "Might be interesting to take a look around. Feel like blundering around in the dark for a few minutes?"
+> \tLa porta non era chiusa a chiave.\n\tSocchiudendola, @4 scrutò nell'oscurità informe del pozzo. Quando nessuno rispose ai suoi saluti gridati, si voltò verso @0. "Laggiù non c'è nessuno," disse @4. "Potrebbe essere interessante dare un'occhiata. Ti va di andare a tentoni al buio per qualche minuto?"
+
+@ 10472
+< \tAn hour passed.\n\tAfter moving through a long stairwell that seemed to twist and wind in unexpected directions, they found themselves standing on an earthen floor...
+> \tPassò un'ora.\n\tDopo aver percorso una lunga scala che sembrava torcersi e girare in direzioni inaspettate, si ritrovarono su un pavimento di terra battuta...
+
+@ 10657
+< \t@4 shook his head.\n\t"I don't like the idea of going this way," he said, "We can't accomplish anything that far north. All that is up there is controlled completely by Moredhel, and we would be walking straight into the enemy's hands."
+> \t@4 scosse la testa.\n\t"Non mi piace l'idea di andare da questa parte," disse. "Così a nord non possiamo concludere nulla. Lassù tutto è completamente in mano ai Moredhel, e finiremmo dritti nelle mani del nemico."
+
+@ 10902
+< \t@4 shook his head.\n\t"I don't like the idea of going this way," he said, "We can't accomplish anything that far north. All that is up there is controlled completely by Moredhel, and we would be walking straight into the enemy's hands."
+> 
+
+@ 11147
+< \tThe road was littered with rocks.\n\tInstinctively he knew that they simply fallen from the sides of the rocky defile which now faced them, but a part of him entertained the notion that perhaps they had fallen onto the roadbed when someone had scrambled {f1}up the cliffs to await their party.\n\t"We've nearly made it back to the Kingdom now," @4 said. "Do you think we should go on ahead now or wait a bit?"
+> \tLa strada era disseminata di sassi.\n\tD'istinto sapeva che erano semplicemente caduti dai fianchi della gola rocciosa che ora avevano davanti, ma una parte di lui considerava l'idea che fossero finiti sulla strada mentre qualcuno si arrampicava {f1}su per le pareti ad aspettare il loro gruppo.\n\t"Siamo quasi di nuovo nel Regno," disse @4. "Pensate che dovremmo proseguire subito o aspettare un po'?"
+
+@ 11580
+< \tDays passed.\n\tDisliking the exposed feeling created by the defile, they moved quickly during the nights and left the days to resting under rocky overhangs and listening for assassin's footsteps. At last, foot sore and road weary, they emerged near the town of Tyr-Sog.
+> 
+
+@ 11869
+< \t@4 legs ached.\n\tIt seemed that he'd been walking for eternity, and the long stretch of road which led to the south did nothing for his enthusiasm. "We can keep going this way, or we can turn about. Keep going?"
+> \tA @4 dolevano le gambe.\n\tGli sembrava di camminare da un'eternità, e il lungo tratto di strada che portava a sud non faceva nulla per il suo entusiasmo. "Possiamo andare avanti o tornare indietro. Proseguiamo?"
+
+@ 12110
+< \tSnow capped the mountains.\n\t@4 motioned for a temporary halt as they came through the pass into their new surroundings. Vaguely, he could sense the cold that was coming down from the north and could imagine it would be even colder on the other side of the Teeth of the World...
+> \tLa neve copriva le cime dei monti.\n\t@4 fece cenno di fermarsi un momento mentre uscivano dal passo nel nuovo paesaggio. Sentiva vagamente il freddo che scendeva da nord e immaginava che dall'altra parte dei Denti del Mondo sarebbe stato ancora più gelido...
+
+@ 12408
+< \t@4 legs ached.\n\tIt seemed that he'd been walking for eternity, and the long stretch of road which led to the south did nothing for his enthusiasm. "We can keep going this way, or we can turn about. Keep going?"
+> 
+
+@ 12649
+< \tSnow capped the mountains.\n\t@4 motioned for a temporary halt as they came through the pass into their new surroundings. Vaguely he could sense the cold that was coming down from the north and could imagine it would be even colder on the other side of the Teeth of the World...
+> \tLa neve copriva le cime dei monti.\n\t@4 fece cenno di fermarsi un momento mentre uscivano dal passo nel nuovo paesaggio. Sentiva vagamente il freddo che scendeva da nord e immaginava che dall'altra parte dei Denti del Mondo sarebbe stato ancora più gelido...
+
+@ 12936
+< \tYOU SHOULD NEVER SEE THIS MESSAGE. IF YOU HAVE MANAGED TO TRIGGER It, THEN REPORT WHAT CHAPTER YOU FOUND IT IN AND GIVE AN EXACT LOCATION. N. H.
+> \tQUESTO MESSAGGIO NON DOVREBBE MAI COMPARIRE. SE SIETE RIUSCITI A FARLO APPARIRE, SEGNALATE IN QUALE CAPITOLO E IN QUALE PUNTO ESATTO. N. H.
+
+@ 13111
+< \tYOU SHOULD NEVER SEE THIS MESSAGE. IF YOU HAVE MANAGED TO TRIGGER It, THEN REPORT WHAT CHAPTER YOU FOUND IT IN AND GIVE AN EXACT LOCATION. N. H.
+> 
+
+@ 13276
+< \t@4 legs ached.\n\tIt seemed that he'd been walking for eternity, and the long stretch of road which led to the north did nothing for his enthusiasm. "We can keep going this way, or we can turn about. Keep going?"
+> 
+
+@ 13517
+< \tSnow capped the mountains.\n\t@4 motioned for a temporary halt as they came through the pass into their new surroundings. Vaguely he could sense the cold that was coming down from the north and could imagine it would be even colder on the other side of the Teeth of the World...
+> 
+
+@ 13814
+< \t@4 shook his head.\n\t"I don't like the idea of going this way," he said, "We can't accomplish anything that far north. All that is up there is controlled completely by Moredhel, and we would be walking straight into the enemy's hands."
+> 
+
+@ 14059
+< \tA sulphurous stench was in the wind.\n\t"Apparently we're back at the Mac Mordain Cadal," @4 said. "Any reason you can think of to go back down there?"
+> \tNel vento c'era un fetore di zolfo.\n\t"A quanto pare siamo di nuovo al Mac Mordain Cadal," disse @4. "Vi viene in mente un motivo per tornare laggiù?"
+
+@ 14239
+< \tThe tunnels were damp.\n\tThough the silver seamed, earthen roof which stretched over their heads was tall enough that they didn't have to crouch, @4 felt hemmed in by the shaft, privately thankful the dwarves were larger than they were often given credit for in the legends...
+> \tLe gallerie erano umide.\n\tAnche se la volta di terra venata d'argento sopra le loro teste era abbastanza alta da non doversi chinare, @4 si sentiva soffocare nel cunicolo, grato dentro di sé che i nani fossero più alti di quanto si dicesse nelle leggende...
+
+@ 14535
+< \tThe door was unlocked.\n\tCracking it open, @4 peered into the formless darkness of the shaft. When no one replied to his shouted greetings, he turned to @0. "No one down there," @4 said. "Might be interesting to take a look around. Feel like blundering around in the dark for a few minutes?"
+> 
+
+@ 14856
+< \tAn hour passed.\n\tAfter moving through a long stairwell that seemed to twist and wind in unexpected directions, they found themselves standing on an earthen floor...
+> 
+
+@ 15041
+< \tThe door was unlocked.\n\tCracking it open, @4 peered into the formless darkness of the shaft. When no one replied to his shouted greetings, he turned to @0. "No one down there," @4 said. "Might be interesting to take a look around. Feel like blundering around in the dark for a few minutes?"
+> 
+
+@ 15362
+< \tAn hour passed.\n\tAfter moving through a long stairwell that seemed to twist and wind in unexpected directions, they found themselves standing on an earthen floor...
+> 
+
+@ 15547
+< \tDaylight filtered in from above.\n\t"This will be the way back to the main road, south of LaMut," @0 said. "Do you think we should leave?"
+> \tDall'alto filtrava la luce del giorno.\n\t"Di qui si torna sulla strada principale, a sud di LaMut," disse @0. "Pensi che dovremmo andarcene?"
+
+@ 15714
+< \tLight guided them.\n\tFollowing the ascending shaft of the Mac Mordain Cadal into daylight, they emerged at last on a road leading to the east and the King's Highway.
+> 
+
+@ 15899
+< \tA long corridor stretched before them.\n\t"This must be the passage to Elvandar," noted @3. "If we go this way, it may take us a few hours to get to the end. Are we up to the climb right now?"
+> \tDavanti a loro si stendeva un lungo corridoio.\n\t"Dev'essere il passaggio per Elvandar," osservò @3. "Se andiamo da questa parte ci vorrà qualche ora per arrivare in fondo. Ce la sentiamo di salire adesso?"
+
+@ 16120
+< \tHours passed.\n\tJust as @4 was beginning to wonder if they would ever see the light of day again, the walls of the stairwell widened and were illuminated by dim shafts of light piercing the darkness through an oaken door. Pushing it open, @4 gasped at the marvel of the leafy canopy which spread above them...
+> \tPassarono le ore.\n\tProprio quando @4 cominciava a chiedersi se avrebbero mai rivisto la luce del giorno, le pareti della scala si allargarono, illuminate da fiochi raggi di luce che trafiggevano il buio attraverso una porta di quercia. Spingendola, @4 rimase senza fiato davanti alla meraviglia della volta di foglie che si stendeva sopra di loro...
+
+@ 16449
+< \tThe stairwell spiralled downward.\n\t"Well," inquired @5. "Shall we?"
+> \tLa scala scendeva a spirale.\n\t"Be'," chiese @5. "Andiamo?"
+
+@ 16547
+< \tThey descended noisily.\n\tSeveral times @3 nearly lost his footing on the mossy steps, but fortunately caught himself before sending them all tumbling down the dwarven stairwell.\n\tAt last, they emerged into a large corridor...
+> \tScesero rumorosamente.\n\tPiù volte @3 per poco non mise un piede in fallo sui gradini coperti di muschio, ma per fortuna si riprese prima di farli ruzzolare tutti giù per la scala dei nani.\n\tInfine sbucarono in un ampio corridoio...
+
+@ 16783
+< \t@5 looked up the narrow stairwell.\n\tIt was definitely a way up, but he questioned whether it was the right way for them to be going at the moment. "What do you think, @3?" he asked. "Feel like climbing all that way back up?"
+> \t@5 guardò su per la scala stretta.\n\tEra di sicuro una via per salire, ma si chiedeva se fosse la direzione giusta da prendere in quel momento. "Che ne pensi, @3?" chiese. "Ti va di risalire fin lassù?"
+
+@ 17038
+< \t@3 nearly broke his neck.\n\tLess footsure than @5 and further encumbered by his bulky staff, it was a constant struggle for him to keep upright as they wound up the mossy steps of the dwarven mine. When they reached level ground once again, he resisted the urge to drop and kiss the dirt...
+> \t@3 per poco non si ruppe l'osso del collo.\n\tMeno agile di @5 e per giunta impacciato dal suo ingombrante bastone, faticava di continuo a restare in piedi mentre risalivano i gradini muschiosi della miniera dei nani. Quando raggiunsero di nuovo il terreno piano, resistette all'impulso di buttarsi a terra e baciarla...
+
+@ 17338
+< \tDaylight filtered in from above.\n\t"This will be the way back to the main road," @4 said. "Are you sure your ready to get moving again, @0?"
+> \tDall'alto filtrava la luce del giorno.\n\t"Di qui si torna sulla strada principale," disse @4. "Sei sicuro di essere pronto a rimetterti in marcia, @0?"
+
+@ 17508
+< \tLight guided them.\n\tFollowing the ascending shaft into daylight, they emerged at last on a path leading to Sarth...
+> \tLa luce li guidava.\n\tSeguendo il pozzo in salita fino alla luce del giorno, sbucarono infine su un sentiero che portava a Sarth...
+
+@ 17654
+< \tDaylight filtered in from above.\n\t"This way leads out," @0 said. "Are you sure your ready to get moving again, @4?"
+> \tDall'alto filtrava la luce del giorno.\n\t"Di qui si esce," disse @0. "Sei sicuro di essere pronto a rimetterti in marcia, @4?"
+
+@ 17810
+< \tLight guided them.\n\tFollowing the ascending shaft into strange daylight, they emerged at last on a path leading to the south...
+> \tLa luce li guidava.\n\tSeguendo il pozzo in salita fino a una strana luce del giorno, sbucarono infine su un sentiero che portava a sud...
+
+@ 17958
+< \tSomeone ahead shouted.\n\tHurrying down the corridor to see what the cause of the commotion was, @4 was halted by an angry looking dwarf.\n\t"Na further, lad!" the dwarf drawled. "I don't care what Naddur may or may not 'ave told you about what is going on down 'ere. We've enough ta do ta clear out this mess without yar interferin'. Now go back the way ya come and let us get about our work."\n\tWhen the dwarf couldn't be reasoned with, @4 loped back down the corridor.
+> \tQualcuno più avanti gridò.\n\tAffrettandosi lungo il corridoio per vedere la causa del trambusto, @4 fu fermato da un nano dall'aria arrabbiata.\n\t"Nun un passo di più, ragazzo!" disse il nano strascicando le parole. "Nun m'importa cosa t'ha detto o nun t'ha detto Naddur su quel che succede quaggiù. Abbiam già abbastanza da fare a sgomberare 'sto disastro senza che ti ci metti in mezzo. Ora torna da dove sei venuto e lasciaci al nostro lavoro."\n\tVisto che con il nano non c'era modo di ragionare, @4 tornò indietro lungo il corridoio.
+
+@ 18435
+< \tSomeone ahead shouted.\n\tHurrying down the corridor to see what the cause of the commotion was, @4 was halted by an angry-looking dwarf.\n\t"No further, lad!" the dwarf drawled. "We've not cleared out the way to the lower caverns as yet and there's a danger of another collapse. Turn round and leave us to our work."\n\tWhen @4 realized the dwarf couldn't be reasoned with, they loped back down the low ceilinged corridor.
+> \tQualcuno più avanti gridò.\n\tAffrettandosi lungo il corridoio per vedere la causa del trambusto, @4 fu fermato da un nano dall'aria arrabbiata.\n\t"Non un passo di più, ragazzo!" disse il nano strascicando le parole. "Non abbiamo ancora sgomberato la strada per le caverne di sotto e c'è il rischio di un altro crollo. Girati e lasciaci al nostro lavoro."\n\tQuando @4 capì che con il nano non c'era modo di ragionare, tornarono indietro lungo il corridoio dal soffitto basso.
+
+@ 18863
+< \tThe walls narrowed slightly.\n\tSoon the corridor made an abrupt turn, ending in a mass of broken crossbeams, earth and crumbled masonwork. "Cave in," @4 pondered aloud. "We'll have to go another way."\n\tTurning round, the party ventured back up the corridor, down which they had come...
+> \tLe pareti si restrinsero un poco.\n\tPresto il corridoio piegava di colpo, finendo in un ammasso di travi spezzate, terra e muratura sbriciolata. "Un crollo," rifletté @4 ad alta voce. "Dovremo passare da un'altra parte."\n\tVoltandosi, il gruppo risalì il corridoio da cui era venuto...
+
+@ 19158
+< \tRubble filled the stairwell.\n\t"No way we're going to be able to dig through all that by ourselves," @4 said. "Just as well. We have other things we need to be attending to at the moment."
+> \tLe macerie riempivano la scala.\n\t"Non c'è modo di scavare attraverso tutto questo da soli," disse @4. "Tanto meglio. Al momento abbiamo altre cose di cui occuparci."
+
+@ 19356
+< \tRubble choked the stairwell.\n\t"We can't leave this hole just yet," Pug said regretfully, seeing the dour look on Owyn's face. "Come. We have an appointment with Makala."
+> \tLe macerie ostruivano la scala.\n\t"Non possiamo ancora lasciare questo buco," disse Pug dispiaciuto, vedendo la faccia cupa di Owyn. "Venite. Abbiamo un appuntamento con Makala."
+
+@ 19536
+< \tPug searched his memory.\n\tHis faculties still clouded by the residual effects of his encounter on Timirianya, he tried to remember the exact sequence of passageways in the ancient Valheru ruins.\n\tSeeing the master magician's dazed expression, Owyn tugged on his sleeve. "Are we going to go down to another level?" he asked.
+> \tPug frugò nella memoria.\n\tCon le facoltà ancora annebbiate dagli effetti residui di ciò che aveva subito su Timirianya, cercò di ricordare l'esatta sequenza dei passaggi nelle antiche rovine dei Valheru.\n\tVedendo l'espressione stordita del maestro mago, Owyn lo tirò per la manica. "Scendiamo a un altro livello?" chiese.
+
+@ 19890
+< \t"Of course," Pug replied absently. "I was just thinking about something else."\n\tWithout another word, Pug led them down the crumbling steps.
+> \t"Certo," rispose Pug distratto. "Stavo solo pensando ad altro."\n\tSenza aggiungere altro, Pug li guidò giù per i gradini sbriciolati.
+
+@ 20041
+< \tA chill descended the shaft.\n\tThough he desperately wished to be out of the foul smelling caves, Owyn realized that neither Venutrier or his guards would allow him to escape and live. His only option was to find a way to free both himself and Obkhar from their captivity.
+> \tDal pozzo scendeva un gelo.\n\tPer quanto desiderasse disperatamente uscire da quelle caverne maleodoranti, Owyn capì che né Venutrier né le sue guardie gli avrebbero permesso di fuggire vivo. L'unica possibilità era trovare un modo per liberare sia se stesso sia Obkhar dalla prigionia.
+
+@ 20323
+< \tThey descended the stairwell.\n\tHalfway down its spiral, they discovered a heavy iron door which prevented them from moving any further downward. "Looks like it's rusted shut," @4 said, examining the reddish dust which caked the lock. "No going further for the time being."\n\tDisheartened, he led the way back up to the mouth of the stairwell...
+> \tScesero la scala.\n\tA metà della spirale trovarono una pesante porta di ferro che impediva di scendere oltre. "Sembra bloccata dalla ruggine," disse @4, esaminando la polvere rossastra incrostata sulla serratura. "Per ora non si va avanti."\n\tScoraggiato, fece strada fino all'imbocco della scala...
+
+@ 20677
+< \t@4 sniffed the air.\n\tExpecting a foul aroma from the lower levels of the sewers, he was pleasantly surprised that it seemed less rank than the sewers through which they had already trudged. "Believe it or not, it {f1}smells better down there," he remarked. "Shall we go down and have a look around?"
+> \t@4 annusò l'aria.\n\tAspettandosi un fetore tremendo dai livelli inferiori delle fogne, fu piacevolmente sorpreso di trovarli meno rancidi delle fogne che avevano già attraversato. "Che ci crediate o no, laggiù {f1}si sente un odore migliore," osservò. "Scendiamo a dare un'occhiata?"
+
+@ 21004
+< \tThey descended noisily.\n\tSeveral times @3 nearly lost his footing on the mossy steps, but fortunately caught himself before sending them all tumbling down the stairwell.\n\tAt last, they emerged into a large corridor...
+> \tScesero rumorosamente.\n\tPiù volte @3 per poco non mise un piede in fallo sui gradini coperti di muschio, ma per fortuna si riprese prima di farli ruzzolare tutti giù per la scala.\n\tInfine sbucarono in un ampio corridoio...
+
+@ 21242
+< \t@5 looked up the narrow stairwell.\n\tIt was definitely a way up, but he questioned whether it was the right way for them to be going at the moment. "What do you think, @3?" he asked. "Feel like climbing all that way back up?"
+> 
+
+@ 21497
+< \t@3 nearly broke his neck.\n\tLess footsure than @5 and further encumbered by his bulky staff, it was a constant struggle for him to keep upright as they wound up the mossy steps. However glad he was to see level ground, he was less pleased with the {f1}smells that now assaulted him...
+> \t@3 per poco non si ruppe l'osso del collo.\n\tMeno agile di @5 e per giunta impacciato dal suo ingombrante bastone, faticava di continuo a restare in piedi mentre risalivano i gradini muschiosi. Per quanto fosse contento di vedere il terreno piano, lo era meno degli {f1}odori che ora lo assalivano...
+
+@ 21788
+< \tGorath halted at the stairwell.\n\tFor a moment he narrowed his eyes as if he were intently listening, then turned to face his companion. "I should like to know your opinion," he said, his eyes lambent in the near darkness. "It is possible that Delekhan has posted guards on the other side of this stairwell. If so, we may die even before we draw weapons."\n\t"We'll die if we don't go up as I see it," Owyn replied. "Die in a dungeon or die fighting for our lives. I'd at least like to think I was trying {f1}something."\n\tGorath smiled. "At times you are not the boy you pretend to be. But still we have the decision. Are you ready to make the ascent right now?"
+> \tGorath si fermò alla scala.\n\tPer un momento socchiuse gli occhi come se ascoltasse con attenzione, poi si voltò verso il compagno. "Vorrei sapere la tua opinione," disse, gli occhi che brillavano nella semioscurità. "È possibile che Delekhan abbia messo delle guardie dall'altra parte di questa scala. Se è così, potremmo morire ancora prima di estrarre le armi."\n\t"Per come la vedo io, se non saliamo moriremo comunque," rispose Owyn. "Morire in una segreta o morire lottando per la vita. Almeno vorrei pensare di aver tentato {f1}qualcosa."\n\tGorath sorrise. "A volte non sei il ragazzo che fingi di essere. Ma la decisione resta. Sei pronto a salire adesso?"
+
+@ 22475
+< \tThe stairwell was unguarded.\n\tBreathing a sigh of relief, Owyn followed after his friend as they progressed down the corridors of the dungeon...
+> \tLa scala non era sorvegliata.\n\tTirando un sospiro di sollievo, Owyn seguì l'amico lungo i corridoi della prigione...
+
+@ 22640
+< \tThe stairwell spiralled downward.\n\t"Well," inquired @5. "Shall we?"
+> 
+
+@ 22738
+< \tThey descended noisily.\n\tSeveral times @3 nearly lost his footing on the stone steps, but fortunately caught himself before sending them all tumbling down the stairwell.\n\tAt last, they emerged into a large corridor...
+> \tScesero rumorosamente.\n\tPiù volte @3 per poco non mise un piede in fallo sui gradini di pietra, ma per fortuna si riprese prima di farli ruzzolare tutti giù per la scala.\n\tInfine sbucarono in un ampio corridoio...
+
+@ 22976
+< \tA long corridor stretched before them.\n\t"This must be the passage to Elvandar," noted @3. "If we go this way, it may take us a few hours to get to the end. Are we up to the climb right now?"
+> 
+
+@ 23197
+< \tHours passed.\n\tJust as @4 was beginning to wonder if they would ever see the light of day again, the walls of the stairwell widened and were illuminated by dim shafts of light piercing the darkness through an oaken door. Pushing it open, @4 gasped at the marvel of the leafy canopy which spread above them...
+> 
+
+@ 23536
+< \tA long corridor stretched before them.\n\t"This must be the passageway up," noted @3. "If we go this way, it may take us a few hours to get to the end. Are we up to the climb right now?"
+> \tDavanti a loro si stendeva un lungo corridoio.\n\t"Dev'essere il passaggio per salire," osservò @3. "Se andiamo da questa parte ci vorrà qualche ora per arrivare in fondo. Ce la sentiamo di salire adesso?"
+
+@ 23751
+< \tHours passed.\n\tJust as @4 was beginning to wonder if they would ever see the light of day again, the walls of the stairwell widened and were illuminated by dim shafts of light piercing the darkness through an oaken door...
+> \tPassarono le ore.\n\tProprio quando @4 cominciava a chiedersi se avrebbero mai rivisto la luce del giorno, le pareti della scala si allargarono, illuminate da fiochi raggi di luce che trafiggevano il buio attraverso una porta di quercia...
+
+@ 23994
+< \tDaylight filtered in from above.\n\t"This will be the way back to the main road," @4 said. "Are you sure you're ready to get moving again, @3?"
+> \tDall'alto filtrava la luce del giorno.\n\t"Di qui si torna sulla strada principale," disse @4. "Sei sicuro di essere pronto a rimetterti in marcia, @3?"
+
+@ 24166
+< \tLight guided them.\n\tFollowing the ascending shaft into daylight, they emerged at last on a path leading to the south...
+> \tLa luce li guidava.\n\tSeguendo il pozzo in salita fino alla luce del giorno, sbucarono infine su un sentiero che portava a sud...
+
+@ 24306
+< \tOwyn shivered.\n\tUncertain how long he and Gorath had spent in the darkness of the room beyond, each rendered helpless by the mind numbing drugs administered by Delekhan's assistants, he was in no hurry to return to the cages. "I think we already know what lies that way," he said to Gorath. "Let's try another way."
+> \tOwyn rabbrividì.\n\tNon sapendo quanto tempo lui e Gorath avessero passato nell'oscurità della stanza più in là, resi entrambi impotenti dalle droghe che annebbiavano la mente somministrate dagli aiutanti di Delekhan, non aveva alcuna fretta di tornare nelle gabbie. "Credo che sappiamo già che cosa c'è da quella parte," disse a Gorath. "Proviamo un'altra strada."
+
+@ 24632
+< \tStones littered the stairwell.\n\tTaking a few steps up, @4 realized the passageway was utterly choked with the stony refuse. "It's no good," he said with a sigh. "We won't be getting through all that mess."
+> \tLa scala era ingombra di pietre.\n\tSalendo qualche gradino, @4 si accorse che il passaggio era del tutto ostruito dai detriti. "È inutile," disse con un sospiro. "Non riusciremo a passare in mezzo a tutto questo."
+
+@ 24848
+< \t@5 looked up the narrow stairwell.\n\tIt was definitely a way up, but he questioned whether it was the right way for them to be going at the moment. "This is the way we came," he said, looking to Pug. "Will we be moving up to the other level?"
+> \t@5 guardò su per la scala stretta.\n\tEra di sicuro una via per salire, ma si chiedeva se fosse la direzione giusta da prendere in quel momento. "Siamo venuti da qui," disse, guardando Pug. "Saliamo all'altro livello?"
+
+@ 25120
+< \t@3 nearly broke his neck.\n\tLess footsure than @5 and further encumbered by his bulky staff, it was a constant struggle for him to keep upright as they wound up the mossy steps...
+> \t@3 per poco non si ruppe l'osso del collo.\n\tMeno agile di @5 e per giunta impacciato dal suo ingombrante bastone, faticava di continuo a restare in piedi mentre risalivano i gradini muschiosi...

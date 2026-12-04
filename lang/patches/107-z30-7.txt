@@ -1,0 +1,93 @@
+# DIAL_Z30.DDX
+@ 52934
+> \tPare che almeno abbiamo qualcosa su cui riflettere. Grazie, Fratello Marc. E magari la prossima volta che passiamo potremmo avere una rapa del vostro orto.
+@ 53101
+> \tCi penserò io! Buona giornata!
+@ 53149
+> \tBuona giornata anche a voi...
+@ 53225
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Brother_Marc
+@ 53395
+> \tFratello Marc comparve. Con la zappa ancora stretta nei pugni grassocci, la agitò verso Owyn.
+@ 53534
+> \tVi consiglio di stare ben lontani da Sarth. Il nostro Fratello Dominic si è ammalato di Febbre Queghiana.
+@ 53667
+> \tPerché nessuno ha curato la febbre prima che si aggravasse?
+@ 53747
+> \tNessuno di noi sapeva che era contagiato fino a stamattina. Quando si è svegliato stamattina ha riferito all'erborista della confraternita di avere le vertigini.
+@ 53924
+> \tÈ uno dei primi segni della febbre, ma non mi preoccuperei troppo. La Febbre Queghiana è raramente mortale per gli adulti.
+@ 54063
+> \tNon sono gli effetti principali della febbre a preoccuparmi. Come Custode dei Portali, Fratello Dominic è il più grande praticante delle arti magiche tra noi. Se dovesse cominciare ad avere allucinazioni, potrebbe perdere la capacità di distinguere tra minacce reali e immaginarie. Potrebbe vedere altri membri della confraternita come nemici, o forse vedrà una minaccia nel mondo esterno. Sappiamo da Pug di Stardock che cose del genere possono accadere quando i maghi si ammalano.
+@ 54537
+> \tNessuno riesce a fargli scendere la febbre?
+@ 54585
+> \tSono sicuro che l'erborista farà ciò che può, ma la nostra migliore speranza sta nella volontà di ferro di Fratello Dominic. Finché la febbre non gli scenderà, l'Abbazia di Ishap a Sarth sarà un luogo terribilmente pericoloso e vi sconsiglio di avvicinarvi. Vi serviva qualcosa dall'Abbazia?
+@ 54927
+> \tFaremo del nostro meglio per trovare una soluzione, ma abbiamo un'altra faccenda importante da sbrigare e pochissimo tempo. Che cosa succede se questo Fratello Dominic comincia ad avere allucinazioni?
+@ 55140
+> \tNon posso dirlo con certezza. Suppongo che attiverà le difese mistiche. Se succede, potrebbe non esserci più alcun accesso all'Abbazia...
+@ 55315
+> \tAlmeno non sembra che metterà in pericolo la vita di qualcuno...Se troviamo qualcosa che penso possa essere d'aiuto, vi prometto che torneremo appena possibile. In cambio, fateci un favore e state alla larga da Dominic finché il problema non sarà risolto. Addio, fratello...
+@ 55649
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Brother_Marc
+@ 55910
+> \tCome una falena alla fiamma della candela? Che cos'ha Sarth per riportarti qui così presto?
+@ 56038
+> \tThorgath e io abbiamo ancora delle cose da sbrigare, quindi credo di dovervi salutare.
+@ 56151
+> \tViaggia sotto la benedizione di Ishap, giovanotto.
+@ 56214
+> \tCi proveremo. Grazie. Arrivederci, Fratello Marc.
+@ 56310
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Brother_Marc ///////////////////////////////////////////////////////////
+@ 56510
+> \tScintille sfrecciarono lungo il corridoio.\n\tSchiacciando Owyn contro le pareti della galleria, Locklear riuscì per un pelo a balzare al riparo anche lui mentre qualcosa scivolava sul pavimento roccioso. D'un tratto il cono di fuoco incandescente svanì nel nulla scontrandosi con un muro invisibile. Dopo diversi lunghi battiti di cuore, il Seigneur si staccò dalla parete, giusto in tempo per incrociare lo sguardo di un uomo basso, tozzo come un ceppo.
+@ 56976
+> \tMaledetto martello!...  Spero pe' voi che c'avete un demone nell'ossa. Siete venuti a provà ad ammazzà la bestiaccia, no?
+@ 57147
+> \tLa bestiaccia?
+@ 57176
+> \tLa bestiaccia, sì! Mezza settimana fa avemo sentito qualcosa che ululava feroce nella miniera, un freddo terribile. Naturalmente un nano riconosce er verso all'istante, che l'abbia sentito prima o no---Brak Nurr. La maledizione de ogni scavatore de buchi da quando li primi nani presero in mano li martelli.
+@ 57449
+> \tNon ne ho mai sentito parlare...
+@ 57497
+> \tNessuno ne sente parlà da un pezzo, ragazzo. Nun c'è stato un Brak Nurr nelle miniere de sopra da quando Delong il Grande reclamò er Regno delle Isole. Pensavamo d'averli fatti fuori tutti, ma li coboldi li stanno a stuzzicà co' la loro ricerca.
+@ 57772
+> \tCoboldi?
+@ 57801
+> \tLa gente vostra li chiama gnomi. Adoravano un drago che viveva quaggiù, ma quando er drago sparì pensarono che l'avessero nascosto li nani. Ogni tanto er loro capo Feydhir se mette in testa de fà 'na ricerca sacra pe' ritrovallo. Stavolta devono avè svegliato 'na covata de Brak Nurr. Mo' li Nurr hanno fatto crollà er passaggio principale e hanno ammazzato trenta de li nostri. C'è 'na ricompensa pe' chi riesce a fallo fuori---se ve va e c'avete lo spirito, s'intende.
+@ 58320
+> \tGrazie per il tempo che ci avete dedicato, Naddur. Spero che riusciate a sistemare le cose quaggiù.
+@ 58427
+> \tStaremo bene, appena avemo passato un po' de 'sta roccia e er Brak Nurr è a terra. Nun ce potete tené giù.
+@ 58556
+> \tNon lo pensavo. Magari ci rivedremo.
+@ 58650
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Naddur_Ban_Dok
+@ 59240
+> \tNun so se state a venì o a annà, ragazzi, ma se cercate 'na strada attraverso er Mac pe' Elvandar, nun c'avete fortuna. Dateme pure la colpa pe' coraggio o chiamateme toro ubriacone, ma c'ho la mano sur martello svelta come chiunque sotto 'ste montagne. Nun posso levà mesi de scavi de Brak Nurr in un battito de ciglia, sapete! Se dovete proprio vedé Elvandar, tornate fra un mese o giù de lì e magari avremo sfondato! O volevate qualcos'altro?
+@ 59776
+> \tImmagino che dovremmo lasciarvi al vostro lavoro. Grazie ancora per aver parlato con noi.
+@ 59879
+> \tSì, è stato un piacere pure pe' me, ma se me scusate...
+@ 59952
+> \tCertamente. Ci rimettiamo in cammino anche noi...
+@ 60050
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Naddur_Ban_Dok
+@ 60202
+> \tScintille sfrecciarono lungo il corridoio.\n\tSchiacciando Owyn contro le pareti della galleria, James riuscì per un pelo a balzare al riparo anche lui mentre qualcosa scivolava sul pavimento roccioso. D'un tratto il cono di fuoco incandescente svanì nel nulla scontrandosi con un muro invisibile. Dopo diversi lunghi battiti di cuore, il Seigneur si staccò dalla parete, giusto in tempo per incrociare lo sguardo di un uomo basso, tozzo come un ceppo.
+@ 60665
+> \tSpero che nun siete venuti pe' passà fino a Elvandar. Avemo guadagnato un po' de terreno e liberato un tratto novo de tre miglia o giù de lì, ma la strada è ancora lunga. Da quando li Brak Nurr hanno fatto crollà li passaggi, semo stati un tantino indaffarati.
+@ 60933
+> \tAvete idea di quanto ritardo dovremmo aspettarci?
+@ 60997
+> \tPure co' cento nani a spaccà la roccia finché nun se so' rotti la schiena, ce vorrà un bel po'. La roccia è bucata come 'na crosta de formaggio e dovemo annà piano, sennò ce casca tutto in testa e er lavoro va sprecato. Però magari avemo un po' d'aiuto. Ce semo scambiati messaggi bussando attraverso la roccia, e li cugini nostri dall'altra parte dicono che Aglaranna dell'elfi potrebbe dacce 'na mano.
+@ 61753
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Naddur_Ban_Dok
+@ 62340
+> \tC'ho un tratto da liberà prima de sera e nun posso esse disturbato de continuo. Che posso fà pe' voi?
+@ 62829
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Naddur_Ban_Dok
+@ 62981
+> \tSi avvicinava un'ombra.\n\tDa un angolo buio della galleria della miniera, la figura avanzò verso di loro. Il polso di @0 accelerò per un momento, ma si rilassò un po' quando vide che non stavano per essere attaccati.

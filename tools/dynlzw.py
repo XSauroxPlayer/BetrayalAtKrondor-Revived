@@ -78,12 +78,14 @@ def lzw_decompress(src, size):
 
 
 def lzw_compress(data):
-    """Encoder matching lzw_decompress: no clear codes (the table just stops growing at 4096 entries)."""
+    """Encoder matching lzw_decompress and the game's own encoder: when the table is full it goes on until a code
+    starts a group of 8 codes, then sends a clear code and the rest of the group from its buffer (the codes of the
+    previous group). Output identical to the game's files.
+    The width follows the decoder, which adds each entry one code after the encoder."""
     out, acc, n = bytearray(), 0, 0
-    width, next_code = 9, 257
-    table = {bytes([i]): i for i in range(256)}
+    group = [0] * 8
 
-    def emit(code):
+    def put(code, width):
         nonlocal acc, n
         acc |= code << n
         n += width
@@ -92,22 +94,42 @@ def lzw_compress(data):
             acc >>= 8
             n -= 8
 
+    def reset():
+        return {bytes([i]): i for i in range(256)}, 257, 9, 0, False
+
+    table, size, width, sent, started = reset()  # size, width, sent: the decoder's table, code width, codes
+
+    def send(code):
+        """-> True when the decoder's table was already full and the code started a group of 8."""
+        nonlocal size, width, sent, started
+        put(code, width)
+        group[sent % 8] = code
+        full = size == 4096 and sent % 8 == 0
+        sent += 1
+        if started and size < 4096:
+            size += 1
+            if size == 1 << width and width < 12:
+                width, sent = width + 1, 0
+        started = True
+        return full
+
     w = b""
     for byte in data:
         wc = w + bytes([byte])
         if wc in table:
             w = wc
             continue
-        emit(table[w])
-        if next_code < 4096:
-            table[wc] = next_code
-            next_code += 1
-            # the decoder adds this entry one code later, so its width grows one code later too
-            if next_code - 1 == (1 << width) and width < 12:
-                width += 1
+        full = send(table[w])
+        if len(table) + 1 < 4096:
+            table[wc] = len(table) + 1  # code 256 is the clear code
         w = bytes([byte])
+        if full:
+            send(256)
+            for k in range(sent % 8 or 8, 8):
+                put(group[k], width)
+            table, size, width, sent, started = reset()
     if w:
-        emit(table[w])
+        send(table[w])
     if n:
         out.append(acc & 0xFF)
     return bytes(out)
@@ -136,3 +158,43 @@ def replace_chunk(data, tag, payload):
                     struct.pack_into("<I", new, coff + 4, (csize + delta) | 0x80000000)
             return bytes(new)
     raise KeyError(tag)
+
+
+def rle_decompress(src, size):
+    """Method 1: a control byte with bit 7 set repeats the next byte (control & 0x7f) times,
+    otherwise it is followed by that many literal bytes."""
+    out, i = bytearray(), 0
+    while len(out) < size:
+        c = src[i]
+        i += 1
+        if c & 0x80:
+            out += bytes([src[i]]) * (c & 0x7F)
+            i += 1
+        else:
+            out += src[i:i + c]
+            i += c
+    return bytes(out)
+
+
+def rle_compress(data):
+    out, lit, i = bytearray(), bytearray(), 0
+
+    def flush():
+        while lit:
+            out.append(min(len(lit), 127))
+            out.extend(lit[:127])
+            del lit[:127]
+
+    while i < len(data):
+        run = 1
+        while i + run < len(data) and data[i + run] == data[i] and run < 127:
+            run += 1
+        if run >= 3:
+            flush()
+            out += bytes([0x80 | run, data[i]])
+            i += run
+        else:
+            lit += data[i:i + run]
+            i += run
+    flush()
+    return bytes(out)

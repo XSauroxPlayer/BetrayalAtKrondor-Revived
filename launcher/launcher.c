@@ -4,6 +4,7 @@
 
    Before each start it writes:
      krondor\RESOURCE.CFG     soundDrv for [sound] card
+     krondor\<texts>          the files of lang\<[game] language> (see set_language)
      dosbox\krondor-run.conf  display, speed, sound and keyboard settings, loaded after dosbox-staging.conf
    then runs dosbox\dosbox.exe (a console program) without a console window. Nothing is written outside the
    game folder and nothing goes to the registry: DOSBox Staging runs portable because dosbox-staging.conf sits
@@ -69,6 +70,47 @@ static void write_file(const char *name, const void *data, DWORD size)
     CloseHandle(f);
 }
 
+/* Game language: lang\<code>\ holds the files of one language (lang\en\ the original KRONDOR.EXE, lang\it\ the
+   translated KRONDOR.EXE plus loose resources the game reads before KRONDOR.001). The files of the other languages
+   are removed from krondor\, then the chosen ones are copied in. No lang\ folder: nothing to do. */
+static void set_language(const char *code)
+{
+    char pattern[MAX_PATH], dir[MAX_PATH], path[MAX_PATH], other[MAX_PATH];
+    WIN32_FIND_DATAA d, f;
+    wsprintfA(dir, "%s\\lang\\%s", g_dir, code);
+    wsprintfA(pattern, "%s\\lang\\*", g_dir);
+    HANDLE h = FindFirstFileA(pattern, &d);
+    if (h == INVALID_HANDLE_VALUE) return;
+    if (GetFileAttributesA(dir) == INVALID_FILE_ATTRIBUTES)
+        fail("krondor.ini: no texts for [game] language = %s", code);
+    do {
+        if (!(d.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) || d.cFileName[0] == '.' || !lstrcmpiA(d.cFileName, code))
+            continue;
+        wsprintfA(pattern, "%s\\lang\\%s\\*", g_dir, d.cFileName);
+        HANDLE g = FindFirstFileA(pattern, &f);
+        if (g == INVALID_HANDLE_VALUE) continue;
+        do {
+            if (f.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) continue;
+            wsprintfA(other, "%s\\%s", dir, f.cFileName);
+            wsprintfA(path, "%s\\krondor\\%s", g_dir, f.cFileName);
+            if (GetFileAttributesA(other) == INVALID_FILE_ATTRIBUTES) DeleteFileA(path);
+        } while (FindNextFileA(g, &f));
+        FindClose(g);
+    } while (FindNextFileA(h, &d));
+    FindClose(h);
+
+    wsprintfA(pattern, "%s\\*", dir);
+    h = FindFirstFileA(pattern, &f);
+    if (h == INVALID_HANDLE_VALUE) return;
+    do {
+        if (f.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) continue;
+        wsprintfA(other, "%s\\%s", dir, f.cFileName);
+        wsprintfA(path, "%s\\krondor\\%s", g_dir, f.cFileName);
+        if (!CopyFileA(other, path, FALSE)) fail("Cannot write %s", path);
+    } while (FindNextFileA(h, &f));
+    FindClose(h);
+}
+
 /* RESOURCE.CFG as INSTALL writes it for a full CD install, with the chosen driver. */
 static void write_resource_cfg(const char *drv)
 {
@@ -87,7 +129,7 @@ int WINAPI WinMain(HINSTANCE inst, HINSTANCE prev, LPSTR cmd, int show)
     *strrchr(g_dir, '\\') = 0;
     wsprintfA(g_ini, "%s\\krondor.ini", g_dir);
 
-    char card[32], full[16], shader[32], aspect[16], cycles[32], layout[16], volume[16];
+    char card[32], full[16], shader[32], aspect[16], cycles[32], layout[16], volume[16], language[16];
     ini_get("sound", "card", "sb", card, sizeof card);
     ini_get("sound", "midi_volume", "100", volume, sizeof volume);
     ini_get("display", "fullscreen", "on", full, sizeof full);
@@ -95,6 +137,11 @@ int WINAPI WinMain(HINSTANCE inst, HINSTANCE prev, LPSTR cmd, int show)
     ini_get("display", "aspect", "on", aspect, sizeof aspect);
     ini_get("game", "cycles", "max", cycles, sizeof cycles);
     ini_get("game", "keyboard_layout", "auto", layout, sizeof layout);
+    ini_get("game", "language", "auto", language, sizeof language);
+
+    if (!strcmp(language, "auto"))
+        strcpy(language, PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_ITALIAN ? "it" : "en");
+    set_language(language);
 
     /* card -> game driver and DOSBox MIDI / OPL setup */
     const char *drv = "SNDBLAST.DRV", *midi = "none", *opl = "auto";

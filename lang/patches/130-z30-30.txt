@@ -1,0 +1,117 @@
+# DIAL_Z30.DDX
+@ 296732
+> \tBuon viaggio anche a voi.
+@ 296814
+> \tFINE DEL PERCORSO DI DIALOGO : C3_Abbot_Graves_NO_TICKETS
+@ 297152
+> \tAvete scelto un momento poco opportuno per una visita. Io...io ho degli affari da sbrigare.
+@ 297256
+> \tPerché i pantathiani dovrebbero voler attaccare l'Abbaye Ishap e perché dovrebbero darne la colpa a voi? Gli abitanti sono terrorizzati e fuggono dalla città temendo per la propria vita. Danno la colpa a voi, abate.
+@ 297472
+> \tVi prego...non so perché dovrebbero fare queste...accuse...Non sono responsabile, non sarò responsabile.
+@ 297604
+> \tSe pensate di fuggire dalla città, ve lo sconsiglio. Ci hanno detto che alcuni abitanti intendono consegnarvi prigioniero ai pantathiani.
+@ 297794
+> \tI pantathiani non fanno prigionieri! Uccidono, quando hanno scelto un bersaglio! Sarebbe un omicidio!
+@ 297925
+> \tSembra che i pantathiani siano disposti a fare di peggio a Malac's Cross se non gli verrete consegnato. Perché non mi dite perché sono qui? Forse possiamo aiutarvi, se voi aiutate noi.
+@ 298141
+> \tAvidità. Sono qui perché un certo fratello senza spina dorsale dell'Abbaye Ishap alzò lo sguardo e disse: sono destinato a cose più grandi di questa. Era senza scrupoli, imperturbabile, votato a un'unica causa egoista. Con la stessa coscienza di un uomo che schiaccia una mosca, fece in modo che il suo abate fosse sorpreso con una somma di denaro scomparsa dalle casse della confraternita. Naturalmente, il fratello prese allora il posto dell'abate.
+@ 298609
+> \tVoi. Ma non siete riuscito a mantenere il segreto, vero? Qualcuno ha scoperto il vostro inganno.
+@ 298720
+> \tIl mio piano era impeccabile, perfetto come la più perfetta delle perle, ma in qualche modo lui lo scoprì. Così facemmo un accordo. Lo Strisciante accettò di tacere a patto che io contattassi Pug e facessi mandare periodicamente un precettore di magia a Malac's Cross. I precettori non seppero mai che non tutti gli uomini che istruivano erano nobili, e le cose andarono piuttosto bene per quattro anni...poi Pug scoprì la verità da uno degli uomini dello Strisciante a Krondor. Pug ritirò i suoi precettori, ci tolse i libri e mi lasciò incapace di rispettare i termini del mio accordo segreto. Così lo Strisciante fece una nuova richiesta. Visto che non potevo più addestrare i suoi furfanti, dovevo trovare per lui una certa reliquia magica, o perdere la vita. Rifiutai, e i suoi padroni pantathiani non ne furono contenti. Risposi con alcuni dei ragazzi a cui il consigliere di Pug aveva insegnato la magia, nobili, ma a quanto pare non erano all'altezza.
+@ 299614
+> \tLa reliquia che voleva lo Strisciante era per caso un libro?
+@ 299693
+> \tNon dirò altro. È giunto il momento di organizzare la mia fuga da Malac's Cross e voi due potreste essere la mia unica speranza. Trovate Mitchel Waylander e ditegli che cosa è successo. E ditegli che non voglio che nessun altro si faccia male. Quando avrà fatto i suoi preparativi, tornate qui e ditemi che cosa devo fare.
+@ 300015
+> \tCosa? Non possiamo aiutare un criminale a sfuggire alla giustizia!
+@ 300082
+> \tAgli uomini e alle donne di Malac's Cross non importa affatto della criminalità delle mie azioni, ragazzo. Non ne sanno niente. Sanno solo che i pantathiani hanno chiesto la mia pelle e faranno di tutto per proteggersi, anche consegnare un innocente. È questa la giustizia in cui credono. Se dopo averci riflettuto mi riterrete ancora colpevole, non prendetevi il disturbo di tornare.
+@ 300548
+> \tUn accolito andò a chiamare l'Abate.\n\tPochi minuti dopo comparve, con lo sguardo guardingo come quello di un cane bastonato. Avanzando strascicando i piedi, parlò a bassa voce a @4.
+@ 300815
+> \tAvete parlato con Mitchel?
+@ 300863
+> \tHa un piano che crede funzionerà. Vi ha mandato i dettagli.
+@ 300952
+> \tTattica, tattica, tattica, sempre tattica. Una giusta fine per la mia vita da abate, immagino. Il sacerdote abbattuto dal pedone. Il cerchio si chiude.
+@ 301122
+> \tNon è troppo tardi per fare la cosa giusta, abate. Avete l'occasione di contrattaccare lo Strisciante. Potete dirmi come prendere la reliquia, così che non l'abbia lui. Ditemi come trovare il Libro di Macros.
+@ 301343
+> \tIl Libro di Macros? Non ne ho mai sentito parlare. Ho trascritto parecchi dei libri provenienti dalla sua biblioteca quando lasciò Midkemia, ma credo che mi ricorderei di aver letto un libro con quel titolo. So ben poco di quel mago, a parte ciò che è scritto nei commentari storici di Pug o di Tomas sulla Guerra della Fenditura con i Tsurani. No, lo Strisciante cercava una spada magica che si diceva fosse andata perduta vicino a Malac's Cross in un remoto passato. Personalmente non credo che la Guarda Revanche sia altro che un mito...
+@ 301878
+> \tAvete appena nominato un certo Tomas. Chi è?
+@ 301951
+> \tUh? Tomas? È il Signore della Guerra degli Elfi a Elvandar e Consorte della Regina Aglaranna. Da quanto so era molto legato a Pug, e credo che abbia anche passato un po' di tempo con Macros. Forse sa qualcosa del vostro Libro di Macros.
+@ 302205
+> \tÈ una pista. Sottile, ma una pista. Grazie, abate. Credo che abbiamo un libro da trovare. Forse ci rivedremo in circostanze più felici.
+@ 302362
+> \tImprobabile, a meno che non mettiate piede sulla strada per il Kesh. Immagino che sarà quella la mia prossima meta. Arrivederci e addio.
+@ 302494
+> \tIl Kesh, eh? Buona fortuna.
+@ 302566
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Abbot_Graves_YES_NOTE
+@ 302731
+> \tNon l'abbiamo ancora trovato.
+@ 302779
+> \tGli abitanti del paese non aspetteranno ancora a lungo. È indispensabile che troviate Mitchel Waylander. Ora andate, devo occuparmi di alcuni ultimi dettagli qui prima di partire.
+@ 302965
+> \tTorneremo quando l'avremo trovato.
+@ 303047
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Abbot_Graves_NO_NOTE
+@ 303202
+> \tLocklear sorrise.\n\tAnche se l'uomo che si avvicinava sembrava più basso di mezza spanna per il passare di undici anni, la sua andatura zoppicante gli era ancora personale come la sua firma. Tanto tempo prima Isaac aveva portato con orgoglio la sua zoppia, sfoggiandola come una ferita ricevuta sul campo di battaglia, e per questo si era guadagnato il rispetto e l'ammirazione dei giovani scudieri di Krondor, Locklear tra loro. La sua tragica cacciata dalla corte di Arutha era stata un colpo per tutti...
+@ 303681
+> \tGli anni ti hanno trattato bene, vecchio scudiero, anche se sembra che ti abbiano scurito un po' i capelli. Che hai fatto? Hai ficcato la testa in un barile di pece?
+@ 303867
+> \tFurfante, pensavo che ormai ti avessero impiccato per esserti spacciato per un Duca! Come stai, Isaac?! Dalle nozze di Arutha, vero?
+@ 304032
+> \tProprio da quel giorno. Avresti dovuto sentire la sfuriata del Maestro di Cerimonie deLacy quando scoprì che non ero il figlio del Conte di Dorgin. Oserei dire che mi avrebbe buttato giù dalle mura del palazzo con le sue mani, se non fosse stato occupato con i dettagli del lieto evento. Da allora mi sono tenuto occupato, ho passato gli ultimi anni in viaggio facendo lavoretti lungo il confine. Ti sorprenderebbe sapere quante cose ho imparato e visto da quando ho lasciato Krondor.
+@ 304491
+> \tAllora sorprendimi. Sei sempre {f3:stato} un pettegolo...
+@ 304563
+> \tBe'...di che cosa vorresti sapere?
+@ 304654
+> \tPer quanto mi piacerebbe restare qui a spettegolare, immagino che noi tre dobbiamo affrettarci a tornare in strada prima che il Principe Arutha mandi una squadra a cercarci.
+@ 304826
+> \tAllora il Principe ti {f3:sta} aspettando...Ti prego, porta i miei omaggi a Sua Altezza.
+@ 304919
+> \tLo farò. Abbi cura di te, Isaac!
+@ 305007
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Isaac
+@ 305122
+> \tLocklear scorse Isaac.\n\tFischiando al suo vecchio compagno, il Seigneur gli fece cenno di unirsi a loro...
+@ 305272
+> \tPensavo che fossi andato a incontrare il Principe Arutha.
+@ 305343
+> \tAnch'io, ma ci siamo trattenuti qui a sbrigare qualche altra commissione. È solo fortuna che ci siamo imbattuti di nuovo in te.
+@ 305485
+> \tAllora lo considererò un colpo di fortuna. Dunque, che cosa posso fare per te?
+@ 305772
+> \tNon mi sognerei mai di ostacolarti, allora, ma...stai attento, seigneur. In giro ci sono tipi pericolosi.
+@ 305914
+> \tAllora terremo gli occhi aperti. Arrivederci, Isaac.
+@ 306019
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Isaac
+@ 306162
+> \tJames scrutò il travestimento della sua vecchia conoscenza.\n\tNotò con noncuranza che Isaac simulava ancora un'andatura zoppicante convincente, metodo probabilmente rubato ai mendicanti di Krondor. Alla cintura gli pendevano diverse borse, ciascuna senza dubbio piena di gettoni di ferro tintinnanti che avrebbero fatto credere al viaggiatore {f3:tipico} che fosse un uomo d'affari, ma James era tutt'altro che tipico...
+@ 306556
+> \tScudiero James. Avete fatto tutta questa strada per smascherarmi un'altra volta?
+@ 306656
+> \tÈ stato undici anni fa. Eri un impostore e c'erano minacce contro la vita del Principe. Senza sapere chi fossi davvero, non potevo permettere in coscienza che deLacy ti mettesse a portata di colpo di Arutha e Anita.
+@ 306904
+> \tNon importa, perché la fortuna ha voluto che io abbia trovato tempi forse migliori di quanto immaginiate. Conduco i miei affari, mi occupo delle mie faccende senza l'interessamento dello stato...
+@ 307110
+> \tSenza il loro interessamento o malgrado il loro interessamento, Isaac? Ho sentito voci cupe sul tuo conto.
+@ 307220
+> \tSe ci sono voci su di me, le diffondono i miei concorrenti. Vi assicuro, nobile Seigneur, che sono interamente a {f3:disposizione} del Regno. Come posso esservi utile?
+@ 307442
+> \tÈ ora di andare. Ti direi di aver cura di te, Isaac, ma sei sempre stato bravissimo a farlo.
+@ 307582
+> \tNon lasciate mai morire i vostri rancori, vero?
+@ 307647
+> \tI rancori non c'entrano niente. So solo di dover fidarmi del mio fiuto per i guai quando qualcuno cerca di {f3:ingannarmi}. Arrivederci, Isaac. Ho il sospetto che ci rivedremo.
+@ 307866
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_CX_Isaac

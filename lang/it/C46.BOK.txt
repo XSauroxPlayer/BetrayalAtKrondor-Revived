@@ -1,0 +1,21 @@
+# C46.BOK
+
+@ p0.0
+< {s1}Owyn wasted no time.
+> {s1}Owyn non perse tempo.
+
+@ p0.1
+< {s1}Later, he could debate to his heart's content about who it was that had set them free and what their reasons for doing so might be, but at the moment he had no thought in him but finding a means to get them out of the darkened cell alive. Hurrying to Gorath, he freed him of his iron manacles and allowed the moredhel to lean against his shoulder as they limped together towards the heavy dungeon door. Again, tugging at the handle, they found that the lock was undone, another gift from their unknown benefactor.
+> {s1}Più tardi avrebbe potuto discutere quanto voleva su chi li avesse liberati e per quali ragioni, ma in quel momento non aveva altro in mente che trovare un modo per uscire vivi dalla cella buia. Corse da Gorath, lo liberò dalle manette di ferro e lasciò che il moredhel si appoggiasse alla sua spalla mentre zoppicavano insieme verso la pesante porta della prigione. Di nuovo, tirando la maniglia, scoprirono che la serratura era aperta, un altro dono del loro ignoto benefattore.
+
+@ p0.2
+< {s1}"What about the guard?" Owyn whispered, allowing Gorath to stand once more on his own.
+> {s1}"E la guardia?" sussurrò Owyn, lasciando che Gorath si reggesse di nuovo da solo.
+
+@ p0.3
+< {s1}Gorath lifted his head and spoke, his speech still slurred by the drugs that had been administered to them. "Keep moving," he said, waving a hand at the door. "No one is there."
+> {s1}Gorath alzò la testa e parlò, la voce ancora impastata dalle droghe che erano state loro somministrate. "Continua a camminare," disse, indicando la porta con un cenno della mano. "Non c'è nessuno."
+
+@ p0.4
+< {s1}Pushing out the door, they found themselves confronting a wide hallway with passages leading in three other directions....
+> {s1}Spingendo la porta, si trovarono davanti un ampio corridoio, da cui partivano passaggi in altre tre direzioni....

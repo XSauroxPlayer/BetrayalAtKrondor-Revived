@@ -1,0 +1,117 @@
+# DIAL_Z30.DDX
+@ 241852
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C4_Obkhar
+@ 241968
+> \t@4 scorse Obkhar.\n\tAlzando lo sguardo, il moredhel stempiato rivolse loro un'occhiata vuota prima di tornare a fissare il terreno tra i suoi piedi.
+@ 242135
+> \tPensavo che fossi già partito...
+@ 242204
+> \tIn questa oscurità ho perso un mio oggetto. Un ninnolo, ma voglio trovarlo prima di andarmene. Non è niente di cui dobbiate preoccuparvi. Vi prego, andate...
+@ 242382
+> \tMolto bene. Un giorno ci rivedremo, amico.
+@ 242479
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C4_Obkhar_HAVEGIVEN_VAPOR_MASK
+@ 242615
+> \t@4 lanciò un guaito.\n\tStrofinandosi la testa dove aveva sentito un colpo secco, si voltò e vide che @3 e @5 facevano lo stesso. Scambiandosi occhiate perplesse, nessuno era preparato all'improvvisa comparsa di un moredhel gigantesco...
+@ 242877
+> \tAnch'io ho delle difficoltà. Sono Obkhar. Forse possiamo aiutarci a vicenda.
+@ 242983
+> \tStai dando parecchie cose per scontate. Non credo che nessuno di noi abbia buoni motivi per fidarsi di te, moredhel.
+@ 243097
+> \tProprio ora avete sentito tutti il colpo dei miei sassi, ciascuno dei quali vi ha colpito in testa con la stessa facilità di un coltello da lancio moredhel. Se avessi voluto farvi del male, sareste già morti.
+@ 243304
+> \tParli la lingua del Regno straordinariamente bene. Un'abilità comoda per una spia.
+@ 243393
+> \tNon possiamo scambiare le nostre merci con i mercanti che vengono dal Regno o da terre lontane se parliamo solo la nostra lingua. Sembra che imparare la nostra lingua sia indegno di loro...
+@ 243599
+> \tConcesso. Ti ascolto ancora...
+@ 243651
+> \tC'è un congegno che Delekhan usa per invadere questo bosco. Se resta in funzione, sarà la vostra disfatta totale. Se Delekhan raggiunge il suo scopo, userà qualunque cosa sia nascosta a Sethanon per ottenere il potere che sfuggì a Murmandamus. Significherà una nuova tirannia per il vostro Regno e per il mio.
+@ 243992
+> \tSappiamo già del congegno. L'abbiamo spremuto a uno dei capitani da campo che hanno attaccato Northwarden. Se vuoi davvero aiutarci, dicci dove trovare il congegno...
+@ 244181
+> \tSu una penisola dove i fiumi si incontrano. Ci si arriva solo passando attraverso l'illusione di una montagna creata dai Sei, anche se da qui non so dove si trovi. Da quando sono scappato dal campo cerco un manufatto magico.
+@ 244454
+> \tUn manufatto? A che scopo?
+@ 244502
+> \tPoco dopo che avevano cominciato a far passare soldati attraverso la fenditura, ho scoperto che il portale poteva essere sconvolto da una cosa che chiamavano Waani, una parola a me estranea. Ho trovato un oggetto del genere addosso a un mago che sorvegliava il portale. Prima di ucciderlo ho scoperto che, se gettato nel vortice del portale, l'avrebbe fatto crollare. Pensavo che fosse stato distrutto per sempre.
+@ 244886
+> \tDelekhan ha parecchi assi nella manica. Allora, pensi che potremmo trovare un altro di questi congegni?
+@ 245021
+> \tDa quel poco che ho imparato prima di uccidere il mago, sono necessari per creare un portale. Se si deve costruire un ponte, di solito è saggio portare più assi del necessario, nel caso una si spezzi.
+@ 245259
+> \tSembra un'ipotesi ragionevole. Ora si tratta solo di trovare questo...Waani? Chi potrebbe averne?
+@ 245386
+> \tSe c'è qualcuno che lo sa, è il capo della retroguardia, Moraeulf. Le sue truppe si preparano all'avanzata finale vicino alla punta meridionale di questo bosco.
+@ 245573
+> \tAllora immagino che sia ora di andare a fare due chiacchiere con lui.
+@ 245651
+> \tFare due chiacchiere con lui, Jimmy? Proponi di andare dritto da lui e chiedergli il congegno che distruggerà la sua campagna?
+@ 245795
+> \tNon senza prima salutarlo. Ci fingeremo queghiani e speriamo che non ci smascheri. In tutto questo caos non può certo conoscere tutti quelli delle sue compagnie.
+@ 245979
+> \tUna scommessa ammirevole. Approvo.
+@ 246031
+> \tHai sentito, Locky? Il moredhel approva. {f1}Dev'essere una buona idea. Muoviamoci prima che torni in me. Addio, Obkhar...
+@ 246215
+> \tFINE DEL PERCORSO DI DIALOGO : C7_Obkhar
+@ 246346
+> \tNell'Inclindel suonò un corno.\n\tSubito diverse altre note fecero eco alla prima, passandosela lungo l'ansa del canyon mentre ombre cominciavano ad apparire lungo tutta la gola. Sbucando da dietro le rocce e dai fossi, una dozzina di uomini sparsi risposero alla chiamata alle armi. Comparso all'imbocco di una grotta prima inosservata, un signore sulla quarantina scese pesantemente dal suo nascondiglio e, vedendo che le guardie non servivano, le congedò con un fischio.
+@ 246876
+> \tBe', non mi aspettavo di rivedervi da queste parti così presto, Seigneur. A dire il vero mi chiedevo se sareste arrivato da qualche parte, conciato com'eravate...
+@ 247061
+> \tDov'è la tua compagnia, Tenente Finn? Perché non fa la guardia regolamentare a questo passo?
+@ 247174
+> \tCon tutto il rispetto, Seigneur, al momento stiamo cercando di tirarci fuori da un bel pasticcio. Poco dopo che voi e il moredhel siete passati di qui, è arrivata dal nulla una bufera bianca, la peggior tempesta di neve che abbia visto in sedici anni. Dieci miglia più giù nella valle, il passo è sepolto sotto cinque piedi di neve. Ho mandato delle guardie ad aiutare le nostre posizioni avanzate, ma non sono sicuro che possano fare molto. È come accendersi la pipa in fondo al Mare Amaro.
+@ 247639
+> \tNon c'è proprio modo di attraversare l'Inclindel?
+@ 247711
+> \tNo, a meno che non siate una talpa che scava nella neve o un drago di fuoco, signore. Chiunque sia nelle Terre del Nord o nel Regno, dovrà aspettare un bel po' se ha bisogno di scendere per questa strada.
+@ 247922
+> \tBe', allora è finita. Dovremo tornare indietro. Abbi cura di te, Tenente.
+@ 248040
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Finn
+@ 248144
+> \tI corni annunciarono la comparsa del tenente.\n\tScendendo dal suo posto di comando nella caverna, Finn scosse la testa mentre si calcava l'elmo foderato di pelliccia sulle orecchie.
+@ 248359
+> \tDovete credere nei miracoli, Seigneur, ma temo che il tempo non sia neanche lontanamente così collaborativo. L'Inclindel è ancora gelato. Metà dei miei uomini hanno congelamenti così gravi che ci vorranno tre anni per tirargli fuori il freddo.
+@ 248623
+> \tAllora non si passa?
+@ 248668
+> \tNo, signore. Mi dispiace. Potreste provare il Cutter's Gap a Highcastle o magari il Passo di Northwarden.
+@ 248774
+> \tMaledetti questi inverni del nord. Dubito che troveremo vie aperte verso nord, ma grazie del suggerimento. Abbi cura di te, Tenente.
+@ 248967
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Finn
+@ 249314
+> \tNon si passa tra quei cumuli di neve là fuori. L'Inclindel è bloccato e probabilmente bisognerà aspettare la primavera per poter passare di nuovo.
+@ 249484
+> \tGrazie dell'informazione, Tenente.
+@ 249573
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Finn
+@ 249939
+> \tNon si passa tra quei cumuli di neve là fuori. L'Inclindel è bloccato e probabilmente bisognerà aspettare la primavera per poter passare.
+@ 250103
+> \tAncora una volta, grazie dell'informazione, Tenente.
+@ 250204
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Finn
+@ 250598
+> \tNon so che cosa ci facciate qui, Seigneur, ma non credo che l'Inclindel sia un posto dove la gente civile voglia stare. Perfino i montanari Hadati si stanno imbacuccando e si dirigono a sud verso Yabon, e lasciatemi dire una cosa. Dev'essere proprio un dannato freddo se un Hadati pensa a una città come rifugio.
+@ 250933
+> \tTu devi essere il Tenente Finn. Il Seigneur Locklear ha parlato molto bene della tua guarnigione quando è tornato a Krondor. Ci è dispiaciuto molto sapere della morte del tuo comandante.
+@ 251116
+> \tSuccede. Quassù, con il sedere esposto ai moredhel, non diventiamo troppo sentimentali. È troppo facile far uccidere i propri migliori amici, così non si diventa migliori amici. Certo, contiamo gli uni sugli altri per proteggerci ma...non molto di più. Non credo che siate venuto fin qui per dirmi che vi dispiace per il nostro comandante. Che cosa vi serve, Seigneur?
+@ 251507
+> \tPensavamo di dirigerci a nord...
+@ 251564
+> \tNon passando di lì. Anche se la neve comincia a sciogliersi, quei dannati moredhel hanno provocato una specie di esplosione. Hanno fatto crollare mezza montagna di roccia e ci vorrà un po' di tempo per aprirci un varco.
+@ 251790
+> \tHai detto provocato. Usavano la nafta là dentro?
+@ 251861
+> \tMolto probabilmente. Devono aver piazzato sacchi di quella roba nelle rocce, pronti a colpirci se scendevamo dal passo. Credo che qualcuno dalla loro parte si sia innervosito quando ficcavamo il naso in giro. Comunque sia, per un po' nessuno andrà né di qua né di là.
+@ 252224
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Finn
+@ 252590
+> \tSpero che non abbiate intenzione di passare di qui, Seigneur, perché l'Inclindel è ancora tappato più stretto di una brocca.
+@ 252735
+> \tLo temevo. Grazie, Tenente.

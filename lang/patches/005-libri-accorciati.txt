@@ -1,0 +1,11 @@
+# C44.BOK
+@ p0.1
+> {s1}Ancora scosso dall'interrogatorio, Owyn cercò di riordinare i pensieri annebbiati. Per fortuna il suo ingegno gli aveva suggerito le menzogne necessarie, ma per un soffio non aveva ceduto all'impulso di dire tutto ciò che sapeva. Era quasi come se qualcuno lo spingesse, lo costringesse, lo stregasse...{s5}
+@ p0.3
+> {s1}Stupito di non essersene accorto prima, il ragazzo guardò di nuovo il massiccio guerriero, ora chino a sussurrare sul corpo inerte di Gorath. Dapprima credette che Delekhan recitasse un incantesimo per strappare la verità alla vittima, ma presto fu chiaro che il signore della guerra parlava con il suo amico, a malapena cosciente.
+
+# C53.BOK
+@ p0.1
+> {s1}Mentre la vita gli si spegneva negli occhi inorriditi, crollò all'indietro contro una balaustra di legno. Con uno schianto assordante la ringhiera esplose in schegge e lo seguì mentre spariva nel nulla.
+@ p0.2
+> {s1}Quasi senza fiato, James corse al muro a cercare con lo sguardo l'avversario caduto. Molto più in basso giaceva un mucchio accartocciato di armatura, in una pozza rossa che si allargava. Lì vicino, una figura cupa abbassò la balestra e alzò la testa scura e arruffata per rivolgere al Seigneur un raro sorriso.{s5}

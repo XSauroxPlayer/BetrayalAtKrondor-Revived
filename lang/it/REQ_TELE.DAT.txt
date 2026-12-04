@@ -1,0 +1,97 @@
+# REQ_TELE.DAT
+
+@ 0
+< Cancel
+> Annulla
+
+@ 7
+< Temple of Kilian
+> Tempio di Kilian
+
+@ 24
+< East of Zun
+> Est di Zun
+
+@ 36
+< Temple of Ishap
+> Tempio di Ishap
+
+@ 52
+< North of Loriel
+> Nord di Loriel
+
+@ 68
+< Temple of Silban
+> Tempio di Silban
+
+@ 85
+< North of Eggley
+> Nord di Eggley
+
+@ 101
+< Temple of Sung
+> Tempio di Sung
+
+@ 116
+< North of Krondor
+> Nord di Krondor
+
+@ 133
+< Temple of Lims-Kragma
+> Tempio di Lims-Kragma
+
+@ 155
+< NE of Malacs Cross
+> NE di Malacs Cross
+
+@ 174
+< Temple of Ruthia
+> Tempio di Ruthia
+
+@ 192
+< Temple of Banath
+> Tempio di Banath
+
+@ 209
+< West of Prank's Stone
+> Ovest di Prank's Stone
+
+@ 231
+< Temple of Kahooli
+> Tempio di Kahooli
+
+@ 249
+< North of Cavall Keep
+> Nord di Cavall Keep
+
+@ 270
+< Temple of Dala
+> Tempio di Dala
+
+@ 285
+< West of Eldpoint
+> Ovest di Eldpoint
+
+@ 302
+< Temple of Tith
+> Tempio di Tith
+
+@ 317
+< East of Wolfram
+> Est di Wolfram
+
+@ 333
+< Shrine of Astalon
+> Santuario di Astalon
+
+@ 351
+< In Krondor
+> A Krondor
+
+@ 362
+< Chapel of Ishap
+> Cappella di Ishap
+
+@ 378
+< In Malacs Cross
+> A Malacs Cross

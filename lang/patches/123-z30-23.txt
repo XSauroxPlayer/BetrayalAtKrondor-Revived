@@ -1,0 +1,113 @@
+# DIAL_Z30.DDX
+@ 218689
+> \tIngaggiare i Falchi Notturni? No. Quegli uomini avranno cercato i Falchi Notturni, ma non volevano ingaggiarli. Semmai volevano farli uscire allo scoperto con l'inganno...
+@ 218875
+> \tHanno chiesto ad Abuk di ingaggiare degli assassini, ma io ho parlato loro del mio ragno e non hanno più voluto ingaggiare assassini. Hanno comprato il ragno e se ne sono andati a Romney.
+@ 219059
+> \tGli avete venduto il ragno d'argento? Perché volevano comprarlo?
+@ 219141
+> \tNon l'hanno detto ad Abuk e io non l'ho chiesto. Sono solo un maestro delle serrature, e gli affari degli uomini del Re sono affari loro.
+@ 219280
+> \tNessuno vi accusa di niente. Da dove veniva il ragno d'argento? L'avete comprato da qualcuno?
+@ 219407
+> \tUn uomo della Gilda degli Assassini scoprì dove tengo i miei modesti tesori e volle aprirlo. Essendo molto abile, ne aprì la strana serratura, ma fu ucciso dalla trappola che aveva fatto scattare sbadatamente. Quando trovai il ragno d'argento addosso a lui, lo tenni fino al giorno in cui lo vendetti ai soldati del Re.
+@ 219755
+> \tForse credevano di poterlo usare per scovare i Falchi Notturni. Sul Falco Notturno morto c'era qualcos'altro che potesse dirvi qualcosa di lui?
+@ 219937
+> \tAveva un biglietto di passaggio per Krondor sullo Strisciante Notturno, una nave che a volte attracca a Silden. Non mi serviva, così l'ho buttato via.
+@ 220100
+> \tCredo che per ora abbiamo tutto ciò che ci serve, Abuk, ma vi prego di restare qui. Potremmo dover parlare di nuovo con voi.
+@ 220249
+> \tFINE DEL PERCORSO DI DIALOGO : C3_Abuk_HASNOTMET_JOFTAZ
+@ 220657
+> \tSalute, viaggiatore. Sono Abuk, scassinatore di serrature e maestro di anime. In che modo posso servirvi?
+@ 220781
+> \tAvete detto di essere un maestro. Vi interesserebbe insegnarci a scassinare le serrature?
+@ 220888
+> \tAd Abuk interessa sempre guadagnare. Propongo un prezzo di settanta sovrane. Questa offerta vi è gradita?
+@ 221054
+> \tDovrò pensare un po' alla vostra offerta. Fatemi riflettere.
+@ 221171
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Abuk_LESSON_NO
+@ 221547
+> \tPosso ancora migliorare la tua conoscenza delle serrature, giovanotto. Se ti interessa ancora, il mio prezzo è sempre di settanta sovrane. Devo istruirti?
+@ 221751
+> \tSpiacente, ho modi migliori di sprecare il mio oro. Forse troverete qualcun altro a cui insegnare.
+@ 221867
+> \tUna scelta sfortunata per te, ma la rispetterò. Buon viaggio.
+@ 221956
+> \tUn giorno le nostre strade potrebbero incrociarsi di nuovo, Abuk. Fino ad allora...
+@ 222060
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Abuk_LESSON_NO
+@ 222232
+> \tHo speso settanta sovrane per argomenti meno interessanti. Insegnateci.
+@ 222744
+> \tMascherate male il vostro incantesimino. Anche se per poco non mi sfuggiva.
+@ 222827
+> \tIncante-simino? Questa è una parola che Abuk non conosce. Forse me la insegnerete...
+@ 222926
+> \tProprio ora, mentre facevate la dimostrazione con la serratura, ho notato che avete fatto un gesto appena accennato con la mano destra---un gesto da incantesimo. Che tipo di incantesimo avete appena lanciato?
+@ 223126
+> \tOsservi con acutezza, ma io non sono della razza dei maghi. Non so niente di cajunlo, eppure ho questa...capacità...posso prendere un seme di conoscenza e piantarlo nel terreno fertile della mente di un altro uomo. Ho fatto ciò che mi è stato chiesto, ti ho insegnato qualcosa dell'arte di scassinare le serrature, e il nostro accordo resta valido.
+@ 223472
+> \tD'accordo, ma un consiglio, se volete tenere nascosto il vostro segreto. Fate in modo che i vostri allievi tengano gli occhi sulla serratura. Magari dovreste fare in modo che ne escano scintille o farla dipingere di un colore brillante. So che molti imbroglioni che si spacciano per maghi usano questo trucco per non far vedere alla gente che cosa fanno.
+@ 223828
+> \tIn questo scambio impariamo entrambi. Apprezzo il tuo consiglio, giovane mago. Ti ringrazio. Viaggia verso il sole su sabbie fresche.
+@ 224071
+> \tFINE DEL PERCORSO DI DIALOGO :LESSON2_FROM_Abuk_ENOUGH_GOLD
+@ 224192
+> \tIl vostro prezzo è onesto, ma ho parlato troppo presto. Non ho abbastanza oro per pagare i vostri servigi. Forse un'altra volta.
+@ 224359
+> \tFINE DEL PERCORSO DI DIALOGO :LESSON2_FROM_Abuk_NOT_ENOUGH_GOLD
+@ 224723
+> \tTra voi ci sono dei feriti che hanno bisogno di cure. La nave dovrebbe tornare qui presto. Vi consiglio di cercare aiuto il prima possibile...
+@ 224892
+> \tMa è per questo che siamo venuti. Il capitano di porto a Silden ha detto che su quest'isola avremmo trovato una guaritrice che poteva aiutarci.
+@ 225026
+> \tVi hanno informati male. Non sono una sacerdotessa di Sung, ed Eortis si occupa soltanto degli abitanti del suo regno del mare. Può agire solo per conto loro. Tale è il suo scopo, come stabilito dalla volontà di Ishap, l'Unico Sopra Tutti.
+@ 225287
+> \tDa giovane ho avuto la fortuna di imparare qualcosa su come funzionano i templi. Mi pareva di ricordare che a volte un dio può essere indotto ad agire al di fuori del suo scopo in cambio di un atto di devozione.
+@ 225524
+> \tÈ vero, ma Eortis non è che l'ombra di ciò che era un tempo. Una volta, prima che i Valheru facessero guerra agli dei di Midkemia, la sua influenza era vasta e profonda quanto i mari e tutto ciò che vi si muoveva sopra. Quando infine svanì, Killian prese il controllo del suo regno, ma qui sopravvive ancora una qualche essenza di ciò che era. Non possiamo comunicare con un dio perduto...
+@ 225925
+> \tMa se agissimo per conto suo, pensate che ci concederebbe il suo favore?
+@ 226020
+> \tNon posso saperlo. Se in questo luogo ci fosse più di un'essenza di lui, forse potremmo entrare in comunione con lui e conoscere i suoi pensieri, ma noi dell'ordine di Eortis siamo i servi di un dio scomparso. Vediamo la sua volontà solo in modi piccolissimi.
+@ 226277
+> \tForse siamo qui per servire quella volontà. Che cosa possiamo fare per aiutarvi?
+@ 226365
+> \tNon vedo nulla di male nella vostra richiesta, ma non posso garantirvi né successo né fallimento nei vostri sforzi. Posso contare solo su ciò che possono dirmi i presagi. Forse Eortis {f1}si desterà dal suo sonno per concedervi il suo favore. Fino ad allora, il {f3:Diavolo della Nebbia} non vi porterà più su quest'Isola.
+@ 226674
+> \tPotreste almeno darci un'idea di dove cominciare? Voi forse sapete leggere la volontà del dio nella caduta di un passero, ma alcuni di noi non sono neanche la metà così {f3:svegli...}
+@ 226858
+> \tUltimamente molti ci hanno detto che le {f3:rusalki} che a volte si attardano vicino ai fiumi sono inquiete. Se riusciste a trovarle tutte e a dar loro pace, potrebbe servire ai vostri scopi. Vi avverto però che molte di queste sorelle di Eliaem sono astute e troveranno il modo di nascondere la loro presenza. Molte non vogliono essere mandate nelle sale di Lims-Kragma. Dovrete essere astuti per trovarle... Questo è il mio consiglio.
+@ 227299
+> \tMentre uscivano in fila dal sancta sanctorum, Beyla cadde all'improvviso in ginocchio dietro di loro. Accorsero al suo fianco, ma quando la raggiunsero si era già rialzata.\n\t"Mi dispiace," disse senza fiato. "A volte il tocco di Eortis è travolgente. Anche se non ne capisco il significato, qualcosa in voi ha destato il suo interesse e oggi vi ha sorriso. Buona fortuna."
+@ 227750
+> \tFINE DEL PERCORSO DI DIALOGO :X_Beyla_NO_EORTIS_FAVOR
+@ 228065
+> \tVi aspettavo da molti giorni. I miei auspici hanno mostrato che sarebbero venuti da noi stranieri che camminano nel favore di Eortis, e ora vi vedo davanti a me. Avete fatto molto piacere al dio.
+@ 228288
+> \tDavvero? Che cosa abbiamo {f3:fatto} esattamente?
+@ 228342
+> \tQuesto lo sapete meglio di {f3:me.} Non ho modo di saperlo, se non supporre che in qualche modo le vostre azioni abbiano migliorato le condizioni di chi vive nel mare o nei fiumi che lo alimentano, i regni su cui un tempo il nostro signore aveva dominio. Ma ora ho fatto un sogno e mi è stato ordinato di accogliervi bene. Il Nuotatore degli Abissi ha concesso che io vi accordi un dono. Finché vivrete, chiunque di voi venga a supplicarmi sarà guarito da qualunque male lo affligga. Tale è la natura del favore di Eortis. Qualcuno di voi ha bisogno di guarire?
+@ 229161
+> \tVi aspettavo da molti giorni. I miei auspici hanno mostrato stranieri che camminano nel favore di Eortis. Suppongo che abbiate compiuto i vostri riti.
+@ 229349
+> \tHa avuto ben poco a che fare con i riti, Somma Sacerdotessa, e molto di più con l'uccidere spiriti...
+@ 229467
+> \tSembrate un po' turbato. State tranquillo, non avete ucciso nessuno, ma avete liberato da questo mondo chi vi era legato contro natura...Il Nuotatore degli Abissi è compiaciuto e ha concesso che io vi accordi un dono. Finché vivrete, chiunque di voi venga a supplicarmi sarà guarito da qualunque male lo affligga. Tale è la natura del favore di Eortis. Qualcuno di voi ha bisogno di guarire?
+@ 229937
+> \tCredo che alcune delle nostre ferite siano oltre la mia capacità di guarirle. Che cosa dobbiamo fare?
+@ 230043
+> \tScoprirete che i vostri mali stanno già guarendo mentre parliamo. Vi sentirete del tutto ristabiliti quando il {f3:Diavolo della Nebbia} vi riporterà a Silden.
+@ 230229
+> \tFINE DEL PERCORSO DI DIALOGO :X_Beyla_FIRST_TIME_HEAL_YES
+@ 230358
+> \tPer il momento stiamo abbastanza bene. Grazie, Beyla.
+@ 230431
+> \tNon c'è di che, giovane mago. Ora devo tornare ai miei doveri nel Tempio. Credo che scoprirete che, anche senza la guarigione di Eortis, la fortuna vi ha sorriso.
+@ 230654
+> \tFINE DEL PERCORSO DI DIALOGO :X_Beyla_FIRST_TIME_HEAL_NO
+@ 230952
+> \tLe campanelle del Tempio hanno suonato quando il {f3:Diavolo della Nebbia} si è avvicinato. Qualcuno di voi è ferito?

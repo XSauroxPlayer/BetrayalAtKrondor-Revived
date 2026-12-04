@@ -1,0 +1,77 @@
+# C31.BOK
+@ p0.0
+> {s1}anfo ramato di carne bruciata riempiva l'aria.
+
+# C61.BOK
+@ p0.0
+> {s1}ug si concentrò sulla tempesta.
+@ p0.1
+> {s1}Creste di schiuma si arricciavano sulla superficie del Mare Amaro mentre furiosi zigzag di fulmini squarciavano un cielo sempre più scuro. In lontananza le vele traballanti delle navi balzavano tra gli avvallamenti delle onde grigie, lottando disperatamente contro venti che minacciavano di ridurle a brandelli. Pescatori e capitani frenetici si affannavano lungo i moli di Krondor, correndo a chiudere i boccaporti che sbattevano e a impedire che le merci non legate finissero nel mare in tumulto. Ovunque c'erano assi, martelli e funi, ma tra i lavoratori nessuno osava dire una parola.
+@ p0.2
+> {s1}Qualcosa di sbagliato. Pug lo avvertiva con la stessa chiarezza con cui sentiva il sale nell'aria e il legno duro della ringhiera sotto la mano. Quella che tre giorni prima era cominciata come un debole temporale estivo si stava trasformando in un occhio vorticoso di violenza. Entro poche ore avrebbe toccato terra, colpendo senza dubbio i mezzi di sostentamento di molte città costiere, Krondor compresa.{s5}
+@ p0.3
+> {s5}Forse si può domare{s1}{s1}, pensò Pug, il volto contratto in una smorfia.{s5}{s5} È più una faccenda del Sentiero Minore, ma dovrebbe essere abbastanza semplice...{s1}
+@ p0.4
+> {s1}Proprio mentre tendeva la mano, nella sua mente si formò, non richiesta, l'immagine di un'altra tempesta, una tempesta terrificante che aveva infuriato sopra la sua testa quando era giunto alla pienezza del suo potere in un lontanissimo Impero chiamato Tsuranuanni, una tempesta che aveva messo alla prova il suo diritto di essere membro dell'aliena Assemblea dei Maghi, una tempesta che aveva squarciato i cieli e lo aveva separato per sempre dagli altri uomini mortali.
+@ p0.5
+> {s1}L'energia balzò dalle dita tese di Pug nel cuore della tempesta, facendovi esplodere un glorioso disegno iridato che illuminò le nubi in uno spettacolo elementale pulsante. Bande di colore verdastro danzarono nel cielo mentre il vento cominciava a calare, e la pioggia torrenziale si addolcì presto in un lieve picchiettio mentre lampi azzurri di energia correvano tra mare e cielo. Dolcemente l'oceano si placò da sé.
+@ p0.6
+> {s1}Soddisfatto che la minaccia fosse ridotta, Pug interruppe l'incantesimo con un gesto tagliente e fece un passo indietro per osservare l'evolversi della tempesta. Quella vista gli calmò la mente e gli concesse il tempo di rimuginare su varie questioni, non ultima la vacanza rovinata che lui, sua moglie Katala e la figlia Gamina avevano progettato di fare a Krondor; ma come metallo attratto da una calamita, i suoi pensieri tornavano ancora e ancora ai ricordi dell'Impero...
+
+# C63.BOK
+@ p0.0
+> {s1}wyn rimase a bocca aperta.
+@ p0.1
+> {s1}Inondata di luce, Elvandar scintillava, i suoi tortuosi camminamenti fatati ornati di lanterne luminose d'oro spazzolato e cristallo. In alto, una volta di foglie bianco argento si inarcava su tutta la città tra le cime degli alberi, nascondendo alla vista se nei cieli al di là regnasse il sole o la luna.
+@ p0.2
+> {s1}"Gorath, non è il posto più perfetto che tu abbia mai visto?" esclamò Owyn. "Non ho mai sognato niente di simile!"
+@ p0.3
+> {s1}"Scudiero, se riesci a tenere a freno la lingua per un momento," disse Gorath, "forse ti converrebbe inchinarti alla loro Regina."
+@ p0.4
+> {s1}Rosso d'imbarazzo, Owyn si voltò e si sentì rimpicciolire quando notò le figure ammantate che attendevano pazienti sui loro troni. Si piegò subito in un profondo inchino, sperando sinceramente che le buone maniere umane fossero adatte alla corte elfica.
+@ p0.5
+> {s1}"Veniamo da Krondor con notizie su Pug di Stardock," disse Owyn. "Speravamo..."
+@ p0.6
+> {s1}"Silenzio, bambino." La Regina Aglaranna parlò con dolcezza, gli occhi azzurro pallido che brillavano nell'ombra. "Benché desideriamo avere notizie del nostro caro amico Pug, prima dobbiamo sciogliere un nodo vecchio di ere." Chinando il capo verso Gorath, la sua voce e il suo contegno si fecero gravi. "Sei venuto davanti a noi come moredhel, ma come tale non potrai mai lasciare Elvandar. Sei disposto a tornare a noi, tua antica stirpe, cugino?"
+@ p0.7
+> {s1}La collera balenò nei suoi occhi. Tremando per l'emozione, Gorath avanzò verso la Regina, la mano che scattava all'elsa della spada.
+@ p0.8
+> {s1}"No, Gorath!" esclamò Owyn senza fiato, sapendo che la sua voce era troppo debole per trattenere l'ira dell'amico. "Non puoi!"
+@ p0.9
+> {s1}"Ero Gorath del Clan Ardanien," sputò, la voce densa di un disprezzo senza età. Il colore gli svanì dal volto mentre stringeva sempre più forte la spada al fianco. "Sono Gorath e torno formalmente agli Eledehel e giuro fedeltà ad Aglaranna, Regina degli Elfi, e a Tomas, Principe Consorte e Signore della Guerra." Piegandosi su un ginocchio, si prostrò ai piedi di Aglaranna. "Sono ai tuoi ordini, mia signora."
+@ p0.10
+> {s1}Con il cuore che gli martellava nel petto un ritmo irregolare, Owyn studiò apertamente gli elfi davanti a lui. A parte un'espressione assente che indugiava sul volto del Principe Consorte Tomas, non vide alcun segno che qualcuno di loro avesse assistito a qualcosa di insolito.
+@ p0.11
+> {s1}"Alzati. Da questo giorno in poi non sei più un moredhel, Gorath," disse Aglaranna. "Sei un membro della famiglia di Elvandar e degli Eledehel. Quando la tua missione sarà compiuta, tornerai qui per essere uno di noi. Questo è il nostro desiderio."
+@ p0.12
+> {s1}"Che cosa sono queste notizie su...Pug?" Come destandosi da un sogno, il Signore della Guerra elfico pronunciò il nome del mago con grande preoccupazione, le sopracciglia scure che si alzavano incuriosite mentre Owyn cominciava a esporre i dettagli. A volte chiedeva che certi particolari fossero ripetuti, ma i suoi occhi vitrei tornavano sempre ben vigili quando Owyn pronunciava il nome di Pug e quelli dei membri della corte di Arutha.
+@ p0.13
+> {s1}"Per le lune, questo significa...guai," tossì Tomas quando il ragazzo ebbe finito il racconto. "Il Libro di Macros non è un libro, ma un dono che Pug mi fece molto tempo fa. Dovevo usarlo per raggiungerlo se mai mi avesse lasciato quel messaggio. Devo andare..."
+@ p0.14
+> {s1}"Non puoi, amore. Sento già che l'effetto delle erbe contro il dolore comincia a svanire," disse Aglaranna, posando una mano pallida sulla spalla di Tomas. Come se toccasse un argomento delicato, proseguì sottovoce. "Tre giorni fa il Signore della Guerra è stato colpito da una lama avvelenata. Solo ieri sera la febbre è calata, ma ha preteso di essere portato qui quando ha saputo che un moredhel stava tornando. Non ha la forza per il viaggio. Dovrete andare voi al suo posto.
+@ p0.15
+> {s1}"Non mettere alla prova la mia pazienza, Aglaranna. Pug ha bisogno del mio aiuto e io andrò!" Sforzandosi di alzarsi, impallidì per la fatica, e riuscì a stare dritto solo aggrappandosi allo schienale del trono.
+@ p0.16
+> {s1}"Quanti dei nostri ti hanno portato fin qui, mio Signore della Guerra?" chiese la Regina, la voce venata di preoccupazione. "Cinque o sei? Non sei più posseduto dall'anima di Ashen-Shugar e non hai il dono dell'immortalità! Nessuno dubita della tua forza o della tua lealtà, Tomas, ma a Pug devi l'aiuto di qualcuno in grado di darlo."
+@ p0.17
+> {s1}"Come sempre, amore mio, sei saggia," sussurrò Tomas, mentre le forze cominciavano ad abbandonarlo. Infilando una mano sotto il sedile del trono, ne estrasse un tomo di cuoio coperto di polvere...
+
+# C71.BOK
+@ p0.0
+> {s1}e campane suonavano a festa sulle torri di Northwarden.
+@ p0.1
+> {s1}Le guardie esultanti gridavano dalle mura, si davano pacche sulle spalle, si scambiavano storie di guerra vecchie di pochi giorni. Già un bardo si aggirava tra la folla raccogliendo nomi e luoghi, annotandoli più in fretta che poteva. Quella sera si sarebbero riuniti, avrebbero bevuto e avrebbero pagato il vecchio menestrello Tamney ogni volta che avesse cantato i loro nomi.
+@ p0.2
+> {s1}Ascoltando il trambusto che entrava da un'imposta aperta, il Seigneur James si concesse un sorriso cupo mentre scendeva fin dove Arutha e Locklear si consultavano su una mappa di battaglia.
+@ p0.3
+> {s1}"Entro stasera, scommetto, Delekhan sarà morto sulla punta della spada di ogni uomo qui," disse James. "Peccato che non fosse davvero lui a guidare quell'incursione."
+@ p0.4
+> {s1}"Già," convenne Arutha, lo sguardo velato come se rimuginasse su qualcosa. "Mi piacerebbe fargli qualche domanda.
+@ p0.5
+> {s1}"Parto per Highcastle a mezzogiorno. Anche se i moredhel si sono allontanati da qui, sono certo che i primi raggiungeranno le nostre truppe laggiù entro l'alba di domani. Per fortuna il mio esercito sarà lì ad accoglierli. Eppure vorrei sapere che cosa hanno in mente..."
+@ p0.6
+> {s1}Arutha alzò lo sguardo, sorpreso, mentre un paggio entrava di corsa nella stanza scivolando sul pavimento.
+@ p0.7
+> {s1}"Pe-pe-perdonate, mio signore!" balbettò il ragazzo. "Hanno catturato il capo dell'incursione moredhel!"
+@ p0.8
+> {s1}Senza esitare, Arutha indurì lo sguardo. "Preparatelo per l'interrogatorio."

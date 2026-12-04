@@ -1,0 +1,89 @@
+# DIAL_Z15.DDX
+@ 22171
+> Sembra un pozzo.
+@ 22215
+> \tL'acqua era fresca.\n\tBevendo a grandi sorsi diverse manciate attinte dal pozzo, @4 si spruzzò anche viso e braccia per buona misura. Quando infine si sentì del tutto ristorato, si scostò dal secchio perché @0 potesse fare lo stesso.
+@ 22453
+> \tLa strada saliva su per la montagna.\n\tFermandosi a riprendere fiato, @0 indicò la strada in salita e disse: "Highcastle. Pensi che dovremmo fare una visitina?"
+@ 22648
+> \tDissero addio a Highcastle.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 22765
+> #Highcastle#\tCupo promemoria del conflitto tra il Regno delle Isole e le Nazioni del Nord, Highcastle prendeva il nome dalle massicce fortificazioni di pietra costruite su un picco a guardia della città di frontiera. Lontano, a nord, incombeva il Cutter's Gap, uno dei pochi valichi nella muraglia di montagne nota come Denti del Mondo.
+@ 23121
+> #Sala dei Ranger#\tAnche se la luce era fioca e si raccoglieva solo negli angoli, l'atmosfera all'interno sembrava allegra mentre il taverniere raccontava animato storie di birbonate, strappando scrosci di risate a persone che probabilmente le avevano sentite decine di volte.
+@ 23409
+> Alla Sala dei Ranger.
+@ 23450
+> #L'Officina di Guerra#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 23647
+> All'Officina di Guerra.
+@ 23686
+> Al castello.
+@ 23720
+> Al Cutter's Gap.
+@ 23756
+> \tLa pioggia cadeva obliqua dal cielo.\n\tSciaguattando nel passo fangoso, @4 fissava infelice i resti spezzati di un ponte che un tempo attraversava la Gola di Highcastle. Sbattendo le palpebre per togliersi la pioggia dagli occhi, guardò @0. "Il ponte è stato sabotato," sputò. "Altri tre giorni così per tornare a Highcastle, a meno che tu non abbia altre idee."\n\t@0 si accigliò e scosse la testa. "Non so che cosa ci {f3:guadagneremmo} a tornare nelle Terre del Nord. Credo che sia meglio così, con la strada bloccata."\n\t"Ho le mie ragioni," ribatté @4, arrabbiato per il viaggio inutile. "Torniamo a Highcastle..."
+@ 24366
+> \tIl sentiero piegava.\n\tLa strada davanti a loro era molto battuta. @0 la vide salire a tornanti diverse volte prima di inerpicarsi verso una grande guarnigione. "Northwarden," disse. "Pensi che dovremmo entrare a procurarci provviste?"
+@ 24611
+> \tDissero addio a Northwarden.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 24729
+> #Northwarden#\tUn sentiero insidiosamente stretto saliva serpeggiando fino alle porte del castello di Northwarden, largo appena quanto bastava perché due uomini camminassero affiancati.
+@ 24905
+> Alla Grande Sala
+@ 24942
+> #Grande Sala#\tLasciata in eredità a Northwarden da un barone che teneva più agli svaghi che alla praticità, la Grande Sala era ancora tenuta con disciplina militare, senza un angolo lasciato sporco o ingombro del superfluo.
+@ 25194
+> #Il Ferraiolo#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 25391
+> Al Ferraiolo.
+@ 25430
+> \t@4 passeggiò tra gli alberi.\n\tNotando un mucchio di foglie sospettosamente ordinato, sospettò che qualcuno vi avesse nascosto qualcosa sotto.
+@ 25589
+> \t@4 passeggiò tra gli alberi.\n\tVedendo un mucchio di foglie sospettosamente ordinato, ne frugò il fondo e fu sollevato di scoprire che nessuno aveva lasciato una trappola. Ancora curioso, continuò a scavare...
+@ 25886
+> \tErbacce e sterpaglie fiancheggiavano la strada.\n\t"Questa strada porta al paese di Cavall Keep," disse @0. "Pensi che dovremmo entrare a dare un'occhiata?"
+@ 26077
+> \tDissero addio a Cavall Keep.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 26195
+> #Cavall Keep#\tNascosto nella campagna di Midkemia come un tesoro segreto, Cavall Keep era un rustico raggio di sole nella cerchia pietrosa delle colline di Kenting. Chiusa su tutti i lati da un basso muro di pietra, la comunità di pastori era modesta sotto quasi tutti gli aspetti, e la sua unica vera concessione alla vanità era la piccola fontana costruita nella piazza del paese.
+@ 26590
+> #Locanda della Testa d'Anatra#\tA parte i fattori ubriachi che alzarono lo sguardo su di loro, la sala comune della taverna era silenziosa. Solo lo scalpiccio irrequieto di piedi sulle assi sopra le loro teste sembrava indicare che qualcun altro fosse sveglio.
+@ 26838
+> Alla Locanda della Testa d'Anatra.
+@ 26881
+> Al maniero di Cavall.
+@ 26917
+> #Il maniero#\tI segni di lavori recenti erano evidenti ovunque in quella che, fino a poco prima, era stata la dimora del Sindaco. Il soffitto, un tempo basso e pesante, era stato ora alzato a volta a imitazione dei grandi palazzi di Krondor e Salador. Non c'era dubbio che il Conte stesse spendendo una fortuna.
+@ 27246
+> Esamina con attenzione la zona.
+@ 27293
+> \t@4 si sporse sul pozzo.\n\tLaggiù non vedeva niente, ma sentiva un leggero urtare mentre il secchio galleggiava sull'acqua profonda.
+@ 27455
+> \tUn'insegna cigolava nel vento.\n\tVi erano raffigurate dieci monete d'oro, un segno evidente per chiunque conoscesse le istituzioni finanziarie di Midkemia.\n\t"È un prestatore di denaro," disse @4. "Forse dovremmo fargli visita."
+@ 27693
+> \tL'aria puzzava in modo orribile.\n\tNon sapendo se voleva proseguire, @0 seguì con lo sguardo il sentiero davanti a loro, ma una strana foschia gli offuscava la vista. "Non si sa che cosa potrebbe aspettarci più avanti," disse. "Pensi che dovremmo andare a dare un'occhiata?"
+@ 27978
+> \tDissero addio ad Armengar.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+@ 28093
+> #Armengar#\tUn velo funebre gravava sulle mura di pietra spezzate di Armengar, mentre un fumo denso e oleoso saliva da crepe scure nel terreno. Gli sciacalli prosperavano tra le rovine, vivendo dei manufatti che trovavano come funghi che si nutrono delle ossa decomposte di qualche vecchia cosa morta. Lentamente i moredhel si sarebbero ripresi la loro città restituendole il suo antico nome---{f3:Sar-Isbandia.}
+@ 28467
+> #Il Brodo del Gigante#\tLa conversazione nella stanza si interruppe per un attimo mentre @4 si faceva strada all'interno, ricambiando il cenno di una coppia di mercenari dall'aria rude che per il resto sembravano impegnati in una disputa su una scommessa persa.
+@ 28704
+> Al Brodo del Gigante.
+@ 28745
+> \t@4 indagò.\n\tScrutando nella buca piena di fumo, non riuscì a vedere nulla, anche se era certo di sentire qualcosa come odore di olio bruciato. Per un lungo momento fissò l'oscurità prima di tornare dal compagno.\n\t"Qui i fuochi bruciano ancora sottoterra," disse a Owyn. "Dieci anni fa, quando questa fortezza fu attaccata da Murmandamus, l'uomo che teneva questa antica città moredhel le diede fuoco piuttosto che vederla ripresa dai moredhel."\n\t"Lo odi per questo?" chiese Owyn, vedendo l'espressione addolorata di Gorath.\n\tIl moredhel scosse la testa. "No. Avremmo dovuto fare altrettanto quando Delekhan razziò per la prima volta i nostri villaggi."
+@ 29404
+> Alle miniere di nafta.
+@ 29445
+> #Caverne di nafta#\t@4 tossì.\nQuasi svenendo per le esalazioni intense della caverna, riuscì a fare solo pochi passi all'interno prima che la luce fosse del tutto oscurata dal fumo oleoso. Eppure, accanto all'ingresso, nella parete della caverna sembrava esserci un piccolo buco che pensava di riuscire appena a raggiungere...
+@ 29785
+> \tLa curiosità ebbe la meglio.\n\tSpostando i detriti, @4 frugò nel buco, sperando che qualcuno avesse lasciato qualcosa di prezioso...
+@ 29969
+> \t"{f3:Nafta}{f0}," tossì @4, sentendo la sostanza nera e appiccicosa aderirgli alle dita mentre afferrava il collo unto di una bottiglia. Sentendo che le esalazioni cominciavano a fargli effetto, si allontanò barcollando dal buco.
+@ 30234
+> \tNello spazio più in là non sentiva niente, e si sporgeva sempre più per allungare la mano, riuscendo solo a respirare le esalazioni che uscivano dal buco. Scosso da accessi di tosse, si allontanò barcollando dal buco, riuscendo a camminare solo con l'aiuto di @0.
+@ 30539
+> \t@4 strizzò gli occhi.\n\tTra la scarsa luce naturale e il fatto che i suoi occhi non si erano ancora del tutto abituati al buio, non era sicuro di che cosa potesse esserci o non esserci dentro.
+@ 30947
+> \t@0 sentì odore di pesce.\n\t"Sembra che questa strada ci porti al paese di Silden," disse. "Pensi che dovremmo entrare a procurarci provviste?"

@@ -1,0 +1,99 @@
+# DIAL_Z30.DDX
+@ 36385
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Peter_the_Grey
+@ 36815
+> \tEntrate, entrate. Immagino che abbiate sentito del nostro nuovo cuoco qui alla Testa d'Anatra, vero? Oh, fa meraviglie con un arrosto, e il suo pollo è stupendo.
+@ 37011
+> \tSembra meraviglioso. Magari lo assaggeremo più tardi.
+@ 37087
+> \tFidatevi, non ve ne pentirete, neanche un po'! I prezzi sono ragionevoli, naturalmente. Allora, che cosa prendete stasera?
+@ 37532
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Peter_the_Grey
+@ 37656
+> \tOwyn fece cenno all'oste.\n\tFermandosi solo il tempo di pulire un tavolo su cui era stato rovesciato un boccale di birra, Peter il Grigio si affrettò verso di loro.
+@ 37853
+> \tNon avete resistito al profumo della Testa d'Anatra, eh? Proprio adesso ci sono una decina di polli in forno! Allora, che cosa desiderate stasera?
+@ 38347
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Peter_the_Grey
+@ 38509
+> \tTuo marito è finalmente tornato.
+@ 38564
+> \tMarito? In che senso? Capo del clan? Con quale diritto? Un tempo portavi tutti quei titoli con dignità e onore. Intorno a te il Clan Ardanien era acciambellato come un drago d'oro, pronto a sollevarsi a una tua parola e a schiacciare qualunque cosa ti sbarrasse il cammino. Dov'è ora quel drago? Perché dorme?
+@ 38866
+> \tCullich...è tutto ciò che sogni sotto le tue strane stelle? Un passato morto? Che cosa abbiamo guadagnato da tutti i discorsi di Murmandamus, se non imparare che siamo deboli? Quale spirito abbiamo scoperto nella sconfitta, se non che ci corrompiamo dall'interno? È giunto il momento di smussare le nostre lame e guardare ai nostri, di abbattere i mostri che siamo diventati.
+@ 39224
+> \tChe destino vorresti per i moredhel, Gorath? Dovremmo chinare ancora la testa fino a terra, renderci schiavi della volontà degli Eledhel che vivono a Elvandar, come tremavamo sotto i Valheru nei neri secoli passati? La loro Regina Aglaranna non ci riaccoglierà come famiglia, ma come schiavi. Hai visto i nostri fratelli che sono tornati da loro. Che cosa sono, se non tori castrati al servizio degli elfi?
+@ 39675
+> \tNon so se gioiscano o piangano sotto le loro stelle di mezzanotte, ma i loro figli crescono fino a tarda età e commerciano liberamente sotto il sole del Regno. Noi dobbiamo lottare anche solo per una pagnotta e uccidere i nostri cugini perché non ci rubino i cuccioli mentre sognano. È tempo che diventiamo più che selvaggi.
+@ 39997
+> \tPerché sei venuto qui, Gorath? Di certo non per discutere di un amore che tra noi è morto.
+@ 40102
+> \tNo...ho bisogno del tuo aiuto solo per poco tempo ancora, poi me ne andrò e ti lascerò ai tuoi. Questo chiedo alla mia ex moglie. Poi sarai libera di fare come meglio credi.
+@ 40301
+> \tIn nome di colui che un tempo ho amato, ascolto e farò ciò che posso. Parla, Gorath.
+@ 40460
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C4_Cullich
+@ 40577
+> \t@4 fece cenno alla figura dall'altra parte della stanza.\n\tLa donna annuì, poi attraversò il pavimento di legno finché non fu davanti a loro.
+@ 40747
+> \tI Sei di Delekhan ti stanno cercando, e non posso garantire per quanto ancora riuscirò a tenere a bada i loro cercatori. Parla in fretta.
+@ 40962
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C4_Cullich
+@ 41107
+> \tGorath bussò alla porta di legno.\n\tLi accolse un moredhel in uniforme che fissò Owyn per un momento prima di farli entrare. Dopo averli condotti in una stanza sul retro, la guardia li presentò a Moraeulf.
+@ 41361
+> \tChe cosa avete? Siate brevi.
+@ 41421
+> \tSar-Sargoth è stata assediata. Lord Narab e un numero imprecisato di complici hanno liberato i dissidenti chiusi nelle segrete e sono fuggiti a nord. Delekhan chiede che tu e i membri rimasti dei Sei prestiate subito aiuto.
+@ 41667
+> \tFollia! Ho le mie truppe in posizione, pronte a marciare, e il nostro obiettivo è a solo una settimana di spedizione da qui. Se partiamo ora, non saremo in posizione quando verrà il momento del colpo finale! Di certo Delekhan non intende dirottarci nelle pianure innevate a inseguire un pugno di codardi?!
+@ 41977
+> \tLe intenzioni di tuo padre mi sono ignote. Porto soltanto il suo messaggio. Inoltre chiede rapporti sui progressi delle tue attività.
+@ 42132
+> \tSe non fosse mio padre, gli taglierei quella gola impertinente! Che cosa vuole sapere?
+@ 42271
+> \tHai risposto a tutto ciò che ci è stato ordinato di scoprire.
+@ 42348
+> \tAffascinante. Ora congedatevi e portate a mio padre i miei {f1}migliori {f1}auguri.
+@ 42439
+> \tAi tuoi ordini, Lord Moraeulf.
+@ 42514
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C4_Moraeulf
+@ 42886
+> \tMio padre vi ha mandati ancora una volta a scoprire se ho la competenza per {f1}nutrirmi da solo, o avete dimenticato qualcosa?
+@ 43065
+> \tCi congediamo da te...con il tuo permesso.
+@ 43140
+> \tVi consiglio di non provocarmi così, chiunque voi siate. Quando questa battaglia sarà finita...
+@ 43249
+> \t...saremo ancora servitori di tuo padre, e sai quanto è protettivo verso ciò che {f1}possiede{f0}. Addio, Lord Moraeulf...
+@ 43422
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C4_Moraeulf
+@ 43568
+> \tNon erano soli.\n\tIl polso di @0 accelerò quando vide la figura solitaria avvicinarsi; ma quando fu chiaro che non venivano attaccati, si rilassò un po' e strizzò leggermente gli occhi nel tentativo di vedere chi stava per raggiungerli.
+@ 43820
+> \t{f1}Crualla {f1}sholbah {f1}moredhelan {f1}nordrannas {f1}baktu?
+@ 43890
+> \tEhm, noi siamo...{f1}queghiani{f0}, signore della guerra. Se poteste continuare a parlare nella lingua del Regno, forse potremmo capirci meglio?
+@ 44037
+> \t{f1}Sebah! Come procede il trasferimento dal portale tsurani?
+@ 44116
+> \tSiamo caduti in un'imboscata, Lord Moraeulf! Diversi uomini, pesantemente armati, si muovevano nel Dimwood. Siamo stati fortunati a fuggire!
+@ 44254
+> \tSoldati del Regno?
+@ 44292
+> \tForse...So che non portavano le nostre insegne, quindi probabilmente non erano mercenari. Abbiamo sentito rumori più lontano, da dove venivano loro. Potrebbe essere un esercito intero.
+@ 44479
+> \tObkhar potrebbe aver raggiunto qualcuno e dato l'allarme. Maledizione! Questo complicherà la marcia su Sethanon. Quanto erano vicini alla macchina della fenditura dei Sei?
+@ 44650
+> \tNon ne ho idea. Durante l'attacco ci siamo persi...I nostri corrieri sono stati uccisi e ci servivano rapporti dal campo. Speravamo che poteste aiutarci.
+@ 44802
+> \tChe cosa vi serve sapere?
+@ 44877
+> \tAbbiamo i nostri ordini da eseguire, con o senza la nostra squadra.
+@ 44960
+> \tAllora eseguiteli, in tutta fretta. Se sorgono altre complicazioni, riferitemi immediatamente.
+@ 45072
+> \tAi vostri ordini, signore della guerra...
+@ 45143
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C7_Moraeulf

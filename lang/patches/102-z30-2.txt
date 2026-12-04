@@ -1,0 +1,83 @@
+# DIAL_Z30.DDX
+@ 12583
+> \tUna ragazza attraversò i campi.\n\tPriva del portamento arrogante del padre, si muoveva come un filo di fumo, con un passo così leggero che sembrava fluttuare più che camminare tra le erbacce fruscianti. Svolazzando al fianco di Owyn, lo baciò lievemente sulla guancia.
+@ 12889
+> \tSei molto più alta di come ti ricordavo! Sei cresciuta a tradimento, eh?
+@ 12994
+> \tNon posso restare una bambina per tutta la vita, cugino. Se fosse per papà, mi avrebbe già sposata a qualche Visconte da qualche parte a tessere arazzi, ma sono un po' troppo testarda per i gusti della maggior parte dei miei pretendenti. Sai che ho sempre sperato che arrivassi tu a portarmi via in qualche posto strano.
+@ 13313
+> \tIl terzo figlio di un Conte di poco conto? Non credo che tuo padre lo permetterebbe. E poi non riesco ancora a sopportare una ragazza a cui piacciono i tornei di palla-botte.
+@ 13488
+> \tMaiale. Mi presenti questi tuoi amici piuttosto belli, o devo morire di curiosità?
+@ 13613
+> \tForse più tardi, se me la sento.
+@ 13673
+> \tTi consiglio di trovare il modo di sentirtela, o dirò a papà di metterti ai ferri, parente o non parente. Allora, che cosa ti porta a scarpinare fin quassù a Cavall Keep?
+@ 13885
+> \tBe', cugina, per quanto sia stato bello rivederti, dobbiamo andare. Cose da fare. Draghi da combattere.
+@ 14011
+> \tBene. Andate pure e abbandonatemi qui, così morirò di noia in questo paradiso di pastori! La cosa più emozionante che ho visto in mesi è stata quando i maiali sono scappati a Cavall Keep e correvano per le strade!
+@ 14258
+> \tSopravvivrai. Abbi cura di te, Ugyne. E saluta tuo padre se lo vedi prima di me.
+@ 14405
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Ugyne_Corvalis
+@ 14529
+> \tUgyne li chiamò a gran voce.\n\tPiazzandosi davanti al cugino, lo fissò con i suoi pallidi occhi d'ambra.
+@ 14672
+> \tOwyn! Se non ti conoscessi, penserei che stai cercando di diventare un ospite fisso.
+@ 14792
+> \tNon sarebbe una brutta prospettiva. Questa parte del paese mi è sempre piaciuta...
+@ 14883
+> \tCi credo. Qualunque cosa pur di stare lontano da quel tiranno di tuo padre. Non ci ha mai permesso di divertirci. Sempre così serio su tutto...
+@ 15056
+> \tE immagino che secondo te tuo padre fosse migliore nell'allevare i figli?
+@ 15155
+> \tMmh, be', allora i nostri padri sono due noiosi tremendi. Immagino che sia per questo che ci somigliamo tanto---Allora, perché sei venuto a importunare una ragazza che si gode il pomeriggio?
+@ 15500
+> \tBene. Andate pure e abbandonatemi qui, così morirò di noia. A me va benissimo.
+@ 15762
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Ugyne_Corvalis
+@ 16210
+> \tTe l'ho mai detto che ti presenti nei momenti più strani? Che bello vederti!
+@ 16326
+> \tChe ci fai in giro senza scorta? Davvero, mi sbalordisci. Alla tua età quasi tutte le ragazze hanno il buon senso di capire che in giro ci sono tipi pericolosi...
+@ 16536
+> \tBel modo di salutare?! Hai solo quattro anni più di me, Owyn, e non vedo che cosa c'entri la mia età. Mi piace venire qui a pensare quando ho un problema che non si risolve da solo. E poi è un porto sicuro lontano da papà quando ha uno dei suoi attacchi di rabbia.
+@ 16868
+> \tCe l'ha adesso?
+@ 16916
+> \tUno dei peggiori che abbia mai visto. Ha licenziato tutto il personale della cucina, congedato la guardia, cacciato tutte e cinque le mie cameriere. È così più o meno dall'ora di cena di ieri sera. Ho provato a chiedergli che cosa lo avesse sconvolto tanto, ma mi ha detto solo di aver ricevuto da un messaggero pessime notizie su un accordo finanziario che aveva fatto.
+@ 17295
+> \tHai idea di che cosa dicesse il messaggio?
+@ 17349
+> \tChi lo sa? Parla sempre di congiure di qua, congiure di là. È come se avesse sempre paura che qualcuno stia per scoprire qualche terribile segreto di famiglia, quando non c'è niente da nascondere. Sta diventando davvero ripetitivo.\n\tAllora...hai una faccia spaventosa, come se ci fosse qualcosa di cui hai paura di parlarmi. Che cos'è?
+@ 17746
+> \tPer quanto sia stato bello parlare di nuovo con te, dobbiamo rimetterci in cammino. Promettimi che troverai presto qualcuno che si prenda cura di te.
+@ 17890
+> \tTi sarei grata se smettessi di preoccuparti per me come se fossi una bambina. Ma accetto la promessa solo se {f3:tu} fai la stessa promessa.
+@ 18057
+> \tMolto bene. Hai la mia parola di figlio del Conte di Tiburn. Addio, Ugyne...
+@ 18187
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Ugyne_Corvalis
+@ 18464
+> \tGià di ritorno? Dovrò scoprire quale signorina di Cavall Keep ti ha colpito!
+@ 18581
+> \tA dire il vero siamo tornati per farti qualche domanda. Hai tempo per noi?
+@ 18676
+> \tBe', credo di potervi infilare dopo il torneo dei lancieri e poi il ballo, perché {f3:sai} quanto è sempre indaffarata Cavall Keep...
+@ 18829
+> \tSei assolutamente incorreggibile! Te l'ha mai detto nessuno?
+@ 18909
+> \tForse. Allora, che cosa volete voi tre? Qualche pettegolezzo sulle mie {f3:ex} cameriere? Una storia sul vecchio Peter il Grigio?
+@ 19085
+> \tPer quanto sia stato bello parlare di nuovo con te, dobbiamo rimetterci in cammino. Cose da fare.
+@ 19188
+> \tBe', guarda caso anch'io ho un paio di cose da fare. Devo spolverare tutti i fiori così le api non starnutiscono. Non c'è niente di peggio delle api che starnutiscono. Poi devo ricostruire la Rocca con i ramoscelli...
+@ 19401
+> \tArrive{f3:derci}, sciocchino. Abbi cura di te. E assicurati di rientrare prima che faccia buio. Non mi piace l'idea che tu vada in giro qui fuori da solo...
+@ 19601
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Ugyne_Corvalis
+@ 19753
+> \tUna figura girò l'angolo della casa.\n\tFelice, Owyn lasciò cadere il bastone e aprì le braccia per stringere la ragazza che si avvicinava...
+@ 19926
+> \tNon so perché sei qui, Owyn, ma sono così contenta. Avevo proprio bisogno di vedere una faccia amica in questo momento...

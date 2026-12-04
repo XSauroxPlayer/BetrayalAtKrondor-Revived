@@ -1,0 +1,57 @@
+# DIAL_Z00.DDX
+@ 46020
+> \tIn quei cespugli laggiù c'è una macchia di colore molto innaturale. Secondo me più avanti ci aspetta un'imboscata. Dovremmo tornare indietro oppure procedere con grande cautela.
+@ 46219
+> \t@0 si fermò e fissò lo sguardo in lontananza. Dopo alcuni secondi di riflessione si voltò e cominciò a parlare.
+@ 46363
+> \tI peli sulla nuca mi dicono che là fuori c'è qualcosa. Qualcosa di {f1}malvagio{f0}. Se non torniamo indietro adesso, suggerirei almeno di procedere con grande cautela.
+@ 46935
+> \tMadre di Ishap! Se il naso non m'inganna, potremmo avere compagnia. Ho appena sentito l'odore di una viverna. Se torniamo indietro adesso, forse potremo evitare uno scontro.
+@ 47256
+> \tAnche se il mio udito non è più fine come in gioventù, ora so interpretare meglio i suoni che sento. Se proseguiamo nella direzione in cui stiamo andando, suggerisco di farlo con grande cautela, perché temo che non siamo soli.
+@ 47503
+> \t@0 si avvicinò alla strana abitazione.\n\tCon la testa leggermente inclinata da un lato fissava intensamente il terreno, in ascolto, con gli occhi che guizzavano avanti e indietro come pesci in una boccia.\n\tInfine alzò la testa: "Non posso esserne certo, ma ho la netta sensazione che qui saremo visitatori molto sgraditi."
+@ 47812
+> \tLa pala luccicava.\n\tStavano per cominciare a scavare quando @0 alzò la mano. Si chinò vicino alla base della lapide e raccolse una pallina rossa, che fece rotolare tra pollice e indice.\n\t"Cera," disse dopo qualche secondo. "Qualcuno ha bruciato candele su questa tomba...forse per scacciare uno spirito maligno. Se continuiamo a scavare qui, suggerisco di essere pronti alle conseguenze."
+@ 48249
+> \tUn uccello schizzò in cielo.\n\tScrutando il paesaggio in cerca di ciò che aveva spaventato l'animale, @0 sussurrò...
+@ 48409
+> \tCredo che faremmo bene a dare retta a quella bestiola. Qualunque cosa l'abbia spaventata potrebbe essere vicina. Se continuiamo nella direzione in cui stiamo andando, suggerisco di farlo con grande cautela.
+@ 48624
+> \tUn tempo la sua superficie metallica aveva probabilmente riflesso la luce come uno specchio, ma ora la serratura era solo una barriera opaca e arrugginita che li teneva fuori.
+@ 48848
+> \t@0 provò la porta.\n\t"È chiusa bene," disse. "Pensate che dovremmo provare ad aprirla?"
+@ 48976
+> \t@0 provò la porta.\n\t"L'edificio sembra abbandonato. Hanno chiuso a chiave dietro di sé," disse. "Pensate che dovremmo provare ad aprirla?"
+@ 49163
+> \tLa scala spariva in un piccolo buco buio nel soffitto. Salendo qualche piolo, @0 si voltò verso gli altri e gridò giù: "Quassù c'è una grata chiusa a chiave. Proviamo ad aprirla?"
+@ 49407
+> \t@3 fissò il forziere.\n\tCon grande concentrazione chiuse gli occhi e si figurò il forziere nella mente, ne studiò le venature del legno e le fasce di metallo finché l'immagine non sembrò avvicinarsi sempre più, finché non vide non solo il forziere ma {f1}l'interno del forziere.\n\t"Credo che sia sicuro," disse infine. "Proviamo ad aprirlo?"
+@ 49781
+> \tIl coperchio della cassetta non si muoveva.\n\t"Sembra chiusa a chiave," disse @0. "Proviamo ad aprirla?"
+@ 49976
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di aprire il forziere. "Stiamo perdendo tempo. Mi servono chiavi o grimaldelli. Datemi tutti quelli che avete."\n\t@1 sbatté le palpebre. "Pensavo che avessi già qualcosa con cui lavorare."\n\t"Oh, {f1}questo sì che è stato utile," osservò @ ridacchiando. "Dovremo comunque trovare una chiave o un set di grimaldelli prima di poterlo aprire."
+@ 50393
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di aprire la porta. "Stiamo perdendo tempo. Mi servono chiavi o grimaldelli. Datemi tutti quelli che avete."\n\t@1 sbatté le palpebre. "Pensavo che avessi già qualcosa con cui lavorare."\n\t"Oh, {f1}questo sì che è stato utile," osservò @ ridacchiando. "Dovremo comunque trovare una chiave o un set di grimaldelli prima di poter passare da questa porta."
+@ 50817
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di aprire la porta. "Stiamo perdendo tempo. Mi servono chiavi o grimaldelli. Datemi tutti quelli che avete."\n\t@1 sbatté le palpebre. "Pensavo che avessi già qualcosa con cui lavorare."\n\t"Oh, questo sì che è stato utile," osservò @ ridacchiando. "Dovremo comunque trovare una chiave o un set di grimaldelli prima di poter entrare."
+@ 51720
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di entrare. "Stiamo perdendo tempo. Ora datemi tutto quello che avete che possa funzionare su una serratura e facciamola finita!"\n\tSenza una parola la discussione si chiuse e @ esaminò gli attrezzi a sua disposizione.
+@ 52057
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di aprire la porta. "Stiamo perdendo tempo. Ora datemi tutto quello che avete che possa funzionare su una serratura e facciamola finita!"\n\tSenza una parola la discussione si chiuse e @ esaminò gli attrezzi a sua disposizione.
+@ 52397
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di entrare. "Stiamo perdendo tempo. Ora datemi tutto quello che avete che possa funzionare su una serratura e facciamola finita!"\n\tSenza una parola la discussione si chiuse e @ esaminò gli attrezzi che teneva nella mano destra.
+@ 53152
+> \tCon un piacevole {f1}clic la chiave girò nella serratura di metallo.\n\t"Diamo un'occhiata a che cosa c'è dentro," disse @.
+@ 53276
+> \tCon un piacevole {f1}clic la chiave girò nella serratura di metallo.\n\t"Ora diamo un'occhiata a che cosa c'è oltre questa porta," disse @.
+@ 53538
+> \tCon un piacevole {f1}clic la chiave girò nella serratura di metallo.\n\t@ si voltò verso i compagni e fece loro cenno di seguirlo su per la scala.
+@ 53763
+> \t@ provò la chiave.\n\t"Niente da fare. Non entra," disse. "Dovremo provare un'altra chiave oppure scassinarla."
+@ 54352
+> \t@ girò lentamente la chiave. Sentendo una certa resistenza, spinse un po' di più, pregando di avere la chiave giusta e che il meccanismo interno non fosse irrimediabilmente bloc-- "Dannazione!" sputò @. "Si è rotta. Dovremo provare un'altra chiave o scassinarla."
+@ 54614
+> \t@ girò lentamente la chiave. Sentendo una certa resistenza, spinse un po' di più, pregando di avere la chiave giusta e che il meccanismo interno non fosse irrimediabilmente bloc-- "Dannazione!" sputò @. "Si è rotta," disse. "Dovremo provare un'altra chiave o scassinarla."
+@ 54887
+> \t@ girò lentamente la chiave. Sentendo una certa resistenza, spinse un po' di più, pregando di avere la chiave giusta e che il meccanismo interno non fosse irrimediabilmente bloc-- "Dannazione!" sputò @. "Si è rotta. Dovremo provare un'altra chiave o scassinarla."

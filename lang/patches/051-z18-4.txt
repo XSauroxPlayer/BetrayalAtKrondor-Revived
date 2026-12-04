@@ -1,0 +1,61 @@
+# DIAL_Z18.DDX
+@ 25171
+> \tIn mano a un {f3:giullare} il liuto gli era spesso piaciuto, ma ora che lo strumento era nelle sue mani non era sicuro che non fosse un'arma letale. Anche se avesse imparato a padroneggiarlo, il suo repertorio di canzoni era spaventosamente limitato.
+@ 25440
+> \tDeludentemente corto, il pezzo di canapa sembrava abbastanza robusto da reggere il peso di un uomo in caso di bisogno.
+@ 25587
+> \tPuzzava in modo orribile. Coperto di una strana muffa verde, l'attrezzo era traballante, e il manico spezzato era tenuto insieme da un assortimento di chiodi arrugginiti. Comunque fosse stato usato di recente, aveva visto tempi migliori.
+@ 25828
+> \tPizzicò le bende imbevute d'olio della torcia. Anche se gli stracci erano impregnati dell'odore di cherosene, non aveva modo di sapere quanto sarebbe durata la torcia una volta accesa.
+@ 26031
+> \t@ passò leggermente l'indice sulla grana ruvida della cote. Anche se non sarebbe durata a lungo, sarebbe servita a evitare che il filo della spada si rovinasse.
+@ 26236
+> \tStappando l'otre, @ versò nel palmo una piccola quantità della lacca screziata d'oro e la esaminò. Chiamata come un tipo di vetro bruno impuro comune a Rillanon, era la resina ideale da usare sulle corde delle balestre quando cominciavano a perdere compattezza.
+@ 26544
+> \tRigirandosi tra le mani la stoffa ruvida, esaminò le chiazze di muffa gialla che somigliavano in modo impressionante a un volto umano. Probabilmente il lino era stato un sudario, e il volto vi si era impresso mentre la carne dello sconosciuto si dissolveva nella putrefazione.
+@ 26855
+> \tL'anello era una semplice fascia d'oro senza ornamenti, che gli stava male al dito. Valeva solo un modesto compenso d'artigiano e l'oro usato per forgiarlo, ma aveva comunque un suo umile fascino. Ciò che lo lasciava perplesso era lo strano modo in cui si scaldava quando qualcuno si {f3:muoveva} vicino a lui.
+@ 27164
+> \tFatta per essere portata sul naso e sulla bocca, la maschera era stata cucita mettendo insieme un assortimento da mucchio di rifiuti: stoffa tinta, lische di pesce, stecche di legno e filo da filatrice scartato.
+@ 27373
+> \tLe strane calzature elfiche erano troppo delicate per i suoi gusti. Tinte di verde acceso e bordate da un sottile cordoncino d'oro, erano evidentemente fatte per essere portate dentro stivali o mocassini.
+@ 27605
+> \tPer certi versi il pezzo somigliava agli ingranaggi delle balestre, ma se lui associava le parti mobili delle armi da mano alla precisione, l'ingranaggio dell'asse della catapulta era una {f3:mostruosità}{f0}, con raggi di ferro temprato che si irradiavano da un piatto circolare più spesso di dieci spade impilate una sull'altra.
+@ 27931
+> \tPer un momento @ fu ammaliato dai disegni sulle strane pietre. Sfumature di rosso e ocra si intrecciavano in una rete intricata di faglie e creste, raccogliendosi in conche poco profonde; le forme erano così complesse che capiva bene perché i sacerdoti sostenessero che trasmettevano messaggi segreti degli dei.
+@ 28262
+> \tIl timbro era semplice---del tipo usato di solito da nobili o sacerdoti---e aveva un manico d'avorio da cui pendevano alcuni nastri di seta. Il sigillo raffigurava tre vasi impilati uno sull'altro, il simbolo della potente Gilda dei Vetrai di Romney.
+@ 28566
+> \tSembrava un'enorme complicazione sprecata per una trappola per animali. Modellata sui trabucchi usati dall'esercito queghiano, aveva un fulcro con contrappeso a cui era attaccata una punta uncinata; tutto il meccanismo scattava quando un animale mangiava da un piatto con l'esca.
+@ 28868
+> \tQualcuno aveva pagato molto per far fare quel pezzo degli scacchi. La steatite marmorizzata in cui era intagliato si trovava solo in una regione infernale del Grande Kesh nota come Deserto di Jal-Pur; una zona famosa anche per i suoi {f3:Gedajii}{f0}, una confraternita keshiana di ladri assassini.
+@ 29191
+> \tGiocherellò con il biglietto della conferenza. Non volendo far arrabbiare per sbaglio il dio Ishap rompendo il sigillo divino di cera blu sulla facciata, piegò indietro un angolo della pergamena, ma non riuscì a leggere il testo minuto stampato all'interno.
+@ 29483
+> \tPer quanto li riallacciasse, i gambali di cuoio conciato non gli andavano. "Forse troveremo qualcuno a cui venderli," disse @ sfilandoseli. "Io di certo non potrò indossarli."
+@ 29708
+> \t@ guardò quella cosa marcia. Ingiallita, incrostata di muffa di tomba; un giorno la sua mano sarebbe stata uguale, sempre che qualcuno non lasciasse semplicemente il suo cadavere a farsi spolpare dagli animali selvatici---e anche allora la muffa si sarebbe formata sui resti del suo scheletro.
+@ 29993
+> \tFatto di un metallo smaltato, il congegno a forma di fungo aveva alla base tre anelli concentrici, attraverso i quali si vedeva un globo di vetro che emetteva a intervalli lampi di luce bianca. Anche se il modello era tsurani, poteva essere stato fatto solo su Midkemia: su Kelewan il prezzo dei metalli era troppo proibitivo per costruire un congegno così stravagante.
+@ 30371
+> \tGrande più o meno come una pagnotta, lo scrigno di legno sembrava straordinariamente pesante, come se contenesse qualcosa di piombo massiccio, ma sullo scrigno in miniatura non c'erano segni visibili che indicassero che cosa fosse stato fatto per contenere...
+@ 30651
+> \tLa brina incrostava la punta cristallina dell'attrezzo da mago, e deboli filamenti di nebbia ne seguivano l'arco mentre @ lo agitava avanti e indietro. Se non fosse stato per le parole incise sul manico, forse non ne avrebbe indovinato lo scopo: {f1}Per {f1}il {f1}trattamento {f1}magico {f1}di {f1}una {f1}lama. {f1}Althafain {f1}l'artefice.
+@ 30964
+> \tDistribuite una volta all'anno dal Tempio di Tith, le tele oliate venivano spesso rivendute dai poveri a chiunque le comprasse. L'olio di cui era imbevuta la stoffa aveva numerose qualità, anche se era noto soprattutto per i suoi effetti magici se spalmato su armi da taglio o armature.
+@ 31261
+> \tFamoso su Kelewan come veleno lento e letale, il Veleno Coltari non sarebbe servito su una lama: i suoi effetti erano troppo ritardati per servire contro un avversario armato. Poteva però essere messo nel cibo o nelle bevande per abbattere una vittima ignara.
+@ 31535
+> \tCome se il tocco di @ avesse risvegliato una magia nella pietra azzurra, un fluido scuro cominciò a colare da una crepa nella superficie screziata del manufatto e lungo il suo braccio. Dove le gocce toccavano la stoffa si ritraevano, ma a contatto con il metallo liscio vi penetravano e sparivano.
+@ 31849
+> \tIntrodotto nel Regno da Althafain dopo che diversi soldati erano stati feriti da armi dalla lama gelida, l'olio viscoso si poteva comprare come rivestimento protettivo per le armature. Qualunque arma dalla lama gelida che venisse a contatto con il fluido marrone sarebbe tornata subito a temperatura normale.
+@ 32164
+> \tUn fluido color smeraldo scorse lungo tutta la bottiglia dal collo sottile mentre @ la capovolgeva e poi la raddrizzava. Un olio leggerissimo, usato dai soldati per migliorare temporaneamente le qualità metalliche delle spade e delle armature.
+@ 32433
+> \tAnche senza etichetta né ornamenti, @ riconobbe che cosa conteneva il grosso recipiente di ceramica. Nafta. Applicata in piccole quantità sulla lama di una spada e incendiata, avrebbe aggravato il dolore di qualunque taglio fatto con la lama, anche se l'olio bruciava in fretta una volta applicato.
+@ 32741
+> \tUn unguento giallo, il Flagello di Sarig era conservato in un recipiente dall'aria strana: un semplice tappo di sughero appeso alla bocca di un tubo di vetro, con un grosso bulbo fatto di budello di pecora cucito. Di solito si applicava alle armature per contrastare gli effetti delle lame incantate.
+@ 33038
+> \tA parte le zanne sfumate di corniola, il ragno in miniatura scintillava di un letale color argento. Sul ventre, una scanalatura lunga e poco profonda lo attraversava per tutta la lunghezza e passava tra le zanne; una scanalatura in cui si poteva far passare facilmente la lama di una spada o la punta di una freccia.
+@ 33337
+> \t@ lo teneva sollevato con cautela, sapendo che un solo graffio delle sue spine argentate poteva uccidere. Bacche rosse e polpose pendevano dallo stelo simile a quello di una rosa, ognuna gonfia di veleno mortale. Se schiacciata su una lama o sulla punta di una freccia, la Silverthorn avrebbe reso molto più letale qualunque ferita fatta con l'arma.

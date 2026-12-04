@@ -1,0 +1,115 @@
+# DIAL_Z30.DDX
+@ 146584
+> \tMi stavi parlando dell'uomo vicino a Sethanon. Che altro sai di lui? Parlami di quell'uomo.
+@ 146709
+> \tAhhhh...mi pare che si chiamasse Fibber...NAH, non è giusto, per niente...Fleeber...Dito del Monaco...Map's Flipper...Fever...FEEBER! Maxie Feeber! Ecccolo! Sai, adesso sono proprio, proprio stanco e forse dovrei andare a casa...
+@ 146968
+> \tCi sono ancora un paio di cose che devo sapere. Pensi di resistere ancora qualche minuto?
+@ 147085
+> \tCerto...RUCCHH...ce la faccio. Però mi serve qualcos'altro da bere. Offri--- UHRUP---tu?
+@ 147233
+> \tHa colpito il---il ahhh--- Cosa?
+@ 147286
+> \tImmagino tu voglia dire che il bicchiere ha fatto centro. Perché non ci racconti qualcosa di più su questo Max Feeber?
+@ 147424
+> \tNAHnahnahnahh...che no---UHRUP---ia...parliamo dell'anno scorso. Lo sapevi che per ogni mucca di Midkemia incassiamo una sovrana d'oro all'anno solo per il letame...Lo sapevi? SCOMMETTO di no! E per ogni anatra...
+@ 147680
+> \tMax Feeber. Voglio sapere di Max Feeber.
+@ 147745
+> \tD'aggordo. Moxie Flipper. Ehm, so che 'sto tizio cercava di comprare un po' della proprietà rimasta a Sethanon qualche anno fa da Jared Lycrow, ma Jared non voleva vendere a nessuno, così Moxie s'è inven--AHRUP---tato questa idea...Sicuro che non vuoi sentire delle anatre?
+@ 148027
+> \tNo. Raccontaci solo di Max. Che cosa ha fatto?
+@ 148091
+> \tS'è preso una pala e ha scavato---ARRGHA---per spaventare Jared. Natura'mente Jared non aveva paura di niente, ma ha spa-ven-tato---UHRUP---Nia.
+@ 148254
+> \tChe cosa stava scavando?
+@ 148298
+> \tAdesso dormo...'Notte..
+@ 148345
+> \tForse potrei offrirti un altro bicchiere?
+@ 148402
+> \tCome, non hai ancora finito i sol---sol---soldi? Oh, allora ne prendo n'altro...se offri tu?
+@ 148564
+> \tCimidero vicino a Sethnon. È lì che scavaaava. Su---ERRRRUP---Paura de' fantasmi e Jer-red no. Per niente. Solo Nia. Picc'la Nia.
+@ 148716
+> \tDove pensi che abbia trovato i fondi per comprare la terra?
+@ 148789
+> \tHa dett' che li c'ha in una buca! Tutte le scimmie...ARRAH...i soldi in una buca! Deve solo andà...a prenderli...Non ha paura de' fantaschi.
+@ 148938
+> \tDi che buca parli? Dove sta andando?
+@ 149010
+> \tMi sa che vado a casa...
+@ 149054
+> \tUn altro boccale di birra per tenerlo in piedi?
+@ 149166
+> \tSai...Lachiave del bechino sotto lefoggne...ciaprovato a vendermela ma...UHRUP...io non so' crim-crimminale...oh dei miei...AAAGH. O Dei! Mi sento male! Ah- oh!
+@ 149334
+> \tLa che cosa? Non capisco.
+@ 149384
+> \tHo detto, sto per VOMITARE!
+@ 149425
+> \tVa bene, va bene. Credo di averti maltrattato abbastanza per ora. Dormi bene, Nivek. Credo che sappiamo tutto ciò che ci serve.
+@ 149582
+> \tFINE DEL PERCORSO DI DIALOGO :GET_NIVEK_DRUNK
+@ 149679
+> \tForse comprerò qualcosa più tardi. Adesso credo che i miei compagni e io dobbiamo andare a sbrigare degli affari altrove. Grazie dell'aiuto, Nivek!
+@ 149884
+> \tFINE DEL PERCORSO DI DIALOGO :GET_NIVEK_DRUNK_STOP_BUYING
+@ 149964
+> \tL'esattore aveva l'aria {f3:malata.}\n\tAccasciato sulla panca, fissava il vuoto, con il monocolo appannato e i lineamenti afflosciati. Vedendo James, parve impallidire un po'...
+@ 150175
+> \tGRRNNMPH!...Lasciatemi morire, dei!
+@ 150230
+> \tAncora i postumi della sbornia, Nivek?
+@ 150274
+> \t...non così forte...ooh...ti prego, lascia morire in pace un povero vecchio...
+@ 150362
+> \tSicuro di non volere da bere?
+@ 150411
+> \t...voglio che tu sappia che in questo momento ti odio dal profondo del mio essere...il Mare Amaro non è profondo quanto il mio disprezzo per te...
+@ 150562
+> \tQuindi deduco che non hai voglia di chiacchierare.
+@ 150630
+> \t...vai a cadere giù dal bordo del mondo...in silenzio...basta che non fai nessun rumore mentre lo fai. Addio, James.
+@ 150766
+> \tAbbi cura di te, vecchio amico.
+@ 150850
+> \tFINE DEL PERCORSO DI DIALOGO : HM_Cx_Nivek_COMPLETED
+@ 150974
+> \tL'esattore aveva l'aria {f3:malata.}\n\tAccasciato sulla panca, fissava il vuoto, con il monocolo appannato e i lineamenti afflosciati. Vedendo Owyn, parve impallidire un po'...
+@ 151184
+> \tVi prego, dite in fretta e a bassa voce che cosa volete. Sono...indisposto...al momento.
+@ 151284
+> \tMi dispiace interrompere i vostri postumi, signore, ma è molto importante che vi parliamo. Avete visto Pug di Stardock o avete parlato con lui negli ultimi giorni? È scomparso dal palazzo e stiamo cercando di scoprire dove potrebbe essere andato o che cosa abbia fatto prima di partire.
+@ 151569
+> \tPuò darsi che lui e io ci siamo vestiti con gli abiti più belli della Principessa Anita e abbiamo ballato con gli scheletri al porto, ma della scorsa sera non ricordo un solo dettaglio. Credo di aver bevuto un po' troppo...e me ne sto pentendo con grande intensità in questo momento.
+@ 151855
+> \tDi certo ricorderete che cosa è successo quando siete entrato nel locale?
+@ 151938
+> \tNiente. Nemmeno un momento...la mente è vuota come una lavagna...non ricordo nemmeno dove ho perso le chiavi...
+@ 152066
+> \tForse, se trovaste le chiavi, ricordereste che cosa è successo ieri sera.
+@ 152151
+> \tÈ una teoria rispettabile, giovane amico, ma visto che non sono in condizione di muovermi, non posso verificare la vostra ipotesi.
+@ 152282
+> \tDitemi com'è fatta. Se la troviamo, ve la riportiamo e forse allora ricorderete.
+@ 152417
+> \tNon ha molto che la distingua dalle altre chiavi...C'è inciso sopra il mio nome...ecco tutto.\n\tBuona fortuna.
+@ 152623
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Nivek
+@ 152958
+> \tImmagino che non abbiate trovato le mie chiavi, vero? Per fortuna è passato il fabbro e me ne ha data una nuova, così posso di nuovo entrare in casa, ma vorrei comunque sapere dove sono andato durante la mia sbornia.
+@ 153182
+> \tAncora non ricordate?
+@ 153228
+> \tNiente. So solo di aver trovato un rametto nella scarpa e una foglia in tasca. Forse sono finito nel bosco.
+@ 153368
+> \tAlmeno questo dà a Gor...a Thorgath e a me qualcosa da cui partire. Grazie, Nivek.
+@ 153496
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Nivek_NO_KEY
+@ 153808
+> \tAllora, avete trovato la chiave che aprirà il mio passato?
+@ 153881
+> \tSe intendete se abbiamo trovato la vostra chiave, la risposta è sì. Ce l'ho qui nella sacca, ma...forse sarebbe consigliabile che vi rivolgeste a un avvocato.
+@ 154055
+> \tUn avvocato? Perché? Dov'erano le mie chiavi?

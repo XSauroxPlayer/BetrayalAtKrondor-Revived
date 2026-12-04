@@ -1,0 +1,177 @@
+# MNAMES.DAT
+
+@ 0
+< INVALID MONSTER
+> INVALID MONSTER
+
+@ 16
+< moredhel warrior
+> guerriero moredhel
+
+@ 33
+< Gorath
+> Gorath
+
+@ 40
+< Owyn
+> Owyn
+
+@ 45
+< Locklear
+> Locklear
+
+@ 54
+< Brak Nurr
+> Brak Nurr
+
+@ 64
+< moredhel spellcaster
+> mago moredhel
+
+@ 85
+< Black Slayer
+> Sicario Nero
+
+@ 98
+< Nighthawk
+> Falco Notturno
+
+@ 108
+< rogue
+> brigante
+
+@ 114
+< Pantathian
+> Pantathiano
+
+@ 125
+< Panth Tiandn
+> Panth Tiandn
+
+@ 138
+< Spellweaver
+> Tessitore di incantesimi
+
+@ 150
+< Servitor of Lims-Kragma
+> Servitore di Lims-Kragma
+
+@ 174
+< Tor Giant
+> Gigante delle colline
+
+@ 184
+< Rogue Mage
+> Mago rinnegato
+
+@ 195
+< Deep Giant
+> Gigante degli abissi
+
+@ 206
+< Cave Giant
+> Gigante delle caverne
+
+@ 217
+< Rime Giant
+> Gigante della brina
+
+@ 228
+< Sentinel Ogre
+> Orco sentinella
+
+@ 242
+< INVALID MONSTER
+> INVALID MONSTER
+
+@ 258
+< INVALID MONSTER
+> INVALID MONSTER
+
+@ 274
+< Highland Ogre
+> Orco degli altipiani
+
+@ 288
+< scorpion
+> scorpione
+
+@ 297
+< Bulldrake Wyvern
+> Dragotoro
+
+@ 314
+< Grandsire Wyvern
+> Patriarca delle viverne
+
+@ 331
+< Hatchling Wyvern
+> Cucciolo di viverna
+
+@ 348
+< spider
+> ragno
+
+@ 355
+< Pug
+> Pug
+
+@ 359
+< beasthound
+> segugio bestiale
+
+@ 370
+< Patrus
+> Patrus
+
+@ 377
+< troll
+> troll
+
+@ 383
+< Dread
+> Terrore
+
+@ 389
+< James
+> James
+
+@ 395
+< Witch Hag
+> Demone strega
+
+@ 405
+< goblin
+> goblin
+
+@ 412
+< Wind Elemental
+> Elementale del vento
+
+@ 427
+< Quegian pirate
+> pirata queghiano
+
+@ 442
+< Rusalki
+> Rusalki
+
+@ 450
+< Shade
+> Fantasma
+
+@ 456
+< Nethermander
+> Nethermander
+
+@ 469
+< Great One
+> Grande
+
+@ 479
+< INVALID MONSTER
+> INVALID MONSTER
+
+@ 495
+< moredhel spellcaster
+> mago moredhel

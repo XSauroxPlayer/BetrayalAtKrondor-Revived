@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 148619
+> \tNon potevi saperne molto, così lontano a Tiburn. La mamma e papà erano così addolorati che non volevano fare uno spettacolo della sua morte. \n\tNeville era giù nella Galleria di Cavall, mandato da papà a prendere un barilotto di Aspro Queghiano dalla sua cantina. Quel giorno avevamo ospiti...
+@ 148921
+> \tLa Galleria di Cavall?
+@ 148953
+> \tTi ricordi...Sotto la Rocca? Tutte quelle gallerie che sembravano estendersi per miglia? Non abbiamo mai saputo con certezza quanto fossero estese. Mi piaceva tanto passeggiarci al buio, solo per pensare e stare un po' per conto mio. È una delle cose che mi mancano di più della Rocca, non avere più le gallerie dove giocare. \n\tQuando Neville non tornò con il barilotto, papà scese nella Galleria a cercarlo. Fu servito il vino, poi gli antipasti, poi la prima portata, e papà ancora non era tornato. Fu servita la seconda portata, la terza, e poi finalmente papà comparve. Ci disse che la galleria era crollata e che Neville era rimasto intrappolato dietro le macerie. Non riuscimmo mai a scavare abbastanza da recuperare il corpo.
+@ 149780
+> \tTuo padre dice che il tuo pretendente Navon non gli piace perché continua a tirare fuori ricordi dolorosi sulla Rocca quando chiede delle leggende di famiglia. La morte di tua madre, l'incendio che distrusse la Rocca...
+@ 150015
+> \tNon è giusto rimproverarlo a Navon. Gli interessa la nostra famiglia, gli interesso io, e quindi è naturale che abbia domande sulla Rocca. A te non interesserebbe la storia di qualcuno che vuoi sposare? Non vorresti conoscerlo bene quanto conosci la tua famiglia? \n\tPerò a papà non dà tanto fastidio la morte di mia madre quanto quella di Neville, tanti anni fa. Ma papà si ostina ad aggrapparsi a una stupida coincidenza...
+@ 150479
+> \tCoincidenza? Quale coincidenza?
+@ 150534
+> \tIl cognome di Navon è du Sandau. È lo stesso cognome dell'uomo che costruì la cantina di papà, quella che crollò. Papà ce l'ha con lui perché per caso ha lo stesso cognome! È così...ridicolo.
+@ 150828
+> \tPerdonaci se sembriamo un po' malridotti, ma stiamo cercando di scoprire qualcosa su un omicidio avvenuto giù a Romney. Cerchiamo da un po'.
+@ 151011
+> \tPensate che l'assassino sia fuggito a Cavall Keep?
+@ 151081
+> \tNon ne siamo sicuri. Per ora sappiamo solo che potrebbe avere a che fare con un cannocchiale d'ottone o con un ragno d'argento che abbiamo trovato vicino ai corpi.
+@ 151245
+> \tImmagino che sul cannocchiale non fosse incisa una stella, vero?
+@ 151330
+> \tNon ricordo. Perché? Sarebbe importante?
+@ 151396
+> \tPer uno che fa parte della famiglia, di sicuro non sembri sapere molto delle tradizioni di famiglia...Avevamo un cannocchiale che stava in una teca di vetro nell'ingresso della Rocca. C'era una leggenda secondo cui, se una persona sapeva le cose giuste da pensare, poteva usare il cannocchiale per spiare nella mente degli altri. È stato in famiglia per generazioni, ma è sparito più o meno quando Neville morì nella cantina, tanti anni fa. Papà accusò gli operai di averlo rubato.
+@ 151916
+> \tE quali cose doveva pensare la persona per far funzionare il cannocchiale?
+@ 152003
+> \tNon lo so. Neville mi prendeva in giro e mi diceva di sapere che cosa pensare e di poterlo usare, ma non lo fece mai. Dopotutto era solo una leggenda.
+@ 152230
+> \tTuo padre ha detto che Navon ti tormentava con le leggende di famiglia...
+@ 152313
+> \tEra affascinato da tutto ciò che riguardava la famiglia Corvalis. Chiedeva da dove venisse il cannocchiale, da quanto tempo esistesse la Rocca e dove fosse finita la Guarda Revanche. Parlavamo di tutto.
+@ 152614
+> \tChe cosa c'entra la Guarda Revanche con la storia della nostra famiglia? Pensavo che fosse una specie di leggenda dei tempi in cui qui vivevano solo gli elfi.
+@ 152784
+> \tLa parte della leggenda che conoscono tutti riguarda gli elfi, ma per un periodo la Guarda Revanche fu in possesso della nostra famiglia, o almeno così dice la leggenda di famiglia. \n\tAl suo quattordicesimo compleanno, la Signora di Cavall Keep ricevette dal suo servitore elfo un dono speciale da dare a suo marito, Lord Corvalis: una spada che lo avrebbe reso grande tra gli uomini. Allora corse nella camera da letto di lui per presentargli il grande dono, ma aprendo la porta fu scossa da un grande male. Nella sua mano la lama della spada cominciò a brillare e lei urlò mentre alzava la lama sopra la testa e staccava di netto la testa del marito dalle spalle. Da lì andò da una camera all'altra dei figli finché non ebbe ucciso tutti i figli avuti da Lord Corvalis, e fatto questo impazzì e a Cavall non fu più vista.
+@ 153622
+> \tChe incanto. Non ce l'avete mica da qualche parte, vero?
+@ 153705
+> \tSii gentile con me o potrei regalarti la spada! No, la leggenda prosegue dicendo che alla fine fu tolta alla famiglia dopo che l'episodio si ripeté nelle generazioni successive di altri rami della nostra famiglia. Un mio libro racconta dove è finita, ma l'ho prestato a Navon perché potesse leggerlo.
+@ 154032
+> \tStrano. Pensavo che la Guarda Revanche dovesse funzionare solo sui moredhel.
+@ 154140
+> \tÈ una leggenda. Nessuno ha mai detto che una leggenda debba essere coerente!
+@ 154285
+> \tAlcuni dei tavernieri di qui temono che se gli uomini non avranno presto un po' d'alcol, ci sarà una rivolta. Se ricordo bene, una volta tuo padre aveva una bella scorta di vini stranieri...
+@ 154484
+> \tÈ stato tanto tempo fa, prima che...Possiamo non parlarne adesso? Ho un mal di testa terribile e sto facendo del mio meglio per aiutare Lorna con i bambini.
+@ 154672
+> \tDi solito non insisterei, ma al momento sembra esserci una crisi. Lo scontro a Northwarden potrebbe impallidire al confronto con quello che potrebbe succedere qui se non facciamo ubriacare un po' di questi uomini.
+@ 154896
+> \tDevi trovare papà e chiederlo a lui. Forse potrebbe parlare con la Dama Boswich per conto tuo. So che ci mandava vini dalle sue riserve segrete...
+@ 155236
+> \tPensi di poter consegnare un messaggio al Principe Arutha per me?
+@ 155322
+> \tPosso certamente provarci. Di che si tratta?
+@ 155375
+> \tDigli solo che non abbiamo ancora raggiunto la Taverna della Pecora Nera a Romney, ma che gli manderò notizie appena potrò.
+@ 155520
+> \tNon credo che sarà un gran problema. Farò in modo che lo riceva appena torna.
+@ 155682
+> \tSe il Principe Arutha non è qui, allora deve aver già cominciato...
+@ 155766
+> \tCominciato che cosa?
+@ 155798
+> \tScusa, pensavo ad alta voce. Se vuoi, pensi di potergli dire una cosa per me? È piuttosto importante che la senta.
+@ 155950
+> \tQual è il messaggio?
+@ 155991
+> \tDigli che la festa a Romney è stata annullata perché il nostro ospite si è ammalato e ora stiamo cercando il suo pappagallino che è volato via. Appena troviamo il trespolo, lo raggiungeremo per il tè dalla mamma.
+@ 156212
+> \tNon sono sicura di capire...
+@ 156261
+> \tMa il Principe capirà. Non voglio fare il misterioso, ma per ora è meglio che solo noi due sappiamo che cosa sta succedendo.
+@ 156450
+> \tÈ successo qualcosa a Krondor da quando sono partito, o tutta la città ha chiuso per la noia aspettando il mio ritorno?
+@ 156586
+> \tNiente di insolito, davvero. La cosa più emozionante che ho sentito è che in alcuni porti pare ci sia un focolaio di febbre queghiana, ma non si aspettano che le cose diventino troppo gravi. I sacerdoti del Tempio di Sung hanno mandato uomini al porto a occuparsi dei casi che si presentano lì, e le guardie di palazzo sono state avvertite di tenere d'occhio chiunque sembri soffrire di deliri. Pensano che resterà circoscritta alle zone a nord di Krondor.
+@ 157127
+> \tAllora, quando conoscerò questa tua splendida figlia? Ho sentito parlare parecchio di Gamina, ma sono stato troppo occupato per trovare il tempo di conoscerla.
+@ 157296
+> \tImmagino che la vedrai appena la vedrò io. Molto probabilmente sta seguendo Pug e Makala per il palazzo. Ogni volta che può sentire suo padre parlare di magia, è subito al suo fianco. E poi può darsi che si stia nascondendo dai gemelli di Arutha. Non le interessano ancora molto i ragazzi.
+@ 157665
+> \tDovremmo mangiare qualcosa. Che cos'ha Kadzu sul fuoco, o è meglio non chiederlo?
+@ 157765
+> \tA dire il vero le cucine del palazzo al momento sono chiuse. Il Principe Arutha prende i pasti in privato, e al resto del suo personale è stato detto che può prendere gli ingredienti dalla cucina se ne ha bisogno, ma per il momento Kadzu non ha niente da fare. Probabilmente potrei procurarvi qualche pacco di razioni, se ne ha preparate.
+@ 158116
+> \tNon è necessario, davvero. Con te e Pug in vacanza qui a Krondor, dovrebbe essere il contrario.
+@ 158244
+> \tNo, insisto. Ci metto un attimo.
+@ 158301
+> \tMi stupisce sempre. Pug mi ha detto che tratta tutti gli studenti di Stardock come se fossero suoi pupilli. Penseresti che, con due figli e il mago più potente che esista a cui badare, avrebbe già le mani piene.
+@ 158551
+> \tOwyn si guardò le scarpe.\n\tAlzando di nuovo lo sguardo verso James, osservò: "Sembra una signora gentile." Il seigneur stava per rispondere quando sentirono il passo leggero di Katala che si avvicinava. Portandosi il dorso della mano alla bocca, James sussurrò: "Lo è."
+@ 158843
+> \tDi nuovo qui, Katala? Hai fatto presto.
+@ 158899
+> \tCe n'erano alcune già pronte, così le ho prese per voi. Prima mi sono assicurata che fossero fresche, naturalmente.

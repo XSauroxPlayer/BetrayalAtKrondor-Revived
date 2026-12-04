@@ -1,0 +1,59 @@
+# DIAL_Z18.DDX
+@ 71768
+> \tClic sinistro su questo pulsante per usare l'oggetto selezionato. Potete usare gli oggetti anche con un doppio clic.
+@ 71895
+> \tClic sinistro su questo pulsante per passare allo scaffale {f1}successivo della bottega. Con il tasto Maiusc sinistro o destro si torna agli scaffali {f1}precedenti.
+@ 72106
+> \tClic sinistro su questo pulsante per andare alla bottega. Trascinando un oggetto sulla bottega si prova a venderlo.
+@ 72236
+> \tClic sinistro su questo pulsante per vedere il mazzo di chiavi del gruppo.
+@ 72322
+> \tClic sinistro su questo pulsante per mostrare gli oggetti disponibili. Trascinando un oggetto sul pulsante lo si lascia cadere.
+@ 72450
+> \t@4 controllò i fondi.\n\tAnche se il cambio aveva oscillato negli ultimi cinque anni per via delle dispute commerciali con Kesh, l'ultima volta che aveva chiesto ai mercanti c'erano dieci reali d'argento per ogni sovrana d'oro. Un cambio favorevole, sempre che avessero monete dell'uno o dell'altro tipo.\n\tDopo aver frugato a fondo in tutti i loro averi, scoprì che avevano {f2}@0.
+@ 72915
+> \tLiberando la mente dai pensieri che lo distraevano, @ attese che l'incantesimo prendesse forma nella sua mente. Dapprima ci fu il buio, ma lentamente una fiamma tremolò dietro le sue palpebre, sempre più luminosa, finché non riuscì a distinguere chiaramente i dettagli di un passaggio sotterraneo. D'istinto capì che finché avesse lanciato l'incantesimo non avrebbe avuto bisogno di torce per esplorare le caverne.
+@ 73298
+> \tSentì gli occhi contrarsi mentre una scena gli si apriva davanti. Un campo di battaglia. Concentrandosi, capì in qualche modo che non guardava con i propri occhi, ma con quelli di un nemico! Al centro della visuale c'era lui stesso, il bastone levato in alto e il corpo sfolgorante di luce mentre invocava un grande potere. Un lampo sferzò giù dal cielo e poi...buio e confusione. Lui...no, il nemico...era cieco!
+@ 73708
+> \tSung---Dispensatore di Vita, Dio della Guarigione, Portatore del Bastone di Drusala. Secondo solo a Ishap, era il più venerato degli dei di Midkemia, e le tradizioni magiche che aveva tramandato erano tra le più facili da padroneggiare. Prima fra tutte era il suo dono, un incantesimo che permetteva a un mago di sostenere la vita di un compagno, di cullarlo sulla soglia della morte finché il ferito non fosse riuscito a guarire da solo.
+@ 74094
+> \tRicordando la formuletta con la stessa facilità con cui ricordava la strada di casa, @ sorrise. Anche se molti giovani maghi ne avevano inventato varianti comiche, l'Invito veniva spesso chiamato, con meno riverenza, Un Calcio nel Sedere. Ideato in un passato nebuloso da un mago dispettoso, costringeva le sue sfortunate vittime a inciampare all'improvviso in avanti per un calcio invisibile.
+@ 74800
+> \t{f1}I {f1}Cinque {f1}segnalano {f1}un {f1}aumento {f1}delle {f1}attività {f1}dei {f1}dissidenti, {f1}concentrate {f1}nei {f1}pressi {f1}della {f1}regione {f1}di {f1}Inclindel. {f1}Se {f1}un {f1}qualunque {f1}moredhel {f1}che {f1}non {f1}porti {f1}il {f1}tatuaggio {f1}concordato {f1}sulla {f1}mano {f1}dovesse {f1}passare {f1}nel {f1}Regno, {f1}dovete {f1}assassinarlo {f1}senza {f1}indugio {f1}e {f1}soprattutto {f1}IMPEDIRE {f1}OGNI {f1}CONTATTO {f1}CON {f1}KRONDOR.
+@ 75102
+> \t{f1}Si {f1}avvertano {f1}i {f1}Falchi {f1}Notturni {f1}che {f1}le {f1}trappole {f1}magiche {f1}mandate {f1}in {f1}precedenza {f1}sono {f1}di {f1}qualità {f1}scadente {f1}e {f1}spesso {f1}inaffidabili. {f1}Abbiamo {f1}appostato {f1}uomini {f1}su {f1}due {f1}tratti {f1}delle {f1}strade {f1}del {f1}Regno, {f1}a {f1}sud {f1}di {f1}Zun {f1}e {f1}a {f1}ovest {f1}di {f1}Tyr-Sog, {f1}per {f1}provare {f1}un {f1}nuovo {f1}modello {f1}ideato {f1}dai {f1}Sei.
+@ 75416
+> \t{f1}I {f1}Sei {f1}hanno {f1}avvisato {f1}il {f1}comandante {f1}sul {f1}campo {f1}che {f1}Gorath {f1}degli {f1}Ardanien {f1}si {f1}è {f1}ora {f1}spostato {f1}a {f1}sud. {f1}Potrebbe {f1}essere {f1}accompagnato {f1}da {f1}un {f1}Seigneur {f1}della {f1}Corte {f1}di {f1}Krondor. {f1}Sorvegliate {f1}con {f1}attenzione {f1}le {f1}sue {f1}attività {f1}e {f1}prendete {f1}provvedimenti {f1}dove {f1}opportuno.
+@ 75699
+> \t{f1}Vi {f1}preghiamo {f1}di {f1}porgere {f1}i {f1}nostri {f1}ringraziamenti {f1}ai {f1}Sei {f1}per {f1}la {f1}spedizione {f1}di {f1}trappole {f1}magiche. {f1}La {f1}strega {f1}che {f1}abbiamo {f1}assoldato {f1}è {f1}stata {f1}avvertita {f1}di {f1}NON {f1}mettersi {f1}in {f1}mezzo. {f1}Ha {f1}promesso {f1}che {f1}le {f1}proverà {f1}con {f1}comodo.
+@ 75949
+> \tQUESTO MESSAGGIO SPIA È STATO CANCELLATO E QUESTA NOTA NON DOVREBBE MAI ESSERE TROVATA. N.H.
+@ 76143
+> \t{f1}A {f1}Chiunque {f1}Trovi {f1}Questo {f1}Biglietto,\n\t\n\t{f1}Vi {f1}prego {f1}di {f1}riportarlo {f1}a {f1}un {f1}certo {f1}Naddur {f1}Ban {f1}Dok {f1}e {f1}di {f1}informarlo {f1}che {f1}il {f1}suo {f1}posatore {f1}di {f1}trappole {f1}è {f1}una {f1}capra {f1}di {f1}montagna {f1}cieca. {f1}Fate {f1}in {f1}modo {f1}che {f1}vi {f1}ricompensi {f1}per {f1}il {f1}disturbo. {f1}Mille {f1}grazie {f1}da {f1}Re {f1}Dolgan {f1}e {f1}dai {f1}nani {f1}delle {f1}Grey {f1}Towers.\n\t{f1}Dubal {f1}An {f1}Loch.
+@ 76476
+> \t{f1}Le {f1}miniere {f1}del {f1}Mac {f1}Bourgalan {f1}Dok {f1}sono {f1}con {f1}la {f1}presente {f1}cedute {f1}a {f1}Mejakaar {f1}Toppanera {f1}insieme {f1}a {f1}tutte {f1}le {f1}ricchezze {f1}che {f1}contengono...Una {f1}parte {f1}delle {f1}caverne {f1}è {f1}stata {f1}sigillata {f1}da {f1}una {f1}porta {f1}speciale {f1}che {f1}si {f1}può {f1}aprire {f1}solo {f1}con {f1}questa {f1}mappa, {f1}su {f1}cui {f1}è {f1}stato {f1}posto {f1}un {f1}incantesimo...
+@ 76778
+> \t{f1}Abbiamo {f1}motivo {f1}di {f1}credere {f1}che {f1}Gorath {f1}degli {f1}Ardanien {f1}sarà {f1}presto {f1}nella {f1}vostra {f1}regione. {f1}Se {f1}lo {f1}incontrate, {f1}cercate {f1}di {f1}prenderlo {f1}vivo. {f1}Se {f1}siete {f1}in {f1}inferiorità, {f1}uccidetelo {f1}prima {f1}che {f1}scopra {f1}i {f1}nostri {f1}legami {f1}con {f1}i {f1}Falchi {f1}Notturni. {f1}Lo {f1}vogliamo {f1}vivo {f1}per {f1}poterne {f1}fare {f1}dono {f1}a {f1}Delekhan {f1}e {f1}ai {f1}Sei. {f1}Per {f1}il {f1}resto, {f1}procedete {f1}nel {f1}solito {f1}modo {f1}recuperando {f1}il {f1}Pezzo {f1}del {f1}Cavaliere {f1}dal {f1}pozzo. {f1}È {f1}fondamentale {f1}avere {f1}le {f1}informazioni {f1}raccolte {f1}dai {f1}Falchi {f1}Notturni {f1}sulla {f1}forza {f1}delle {f1}truppe {f1}nelle {f1}guarnigioni {f1}del {f1}Regno.\n\t\n\t{f1}---Narab
+@ 77433
+> \t{f1}A {f1}Chi {f1}Di {f1}Dovere,\n\t\n\t{f1}Ho {f1}trovato {f1}il {f1}vostro {f1}interessante {f1}congegno {f1}e {f1}ho {f1}temuto {f1}che {f1}qualcuno {f1}meno {f1}onesto {f1}di {f1}me {f1}rubasse {f1}un'opera {f1}d'arte {f1}così {f1}bella. {f1}Se {f1}desiderate {f1}riaverlo, {f1}venite {f1}a {f1}trovarmi {f1}a {f1}casa {f1}mia {f1}nel {f1}Dimwood {f1}e {f1}sarò {f1}più {f1}che {f1}lieto {f1}di {f1}fare {f1}in {f1}modo {f1}che {f1}vi {f1}venga {f1}restituito. {f1}Vedrete {f1}che {f1}è {f1}un {f1}breve {f1}viaggio {f1}dritto {f1}a {f1}nord {f1}di {f1}questo {f1}forziere.\n\t\n\t{f1}Cordiali {f1}saluti,\n\t{f1}Phillip {f1}del {f1}Dimwood.
+@ 77956
+> \t{f1}Ai {f1}Sacerdoti {f1}di {f1}Kahooli,\n\t\n\t{f1}Chiunque {f1}sia {f1}stato {f1}a {f1}rubarmi {f1}i {f1}calzoni, {f1}possa {f1}restare {f1}per {f1}l'eternità {f1}seduto {f1}sul {f1}vaso.\n\t\n\t{f1}G.L. {f1}di {f1}Havenwood
+@ 78130
+> \t{f1}Ai {f1}Sacerdoti {f1}di {f1}Kahooli,\n\t\n\t{f1}Poiché {f1}quest'anno {f1}è {f1}stato {f1}con {f1}me {f1}eccezionalmente {f1}scortese, {f1}a {f1}modo {f1}suo, {f1}chiedo {f1}che {f1}Tabar, {f1}proprietario {f1}del {f1}Ghigno {f1}del {f1}Candelaio, {f1}si {f1}ritrovi {f1}afflitto {f1}da {f1}una {f1}piaga {f1}di {f1}formiche {f1}di {f1}fuoco {f1}che {f1}non {f1}diminuiscano {f1}di {f1}numero {f1}per {f1}ventun {f1}giorni.\n\t\n\t{f1}Lurough,\n\t{f1}Proprietario {f1}della {f1}Taverna {f1}Pugnale {f1}e {f1}Stella
+@ 78547
+> \t{f1}Al {f1}Dio {f1}Kahooli,\n\t\n\t{f1}I {f1}tuoi {f1}sacerdoti {f1}si {f1}sono {f1}smarriti {f1}e {f1}hanno {f1}ignorato {f1}le {f1}suppliche {f1}dei {f1}tuoi {f1}fedeli. {f1}È {f1}dunque {f1}mio {f1}piissimo {f1}desiderio {f1}che {f1}i {f1}Sommi {f1}Sacerdoti {f1}del {f1}Tuo {f1}Tempio {f1}a {f1}Kenting {f1}Rush {f1}siano {f1}colpiti {f1}da {f1}foruncoli {f1}finché {f1}non {f1}avranno {f1}capito {f1}i {f1}loro {f1}errori.\n\t\n\t{f1}Lurough,\n\t{f1}Proprietario {f1}della {f1}Taverna {f1}Pugnale {f1}e {f1}Stella
+@ 78951
+> \t{f1}Al {f1}Sommo {f1}Sacerdote {f1}di {f1}Kahooli,\n\t\n\t{f1}Chiedo {f1}che {f1}Navon {f1}Du {f1}Sandau {f1}sia {f1}fatto {f1}impazzire {f1}per {f1}i {f1}suoi {f1}attacchi {f1}alla {f1}mia {f1}persona {f1}e {f1}alla {f1}mia {f1}famiglia. {f1}Così {f1}termina {f1}la {f1}mia {f1}supplica.\n\t\n\t{f1}Conte {f1}Geoffrey {f1}Corvalis
+@ 79193
+> \t{f1}Dei {f1}forzieri {f1}fatati {f1}che {f1}abbiamo {f1}catalogato {f1}finora, {f1}Lord {f1}Lyton, {f1}abbiamo {f1}scoperto {f1}che {f1}le {f1}parole {f1}seguenti {f1}servono {f1}ad {f1}aprire {f1}certi {f1}forzieri {f1}nella {f1}vostra {f1}regione:\n\t{f1}Fiume\n\t{f1}Spada\n\t{f1}Ghiaccio\n\t{f1}Speriamo {f1}sinceramente {f1}di {f1}riuscire {f1}in {f1}futuro {f1}a {f1}decifrarne {f1}altre {f1}man {f1}mano {f1}che {f1}le {f1}troveremo. {f1}Vi {f1}manderò {f1}notizie {f1}per {f1}posta {f1}se {f1}scoprirò {f1}qualcosa {f1}d'interessante.\n\t{f1}Fratello {f1}Jeremy {f1}lo {f1}Scrivano
+@ 79635
+> \t{f1}Si {f1}avvertano {f1}i {f1}membri {f1}della {f1}Compagnia {f1}delle {f1}Fauci {f1}del {f1}Drago {f1}che {f1}Moraeulf {f1}ha {f1}ordinato {f1}un {f1}cambio {f1}delle {f1}parole {f1}d'ordine {f1}per {f1}il {f1}Dimwood {f1}fino {f1}a {f1}nuovo {f1}avviso. {f1}Non {f1}accettate {f1}altra {f1}parola {f1}d'ordine {f1}che {f1}Sangue {f1}di {f1}Narab.
+@ 79870
+> \t{f1}Compari:\n\t\n\t{f1}Pare {f1}che {f1}ho {f1}aperto {f1}la {f1}bocca {f1}un {f1}po' {f1}troppo. {f1}Mi {f1}sa {f1}che {f1}quegli {f1}elfi {f1}che {f1}parlano {f1}strano {f1}e {f1}stanno {f1}nelle {f1}Terre {f1}del {f1}Nord {f1}si {f1}son {f1}accorti {f1}che {f1}gli {f1}ho {f1}fregato {f1}un {f1}po' {f1}del {f1}loro {f1}bottino. {f1}Meglio {f1}che {f1}andate {f1}a {f1}svuotare {f1}la {f1}nostra {f1}cassetta {f1}vicino {f1}a {f1}Hawk's {f1}Hollow, {f1}ma {f1}ricordatevi {f1}che {f1}ci {f1}ho {f1}messo {f1}un {f1}lucchetto {f1}così {f1}nessun {f1}altro {f1}ci {f1}entra.\n\t\n\t{f1}Lucan
+@ 80282
+> \tDopo aver guardato il biglietto per parecchi minuti, @ scosse la testa. "Non riesco a cavarne né capo né coda, da questa scrittura."
+@ 80428
+> \t{f1}I {f1}vostri {f1}ordini {f1}sono {f1}di {f1}penetrare {f1}nel {f1}Regno {f1}e {f1}creare {f1}scompiglio {f1}all'interno, {f1}per {f1}dare {f1}ai {f1}nostri {f1}maghi {f1}invisibili {f1}a {f1}sud {f1}di {f1}Northwarden {f1}il {f1}tempo {f1}di {f1}organizzare {f1}i {f1}loro {f1}sforzi. {f1}Se {f1}doveste {f1}restare {f1}intrappolati {f1}dietro {f1}le {f1}linee {f1}del {f1}Regno, {f1}andate {f1}a {f1}sud {f1}e {f1}aspettate {f1}che {f1}passi {f1}nel {f1}fienile {f1}che {f1}ci {f1}siamo {f1}assicurati {f1}per {f1}le {f1}nostre {f1}spie.
+@ 80787
+> \t{f1}...l'uso {f1}della {f1}pietra {f1}è {f1}antico, {f1}e {f1}risale {f1}ai {f1}tempi {f1}del {f1}primo {f1}Murmandamus. {f1}Sembrerebbe {f1}però {f1}che {f1}per {f1}invocare {f1}come {f1}si {f1}deve {f1}il {f1}Signore {f1}del {f1}Vuoto {f1}sia {f1}necessario {f1}un {f1}cristallo, {f1}preferibilmente {f1}uno {f1}smeraldo, {f1}insieme {f1}alla {f1}Costola {f1}di {f1}Nalar...

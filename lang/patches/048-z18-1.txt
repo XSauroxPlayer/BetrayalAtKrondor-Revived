@@ -1,0 +1,41 @@
+# DIAL_Z18.DDX
+@ 1735
+> \tIl bastone diceva molto sulla cultura da cui proveniva. Lavorato con pari cura per le proprietà fisiche e metafisiche, la sua punta simile all'ossidiana era stata affilata come un rasoio, dando a chi lo portava un'arma formidabile che poteva servire tanto a trafiggere quanto a concentrare gli incantesimi.
+@ 2050
+> \tFatto di betulla leggera, il bastone sarebbe stato facile da maneggiare in caso di bisogno; senza dubbio era stato usato anche per scopi magici. Lungo il suo profilo ondulato erano impressi a fuoco diversi sigilli di fulmine, le cui saette partivano da un piccolo globo di cristallo fissato alla testa nodosa del bastone.
+@ 2378
+> \tAnche se la sua abilità di falegname non avrebbe spinto i rivali a cambiare mestiere, l'artigiano era eccezionale nel fare bastoni. Dal tronco di un tasso aveva ricavato un bastone che sembrava utilizzabile sia per la magia sia come arma da combattimento.
+@ 2671
+> \tL'aspetto del bastone ingannava. A prima vista sembrava avere più in comune con un semplice bastone da passeggio che con un bastone del potere, ma il suo equilibrio eccezionale ne avrebbe fatto un ottimo bastone da combattimento. Chi l'aveva fatto ne aveva nascosto di proposito le proprietà magiche.
+@ 2978
+> \t@ guardò il medaglione con scetticismo. A Krondor amuleti simili si vendevano come ninnoli per gonzi, ornamenti che sembravano in tutto e per tutto d'oro vero ma erano abili falsi messi insieme da maghi senza scrupoli. Controllando il rovescio, notò un'iscrizione a Banath, il dio della fortuna e dei {f3:ladri.}
+@ 3308
+> \tIn molte occasioni @ aveva visto maghi di passaggio usare anelli simili per lanciare incantesimi che illuminavano le stanze buie. Anche se dal solo aspetto non poteva essere certo che l'anello che teneva avesse lo stesso scopo, il riferimento al dio della luce e del fuoco nel suo nome sembrava un buon indizio.
+@ 3622
+> \tUn congegno relativamente semplice, il cannocchiale era un cilindro d'ottone con una grande lente di vetro a un'estremità e un'altra lente, più piccola, all'estremità opposta. Anche se i cannocchiali servivano a scorgere oggetti lontani, @ sospettava che questo fosse stato reso inutile dalle crepe nella lente più grande.
+@ 3939
+> \tOpaco, ammaccato, scrostato: se l'età aveva lasciato i suoi segni sull'antica coppa cerimoniale, non aveva sminuito la maestosità del lavoro dell'artigiano. Quattro serpenti lebbrosi si ergevano dai fianchi del calice malconcio, con occhi di rubino che ribollivano di misteriose intenzioni.
+@ 4234
+> \tPoco più grande del pugno chiuso di un uomo adulto, il pezzo di calcedonio rossastro era privo di segni, a parte la lettera ben visibile incisa sulla faccia liscia. Secondo la leggenda pietre simili avevano il potere di evocare un amante rusalki, anche se @ dava poco credito alla cosa.
+@ 4550
+> \tAnche se le mani della gloria erano molto ambite dalle streghe di ogni risma, @ desiderava solo posare quella cosa orrenda. Punzecchiò la forma mummificata. Frammenti di osso ingiallito si vedevano tra le crepe della carne annerita, l'unico segno certo che la mano fosse appartenuta a un essere umano.
+@ 4855
+> \tRinforzato al padiglione e al bocchino con collari d'ottone, il corno lasciava @ a chiedersi da quale bestia fosse stato preso. Poteva venire da un drago adulto, ma nessun uomo vivente avrebbe osato affrontare una creatura simile per un trofeo così futile. Strane erano anche le forme di cane intagliate sul corno.
+@ 5189
+> \tL'idolo votivo gli stava in mano come uno gnomo tozzo e asessuato. Razionalmente @ sapeva che non ci sarebbe voluto un grande sforzo per schiacciare la ghignante statuetta d'avorio: gli sarebbe bastato chiudere la mano. Ma in qualche modo si sentiva come se i ruoli fossero invertiti, come se fosse {f3:lui} la cosa fragile nel minuscolo palmo della statuetta.
+@ 5524
+> \tDal ciondolo emanava un senso pervasivo di malvagità. Nelle sue profondità pulsavano punti di luce sanguigna, che sciamavano da un lato all'altro del vetro appena qualcosa ne sfiorava la superficie liscia.
+@ 5762
+> \tMentre @ scuoteva il mana nel cavo delle mani, violenti impulsi di luce blu lampeggiavano tra le singole schegge e gli pizzicavano le dita. Anche se non l'aveva mai incontrato in questa forma, sentiva che i cristalli erano magici, forse mana, l'{f3:essenza} stessa della magia. Bisognava però ancora trasformarlo in una forma che potessero usare.
+@ 6118
+> \tNon riuscendo a riconoscere il sigillo sulla faccia dell'anello, @ cercò un'iscrizione sulla superficie interna. Appena leggibile c'era un breve motto scritto per un lettore sconosciuto: {f1}Io {f1}credo {f1}che {f1}funzioni, {f1}quest'anello {f1}mio, {f1}ma {f1}starnutisce, {f1}più {f1}o {f1}meno {f1}una {f1}volta {f1}su {f1}due.
+@ 6408
+> \tLa conchiglia aveva qualcosa di {f1}diverso. Forse il colore o la consistenza, ma era sicuro di non averne mai vista un'altra uguale in tutte le fiere di scambio a cui aveva partecipato. La cosa più strana era una fila di dieci bozzi sul labbro interno della conchiglia.
+@ 6713
+> \tSe non fosse stato per la regolarità della sua superficie sfaccettata, l'uovo di viverna sarebbe potuto passare per un geode bizzarro, un'anomalia di quarzite creata dai capricci della natura. Ma quando @ lo toccò, non ci furono più dubbi che qualcosa vivesse dentro il suo fragile guscio.
+@ 6997
+> \tFendendo l'aria con l'arma, @ fece qualche affondo contro un nemico immaginario. Anche se non era la spada più notevole che avesse mai impugnato, sarebbe bastata se si fosse trovato in un duello.
+@ 7228
+> \tSollevando per esaminarla la spada a doppio taglio con l'elsa a cesto, @ le rivolse un cenno d'approvazione. I numerosi denti aguzzi che irtavano il filo dell'arma garantivano un taglio profondo se la lama veniva vibrata nel modo giusto.
+@ 7471
+> \tPiù che una semplice arma da contadini, lo spiedo goblin era fatto per essere impugnato da uomini robusti abituati a lame più pesanti. Nel ferro si vedevano numerosi segni di martello, prova che l'arma era stata forgiata probabilmente con poche ore di preavviso, prima di una razzia goblin oltre i confini del Regno.

@@ -1,0 +1,83 @@
+# DIAL_Z16.DDX
+@ 4494
+> #Arutha#\n\tPer quanto sia felice di vederti di nuovo a casa sano e salvo, Locklear, non posso dire che il mio naso sia altrettanto contento. Credevo di avervi tolto il vizio, a te e al Seigneur James, di arrampicarvi nelle fogne.
+@ 4715
+> #Locklear#\n\tSapete come sono le vecchie abitudini, Altezza. Abbiamo avuto qualche guaio alle porte, così ho scelto una via più rapida, anche se un po' più sgradevole. Ma è finita bene. James ci ha detto di farvi sapere che sta bene e che vi vedrà domattina.
+@ 5017
+> #Arutha#\n\tTopi di fogna incurabili, tutti e due. Dovrò ordinare che ciascuno di voi sia accompagnato da una ventina di lavandaie, per tenervi abbastanza presentabili per la corte. Bentornato, Locky.
+@ 5232
+> #Locklear#\n\tGrazie. Per quanto sia felice di essere qui, temo di portare cattive notizie dalle Terre del Nord.
+@ 5356
+> #Arutha#\n\tMe lo aspettavo. Con i falsi Falchi Notturni che si aggirano per le mie strade, sopra e sotto, può solo significare che i moredhel sono tornati ai loro vecchi intrighi. Che cosa sai?
+@ 5545
+> \tCon un cenno verso Gorath, Locklear presentò l'ex capotribù moredhel. Lentamente, Gorath abbassò il cappuccio. Le esclamazioni e i sussulti di chi affollava la sala aiutarono a coprire l'ingresso furtivo di un secondo moredhel nella stanza; questo era armato di arco lungo!
+@ 5844
+> #Pug#\n{f3:Un assassino! Giù!}
+@ 5892
+> #Arutha#\n\tCiò che devo o non devo fare non me lo detterà un moredhel dissidente! Se non fosse per la fiducia che Locklear ha in te, appena ti ho visto ti avrei fatto infilzare la testa su un palo e portare in giro per i quartieri bassi di Krondor!
+@ 6147
+> #Gorath#\n\tQuali prove? Porto l'umiliazione di aver tradito il mio giuramento di moredhel e l'onta di essermi arreso a un nemico giurato...
+@ 6302
+> #Makala#\n\tPerché tradire Delekhan per il Regno delle Isole? Che vantaggio ne hai a farlo cadere in trappola?
+@ 6423
+> #Gorath#\n\tÈ capo solo di nome. Per quanto amaro sia il calice che Delekhan offre alla tua gente, mago, il suo dominio è veleno nero nella gola mia e dei miei. Già riduce in schiavitù i miei cugini e saccheggia la terra.
+@ 6669
+> #Arutha#\n\tDove vorresti che mandassi le mie truppe? Se davvero intende colpire uno dei nostri possedimenti più a nord, quale castello devo presidiare contro l'attacco? Highcastle? Ironpass? Northwarden? Se devo combattere una guerra, per i miei denti, dimmi dove vorresti che la combattessi!
+@ 6972
+> #Gorath#\n\tVorrei poterlo dire! Delekhan si fida solo di una manciata di cani striscianti, e fra loro pochi conoscono i suoi piani di guerra. Al suo consiglio privato siedono solo pochi eletti: i consiglieri Narab e Nago, la sua compagna Liallan, suo figlio Moraeulf e---i Falchi Notturni!
+@ 7297
+> #Arutha#\n\tFrequenta brutta gente, quel tuo capo...
+@ 7372
+> #Gorath#\n\tAltezza, se me lo permetti, credo di poter trovare le prove delle intenzioni di Delekhan. Mi serviranno qualcuno che mi accompagni a Romney, provviste per il viaggio e un po' d'oro.
+@ 7596
+> #Arutha#\n\tRomney? Che cosa pensi di trovare in una cittadina di fiume di provincia, nel cuore del Regno?
+@ 7720
+> #Gorath#\n\tVoglio catturare un uccello in volo. Di recente Delekhan ha svuotato buona parte del suo tesoro per riprendere al suo servizio i Falchi Notturni. In cambio ha preteso informazioni tattiche sui possedimenti del Regno...
+@ 7955
+> #Pug#\n\tHa trasformato la Gilda degli Assassini in una gilda di spie?
+@ 8039
+> #Gorath#\n\tSolo per un po'. Anche se i pagamenti sono stati lasciati in vari nascondigli, i messaggeri venivano sempre mandati a un appuntamento a Romney. Se vado là, forse potrò intercettare informazioni su un attacco imminente. Prove simili basterebbero?
+@ 8324
+> #Arutha#\n\tForse.\n\tChe io sia dannato, ma non mi fido di te, Gorath. Come faccio a sapere che non è un tuo complotto? Possiamo soppesare le prove quanto ci pare, e intanto i tuoi cugini potrebbero tagliare la gola ai miei servi mentre noi perdiamo tempo qui seduti...
+@ 8577
+> #Arutha#\n\tSono stato paziente ad ascoltare le tue vaghe congetture, basate su conversazioni casuali e sentite a metà, ma come posso credere a quello che dici? Quali prove hai portato davanti a questo consiglio per dimostrare che cosa intende fare Delekhan?
+@ 8841
+> #Gorath#\n\tFagli sanguinare il naso, Principe di Krondor. Spunta le sue spade e le tribù unite lo rovesceranno con furia. Ma lasciagli varcare il tuo confine settentrionale, e altri dieci clan uniranno la loro forza alla sua, e l'eredità di Murmandamus sarà solo una scintilla accanto alla sua gloria.
+@ 9141
+> #Arutha#\n\tVa' pure a Romney, ma provvederai da solo a te stesso. Se fa parte di qualche piano segreto dei moredhel, non farò la figura dello stolto davanti al mondo. Pug, srotolami la mappa...
+@ 9338
+> #Arutha#\n\tA mio avviso, Delekhan può avere solo due possibili bersagli per un attacco al Regno: {f3:Highcastle...}
+@ 9471
+> #Arutha#\n\t...e {f3:Northwarden.}
+@ 9521
+> #Arutha#\n\tLa sua fortezza di {f3:Sar-Sargoth} è trecento miglia a nord e dubito che abbia le risorse per difendere una linea così lunga.
+@ 9676
+> #Arutha#\n\tQuindi un attacco a Northwarden sembra improbabile.
+@ 9749
+> #Pug#\n\tResta {f3:Highcastle...}
+@ 9798
+> #Arutha#\n\tChe è un'alternativa possibile, ma nessuno dei due bersagli sembra avere uno scopo evidente. So che non sei uno stratega e che detesti immischiarti negli affari di stato, ma vorrei che rimandassi per un po' il ritorno a casa tua a Stardock. Mi sento...a disagio.
+@ 10095
+> #Pug#\n\tNon sei il solo. Anch'io ho avvertito qualcosa di insolito nell'aria, ma non lo attribuirei a qualcosa di grave come la magia. È più probabile che ci abbia fatto male la zuppa.
+@ 10286
+> #Arutha#\n\tSensazioni a parte, richiamerò le riserve della milizia da {f3:Malac's Cross, Darkmoor} e {f3:Lyton} e le unirò a un distaccamento dei Lancieri di Krondor appena fuori dal Dimwood.
+@ 10496
+> #Arutha#\nJames mi manderà notizie là.
+@ 10558
+> #Pug#\n\tE la guarnigione?
+@ 10606
+> #Arutha#\n\tResterà dov'è. Ho considerato la possibilità di un'avanzata in forze verso sud e mi sembra improbabile, ma a Delekhan non concederò nulla. Il nostro accordo resta valido.
+@ 10790
+> #Arutha#\n\tOra aspettiamo. Che gli dei aiutino Gorath, se ci tradisce con i moredhel.
+@ 11431
+> \tProprio mentre spalancavano la porta, James dovette trattenere un conato di vomito. Soldati del Regno giacevano sparsi per la stanza, ciascuno nella propria pozza di sangue rappreso. Non sembrava esserci nessuno risparmiato da mani assassine...
+@ 11688
+> #James#\n\tNe ho abbastanza delle tue misteriose mezze risposte, moredhel! Ora, per il bene della tua salute, voglio sentire in fretta qualche spiegazione sul perché eri qui a Romney sei mesi prima di comparire al Passo di Inclindel.
+@ 11956
+> #Gorath#\n\tL'unica spiegazione, Seigneur, è che ti sbagli. Non sono {f3:mai} stato a sud dell'Inclindel...
+@ 12086
+> #James#\n\tMentre portavamo fuori i morti dalla Taverna della Pecora Nera, un garzone mi ha detto che un uomo che corrisponde alla tua descrizione si è incontrato con tre loschi figuri vestiti di nero, tutti con i caratteristici anelli d'argento dei Falchi Notturni. Li ha sentiti chiamare il moredhel {f3:Gorath!}
+@ 12393
+> #James#\n\tSembra che questo moredhel abbia pagato una bella somma a quei Falchi Notturni prima di andarsene, abbastanza forse da far uccidere una compagnia di soldati del Re?
+@ 12589
+> #Gorath#\n\tAvrà anche pagato la morte di un re, ma io non ne so nulla. Capisco che ti dica poco, ma Gorath è un nome {f1}comune nelle Terre del Nord, e spesso la tua gente del Regno ha scambiato {f1}me per un elfo! L'oste è stato probabilmente ingannato da miei nemici.

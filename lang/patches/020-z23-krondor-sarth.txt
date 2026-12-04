@@ -1,0 +1,191 @@
+# DIAL_Z23.DDX
+@ 266
+> \t@4 aprì la porta.\n\tSubito fu travolto dal fetore delle fogne, e si voltò verso @0 per un consiglio. "Quaggiù c'è una puzza tremenda," disse. "Sei sicuro di essere pronto a entrare?"
+@ 513
+> \tSi inoltrarono nell'oscurità puzzolente...
+@ 612
+> \t@0 guardò su per la scala stretta.\n\tEra di sicuro una via per salire, ma si chiedeva se fosse la direzione giusta da prendere in quel momento. "Che ne pensi, @4?" chiese. "Ti va di risalire fin lassù?"
+@ 867
+> \tUscirono dall'oscurità puzzolente...
+@ 939
+> \t@4 aprì la grata.\n\tSubito fu travolto dal fetore delle fogne, e si voltò verso @0 per un consiglio. "Laggiù c'è una puzza tremenda," disse. "Sei sicuro di essere pronto a entrare?"
+@ 1306
+> \tLa scala portava {f3:su.}\n\t"Di qui si entra nel palazzo," disse @4. "Andiamo?"
+@ 1513
+> \tL'acqua si riversò su di loro.\n\tAttraversando con gran sciaguattio la tonante cortina d'acqua, si buttarono su una lastra di pietra bagnata che si trovava dietro la cascata. Con ciocche bagnate di capelli che penzolavano davanti agli occhi, si guardarono intorno.\n\tNella parete di roccia c'era una porta, e ai due lati un braciere di ferro vuoto era imbullonato allo stipite. Sulla destra c'era una piccola nicchia buia.\n\t@4 si alzò per esaminare da vicino il misterioso buco, e vi scoprì una scacchiera. "Sembra che qualcuno si preparasse a giocare una partita, ma manca un cavallo."
+@ 2133
+> \tL'acqua si riversò su di loro.\n\tAttraversando con gran sciaguattio la tonante cortina d'acqua, si buttarono su una lastra di pietra bagnata che si trovava dietro la cascata. Con ciocche bagnate di capelli che penzolavano davanti agli occhi, si guardarono intorno.\n\tNella parete di roccia c'era una porta, e ai due lati un braciere di ferro vuoto era imbullonato allo stipite. Sulla destra c'era una piccola nicchia buia.\n\t@4 si alzò per esaminare da vicino il misterioso buco, e vi scoprì una scacchiera. "Sembra che qualcuno si preparasse a giocare una partita, ma manca un...{f1}pezzo."\n\t@0 sorrise. "Se {f1}non ti viene in mente, sei proprio una zucca vuota."
+@ 2817
+> \t@4 annuì e prese il cavallo degli scacchi trovato nel pozzo di Kenting Rush. Mettendolo al suo posto, sorrise soddisfatto mentre la porta si apriva.\n\t"Se questo non è un invito, non ne ho mai visto uno," disse @4. "Andiamo?"
+@ 3117
+> \t@4 fece strada.\n\tPresto furono nel profondo della caverna...
+@ 3203
+> \tIl rumore dell'acqua scrosciante riempiva loro le orecchie.\n\t"La cascata è proprio da questa parte," disse @4. "Siamo pronti ad andarcene?"
+@ 3353
+> \tSi affrettarono.\n\tUsciti dalla porta, attraversarono la cascata tra gli spruzzi fino alla riva di fronte...
+@ 3485
+> \tI rami frustavano loro la faccia.\n\tBorbottando sui fastidi causati dagli ingegneri dei castelli, @3 fece strada giù per il pendio coperto di abeti, arrivando infine all'imboccatura di una grande caverna. "Te l'avevo detto che non ero matto," borbottò. "Sembra l'imbocco di una caverna. Vuoi dare un'occhiata dentro?"
+@ 3794
+> \tSi inoltrarono nell'oscurità...
+@ 4131
+> \tUscirono dall'oscurità...
+@ 4195
+> \t@4 spinse la libreria.\n\tRuotando su un cardine speciale, si spostò di lato, rivelando un lungo passaggio con travi di legno che scendeva in pendenza. "Ecco il passaggio segreto," disse @4. "Pensi che dovremmo andarcene da qui?"
+@ 4462
+> \tEntrarono nelle miniere...
+@ 4837
+> \t@4 guardò su per la scala stretta.\n\tEra di sicuro una via per salire, ma si chiedeva se fosse la direzione giusta da prendere in quel momento. "Che ne pensi, @0?" chiese. "Ti va di risalire fin lassù?"
+@ 5092
+> \tNessuno li vide.\n\tGrato di essere uscito vivo dalla prigione, @4 si ripromise di dire una preghiera di ringraziamento a Ruthia una volta al sicuro. Restava però il problema di oltrepassare il perimetro esterno di Sar-Sargoth...
+@ 5381
+> \tGorath fissò Owyn.\n\t"Siamo appena fuggiti dalle segrete e tu vuoi {f3:tornarci}?" chiese il moredhel. "Che cosa ti passa per la testa?"\n\tIl ragazzo alzò le spalle. "Decidi tu, Gorath. Vuoi tornare laggiù?"
+@ 5646
+> \tGorath sospirò.\n\tConfidando che l'istinto del ragazzo li portasse nella direzione giusta, scesero di nuovo nell'oscurità delle segrete di Sar-Sargoth...
+@ 5886
+> \tUn'ombra si avvicinò.\n\tDa un angolo buio della stanza la figura avanzò verso di loro. Il polso di @0 accelerò per un istante, ma si rilassò un poco vedendo che non stavano per essere attaccati.
+@ 6110
+> \tCi avete messo parecchio, voi due. Cominciavo a pensare che i Beffardi vi avessero di nuovo messo nel sacco, Seigneur James. Va tutto bene?
+@ 6272
+> \tScudiero, mettiamo che io ignori il fatto che questo viaggio è un segreto di stato di cui non dovresti essere al corrente E che stiamo sgattaiolando fuori dalle fogne invece di uscire dalla porta principale all'ora stabilita. Come hai scoperto che stavamo arrivando?
+@ 6537
+> \tBe', dopo che il Seigneur Locklear mi ha scaricato appena arrivati e mi ha detto che potevo tornare a casa, mi sono annoiato e ho deciso di esplorare Krondor. Purtroppo qui non succede niente di interessante, così ho deciso di tornare al palazzo. Ieri sera ho {f3:provato} a fare una visita a sorpresa a Gorath, ma ho scoperto che le guardie erano state raddoppiate, con l'ordine di non far vedere il prigioniero a nessuno. Ci sarei anche cascato, se non avessi sentito qualcuno russare nella sua cella.
+@ 7018
+> \tGorath non russa, immagino.
+@ 7071
+> \tNemmeno un suono. Quando ho capito che c'era qualcosa nell'aria sono andato a cercare Locklear, e ho scoperto che era misteriosamente assente, nonostante un vassoio di cibo portato alla sua porta pochi istanti dopo che me n'ero andato. Alla fine sono sceso qui e ho parlato con Limm, che mi ha detto che eravate passati di qui stamattina presto. A quel punto ho capito che Arutha voleva far uscire Gorath da Krondor per qualche motivo.
+@ 7490
+> \tSei sicuro di non essere un ladro di professione? Ragioni in modo inquietante come un Beffardo che conoscevo.
+@ 7609
+> \tAllora, siamo pronti? Sarà meglio muoverci. Ma dove andiamo?
+@ 7705
+> \tNon puoi venire con noi, Owyn. La nostra missione è troppo importante...
+@ 7793
+> \tZitto, moredhel! Ci penso io.
+@ 7848
+> \tMa potrei mettere a rischio la vostra missione! Chissà chi potrebbe catturarmi da qui a Tiburn? Se torno a Krondor adesso, potrei parlare con qualcuno per sbaglio. E poi io {f3:vengo} dalla parte orientale del Regno. Conosco la zona e potrei essere d'aiuto.
+@ 8130
+> \tNel bene o nel male, sembri deciso a legare il tuo destino a una catastrofe. Ma se vuoi farti ammazzare in così tenera età, chi sono io per impedirtelo? Anch'io facevo gli stessi colpi di testa quando Arutha voleva lasciare Krondor.
+@ 8385
+> \tVa bene, scudiero, puoi venire, ma queste sono le regole. Uno: comando io e tu fai tutto quello che dico senza discutere. Due: per nessun motivo devi rivelare a nessuno qualcosa su Gorath o sulla nostra missione. Se qualcuno chiede, continueremo con quello che ha suggerito il Seigneur Locklear--- Gorath è un {f3:elfo.} Terzo e ultimo: non ti allontani da solo. Non m'importa se devi annaffiare gli alberi, prima chiedi a me. È tutto chiaro?
+@ 8858
+> \tChiarissimo. Come dici tu.
+@ 8908
+> \tSmettila di sorridere. Dovrai guadagnarti il pane. So che me ne pentirò, ma muoviamoci. Abbiamo molta strada da fare e nessun tempo per farla.
+@ 9070
+> \tQualcuno fischiò.\n\tVoltandosi, @4 sentì un sasso scendergli nello stomaco, temendo di essersi esposti all'attacco di un'altra banda di Falchi Notturni. Con sua grande sorpresa, però, dall'ombra uscì un amico ben noto...
+@ 9336
+> \tPer i dodici {f3:dei}, Locklear, i tuoi capelli!
+@ 9407
+> \tSei sempre il solito, Jimmy. Non ti vedo da sette mesi, ti salvo da una banda di Falchi Notturni e la prima cosa di cui vuoi parlare è il mio maledetto cambio di colore dei capelli! Che cosa succede qui? La porta principale è distrutta e ci sono Falchi Notturni a piede libero nelle fogne...
+@ 9714
+> \t{f3:Non} sono Falchi Notturni. Sono impostori. Qualcuno sta cercando di convincere il Principe Arutha che la Gilda della Morte ha ripreso le sue attività qui a Krondor e usa le fogne come covo, sperando che i Lancieri scendano a ripulire il posto. Così facendo, credo che chiunque tiri le fila di questo gioco speri che i Lancieri stanino anche i Beffardi.
+@ 10108
+> \tCosa, eliminare la Gilda dei Ladri? Non mi sembra probabile, da tutto quello che mi hai raccontato dei tuoi giorni da Beffardo.
+@ 10248
+> \tPer arrivare al punto, ora sappiamo che alcuni Falchi Notturni sono fuggiti a Romney quando li abbiamo sbaragliati dopo quella faccenda con la Principessa Anita. Di certo per un po' non oseranno mettere piede per le strade di Krondor. Stavo frugando quaggiù per scoprire di più quando mi sono imbattuto in quei tipi.\n\tAllora...perché sei tornato così presto a Krondor, Locky? Pensavo che saresti stato via altri quattro mesi o giù di lì.
+@ 10680
+> \tPorto cattive notizie dalle Terre del Nord. Sembra che i Fratelli Oscuri si stiano di nuovo agitando. Hanno issato gli stendardi di battaglia di Murmandamus su Sar-Sargoth e un esercito moredhel si sta radunando per attaccare il Regno. Questo moredhel era uno dei loro capiclan, una specie di eroe anche durante la Guerra della Fenditura contro i Tsurani. Ho pensato che al Principe Arutha sarebbe interessato parlargli.
+@ 11090
+> \tNon mi piace, Locky. I moredhel di nuovo in agitazione al nord e qualcuno che imita la Gilda della Morte...Il mio fiuto per i guai dice che le cose peggioreranno parecchio prima di migliorare.\n\tImmagino che, visto che sei quaggiù, tu stia cercando di entrare nel palazzo dalla via che ti ho mostrato qualche anno fa?
+@ 11420
+> \tSì...pensavo di dover forzare la grata in qualche modo, ma se hai la chiave mi risparmieresti un bel po' di fatica.
+@ 11571
+> \tCe l'ho ancora addosso. È tutta tua. Io troverò da solo la strada per il palazzo. Resto ancora un po' quaggiù a curiosare e vedo se riesco a sbrogliare questo mistero.
+@ 11770
+> \tCome vuoi. Io, per conto mio, non vedo l'ora di uscire da questo buco. Vienimi a prendere per colazione domattina, dopo che avrò parlato con il Principe Arutha!
+@ 11918
+> \tGorath notò i forzieri.\n\tRendendosi conto d'un tratto di essere disarmato, indicò le casse...
+@ 12033
+> \tCredo che dovremmo controllare il contenuto di quelle casse prima di lasciare questa stanza. Potremmo aver bisogno di armi prima di andarcene, e credo sia possibile che quelle casse contengano oggetti utili.
+@ 12255
+> \tE se avessero delle trappole?
+@ 12300
+> \tA che scopo? Se Delekhan ci avesse voluti morti, ne ha avuto ampie occasioni, e non ha alcun vantaggio a tenerci in vita. Non dubitare che Delekhan mi avrebbe voluto morto all'alba.
+@ 12511
+> \tCi ho pensato. Perché aspettare? Se tu e Delekhan siete i nemici famigerati che dici, mi aspetterei che ti facesse impiccare subito alla forca. Qui a Sar-Sargoth non è rimasto nessuno per cui dare {f3:spettacolo}, perché la maggior parte dei suoi sostenitori sarà a est a prepararsi per l'attacco. E perché non ci sono guardie fuori dalla cella?
+@ 12888
+> \tSu questo forse so qualcosa. Prima che Delekhan venisse alla nostra cella, ho sentito le guardie sussurrare che il nostro carceriere, Narab, è fuggito da Sar-Sargoth. Se ha motivo di {f3:fuggire,} devo supporre che la sua amichevole alleanza con Delekhan sia finita. Se è così, devo supporre che i nostri sorveglianti siano stati mandati a cercare Nago. Sarebbe una creatura molto pericolosa da sfidare, e potrebbe creare guai se ha deciso di opporsi all'attacco al Regno.
+@ 13375
+> \tForse è stato questo {f3:Narab} a liberarci. Potrebbe cercare un alleato.
+@ 13468
+> \tAnche se tra Narab e me non corre buon sangue, in quella congettura potrebbe esserci del vero. Suo fratello Nago era uno stregone di non poca abilità, ed è possibile che anche lui abbia abbastanza dell'antico talento da aver aperto la tua cella. E benché non mi presterebbe mai aiuto direttamente, è possibile che speri in qualche distrazione dalla nostra fuga mentre trama per conto suo.
+@ 13876
+> \tCome far uscire il bestiame dal recinto durante una razzia! La gente è così occupata a radunare le mucche che non si accorge mai dei ladri che sgattaiolano nelle case!
+@ 14067
+> \tQualcosa del genere, sì. Ora apriamo quei forzieri e vediamo che cosa troviamo.
+@ 14168
+> \t@4 esaminò la cascata.\n\tPer molti versi era simile a qualunque altra cascata, ma a un esame attento sembrava che l'erba vicino alla base fosse stata calpestata, quasi che qualcuno fosse passato {f3:attraverso} la cascata.
+@ 14433
+> Alle segrete
+@ 14468
+> \t@4 esaminò lo scaffale.\n\tAnche se molti titoli sullo scaffale erano troppo sbiaditi per essere letti o scritti in lingue straniere, quasi tutti gli argomenti sembravano riguardare la {f3:magia.}
+@ 14672
+> \t@4 esaminò lo scaffale.\n\tAnche se molti titoli sullo scaffale erano troppo sbiaditi per essere letti o scritti in lingue straniere, quasi tutti gli argomenti sembravano riguardare la {f3:teologia.}
+@ 14879
+> \t@4 esaminò lo scaffale.\n\tAnche se molti titoli sullo scaffale erano troppo sbiaditi per essere letti o scritti in lingue straniere, quasi tutti gli argomenti sembravano riguardare la {f3:finanza.}
+@ 15085
+> \t@4 esaminò lo scaffale.\n\tAnche se molti titoli sullo scaffale erano troppo sbiaditi per essere letti o scritti in lingue straniere, quasi tutti gli argomenti sembravano riguardare la {f3:medicina.}
+@ 15292
+> \t@4 esaminò lo scaffale.\n\tAnche se molti titoli sullo scaffale erano troppo sbiaditi per essere letti o scritti in lingue straniere, quasi tutti sembravano diari di vari studiosi o nobili.
+@ 15505
+> \t@4 esaminò lo scaffale.\n\tAnche se molti titoli sullo scaffale erano troppo sbiaditi per essere letti o scritti in lingue straniere, quasi tutti gli argomenti sembravano riguardare la {f3:guerra.}
+@ 15711
+> A Sarth
+@ 15739
+> Alle miniere sotto Sarth
+@ 15783
+> Torna in superficie
+@ 15820
+> \t@4 sorrise.\n\tDi tutti i misteri dell'universo che i Fratelli di Ishap di Sarth non erano riusciti a svelare, era divertente che il passaggio segreto fosse rimasto nascosto per tante centinaia di anni.
+@ 16034
+> \tI libri riguardavano la {f3:magia.}\n\tAfferrando il volume più vicino, @3 cominciò a scorrerne le pagine, sperando di trovare un grimorio di incantesimi da cui imparare. Sfogliando, quasi non si accorse del sacerdote che percorse la corsia, gli strappò il volume di mano e lo rimise educatamente al suo posto.\n\t"Questi libri sono riservati," disse severo il sacerdote. "Molto tempo fa abbiamo imparato quanto sia saggio assicurarsi che un iniziato abbia un po' di preparazione prima di avventurarsi nei nostri trattati di magia."\n\t"Io {f3:ho} un po' di preparazione," cominciò @3, ma fu zittito da un'occhiata dura del sacerdote.\n\t"Siete più che benvenuto a visitare le nostre altre raccolte, ma {f1}questa è riservata," disse il sacerdote, con un tono che non ammetteva discussioni. "Mi dispiace."
+@ 16813
+> \tGli scaffali erano stracolmi.\n\tEnormi libri che sembravano più antichi di qualunque cosa @4 potesse immaginare; quasi tutte le opere di quella sezione sembravano trattare di teologia o filosofia. Non così ferrato nella storia degli dei come avrebbe voluto, prese un volume dall'aria meno intimidatoria e cominciò a leggere.
+@ 17261
+> \tDal titolo si aspettava di trovare un libro su Dala, la Dea Protettrice, e fu sorpreso di scoprire che dentro sembrava esserci un registro dei nomi delle persone che frequentavano regolarmente le funzioni del tempio. C'era anche una pagina speciale che sembrava un proclama dei sacerdoti del Tempio di Dala.\n\t{e1:Da Ora In Poi Sia Proclamato.\n\tBenedette da Dala siano le figlie di Flendel Halfgate, di nome Thea, Andrea, Gena, Sara, Kira e Larissa, che con buona misericordia sono state degne e fedeli alla dea, avendo fornito cuoio, grano e svago tanto necessari ai poveri derelitti nell'ora del bisogno. Da questo giorno del secondo anno del regno del buon re Lyam primo, la vostra discendenza sarà per sempre vegliata dalla fortuna della dea.}
+@ 18580
+> \tUn volume pesantissimo che richiedeva grande sforzo per essere sorretto, il libro era impregnato dell'umore cupo che sembrava circondare Lims-Kragma, la Dea della Morte. Sorprendentemente, il libro suggeriva che i corpi dei morti andassero bruciati anziché sepolti, poiché dopo la morte il corpo non aveva più alcuna importanza. Di interesse principale era un breve passo verso la fine del libro.\n\t{e1:...Ferito al punto da sfiorare quasi il volto della dea della morte, tu resterai sospeso in uno stato senza morte finché non sarà deciso se è giunto il tuo tempo di entrare nelle Sale dei Morti, o se hai ancora altro da fare nel mondo dei vivi. In tale condizione troverai grande debolezza e una lentezza nel guarire che potrà essere sanata solo da un sacerdote o da un riposo assai prolungato...}
+@ 19854
+> \tPer fortuna il contenuto del libro su Sung, Dio della Purezza e della Guarigione, era piuttosto leggero e facile da leggere, anche se gli disse poco che non sapesse già sul Tempio di Sung e sui suoi precetti. Prima di chiuderlo, notò in particolare che il libro lasciava intendere che il Tempio di Sung offrisse poteri di guarigione più ampi di quelli di qualunque altro tempio.
+@ 20266
+> \tUno delle letteralmente centinaia di libri su Ishap, il Dio Sopra Tutti, il volume era difficile da capire e scritto con una grafia appena leggibile. Mettendolo da parte, tornò a guardare gli altri libri sugli scaffali.
+@ 20518
+> \tDopo un'ampia descrizione di Kahooli, il Dio della Vendetta, e di come fosse spesso frainteso dalla gente comune del Regno, il libro accennava brevemente a una serie di penitenze richieste ai fedeli, tra cui una strana pratica nota come mortificazione, in cui si lasciavano morire di fame per rendersi degni del tempio. Riportava anche che i fedeli più assidui del tempio erano assassini.
+@ 20979
+> \tDopo poche pagine, @4 si accorse che era l'ennesimo libro di dogmi, anche se l'autore aggiungeva alla teoria religiosa qualche novità che lui non conosceva. Dopo aver sfogliato un capitolo, rimise il tomo dove l'aveva trovato.\n\t"Forse su questo scaffale c'è un libro più istruttivo," pensò.
+@ 21318
+> \t@3 si accigliò.\n\tI libri schierati davanti a lui riguardavano tutti teorie finanziarie, un argomento con cui suo padre lo aveva annoiato fino allo sfinimento tanto tempo prima. Anche se pensava che non gli sarebbe mai più interessato, si ritrovò ad allungare la mano verso uno dei volumi.
+@ 21702
+> \tUn libro dall'aria nuovissima: @3 aveva scelto un'opera intitolata {f1}Strategie {f1}del {f1}Commercio, {f1}Vol. {f1}II. Appena sotto il titolo notò un biglietto speciale incollato sulla copertina: {f1}RARO.\n\tSfogliando le pagine si trovò davanti tabelle e prospetti di numeri, che a suo parere avrebbero richiesto settimane per essere capiti, tempo che non poteva sprecare. Al centro del libro, però, riuscì a trovare qualcosa di utile.\n\t{e1:...Su suggerimento di un collega, ho deciso di includere qui esempi delle migliori botteghe del Regno, esempi che illustrano con eleganza la mia tesi: una buona cura delle finanze permette al bottegaio di offrire i prezzi più bassi senza sacrificare guadagni significativi, assicurandosi una clientela fedele:}\n\t{f3:Ninnoli Fantasiosi di Dabeh} {f1}presso {f1}Cavall {f1}Keep\n\t{f3:Radici ed Erbe} {f1}a {f1}Prank's {f1}Stone\n\t{f3:Armi di Dala} {f1}a {f1}Wolfram\n\t{f3:Merci del Regno} {f1}a {f1}Loriel\n\t{f3:L'Emporio} {f1}a {f1}Darkmoor
+@ 23018
+> \tMisero resto di quello che un tempo era un libro scritto splendidamente, molte pagine sembravano strappate per intero, lasciando solo brandelli lungo i margini. Scoraggiato, @4 diede una rapida occhiata a quella che ora era la prima pagina prima di chiudere il libro e rimetterlo sullo scaffale.\n\t{e1:...molti commettono l'errore di credere che un emporio offra i prezzi migliori per i gioielli. In pratica è di gran lunga meglio vendere a una bottega che espone smeraldi, diamanti e rubini...}
+@ 23730
+> \tAppena lo aprì, scoprì che era un semplice libro mastro, con solo file e file di numeri che, quando ci passava sopra il dito, non sembravano tornare nei suoi conti a mente. Chiudendolo con un colpo di polso, lo rimise sullo scaffale.
+@ 24025
+> \tLo scaffale traboccava di diari di guaritori.\n\tDi gran lunga la raccolta più vasta tra le impressionanti pile di libri di Sarth: @4 si sentì un po' intimidito. Incerto su quali titoli o nomi gli sarebbero stati più utili, prese un libro a caso e cominciò a leggere.
+@ 24371
+> \tDopo aver saltato una discussione piuttosto lunga sui benefici di varie erbe, trovò un elenco di pozioni poco conosciute e dei loro effetti, la maggior parte delle quali non aveva mai sentito nominare. Una voce dell'elenco, però, era una pozione familiare che in passato aveva avuto spesso occasione di usare.\n\t{e1:RICOSTITUENTI.\n\tIn generale l'uso di queste pozioni è ben noto alla gente comune del Regno delle Isole, ma non è altrettanto risaputo che queste formule possono accelerare la guarigione di chi ha subito ferite quasi mortali...}
+@ 25208
+> \tPresto si sentì assorbito dal libro, a quanto pare il diario di un guaritore che aveva viaggiato con una delle maggiori compagnie militari di Bordon. Anche se trattava ben poco della pratica della guarigione, conteneva alcune informazioni utili.\n\t{e1:...a un confronto, è sembrato che gli impacchi di erbe offrano effetti di gran lunga più benefici, ma solo in quanto fanno più bene al ferito nell'arco di molti giorni. Di solito, però, i miei pazienti erano in punto di morte e avevano bisogno degli effetti curativi più immediati dei ricostituenti...}
+@ 26144
+> \tPiù un libro di rimedi casalinghi e cure popolari che altro, conteneva poco di cui non avesse già sentito parlare. In pratica, l'unico consiglio utile che dava era che, da malati, era meglio dormire al chiuso in una locanda piuttosto che resistere sul terreno duro e freddo.
+@ 26486
+> \tDi particolare interesse perché era stato scritto proprio tra le mura di Sarth, il libro era un rapido manuale per istruire il lettore su come trattare i feriti gravi.\n\t{e1:Non appena possibile, il ferito va portato in una locanda o in un altro luogo dove possa passare la notte al riparo dagli umori notturni. Una volta a letto, si consiglia di somministrargli quattro dosi di ricostituenti e un trattamento di erbe. Se lo si lascia indisturbato per tre giorni, ci sono ragionevoli probabilità che si riprenda dalla sua condizione di "quasi morto"...}
+@ 27538
+> \tIl volume più recente sul suo scaffale, il libro trattava esclusivamente della somministrazione di un nuovo antidoto, creato da un certo Padre Nathan di Krondor.\n\t{e1:...in seguito agli sfortunati eventi accaduti poco dopo l'ascesa di Arutha conDoin al Principato di Krondor. Purtroppo, da allora, i baroni di confine hanno visto diffondersi l'uso di questo veleno, ora raccolto in grandi quantità sulle rive del Moraelin e altrove nelle Terre del Nord. Se in questo si può trovare qualcosa di buono, è che le nuove varietà di Silverthorn ora in uso sono molto meno nocive di quella usata per ferire la Principessa Anita dieci anni fa. Benché molti studiosi ipotizzino che siano soltanto le sostanze del terreno vicino al Lago Nero a rendere la pianta letale, la vera causa di questo cambiamento è sconosciuta.\n\tPer fortuna, nel caso della Principessa, riuscii a preparare un antidoto al Silverthorn che si può assumere per bocca per neutralizzare il veleno, e forse potrò trasformarlo in un trattamento da spalmare sulle armature per neutralizzare gli effetti di qualunque lama avvelenata con il Silverthorn che vi entri in contatto...}
+@ 29761
+> \tPurtroppo gran parte del libro che aveva scelto era confusa o contraddittoria, e dopo averci lottato per quasi mezz'ora finalmente si arrese e lo rimise sullo scaffale dove l'aveva trovato.\n\t"{f1}Prossimo libro..," pensò.
+@ 30064
+> \t@4 tirò giù un libro.\n\t"Un testo interessante?" chiese @5, guardandogli da sopra la spalla.\n\t@4 indicò le parole sul dorso. "È un diario scritto da Pug---intitolato 'Sulle teorie dei portali trans-spaziali proposte da Macros'."\n\t"Credi che sia il libro che cerchiamo?"\n\tRispondendo solo con un'alzata di spalle, @4 cominciò a sfogliarlo, scoprendo subito che era per lo più un documento tecnico, pieno di diagrammi e colonne di numeri con annotazioni a margine in una curiosa stenografia. Qualunque cosa contenesse, era di gran lunga più avanzata di tutto ciò che aveva letto finora sulla magia.\n\t"Tanto varrebbe che scrivesse in keshiano," disse @4, scuotendo la testa. Cercando un indice, scoprì una breve appendice che riportava alcune delle sue conversazioni con Macros. "{f3:Questo} è interessante."\n\t"Qualcosa che ci aiuti a trovare Pug?" chiese @5.\n\t"No, ma qualcosa che potrebbe {f3:portarci} da qualcuno che sa qualcosa su questo Libro di Macros," rispose Owyn eccitato. "Qui dice che un certo Tomas Megarson di Elvandar ha viaggiato un tempo con lui e Macros. Forse questo Tomas sa qualcosa di Macros o del suo libro!"\n\tSorridendo cupo, negli occhi di @5 c'era un umorismo nero. "Intendi dunque che entriamo a Elvandar? Non saranno molto contenti di vedere uno come me."\n\t"Perché?" chiese @4, rimettendo il libro sullo scaffale.\n\t"La gente della Regina Aglaranna e quelli del mio sangue sono nemici da sempre. Nessuno entra a Elvandar, se non chi le ha giurato fedeltà o è considerato tra gli amici più intimi," disse. "Non sarà un viaggio facile."\n\tRidacchiando, @4 diede una pacca sulla schiena a @5. "Dopo gli ultimi mesi, non riesco a immaginare che questo viaggio sia poi così difficile. E poi torneremo vicino a dove ci siamo incontrati, presso LaMut. Credo che da quelle parti ci sia un passaggio per Elvandar."
+@ 31917
+> \t@5 fermò la mano di @4.\n\t"Basta leggere," disse. "Ora abbiamo un viaggio da fare fino a Elvandar. Mettiamoci in cammino."
+@ 32040
+> \t@5 sorrise.\n\tContento di trovare nelle Cripte qualcosa che rispondesse ai suoi interessi, sfogliò un libro che a quanto pare trattava di tecniche di combattimento.
+@ 32282
+> \tCominciava come un testo per soldati semplici e sembrava che contenesse ben poco di valore, ma un attimo prima di chiuderlo si imbatté in un tesoro di informazioni nell'ultimo capitolo.\n\t{e1:Quest'ultimo capitolo è riservato ai soldati più preparati che conoscono anche i nemici da affrontare sul campo di battaglia. Con abbastanza informazioni prima di uno scontro, è del tutto possibile sconfiggere un nemico anche quando ha il vantaggio della sorpresa, purché si conoscano le sue debolezze naturali. Sfruttandole, è possibile abbattere nemici che altrimenti sembrerebbero impossibili da uccidere. In base ai rapporti raccolti da soldati in diverse situazioni di battaglia, sembra che valga quanto segue:\n\tI troll in genere subiscono più danni quando vengono attaccati con qualunque forma di magia, ma sono anche molto resistenti ai danni fisici.\n\tI maghi di ogni tipo sembrano in genere scarsi nel combattimento corpo a corpo, anche se ci sono eccezioni a questa regola. Anche se, per quanto ne so, le viverne non sono mai state impiegate in battaglia, i contadini tormentati dalla varietà rossa riferiscono buoni risultati attaccando con lame preparate con il Gelo di Althafain.\n\tSuggerisco caldamente di cercare in futuro di notare debolezze e resistenze simili, così da sfruttare al meglio le proprie risorse...}
+@ 35027
+> \tScritto da un mago, il testo era piuttosto confuso in fatto di tattiche, e dipendeva troppo da informazioni raccolte da spie o da certe formazioni che di rado funzionavano bene come sulla carta. Tra una lunghissima discussione su macchine d'assedio potenziate dalla magia e accorgimenti da campo di battaglia, riuscì comunque a trovare un'informazione utile da riferire a @3.\n\t{e1:Una tattica piuttosto semplice, applicata per la prima volta nella battaglia di Carse contro i goblin, fu l'uso dell'incantesimo talvolta chiamato Invito. Considerato un semplice scherzo dai maghi studenti, si rivelò assai efficace durante la battaglia, quando Althafain lo usò per trascinare una banda di Fratelli Oscuri in una trappola da loro preparata...}
+@ 36148
+> \tDi natura molto specifica, trattava di varie tattiche per affrontare un nemico che ricorre a mezzi balistici o magici. Anche se capiva la maggior parte delle idee, si rese conto che gli sarebbero serviti diversi mesi di pratica per padroneggiare le tecniche più avanzate. Alla fine, le informazioni più pratiche si rivelarono le prime righe del libro.\n\t{e1:Se appena è possibile, è meglio affrontare il nemico su un campo di battaglia di propria scelta, in modo da avere l'elemento sorpresa e controllare ogni posizione che possa decidere le sorti dello scontro. Se però l'avversario dispone di mezzi magici o balistici, è sempre una strategia migliore accorciare le distanze, così da impedirgli di caricare le armi senza ostacoli...}
+@ 37407
+> \t@5 sbuffò mentre cominciava a leggere, rendendosi conto che l'autore aveva poca o nessuna idea di che cosa fosse davvero il combattimento corpo a corpo. Disgustato, ricacciò il volume senza troppi complimenti nello spazio da cui l'aveva preso.\n\tEsaminando lo scaffale pieno di volumi, borbottò tra sé: "{f1}Deve esserci {f1}un altro libro qui più utile di quello."

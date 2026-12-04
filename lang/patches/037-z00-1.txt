@@ -1,0 +1,57 @@
+# DIAL_Z00.DDX
+@ 2274
+> Clic sinistro per salvare il segnalibro.\n\nClic destro per annullare.
+@ 2351
+> Segnalibro annullato.
+@ 2390
+> Salvataggio del segnalibro...
+@ 2467
+> \tIl mercenario era stato colto impreparato.\n\tInciampando sul terreno sassoso, mezzo ubriaco di vino, cercò goffamente l'arma. "Ve ne pentirete, del giorno in cui avete sfidato Crenard," sputò mentre @4 avanzava verso di lui.
+@ 2673
+> \tIl mercenario rise.\n\tAvendo sentito il loro goffo avvicinarsi, bevve un ultimo sorso da una bottiglia di liquore prima di gettarla via. "Qui abbiamo un bell'accordo," disse. "Io e il locandiere della Follia del Pilota Fluviale. Peccato che abbiate deciso di impicciarvi con me. Vi pentirete di aver incrociato le spade con Crenard!"
+@ 3009
+> \t@4 sentì un rutto.\n\tDavanti a loro, un mercenario bevve un ultimo sorso da una bottiglia di liquore prima di gettarla via. "Qui abbiamo un bell'accordo," disse. "Io e il locandiere della Follia del Pilota Fluviale. Peccato che abbiate deciso di impicciarvi con me. Vi pentirete di aver incrociato le spade con Crenard!"
+@ 3329
+> \tGli uomini li caricarono.\n\tAnche se non sapeva bene che cosa si aspettasse dagli esattori quando avessero cercato di passare il loro posto di blocco, @4 non si aspettava che reagissero con tanta violenza...
+@ 3540
+> \tGli uomini li caricarono.\n\tTirando fuori dalle tuniche strani involti, bersagliarono @5 e @3 con grumi di roba che puzzava in modo terribile. Confuso all'inizio, @5 esaminò quella roba, poi capì che cosa stava succedendo.\n\t"È una tattica di battaglia queghiana!" gridò @4. "Ci lanciano letame infetto! Dobbiamo abbatterli!"
+@ 3892
+> \tL'aria si increspò.\n\tCome se il mondo intorno a loro fosse solo una tenda da scostare, quattro figure presero forma davanti ai loro occhi, tutti moredhel e tutti armati. Uno degli assassini, vestito più riccamente dei tre che lo fiancheggiavano, scoprì i denti mentre parlava. "{f3:Gorath, lwychan choi nekkad sedu Delekhan!} Baka'al eledhel!"\n\t"Gorath?" @4 guardò il compagno con aria interrogativa, osservando il moredhel sguainare l'arma, lo sguardo nero fisso sugli altri della sua razza schierati davanti a loro.\n\t"Difenditi," gracchiò Gorath gelido. "Questo non è un predone, ma uno {f3:stregone.} Nago. Di quelli che si dice abbiano servito Delekhan prima dell'avvento dei Sei, è noto come il mago più potente della mia gente. Solo noi tre, o lui e i suoi, vedranno il prossimo mattino..."
+@ 4706
+> \tNavon si strappò di dosso la tunica.\n\tSotto indossava la ben nota uniforme della Gilda della Morte, un falco d'oro su una giubba imbottita nera. "Di solito non mi vesto così pesante," disse con un ghigno, sguainando l'arma. "Ma avete interrotto un affare di cui intendevo occuparmi..."
+@ 5046
+> \t@4 gridò al terzetto.\n\tApprofittando del vantaggio, continuò con calma: "Non vogliamo guai. Di sicuro possiamo arrivare a un accordo pacifico, non credete..."\n\tPurtroppo la folla sembrava del tutto {f3:impazzita...}
+@ 5291
+> \tEra una folla minacciosa.\n\tDisposti a semicerchio, agitavano i pugni furiosi mentre @4 cercava di calmare le acque. "Sentite, non credo di capire quale sia il problema, ma sono sicuro che possiamo risolverlo," disse con calma. "Di sicuro possiamo arrivare a un accordo pacifico, non credete..."\n\tPurtroppo la folla sembrava del tutto {f3:impazzita...}
+@ 5987
+> \t@0 gridò allarmato.\n\t"Per gli dei! Sono sbucati dal nulla," disse, indicando le figure che ancora prendevano forma davanti a loro. "Prendete le armi! Ci attaccano!"
+@ 6157
+> \tC'erano guai più avanti.\n\tGorath gridò a Owyn mentre i guerrieri moredhel li notavano e si muovevano all'attacco: "Se non troviamo il modo di cambiare aspetto, questa città sarà la nostra morte."\n\tCupo, Owyn annuì e si preparò a combattere o fuggire...
+@ 6428
+> \t@4 deglutì a fatica.\n\tCon il cuore che gli martellava nel petto, guardò il nemico avvicinarsi strisciando. Combattendo l'impulso di voltarsi e scappare a gambe levate, si costrinse a restare calmo, si costrinse a non mostrare paura---nonostante il panico che minacciava di sopraffarlo.
+@ 6787
+> \tIl @1 gridò sorpreso.\n\tCaricando, @4 cercò di prevedere che cosa avrebbe potuto tentare l'avversario e come reagire al meglio a ogni possibilità. Anche se avevano guadagnato un vantaggio cogliendolo alla sprovvista, l'esito della battaglia era tutt'altro che deciso.
+@ 7057
+> \tIl @1 si voltò sorpreso.\n\tA quanto pareva lo avevano colto del tutto alla sprovvista. Se {f1}aveva previsto il loro attacco, di certo non si aspettava che fossero così ben armati o così abili; eppure restò in guardia, e @4 sapeva che avrebbe dato loro del filo da torcere.
+@ 7359
+> \tIl @1 sorrise.\n\tSchivando di lato il loro attacco a sorpresa per guadagnare una posizione più alta, agitò un indice beffardo verso @4, con gli occhi accesi da una brama sanguinaria.\n\t"Bene," disse @4, preparandosi alla battaglia. "Allora lo faremo nel modo difficile."
+@ 7622
+> \tL'assassino era un mercenario.\n\t@4 capì dall'espressione dura del @1 che non li aveva braccati per vendicare un torto subito, né inseguiti per riscuotere un debito. Era venuto perché la moneta era del colore giusto e nella giusta quantità.\n\tE per quel prezzo, vincendo o perdendo, li avrebbe combattuti fino alla morte...
+@ 8042
+> \t@4 si lanciò in avanti.\n\tColti alla sprovvista, gli avversari si agitarono impotenti prima di mettersi infine in posizione difensiva. Sfruttando il vantaggio momentaneo, @4 abbaiò alcuni ordini rapidi e si preparò a unirsi alla battaglia.
+@ 8301
+> \tIl loro attacco era inatteso.\n\tCon gli occhi spalancati dalla sorpresa, i nemici si agitarono impotenti. Non volendo sprecare il vantaggio momentaneo, @4 abbaiò alcuni ordini rapidi e la battaglia ebbe inizio.
+@ 8550
+> \tIl nemico non era sorpreso.\n\tAnzi, sembrava ansioso di accettare la sfida e avanzò per affrontare la carica fallita.\n\t"Armi in pugno!" gridò @4. "Sembra che questa la combatteremo alle {f1}loro condizioni."
+@ 8789
+> \tIl nemico li aspettava.\n\t"Ci hanno visti," gridò @4. Concentrò l'attenzione su due cose: le gambe, assicurandosi di posizione ed equilibrio, e gli avversari, chiedendosi come mai non fossero stati sorpresi.\n\tSubito ogni pensiero fu spazzato via mentre il nemico si abbatteva sulle loro file.
+@ 9159
+> \t@4 faticava a capire che cosa stesse succedendo.\n\tMentre il nemico avanzava, la sua attenzione era divisa in due: le gambe, assicurandosi di posizione ed equilibrio, e gli avversari, chiedendosi come fossero riusciti a rintracciarli così in fretta.\n\tOgni pensiero fu presto dimenticato mentre il nemico caricava le loro file.
+@ 9869
+> \t@4 si lanciò in avanti.\n\tFu più che sollevato di vedere che la loro avanzata a sorpresa era del tutto inattesa. Sperava che il vantaggio momentaneo bastasse a far pendere la bilancia a loro favore.
+@ 10072
+> \tIl loro attacco era inatteso.\n\tCon gli occhi spalancati dalla sorpresa, i nemici si affrettarono a difendersi. Non volendo sprecare il vantaggio momentaneo, @4 abbaiò alcuni ordini rapidi e la battaglia ebbe inizio.
+@ 10274
+> \tGli avversari non erano sorpresi.\n\t@3 cercò di mandare giù il groppo che d'un tratto sembrava bloccato in gola. Con il cuore che batteva furioso, si costrinse a respirare, a restare calmo e a ragionare. Cercando di sembrare coraggioso, borbottò sottovoce: "Sarebbe stato molto più facile se la nostra visitina non fosse stata {f1}prevista{f0}."
+@ 10655
+> \t@4 faticava a capire che cosa stesse succedendo.\n\tMentre il nemico avanzava, lottava per dominare il dolore lento che gli scaldava lo stomaco e gli intorpidiva le membra. Ma con i riflessi di un soldato esperto scacciò le paure dalla mente mentre il nemico si abbatteva sulle loro file.

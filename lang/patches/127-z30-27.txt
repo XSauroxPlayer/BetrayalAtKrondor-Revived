@@ -1,0 +1,121 @@
+# DIAL_Z30.DDX
+@ 262636
+> \tAllora dovremo trovare quella mano e seppellirla. Non certo grazie a voi. Arrivederci, signore, e vi consiglio di stare lontano dalla Taverna dei Sei Diti d'ora in poi. Dubito che sareste accolto calorosamente.
+@ 262874
+> \tFINE DEL PERCORSO DI DIALOGO : HM_CX_Max_Feeber_CLOTH_FOUND
+@ 263204
+> \tSull'anima mia, le nostre suppliche sono state ascoltate! Finalmente è arrivato uno degli uomini del Principe! Siete venuto per...aaah! Avete un elfo!
+@ 263356
+> \tAnche se Thorgath ha un aspetto spaventoso, vi assicuro che non è un pericolo per voi. Di quale supplica parlate, buona donna?
+@ 263508
+> \tCom'è vero che vivo e respiro, non mi uscirà di bocca una parola di più finché lui è qui, e questa è la verità. Non una parola di più!
+@ 263657
+> \tTi lascio ai tuoi doveri, Locklear. Se avrai bisogno di me sarò qui vicino...
+@ 263766
+> \tGrazie.\n\tOra se n'è andato...Per quale motivo avete chiesto l'aiuto del Principe Arutha?
+@ 263872
+> \tHo scritto al Principe perché a Sethanon bisogna fare qualcosa! Se ci prestasse orecchio, sentirebbe i racconti di quello che succede nel Dimwood. Ci sono delle luci, luci fatate terribili e spaventose che sono state viste nei boschi, e annunciano sempre qualche disgrazia...
+@ 264171
+> \tDi certo sono solo racconti...
+@ 264221
+> \tSe sono racconti, sono racconti come li fa la gente di buon senso! Quelle luci le ho viste con i miei occhi, ho guardato la loro danza demoniaca nella notte mentre mio marito cadeva privo di sensi ed esalava l'ultimo respiro. Lì c'è un male terribile.
+@ 264479
+> \tNon faccio promesse, ma faremo ciò che possiamo.
+@ 264582
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Petrumh
+@ 264869
+> \tDitemi che siete venuto con cento Lancieri di Krondor e brinderò alla vostra salute!
+@ 264979
+> \tNon ho ancora avuto occasione di tornare a Krondor, buona donna. Se mi concedeste...
+@ 265089
+> \tArrivederci, Seigneur...
+@ 265130
+> \tAspettate...non abbiamo... Ah, vecchia sciocca.
+@ 265223
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Petrumh
+@ 265596
+> \tE dove li hai presi quei vestiti, Lysle? Li avrai sgraffignati a qualche marchese! Stai diventando un tantino più sfacciato, eh?
+@ 265763
+> \tTemo che mi abbiate scambiato per qualcun altro. Mi chiamo James...
+@ 265854
+> \tJames, eh? Ah-ah, ma certo! E io non sono la tua nonnina Petrumh, immagino. Ti stai di nuovo {f3:travestendo}! Non è come quella volta che hai girato per Malac's Cross per un mese a chiedere l'elemosina masticando sapone, vero? Oh, ma con quella recita hai fatto delle belle sovrane! Con tutta quella schiuma che ti usciva di bocca, uno avrebbe pensato che avessi la tremarella strisciante, e pagavano una bella moneta solo per levarti di torno! Sei sempre stato un furbacchione, Lysle. Hai sgraffignato un po' di pane per me?
+@ 266365
+> \tPerché non vi comprate il pane da sola?
+@ 266419
+> \tChi ti ha pestato i calli, eh? Lo sai benissimo che non ho avuto niente da quando è morto Jack...a meno che... Che ci fai con un elfo, ragazzo! Non lo sai che portano sfortuna?! Sono loro che hanno ucciso Jack e che stanno combinando tutti quei guai a Sethanon! Che ti è preso? Sei diventato matto?
+@ 266749
+> \tA quali guai di Sethanon vi riferite, signora?
+@ 266823
+> \tTu...tu non sei davvero Lysle, allora? Ma sei la sua immagine allo specchio. Come può essere, se non...è qualche malvagità fatata, vero? Ecco che cos'è! Qualche magia fatata, e alla fine sei venuto a prendermi! Hai preso le sembianze di Lysle!
+@ 267084
+> \tNon siamo fratelli del sentiero oscuro, signorina. Vi prego, fidatevi di noi. Forse somiglio un po' a questo Lysle di cui parlate, ma siamo solo gente normale. Però mi piacerebbe parlare con Lysle. Sembra...sembra che potrebbe essere un mio parente.
+@ 267363
+> \tMmh. Direi che non avete l'aria di fate malvagie...Almeno nessuna di cui abbia mai sentito parlare. Quindi Lysle potrebbe essere tuo fratello?
+@ 267500
+> \tNon lo so. Non ho mai conosciuto mio padre e mia madre non ha mai parlato di un gemello, ma quando sono stato fatto prigioniero a Krondor alcuni degli uomini che mi sorvegliavano continuavano a chiedermi di posti dove non ero mai stato e di persone che non avevo mai conosciuto. All'inizio volevo liquidare quello che dicevano, ma poi mi sono messo a pensare ad alcuni fatti accaduti prima della battaglia di Sethanon. Qualcuno cercò di infiltrare un sosia del Principe Arutha. Forse i moredhel stanno ripetendo le loro vecchie strategie.
+@ 268005
+> \tÈ tutto molto interessante, ma sono giorni che non mangio un boccone. Pensi di potermi dare qualcosa?
+@ 268352
+> \tAllora il cuore del signore non è di pietra, eh? Sei tornato ad aiutare la vecchia nonnina Petrumh? Che ne dici di darmi un po' delle tue razioni, così oggi non devo chiedere l'elemosina?
+@ 268614
+> \tHo un pacco di razioni che è vostro, purché ci raccontiate qualcosa di più su questo Lysle.
+@ 268731
+> \tL'ultima volta che l'ho visto andava verso Lyton. Diceva qualcosa sul voler incontrare dei signori laggiù. Molto probabilmente starà lontano dalle strade principali. Per quanto ci provi, ha la tendenza a cacciarsi nei guai ogni tanto.
+@ 268995
+> \tGrazie, signorina. State attenta.
+@ 269085
+> \tFINE DEL PERCORSO DI DIALOGO : C2_Petrumh_NOT_FED_YES_GIVE_FOOD_HAS_RATIONS
+@ 269222
+> \tPare che abbia finito le razioni. Mi dispiace...
+@ 269295
+> \tNon quanto dispiace a me, James. Devo ancora procurarmi il pane quotidiano, quindi ti chiedo di lasciarmi in pace. Buona giornata.
+@ 269425
+> \tScusate, buona donna. Vi lasceremo in pace.
+@ 269520
+> \tFINE DEL PERCORSO DI DIALOGO : C2_Petrumh_NOT_FED_YES_GIVE_FOOD_HAS_NO_RATIONS
+@ 269670
+> \tAl momento non posso privarmi di nessuna razione.
+@ 269731
+> \tParole da vero signore, proprio come il resto di quei mocciosi che studiano all'Abbaye Ishap. Non so come abbia potuto commettere l'errore di scambiarti per il mio caro Lysle. Buona giornata.
+@ 269932
+> \tScusate, buona donna. Forse il padrone può offrirvi un pasto.
+@ 270035
+> \tFINE DEL PERCORSO DI DIALOGO : C2_Petrumh_NOT_FED_NO_GIVE_FOOD
+@ 270159
+> \tPetrumh si accigliò.\n\t"Sto mangiando, no?" disse Petrumh, ficcandosi il pane nella bocca sdentata. "Non sto così bene da potermi far interrompere la cena. Per favore, lasciatemi masticare in pace."
+@ 270423
+> \tFINE DEL PERCORSO DI DIALOGO : C2_Petrumh_FED
+@ 270560
+> \tUna donna scendeva lungo la strada.\n\tA giudicare dal passo e da come si guardava alle spalle, sembrava temere che qualcuno la inseguisse. Temendo che la donna potesse essere in pericolo, @4 la chiamò...
+@ 270834
+> \tChe ci fate su questa strada! Non starete mica pensando di andare a Malac's Cross?
+@ 270954
+> \tA dire il vero...
+@ 270986
+> \tL'Abate dell'Abbaye Ishap ha tradito i suoi studenti e il suo paese, ed è assediato da una specie di mostri! Avrei dovuto saperlo che non potevo sfuggire al male che ha distrutto Sethanon! E probabilmente il vostro amico elfo qui c'entra qualcosa!
+@ 271258
+> \tGorath non c'entra niente, ve lo assicuro. Che mostri sono e perché mai dovrebbero attaccare proprio Malac's Cross?
+@ 271411
+> \tSe ci tenete alla pelle, aiuterete gli abitanti a trovare l'Abate e a consegnare la sua testa su un palo a quei...uomini serpente! Hanno promesso di lasciare tutti gli altri in vita se l'Abate gli viene consegnato.
+@ 271637
+> \tSe sono davvero mostri di qualche tipo, che cosa vi fa pensare che si accontenteranno di uccidere un Abate?
+@ 271770
+> \tChi lo sa? Quanto a me, sarò a Darkmoor a scolarmi la...\n\tOh cielo, ho lasciato la mia birra al Viale della Regina a Malac's Cross! Adesso starò senza per settimane, a meno che...a meno che voi ragazzi coraggiosi, voi ragazzi {f3:valorosi,} non andiate a prendermela!
+@ 272048
+> \tAbbiamo parecchie altre cose da fare...
+@ 272117
+> \tOh, vi prego. Rallegrerà la giornata di una vecchia signora, specie di una che non ha più una bella casa. Se la recuperate, potete portarla a casa del mio amico Ulam a Darkmoor...è lì che starò per un po'.
+@ 272354
+> \tVedremo che cosa possiamo fare, ma non posso {f3:promettervi} niente.
+@ 272436
+> \tVa bene, tesoro, va benissimo. Allora ci vediamo. E ricordatevi che il mio amico si chiama {f3:Ulam.} Buon viaggio a voi.
+@ 272575
+> \tAnche a voi. State attenta sulla strada per Darkmoor...
+@ 272681
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Petrumh
+@ 272823
+> \tIl nano tirò dalla pipa.\n\tUn fumo pigro usciva a pennacchi dalla bocca del vecchio brontolone mentre studiava a turno Locklear, Owyn e Gorath. Anche se aveva perso da tempo l'uso dell'occhio sinistro per un colpo di spada moredhel, l'occhio destro gli brillava ancora vivo sotto le sopracciglia folte.
+@ 273140
+> \tSiccome un nano nun se scorda mai manco er proprio nome, me pare de riconosce davanti a me un giovanotto robusto che l'ultima vorta che l'ho visto era un ragazzino.
+@ 273292
+> \tSenza offesa, ma temo di non ricordare l'occasione.

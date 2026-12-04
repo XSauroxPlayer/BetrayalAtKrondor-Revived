@@ -1,0 +1,57 @@
+# DIAL_Z05.DDX
+
+@ 114
+< Dencamp On The Teeth
+> Dencamp On The Teeth
+
+@ 154
+< Eldpoint
+> Eldpoint
+
+@ 182
+< South to Dimwood
+> A sud: Dimwood
+
+@ 218
+< NW to Highcastle\nSE to Dimwood\nNE to Northwarden
+> NO: Highcastle\nSE: Dimwood\nNE: Northwarden
+
+@ 286
+< Highcastle
+> Highcastle
+
+@ 316
+< Wolfram
+> Wolfram
+
+@ 343
+< Constance Frohmeyer\n"Had twelve kids. The thirteenth killed her."
+> Constance Frohmeyer\n"Ebbe dodici figli. Il tredicesimo la uccise."
+
+@ 428
+< Manek Ekeland\n"His company was killed in the Northlands."
+> Manek Ekeland\n"La sua compagnia fu sterminata nelle Terre del Nord."
+
+@ 505
+< Virginia Ekeland\n"Her husband never came home."
+> Virginia Ekeland\n"Suo marito non tornò mai a casa."
+
+@ 572
+< Bradford Ekeland\n"He made his parents proud."
+> Bradford Ekeland\n"Rese orgogliosi i suoi genitori."
+
+@ 637
+< Luke Midkiff\n"Soon the Gods will know his name."
+> Luke Midkiff\n"Presto gli Dei conosceranno il suo nome."
+
+@ 705
+< Lloyd Brenneman\n"His head was in the clouds."
+> Lloyd Brenneman\n"Aveva sempre la testa fra le nuvole."
+
+@ 770
+< Rue Beal\n"Died in her favorite red dress."
+> Rue Beal\n"Morta col suo vestito rosso preferito."
+
+@ 851
+< \t"We're wasting time. Anything that's going on this far south won't have any critical effect on the battle at Northwarden. We need to head back... "
+> \t"Stiamo perdendo tempo. Qualunque cosa succeda così a sud non avrà effetti decisivi sulla battaglia di Northwarden. Dobbiamo tornare indietro... "

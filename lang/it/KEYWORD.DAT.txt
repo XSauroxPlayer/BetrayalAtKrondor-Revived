@@ -1,0 +1,981 @@
+# KEYWORD.DAT
+
+@ 1
+< Yes
+> Sì
+
+@ 5
+< No
+> No
+
+@ 8
+< Enter
+> Entra
+
+@ 14
+< Leave
+> Esci
+
+@ 20
+< Accept
+> Accetta
+
+@ 27
+< Decline
+> Rifiuta
+
+@ 35
+< Haggle
+> Tratta
+
+@ 42
+< Buy
+> Compra
+
+@ 46
+< Sell
+> Vendi
+
+@ 51
+< OK
+> OK
+
+@ 54
+< Cancel
+> Annulla
+
+@ 61
+< Use again
+> Usa ancora
+
+@ 71
+< Done
+> Fatto
+
+@ 76
+< Talk
+> Parla
+
+@ 81
+< Petition
+> Supplica
+
+@ 90
+< Bless
+> Benedici
+
+@ 96
+< Cure
+> Cura
+
+@ 101
+< 1
+> 1
+
+@ 103
+< 2
+> 2
+
+@ 105
+< 3
+> 3
+
+@ 107
+< 4
+> 4
+
+@ 109
+< 5
+> 5
+
+@ 111
+< 10
+> 10
+
+@ 114
+< 15
+> 15
+
+@ 117
+< 20
+> 20
+
+@ 120
+< 25
+> 25
+
+@ 123
+< 30
+> 30
+
+@ 126
+< 40
+> 40
+
+@ 129
+< 50
+> 50
+
+@ 132
+< 75
+> 75
+
+@ 135
+< 100
+> 100
+
+@ 139
+< 200
+> 200
+
+@ 143
+< Spoon
+> Cucchiaio
+
+@ 149
+< Bawdy
+> Sconcia
+
+@ 155
+< Ship
+> Nave
+
+@ 160
+< Sumani
+> Sumani
+
+@ 167
+< North
+> Nord
+
+@ 173
+< South
+> Sud
+
+@ 179
+< East
+> Est
+
+@ 184
+< West
+> Ovest
+
+@ 189
+< Pay
+> Paga
+
+@ 193
+< Fight
+> Combatti
+
+@ 199
+< Retreat
+> Ritirati
+
+@ 207
+< Bluff
+> Bluffa
+
+@ 213
+< Reject
+> Respingi
+
+@ 220
+< Use
+> Usa
+
+@ 224
+< Lie
+> Mentisci
+
+@ 228
+< Future
+> Futuro
+
+@ 235
+< Rumors
+> Voci
+
+@ 242
+< The Dead
+> I morti
+
+@ 251
+< Stay
+> Resta
+
+@ 256
+< Navon du Sandau
+> Navon du Sandau
+
+@ 272
+< Ugyne Corvalis
+> Ugyne Corvalis
+
+@ 287
+< Count Corvalis
+> Conte Corvalis
+
+@ 302
+< Anap-Banis
+> Anap-Banis
+
+@ 313
+< Peter the Grey
+> Peter il Grigio
+
+@ 328
+< Cullich
+> Cullich
+
+@ 336
+< Moraeulf
+> Moraeulf
+
+@ 345
+< Brother Marc
+> Fratello Marc
+
+@ 358
+< Naddur Ban Dok
+> Naddur Ban Dok
+
+@ 373
+< Limm
+> Limm
+
+@ 378
+< Devon
+> Devon
+
+@ 384
+< Baron Gabot
+> Barone Gabot
+
+@ 396
+< Ivan Skaald
+> Ivan Skaald
+
+@ 408
+< Oracle of Aal
+> Oracolo di Aal
+
+@ 422
+< Duke Martin
+> Duca Martin
+
+@ 434
+< Calin
+> Calin
+
+@ 440
+< Liallan
+> Liallan
+
+@ 448
+< Squire Phillip
+> Scudiero Phillip
+
+@ 463
+< Sumani
+> Sumani
+
+@ 470
+< McCannur Ban Dok
+> McCannur Ban Dok
+
+@ 487
+< Nivek
+> Nivek
+
+@ 493
+< Lysle Rigger
+> Lysle Rigger
+
+@ 506
+< Venutrier of Lan
+> Venutrier di Lan
+
+@ 523
+< Katala
+> Katala
+
+@ 530
+< Mitchel Waylander
+> Mitchel Waylander
+
+@ 548
+< Jason
+> Jason
+
+@ 554
+< Abuk
+> Abuk
+
+@ 559
+< Beyla
+> Beyla
+
+@ 565
+< Kat
+> Kat
+
+@ 569
+< Obkhar
+> Obkhar
+
+@ 576
+< Finn
+> Finn
+
+@ 581
+< Max Feeber
+> Max Feeber
+
+@ 592
+< Petrumh
+> Petrumh
+
+@ 600
+< Dubal An Loch
+> Dubal An Loch
+
+@ 614
+< Abbot Graves
+> Abate Graves
+
+@ 627
+< Isaac
+> Isaac
+
+@ 633
+< Rowe
+> Rowe
+
+@ 638
+< Irmelyn
+> Irmelyn
+
+@ 646
+< Tamney the Minstrel
+> Tamney il menestrello
+
+@ 666
+< Joftaz
+> Joftaz
+
+@ 673
+< Nia
+> Nia
+
+@ 677
+< Arutha
+> Arutha
+
+@ 684
+< Narab
+> Narab
+
+@ 690
+< Delekhan
+> Delekhan
+
+@ 699
+< Makala
+> Makala
+
+@ 706
+< Tomas
+> Tomas
+
+@ 712
+< Moredhel
+> Moredhel
+
+@ 721
+< Nearest Town
+> Città vicina
+
+@ 734
+< Inns
+> Locande
+
+@ 739
+< Empty Houses
+> Case vuote
+
+@ 752
+< Hands
+> Mani
+
+@ 758
+< Lost Items
+> Oggetti persi
+
+@ 769
+< Supplies
+> Provviste
+
+@ 778
+< The Fife
+> Il Piffero
+
+@ 787
+< Craig
+> Craig
+
+@ 793
+< Waani
+> Waani
+
+@ 799
+< Dimwood
+> Dimwood
+
+@ 807
+< Grain
+> Grano
+
+@ 813
+< Highcastle
+> Highcastle
+
+@ 824
+< Rift Gates
+> Portali
+
+@ 835
+< Sumani
+> Sumani
+
+@ 842
+< Combat
+> Battaglia
+
+@ 849
+< Food
+> Cibo
+
+@ 854
+< Armor Repair
+> Riparare armature
+
+@ 867
+< Makala
+> Makala
+
+@ 874
+< Lodging
+> Alloggio
+
+@ 882
+< Joke
+> Barzelletta
+
+@ 887
+< Thefts
+> Furti
+
+@ 894
+< Grey Warriors
+> Guerrieri Grigi
+
+@ 908
+< Roads
+> Strade
+
+@ 914
+< Haggling
+> Contrattare
+
+@ 923
+< The Note
+> Il biglietto
+
+@ 932
+< Brak Nurr
+> Brak Nurr
+
+@ 942
+< Temples
+> Templi
+
+@ 950
+< Wordlocks
+> Serrature
+
+@ 960
+< Dubal's Note
+> Biglietto di Dubal
+
+@ 973
+< Rhuargh's room
+> Stanza di Rhuargh
+
+@ 988
+< Swords
+> Spade
+
+@ 995
+< Sarth
+> Sarth
+
+@ 1001
+< Armor
+> Armature
+
+@ 1007
+< Battle Sites
+> Campi di battaglia
+
+@ 1020
+< Pits
+> Fosse
+
+@ 1025
+< Elvandar
+> Elvandar
+
+@ 1034
+< Hawk's Hollow
+> Hawk's Hollow
+
+@ 1048
+< Traps
+> Trappole
+
+@ 1054
+< Mind Readers
+> Lettori del pensiero
+
+@ 1067
+< Safe Passage
+> Passaggio sicuro
+
+@ 1080
+< His Spying
+> Il suo spionaggio
+
+@ 1091
+< Stolen Gems
+> Gemme rubate
+
+@ 1103
+< Chests
+> Forzieri
+
+@ 1110
+< Nago
+> Nago
+
+@ 1115
+< Weapon Repair
+> Riparare armi
+
+@ 1129
+< Last Orders
+> Ultimi ordini
+
+@ 1141
+< The Festival
+> La festa
+
+@ 1154
+< Pokiir
+> Pokiir
+
+@ 1161
+< A Game
+> Una partita
+
+@ 1168
+< Self Defense
+> Autodifesa
+
+@ 1181
+< Mercenaries
+> Mercenari
+
+@ 1193
+< Moredhel
+> Moredhel
+
+@ 1202
+< Stellan
+> Stellan
+
+@ 1210
+< News
+> Notizie
+
+@ 1215
+< The Fever
+> La febbre
+
+@ 1225
+< Buildings
+> Edifici
+
+@ 1235
+< Spitzer
+> Spitzer
+
+@ 1243
+< Stealth
+> Furtività
+
+@ 1251
+< Locked Door
+> Porta chiusa
+
+@ 1263
+< Idol Of Lassur
+> Idolo di Lassur
+
+@ 1278
+< Picklocks
+> Grimaldelli
+
+@ 1288
+< Silden
+> Silden
+
+@ 1295
+< Keys
+> Chiavi
+
+@ 1300
+< Upright Man
+> Uomo Retto
+
+@ 1312
+< Items
+> Oggetti
+
+@ 1318
+< Scrying
+> Divinazione
+
+@ 1326
+< The Six
+> I Sei
+
+@ 1334
+< Illusion
+> Illusione
+
+@ 1343
+< Moraeulf
+> Moraeulf
+
+@ 1352
+< Another Spell
+> Altro incantesimo
+
+@ 1366
+< Escape
+> Fuga
+
+@ 1373
+< Rift Machine
+> Macchina del varco
+
+@ 1386
+< Passwords
+> Parole d'ordine
+
+@ 1396
+< Delekhan
+> Delekhan
+
+@ 1405
+< Nalar's Rib
+> Costola di Nalar
+
+@ 1417
+< Freedom
+> Libertà
+
+@ 1425
+< The Battle
+> La battaglia
+
+@ 1436
+< Double
+> Sosia
+
+@ 1443
+< Abbaye Ishap
+> Abbaye Ishap
+
+@ 1456
+< Statue
+> Statua
+
+@ 1463
+< Lost & found
+> Oggetti smarriti
+
+@ 1476
+< Chess
+> Scacchi
+
+@ 1482
+< Challenge
+> Sfida
+
+@ 1492
+< En Passah
+> En Passah
+
+@ 1502
+< Abbar's Gambit
+> Gambetto di Abbar
+
+@ 1517
+< Advice
+> Consiglio
+
+@ 1524
+< Petrumh
+> Petrumh
+
+@ 1532
+< Nighthawks
+> Falchi Notturni
+
+@ 1543
+< Count Corvalis
+> Conte Corvalis
+
+@ 1558
+< Neville Corvalis
+> Neville Corvalis
+
+@ 1575
+< Navon
+> Navon
+
+@ 1581
+< Kenting Rush
+> Kenting Rush
+
+@ 1594
+< Prince Calin
+> Principe Calin
+
+@ 1607
+< Clear Roads
+> Strade libere
+
+@ 1619
+< Caldara
+> Caldara
+
+@ 1627
+< Survival
+> Sopravvivenza
+
+@ 1636
+< Ancient Ruin
+> Antica rovina
+
+@ 1649
+< Wyverns
+> Viverne
+
+@ 1657
+< Sleeping Glades
+> Radure dormienti
+
+@ 1673
+< Enemy Activity
+> Attività nemica
+
+@ 1688
+< Duke Martin
+> Duca Martin
+
+@ 1700
+< Helping Out
+> Dare una mano
+
+@ 1712
+< Locklear
+> Locklear
+
+@ 1721
+< Casting
+> Lanciare magie
+
+@ 1729
+< Road South
+> Strada a sud
+
+@ 1740
+< Bad Weather
+> Maltempo
+
+@ 1752
+< Mine
+> Miniera
+
+@ 1757
+< Magic
+> Magia
+
+@ 1763
+< Spells
+> Incantesimi
+
+@ 1770
+< Abbar's Turn
+> Svolta di Abbar
+
+@ 1783
+< Macros
+> Macros
+
+@ 1790
+< Vaults
+> Cripte
+
+@ 1797
+< Crossbows
+> Balestre
+
+@ 1807
+< Sethanon
+> Sethanon
+
+@ 1816
+< Goblins
+> Goblin
+
+@ 1824
+< Poisoning
+> Avvelenamento
+
+@ 1834
+< Baron Gabot
+> Barone Gabot
+
+@ 1846
+< Plans
+> Piani
+
+@ 1852
+< Northwarden
+> Northwarden
+
+@ 1864
+< Animals
+> Animali
+
+@ 1872
+< Dragons
+> Draghi
+
+@ 1880
+< Her Father
+> Suo padre
+
+@ 1891
+< Neville
+> Neville
+
+@ 1899
+< Unpleasant past
+> Passato spiacevole
+
+@ 1915
+< The Murder
+> L'omicidio
+
+@ 1926
+< Family Legends
+> Leggende di famiglia
+
+@ 1941
+< Sword
+> Spada
+
+@ 1947
+< Alcohol
+> Alcol
+
+@ 1955
+< Message
+> Messaggio
+
+@ 1963
+< Murder
+> Omicidio
+
+@ 1970
+< Gamina
+> Gamina
+
+@ 1977
+< Magic Supplies
+> Forniture magiche
+
+@ 1992
+< The Keep
+> La Rocca
+
+@ 2001
+< Finances
+> Finanze
+
+@ 2010
+< Kahooli Priests
+> Sacerdoti di Kahooli
+
+@ 2026
+< Assessment
+> Valutazione
+
+@ 2037
+< Gorath
+> Gorath
+
+@ 2044
+< Bk of Macros
+> Libro di Macros
+
+@ 2057
+< Pug
+> Pug
+
+@ 2061
+< Ghosts
+> Fantasmi
+
+@ 2068
+< Excommunicate
+> Scomunica
+
+@ 2082
+< Lurough
+> Lurough
+
+@ 2090
+< Kahooli
+> Kahooli
+
+@ 2098
+< Wyvern's Egg
+> Uovo di viverna
+
+@ 2111
+< His Name
+> Il suo nome
+
+@ 2120
+< The Accident
+> L'incidente
+
+@ 2133
+< Chess
+> Scacchi

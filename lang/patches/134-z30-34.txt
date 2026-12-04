@@ -1,0 +1,121 @@
+# DIAL_Z30.DDX
+@ 342165
+> \tFigli non ne ho, o almeno nessuno che io sappia. Mi dispiaceva solo che il talento di un ragazzo andasse sprecato.
+@ 342306
+> \tFinora l'unico talento che il mio nipote scapestrato abbia mostrato è quello di mangiare troppo e lamentarsi troppo a voce alta. Vi assicuro che non andrà sprecato in niente.
+@ 342489
+> \tNe sono certo. Posso offrirvi qualcosa da mangiare? Vi offrirei qualcosa di fresco, ma stanotte un ladro si è intrufolato e ci ha rubato quasi tutte le provviste. Ho delle provviste più vecchie con cui potreste tentare la sorte.
+@ 342946
+> \tPosso offrirvi qualcosa da mangiare? Vi offrirei qualcosa di fresco, ma stanotte un ladro si è intrufolato e ci ha rubato quasi tutte le provviste. Ho delle provviste più vecchie con cui potreste tentare la sorte.
+@ 343247
+> \tPortatecele. Credo di avere abbastanza.
+@ 343311
+> \tUn piacere fare affari con voi.
+@ 343423
+> \tFINE DEL PERCORSO DI DIALOGO : C1_Joftaz_ENOUGH_GOLD
+@ 343537
+> \tSì...mmh. Pare che sia a corto di fondi. Credo che per questa volta dovremo rinunciare.
+@ 343645
+> \tSono qui da molti anni e sono sicuro che ci sarò per molti anni ancora. Se volete comprare da Joftaz, io sarò qui.
+@ 343799
+> \tBuono a sapersi. Cercheremo di tornare.
+@ 343892
+> \tFINE DEL PERCORSO DI DIALOGO : C1_Joftaz_NOT_ENOUGH_GOLD
+@ 344010
+> \tLe razioni vecchie non mi ispirano...No grazie, oste. Magari quando vi arriveranno provviste fresche.
+@ 344138
+> \tCome volete, stranieri. Joftaz e la Taverna dell'Ancora saranno qui, se mai vorrete tornare.
+@ 344260
+> \tBuono a sapersi. Grazie.
+@ 344338
+> \tFINE DEL PERCORSO DI DIALOGO : C1_Joftaz_DONT_BUY
+@ 344488
+> \t@4 fece cenno all'oste.\n\tL'uomo alzò lo sguardo dai calici che stava lavando e sorrise verso di loro, evidentemente contento di avere altri clienti. Ma la sua espressione accogliente si trasformò in un misto di paura e indignazione e cominciò a urlargli contro in una lingua che @4 non capiva...
+@ 344805
+> \t{f3:Ruthi a'dibi abas!} Il contagio! Il contagio!
+@ 344887
+> \tVi prego...i miei compagni e io siamo malati e abbiamo bisogno di aiuto. Dove possiamo trovare qualcuno che sappia guarirci?
+@ 345019
+> \tNessuno può guarirvi! La Danzatrice nei Cuori degli Uomini vi ha scelti per la sua danza e nessuno può salvarvi! Andate via, vi prego, prima che mi contagiate!
+@ 345179
+> \tSe una dea ci ha segnati, allora solo una dea potrà salvarci. Quali templi ci sono qui vicino? Chi è la dea patrona del luogo?
+@ 345334
+> \tI miei uomini saranno qui a momenti! Ve ne pentirete, se aspettate...
+@ 345407
+> \tDimmi dov'è il tempio più vicino o vengo lì, ti inchiodo al pavimento e i miei compagni e io ti sputeremo in gola a turno finché non brulicherai di questa malattia! Dov'è un tempio?!
+@ 345632
+> \tIl Diavolo della Nebbia è ancorato nel porto e a volte porta passeggeri al Tempio di Eortis sull'Isola del Tempio. L'uomo a bordo vi chiederà dieci monete d'oro. Spero che la barca si sfasci e vi porti tutti e tre alla morte! Ora andatevene!
+@ 345894
+> \tE non troppo presto. Aspettati un'altra nostra visita, oste.
+@ 346001
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Joftaz
+@ 346117
+> \t@4 fece cenno alla figura dall'altra parte della stanza.\n\tL'uomo venne a raggiungerli...
+@ 346247
+> \tPorterete sfortuna su tutti noi...Non voglio fare affari con voi!
+@ 346339
+> \tPerché volete che ce ne andiamo?
+@ 346384
+> \tSe siete qui, avete incrociato la strada di chi lavora per lo Strisciante. Tutti quelli che lo incrociano muoiono.
+@ 346504
+> \tNon vi riferite per caso a certi uomini che {f1}aspettavano fuori città, vero?
+@ 346617
+> \tNon vi dirò altro. Sono contento di essere un uomo vivo...
+@ 346701
+> \tCapisco le vostre paure. Per ora non vi farò altre domande.
+@ 346824
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Joftaz
+@ 347129
+> \tCome oste, immagino che qui passi parecchia gente, tanti che vogliono comprare o vendere oggetti che sono stati---diciamo così---acquisiti senza troppi scrupoli? Con chi dovrei parlare se i miei interessi andassero in quella direzione?
+@ 347399
+> \tCon chiunque cammini per le strade. Silden non è nota per la rispettabilità della sua clientela, come avrete senza dubbio visto. Perché vi interessa?
+@ 347551
+> \tDevo scoprire qualcosa sul possibile acquisto di due oggetti molto particolari che potrebbero essere stati comprati qui a Silden. Cerco chi potrebbe averli venduti.
+@ 347737
+> \tSe un oggetto si vende a Silden, allora sono l'unico uomo con cui dovreste parlare. Tutte le altre transazioni si fanno alla maniera di Silden.
+@ 347883
+> \tMolto bene, Joftaz. Devo sapere che cosa sapete di un cannocchiale d'ottone o di un ragno d'argento. Sarei disposto a pagare in oro.
+@ 348041
+> \tPagherete, senza alcun dubbio, per quell'informazione, ma le vostre monete del Regno non mi interessano. Se fosse oro, potrei procurarmi da solo la somma che voglio. No, ciò che mi serve è l'aiuto di un ladro.
+@ 348270
+> \tPerché pensate che potrei esservi d'aiuto?
+@ 348331
+> \tVivo in una città di ladri. Ho passato la vita a imparare a fiutarli e so per certo che avete l'istinto di un ladro. Ecco il patto. Io vi dirò dei ragni d'argento che vendo di tanto in tanto, e voi troverete un sacchetto di polvere che è stato rubato dallo Strisciante.\n\tMolto probabilmente è stato portato nella sua casa qui vicino. La casa è chiusa a chiave e sospetto che il sacchetto sia nascosto in un baule o in un armadio o qualcosa del genere.
+@ 348797
+> \tQualunque ladro potrebbe farlo per voi. Perché proprio {f3:noi} saremmo particolarmente adatti?
+@ 348898
+> \tPerché tutti i ladri di questo posto---sono tutti mani e occhi dello Strisciante. Lavorare per me, per loro sarebbe la morte.
+@ 349058
+> \tPerché? Che cosa c'è in questo sacchetto di polvere?
+@ 349122
+> \tHo fatto la mia offerta. L'informazione in cambio del sacchetto. Affare fatto?
+@ 349301
+> \tIl mio fiuto per i guai mi dice che non dovrei accettare, ma affare fatto, Joftaz. Prenderò il vostro sacchetto. Uno scambio alla pari, l'informazione per l'oggetto.
+@ 349493
+> \tAllora consideratelo un affare fatto. Vi aspetterò qui alla Taverna dell'Ancora finché non tornerete con l'oggetto.
+@ 349613
+> \tTorneremo. Non lasciate questo posto.
+@ 349704
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Joftaz_YES_DEAL_HAS_NO_POUCH
+@ 349832
+> \tC'è stato un tempo in cui ero considerato il miglior ladro di Krondor, ma quel tempo è passato da un pezzo. Sono un seigneur alla corte del Principe Arutha e ho lottato duramente per meritarmi questo titolo...
+@ 350036
+> \tSenza dubbio, ma credo che cambierete idea, se volete davvero sapere le cose che avete chiesto. Nessun pettegolo di Silden ne sa più di Joftaz e ben pochi si lasciano comprare così facilmente. Ci rivedremo, ne sono certo.
+@ 350301
+> \tLa vostra arroganza un giorno vi metterà nei guai. Non presumete di conoscere la mente degli altri. Buona giornata.
+@ 350454
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Joftaz_NO_DEAL
+@ 350797
+> \tAllora, l'onorevole seigneur di Krondor ritorna. Avete portato il sacchetto che vi ho chiesto?
+@ 351126
+> \tSuppongo che siate qui per parlare dell'oggetto di cui abbiamo discusso. Siete stati {f3:solleciti} nel trovarlo.
+@ 351272
+> \tPrima che lo chiediate, no, non ce l'abbiamo. Speravo solo che magari vi sbottonaste un po' di più su...
+@ 351398
+> \tVoi dimenticate in fretta, ma Joftaz non è così lento di comprendonio. Abbiamo un {f3:patto} e queste labbra restano sigillate finché non vedo ciò che ho chiesto. Arrivederci.
+@ 351577
+> \tNo, no...non l'abbiamo ancora trovato. Entrare in casa sua è piuttosto difficile. Speravamo che magari, se ci raccontaste qualcosa di più su Silden e sulla gente di qui...
+@ 351751
+> \tVolete prendermi per uno sciocco, ma ho vissuto troppo a lungo tra i marinai per cadere in simili trucchi. Il nostro patto resta valido. Joftaz non dice niente finché non mi riportate il sacchetto di polvere che ho chiesto.
+@ 351958
+> \tSe, ehm, lo troveremo, ve lo riporteremo. Buona giornata.

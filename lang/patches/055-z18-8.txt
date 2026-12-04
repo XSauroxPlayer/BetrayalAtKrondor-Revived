@@ -1,0 +1,61 @@
+# DIAL_Z18.DDX
+@ 64648
+> \tRompendo il bulbo di antidoto, @ ne bevve avidamente il contenuto, e subito sentì un'ondata di calore diffondersi nelle membra mentre neutralizzava il veleno della Silverthorn che gli scorreva nelle vene.
+@ 64876
+> \t@4 si accigliò.\n\t"Per quanto mi piacerebbe tenere ciò che abbiamo trovato, a malapena ce la facciamo con quello che abbiamo già," disse. "Controllate gli zaini. Vedete se riuscite a fare abbastanza spazio da portarci dietro i nuovi acquisti."
+@ 65107
+> \t@0 pretese ubriaco altro liquore.\n\t"Ne hai avuto abbastanza," disse @1, calmando il compagno. "È ora di smetterla."
+@ 65267
+> \t@ non aveva idea di cosa fare con l'oggetto (@1).\n\t"Potrei sbagliarmi, ma sembra opera di un {f1}mago," disse @3. "Non so se ho spazio nello zaino in questo momento, ma se vuoi te lo tolgo di mano io."
+@ 65509
+> \tL'oggetto (@1) sarebbe stato un problema.\n\t"A me non serve," pensò @, storcendo le labbra in una smorfia. "A @0 però {f1}potrebbe servire..."
+@ 65685
+> \t@ cambiò idea.\n\tPer quanto forte fosse la tentazione di usarlo, sentiva che non era né il momento né il luogo di {f1}sprecarne il potenziale facendo esperimenti. C'era sempre la possibilità che lo tradisse proprio quando ne aveva più bisogno, ma era di gran lunga preferibile allo sperpero di una risorsa forse preziosa, quando non gli avrebbe fatto guadagnare nulla.
+@ 66057
+> \tSi maledisse.\n\tCon lui e i compagni sulla soglia della morte, tutto ciò che era riuscito a tirare fuori dalla bisaccia non serviva assolutamente a nulla nelle {f1}circostanze presenti...
+@ 66302
+> \t@ imprecò.\n\t"Peso morto," disse, valutando l'oggetto (@1). "Abbiamo consumato tutte le cariche. Forse sarebbe meglio sbarazzarcene."
+@ 66452
+> \t@ si accigliò.\n\t"Questo oggetto (@1) non funziona più come una volta," disse con una smorfia rabbiosa. "Però potrebbe valere ancora la pena tenerlo. Come minimo potrebbe esserci qualcuno che vuole comprarlo."
+@ 66664
+> \t@ imprecò.\n\t"Inutile," disse, fissando l'oggetto (@1). "Devo averne esaurito tutte le cariche. Forse più avanti riuscirò a ricaricarlo..."
+@ 66906
+> \t@ si accigliò.\n\t"Non c'è abbastanza spazio," disse. "Dovrò trovargli un altro posto."
+@ 67019
+> \t@0 rifiutò l'oggetto (@1) con un gesto.\n\t"Se vuoi tenerlo, dovrai portartelo tu," disse @0, alzando le spalle. "Ho già abbastanza da trascinarmi dietro senza caricarmi anche del tuo bagaglio."
+@ 67249
+> \tFu uno sforzo inutile.\n\tPer quanto @ risistemasse gli oggetti infilati nel sacco di tela, sembrava impossibile aggiungere l'oggetto (@1) senza togliere qualcos'altro. "Pare che il sacco sia pieno."
+@ 67508
+> \t@0 rifiutò l'oggetto (@1).\n\t"Mi dispiace, ma al momento non ho proprio spazio sugli scaffali per questo oggetto (@1). Certo, {f1}potrei trovargli posto se compraste qualcosa da me."
+@ 67736
+> \tFu uno sforzo inutile.\n\tPer quanto @ risistemasse gli oggetti infilati nel forziere di legno, sembrava impossibile aggiungere l'oggetto (@1) senza togliere qualcos'altro. "Pare che il forziere sia pieno."
+@ 67998
+> \t@ frugò il cadavere.\n\t"Non credo che possiamo rischiare di mettere altro su questo corpo," disse, controllando uno zaino che pendeva dalla spalla del morto. "Ancora qualcosa e c'è il rischio che si accorgano della manomissione."
+@ 68243
+> \t@ infilò l'oggetto (@1) in una sacca di scorta.\n\t"Probabilmente qualcuno lo troverà, ma sono stanco di portarmelo dietro," disse. "Almeno la sacca lo proteggerà dalle intemperie."
+@ 68747
+> \tL'oggetto (@1) sarebbe stato un problema.\n\t"Che cosa dovrei farci, di preciso?" chiese @, storcendo le labbra in una smorfia. "Immagino che nelle mani giuste sia utile, ma io non ho la minima idea di come si usi."
+@ 68984
+> \t@ mise via l'oggetto.\n\tPer quanto l'oggetto (@1) lo affascinasse, capì che non era né il momento né il luogo per giocarci, soprattutto con occhi indiscreti che potevano osservarlo.
+@ 69212
+> \tNon accadde nulla.\n\tEsaminandolo meglio, @ capì che il suo oggetto (@1) non avrebbe funzionato su quest'isola {f1}strana.
+@ 69342
+> \t@0 non alzò lo sguardo.\n\tO troppo stordito dal clamore della battaglia per rispondere, o troppo concentrato per distoglierne l'attenzione, @0 sembrava non accorgersi dei ripetuti tentativi di @ di passargli l'oggetto (@1). Se @ aveva qualche speranza di consegnarglielo, doveva avvicinarsi all'alleato.
+@ 69658
+> \t@0 ritrasse di scatto l'oggetto (@1).\n\t"Lo sto {f1}usando in questo momento, grazie," ribatté @0, sorpreso dai modi bruschi di @. "Se ti serve qualcosa dal mio {f1}zaino{f0}, prendi pure quello che ho, ma gradirei che prima me lo chiedessi."
+@ 69926
+> \t@ non riuscì a rubare l'oggetto (@1).\n\t"Finché lo tiene in mano, non riesco a distinguere ciò che è animato da ciò che è inanimato," sibilò frustrato. "L'incantesimo funziona solo se l'oggetto non è a contatto diretto con la carne viva. Potrei ancora riuscire a rubare qualcosa dal suo {f3:zaino}{f0}..."
+@ 70234
+> \t@ sospirò.\n\tPer un momento aveva pensato di sbarazzarsi del suo oggetto (@1), il cui ingombro gli pesava e il cui valore sembrava più dubbio di quando l'aveva preso. Tutto sommato, però, capì che sarebbe stata pura follia spogliarsi delle proprie difese proprio quando ne aveva più bisogno.
+@ 70552
+> \t@ evitò il disastro.\n\tScuotendo la testa, fu grato di aver avuto la presenza di spirito di fermarsi prima di gettare a terra una torcia {f1}accesa.
+@ 70735
+> \tNon era così grave come pensava.\n\tNon volendo commettere l'errore di una decisione affrettata, ricontrollò l'oggetto (@1) per vedere se gli era sfuggito qualcosa, ma era in buono stato quanto lui sapeva renderlo.
+@ 70957
+> \tIl bottegaio si accigliò.\n\t"Mi dispiace, ma con i rotoli già guadagno a malapena. I miei fornitori non trattano, e alla vista di queste cose i clienti più superstiziosi scappano. Prendetelo al prezzo che chiedo o lasciate stare."
+@ 71210
+> \t@ studiò la fiala.\n\tAveva pensato di bere ancora un po' di liquido, ma la testa gli girava ancora per gli effetti della dose precedente, e gli venne in mente che un secondo sorso poteva fare più male che bene.
+@ 71438
+> \t@1 si precipitò a fermarlo.\n\t"@0 no!...C'è la {f1}naf{f0}..," Un'esplosione assordante echeggiò nelle caverne, avvolgendoli entrambi in fiamme mortali...
+@ 71684
+> \tClic sinistro su questo pulsante per uscire dall'inventario.

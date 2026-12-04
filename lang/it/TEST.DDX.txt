@@ -1,0 +1,5 @@
+# TEST.DDX
+
+@ 2
+< \tSomeone was calling.\n\tRecognizing the lilt of the young voice, Owyn turned and looked back down the road. A young squire that he had met at a party in Yabon was trudging behind them, a pack full of scrolls slung over his shoulder. The squire waved congenially and Owyn echoed the motion.\n\t"What do you think you're doing?! We are trying to remain unnoticed! Damn," Locklear muttered under his breath. "Try to behave as normally as possible. Since you know him, you handle him, Owyn. And remember Gorath's name is..."\n\t"Thorgath," Owyn finished, irritated. "I'm not a child you know."\n\tLocklear whispered. "That remains to be seen."
+> 

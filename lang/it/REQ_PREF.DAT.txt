@@ -1,0 +1,13 @@
+# REQ_PREF.DAT
+
+@ 0
+< OK
+> OK
+
+@ 3
+< Cancel
+> Annulla
+
+@ 10
+< Defaults
+> Predefiniti

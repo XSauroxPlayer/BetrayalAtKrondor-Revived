@@ -13,6 +13,7 @@ Layout of the result:
     dosbox/                DOSBox Staging, portable (dosbox-staging.conf next to dosbox.exe)
     dosbox/soundfonts/     GeneralUser GS (General MIDI music)
     krondor/               drive C: the installed game, saves in krondor/GAMES
+    lang/en, lang/it       game texts per language (original KRONDOR.EXE; Italian KRONDOR.EXE and resources)
     cd/                    drive D: bak.cue + bak.bin (data track) + music/bakNN.ogg (CD audio tracks 2-63)
 
 Nothing is installed and nothing is written outside the output folder.
@@ -122,6 +123,14 @@ def main():
     cfg = os.path.join(game, "KRONDOR.CFG")
     if not os.path.exists(cfg):  # in-game preferences, kept across rebuilds
         shutil.copy2(os.path.join(app, "__support", "save", "KRONDOR.CFG"), cfg)
+
+    # lang/: the files of each language; Krondor.exe copies the chosen ones into krondor/ (see launcher.c)
+    lang = os.path.join(out, "lang")
+    shutil.rmtree(lang, ignore_errors=True)
+    os.makedirs(os.path.join(lang, "en"))
+    shutil.copy2(os.path.join(app, "KRONDOR.EXE"), os.path.join(lang, "en", "KRONDOR.EXE"))
+    subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "baktext.py"), "build", "--game", game,
+                    "--lang", os.path.join(ROOT, "lang", "it"), "--out", os.path.join(lang, "it")], check=True)
 
     # cd/ (D:): data track + CD audio.
     os.makedirs(os.path.join(cd, "music"), exist_ok=True)

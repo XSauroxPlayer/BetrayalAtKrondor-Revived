@@ -1,0 +1,61 @@
+# DIAL_Z00.DDX
+@ 29465
+> \tPug schioccò le dita.\n\tGridando qualcosa in tsurani al tessitore di incantesimi sorpreso, osservò attento la reazione del mago e a quanto pare vide ciò che si aspettava.\n\t"Che cosa gli avete detto?" chiese Owyn.\n\t"Gli ho offerto la pace," disse Pug, facendo un cenno verso il Grande e notando che il mago non si era ripreso dalla sorpresa. "A quanto pare non gli interessa..."
+@ 29850
+> \tIl tessitore di incantesimi sventò la loro imboscata.\n\t"Ci avevano detto di aspettarti, Milamber," disse il tessitore di incantesimi, alzando il bastone. "E ci avevano ordinato di non lasciarti passare nella Sala della Pietra della Vita."\n\t"Non puoi vincere," bluffò Pug, non del tutto sicuro di poter eguagliare il potere del Grande nelle sue condizioni attuali. \n\tChissà da dove, il mago tsurani trovò la determinazione per continuare. "Scopriremo se è vero..."
+@ 30274
+> \tUn tessitore di incantesimi li aspettava.\n\t"Ci avevano detto di aspettarti, Milamber," disse il tessitore di incantesimi, alzando il bastone. "E ci avevano ordinato di non lasciarti passare nella Sala della Pietra della Vita."\n\t"Non puoi vincere," bluffò Pug, non del tutto sicuro di poter eguagliare il potere del Grande nelle sue condizioni attuali. \n\tChissà da dove, il mago tsurani trovò la determinazione per continuare. "Scopriremo se è vero..."
+@ 30727
+> \tIl nemico gridò.\n\tCaricando, Owyn cercò di prevedere che cosa avrebbe potuto tentare il nemico e come reagire al meglio in ogni caso. Anche se avevano guadagnato un vantaggio, l'esito della battaglia era tutt'altro che deciso.
+@ 30958
+> \tIl nemico li aspettava.\n\tCapendo di aver perso il vantaggio, Owyn concentrò l'attenzione su due cose: le gambe, assicurandosi di posizione ed equilibrio, e gli avversari, chiedendosi come mai non fossero stati sorpresi.\n\tCon ferma determinazione, si preparò alla battaglia.
+@ 31266
+> \tIl nemico stava davanti a loro.\n\tAfferrando l'unico mezzo di difesa che aveva, Owyn piantò saldamente i piedi e attese mentre lo stomaco gli si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+@ 31589
+> \tLa @1 gridò.\n\tCaricando, Owyn cercò di prevedere che cosa avrebbe potuto tentare lei e come reagire al meglio a ogni possibilità. Anche se aveva guadagnato un vantaggio cogliendola alla sprovvista, l'esito di quella battaglia magica era tutt'altro che deciso.
+@ 31847
+> \tLa loro carica era prevista.\n\tComposta come se aspettasse ospiti per il tè, lei li valutò come se fossero solo maiali che voleva comprare, poi alzò una mano sopra la testa.\n\t"Non gradisco gli ospiti non invitati," disse gelida. "Dovremo insegnarvi un po' di buone maniere..."
+@ 32151
+> \tDavanti a loro c'era una strega.\n\tAfferrando l'unico mezzo di difesa che aveva, Owyn piantò saldamente i piedi e attese mentre lo stomaco gli si annodava. Pregò che la magia di lei non fosse all'altezza della sua, ma nemmeno questo pensiero lo confortò mentre stringeva il bastone e si preparava alla battaglia.
+@ 32504
+> \tIl @1 sbuffò contrariato.\n\tAllungando il collo dalle scaglie olivastre, li accolse con occhi da serpente. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio. Owyn era contento di avere un vantaggio momentaneo.
+@ 32794
+> \tIl @1 avvertì il suo avvicinarsi.\n\tAllungando il collo dalle scaglie olivastre, li accolse con occhi da serpente. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio. Owyn si rammaricò di non averlo colto di sorpresa.
+@ 33085
+> \tUn fetore oleoso riempì l'aria.\n\tUn @1 stava sbuffando davanti a lui. Allungando il collo dalle scaglie olivastre, rivolse su di loro il suo sguardo penetrante. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio.
+@ 33401
+> \tGli avversari (@1) gridarono.\n\tCaricando, @4 cercò di prevedere che cosa avrebbero potuto tentare gli avversari e come reagire al meglio in ogni caso. Anche se avevano guadagnato un vantaggio cogliendo il nemico alla sprovvista, l'esito della battaglia era tutt'altro che deciso.
+@ 33668
+> \tGli avversari (@1) li aspettavano.\n\tCapendo di aver perso il vantaggio, @4 concentrò l'attenzione su due cose: le gambe, assicurandosi di posizione ed equilibrio, e gli avversari, chiedendosi come mai non fossero stati sorpresi.\n\tSubito ogni pensiero fu spazzato via mentre i nemici sguainavano le armi e assumevano posizioni difensive.
+@ 34026
+> \tLi avevano riconosciuti.\n\tMaledicendo di essere arrivati così vicini a sgusciare oltre la guardia, Gorath avvertì Owyn di prepararsi al peggio. "Mi hanno riconosciuto," gridò. "Avranno l'ordine di ucciderci tutti e due!"
+@ 34296
+> \tLe guardie erano allo sbando.\n\tImpreparate all'imboscata, cercarono freneticamente le armi, tenendo d'occhio gli assalitori che caricavano verso di loro e allo stesso tempo schierandosi per impedire l'accesso alla casa.\n\t"Di' al Prelato di restare {f1}giù dentro," gridò una di loro a un compagno invisibile. "Sembra che vogliano uccidere!"
+@ 34650
+> \t@0 inciampò.\n\tMentre @4 gli lanciava un'occhiata di disapprovazione, le guardie sguainarono le armi e si prepararono ad affrontare l'attacco a sorpresa fallito.
+@ 34794
+> \tLe guardie avanzarono.\n\tRispondendo a un richiamo inudibile, brandirono le armi, tenendo d'occhio @4 e allo stesso tempo schierandosi per impedire l'accesso alla casa.\n\t"Di' al Prelato di restare {f1}giù dentro," gridò una di loro a un compagno invisibile. "Potremmo avere un'imboscata tra le mani!"
+@ 35099
+> \t@3 faticava a capire che cosa stesse succedendo.\n\tCercando di mandare giù il groppo che d'un tratto sembrava bloccato in gola, con il cuore che batteva furioso, si costrinse a respirare, si costrinse a restare calmo. Mentre il nemico avanzava, lottava per dominare il dolore che gli scaldava lo stomaco e gli intorpidiva le membra. Ma con i riflessi di un soldato esperto scacciò le paure e si preparò al combattimento.
+@ 35527
+> \tUn sassolino rotolò giù dalla parete della rupe.\n\tPerplesso da quel fatto apparentemente casuale, @0 guardò in alto, poi di nuovo a terra. Guardando meglio, si accorse che il sassolino era in realtà un bottone d'ottone molto opaco!\n\tPrima che potesse gridare, gli assalitori piombarono dall'alto...
+@ 35804
+> \tQualcuno li osservava.\n\tNon sapendo dove fossero gli osservatori, @4 si girò di scatto proprio mentre una figura sbucava da dietro gli alberi!
+@ 35948
+> \tL'acqua vicino alla riva lambiva placida.\n\tMentre si alzava una brezza leggera, le increspature si allargavano sulla superficie, gettando nelle profondità bagliori danzanti di luce che illuminavano rane, pesci e... qualcosa di grosso. {f1}Troppo {f1}grosso{f0}.\n\tIndietreggiando barcollante dalla riva, @0 gridò mentre l'acqua esplodeva in un turbinio. "Un'imboscata!"
+@ 36288
+> \t@4 rimase senza fiato.\n\tRicacciò indietro il terrore che gli saliva dentro mentre un'ondata gelida gli attraversava il corpo, colpendolo al petto come una mazzata che gli tolse l'aria dai polmoni. Mentre lottava per riprendere fiato, si ritrovò d'un tratto sotto attacco!
+@ 36563
+> \tC'era silenzio.\n\tAnzi, c'era {f1}troppo silenzio, un pensiero che, una volta concepito, fece correre un brivido gelido per tutto il corpo di @4. Stava per gridare un avvertimento, ma prima che le parole gli uscissero dalle labbra un grosso @1 li caricò.\n\t"Ci attaccano!" urlò.
+@ 36852
+> \tNon lo vide arrivare.\n\t@4 ringhiò di rabbia e frustrazione mentre un @1 si lanciava contro le loro file.\n\t"Un'imboscata!" gridò.
+@ 36999
+> \t@4 non fece in tempo a bussare.\n\tSenza preavviso un @1 li caricò dall'altro lato della casetta, pronto a uccidere o a essere ucciso.\n\t"Attenti!" urlò @4, preparandosi al combattimento. "Un'imboscata!"
+@ 37225
+> \tSembravano lontani tamburi di guerra.\n\t@4 si fermò e tese un orecchio, con un'espressione perplessa. Stava per commentare lo strano suono quando un vento fresco sollevò d'un tratto mulinelli di polvere intorno a lui.\n\tAlzando lo sguardo, vide terrorizzato che il suono non era causato dal battere dei tamburi, ma dal battito di un paio d'ali molto grandi! La creatura atterrò, pronta al combattimento...
+@ 37635
+> \tQualcosa strisciava.\n\tEra un suono strano, un suono a cui @4 non era molto abituato, ma l'aveva sentito di sicuro. Girò la testa cercando di individuarne la provenienza, ma senza fortuna.\n\tVoltandosi per andarsene, si ritrovò d'un tratto faccia a faccia con un @1. "Un'imboscata!" gridò.
+@ 37937
+> \tQualcosa strisciava dentro l'abitazione.\n\t"{f1}Questo{f0} non mi è piaciuto per niente," disse @4. "Forse dovremmo --" La frase restò sospesa nell'aria, incompiuta, mentre la porta si spalancava di colpo. Si ritrovò d'un tratto faccia a faccia con una creatura simile a un serpente che sembrava decisissima a fare in modo di non essere mai più disturbata da loro.
+@ 38288
+> \tDalla terra filtrava del fumo.\n\tIndietreggiando dalla tomba profanata, @0 guardò con orrore il fumo che cominciava a vorticare in un turbine di scintille...

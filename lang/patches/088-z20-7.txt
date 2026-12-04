@@ -1,0 +1,91 @@
+# DIAL_Z20.DDX
+@ 58596
+> \tFa parte della storia, per quel che mi ricordo. Doveva essere stato nascosto in qualche parte profonda e segreta delle fogne da questo keshiano, come si chiama? Roba del genere. Ma non è vero, te lo garantisco io. Se fosse esistito, i Beffardi l'avrebbero già trovato.
+@ 58926
+> \tPer caso non avresti un set di grimaldelli in più da qualche parte?
+@ 59024
+> \tPuò darsi che ce l'abbia. Dipende da cosa hai da offrirmi, no?
+@ 59137
+> \tChe ne dici di un perdono reale la prossima volta che finisci nelle mani della Guardia Cittadina?
+@ 59239
+> \tOh, sarebbe bellissimo. E già che ci sei, che ne dici del palazzo del Principe?! Dovrei essere scemo e con tre soldi in meno per bermi una frottola come quella che m'hai appena detto. Appena sei fuori dalla Strada Maestra, te ne saresti già scordato in un minuto da Beffardo. Devi fare di meglio.
+@ 59547
+> \tChe ne dici dell'oro?
+@ 59583
+> \tQuesta è la lingua giusta. Venticinque sovrane d'oro. Prendere o lasciare?
+@ 59742
+> \tAffare fatto. Ti darò i soldi prima che ce ne andiamo.
+@ 59810
+> \tAllora non ti dispiacerà se non ti do i grimaldelli finché non ho i soldi, no? È giusto, o no?
+@ 59979
+> \tAffare saltato. Pare che mi manchi qualche moneta. Tu non ne sapresti niente, vero?
+@ 60099
+> \tIo non sono un borsaiolo, sire. È un po' oltre le mie capacità, anche se non mi dispiacerebbe avere più peso col Maestro della Notte. Io sono specializzato in furti con scasso.
+@ 60288
+> \tViste le alternative, lascio. Con quel prezzo potrei comprare un set di grimaldelli e razioni per una settimana. Con prezzi così non avrai mai successo come mercante.
+@ 60479
+> \tNon è la mia ambizione. Se per te fa lo stesso, preferisco di gran lunga stare quaggiù.
+@ 60639
+> \tAbbiamo parlato con Lysle Rigger e mi ha detto di dirti che ha confermato i sospetti dell'Uomo Retto, ma dice che lo Strisciante non è Jocko Radburn...
+@ 60814
+> \tAlmeno questo è un sollievo. Almeno adesso sappiamo di sicuro da dove vengono. Ti ha detto nient'altro?
+@ 60951
+> \tHa parlato di una ricompensa?
+@ 61005
+> \tTi darò il sigillo che ha chiesto, anche se, se vuoi il mio parere, è un prezzo misero. Io, per me, non avrei chiesto niente di meno di una pietra luccicante, e di buona qualità per giunta.
+@ 61289
+> \tQuante chiavi hai nel tuo anello?
+@ 61349
+> \tA un bravo ladro non servono. Io lo so quando qualcuno ha lasciato un'imposta sulla molla o una porta senza chiavistello. Ho l'occhio buono. Per come la vedo io, sto molto meglio senza dover dipendere da quelle. Probabilmente sono il miglior ladro che l'Uomo Retto abbia mai visto, e so di essere già il più silenzioso.
+@ 61651
+> \tAh, {f1}davvero? Che interessante. Be'. Sapresti come trovare Bill il Giallo? Forse potrebbe venderci qualche chiave.
+@ 61791
+> \tBill? Cosa, parli del vecchio Bill? L'hanno fatto fuori neanche un mese fa i furfanti mandati dallo Strisciante.
+@ 61929
+> \tPeccato. A modo suo era un brav'uomo...Da chi altro potremmo avere delle chiavi?
+@ 62023
+> \tIo {f1}ce l'ho una chiave...
+@ 62060
+> \tMi pareva avessi detto che ai bravi ladri non servono.
+@ 62130
+> \tNon mi {f1}serve, è solo che al momento ce l'ho. L'ho trovata vicino al cadavere di uno vestito come uno della Gilda della Morte. Era un tipo brutto, ma d'altra parte, con mezza testa sfondata...
+@ 62349
+> \tRisparmiami i dettagli, per favore. Quanto vuoi per la chiave dei Falchi Notturni?
+@ 62440
+> \tÈ tua per niente. Non mi piace portarmela dietro e non voglio tirarmi addosso la sfortuna che porta. Prendila. Non dire mai che Limm non ha mai fatto niente per te.
+@ 62672
+> \tSei sicuro che l'Uomo Retto sia morto?
+@ 62733
+> \tCosì dice il Maestro della Notte.
+@ 62778
+> \tAveva un Amuleto che...che teneva come portafortuna. Qualcuno sa che fine abbia fatto?
+@ 62897
+> \tTi serve un po' di fortuna in più, eh? Ma a chi non serve? Guarda caso l'Amuleto ce l'ho io. Me l'ha passato il Maestro della Notte dopo che gli ho salvato il fondoschiena da un paio di bravacci dello Strisciante. Lui non pensava che valesse granché, ma io credevo di saperla più lunga. Trecento sovrane ed è tuo? Che ne dici, ti colpisce?
+@ 63316
+> \tMi colpisce dove fa male, ecco dove. D'accordo, prendo l'Amuleto.
+@ 63413
+> \tFatto! Credimi, non resterai deluso.
+@ 63520
+> \tCredo che dovrò lasciar perdere.
+@ 63580
+> \tChe fai, cerchi di tirarti indietro da un affare già fatto? È qualche trucco?
+@ 63680
+> \tNessun trucco. Semplicemente non ho tanto quanto pensavo.
+@ 63797
+> \tMi colpisce male. Niente affare.
+@ 63847
+> \tPeggio per te, signore. È un bel pezzo, se mai ne ho visto uno con questi due occhi, ma uno ha sempre il diritto di dire di no, eh? È proprio questo il senso della Grande Libertà, no?
+@ 64091
+> \tHai preso qualcosa agli uomini che si fingono Beffardi?
+@ 64174
+> \tNon girano con molti tesori addosso, ma sì, ho trovato qualche bel pezzo. Ho ripulito un cadavere che ho trovato vicino alla porta del mare proprio stamattina.
+@ 64334
+> \tSe il prezzo è giusto, potrebbe interessarmi comprarti il bottino.
+@ 64429
+> \tAh sì? Be', allora il mio prezzo è cento monete d'oro.
+@ 64497
+> \tCento monete d'oro? Hai detto che non portano niente di valore.
+@ 64582
+> \tPare che per te valga qualcosa, e io dico che vale cento sovrane, se vale un soldo. Affare fatto?
+@ 64818
+> \tÈ una rapina, ma accettiamo.

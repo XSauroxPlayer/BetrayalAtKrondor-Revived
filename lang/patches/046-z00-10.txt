@@ -1,0 +1,87 @@
+# DIAL_Z00.DDX
+@ 79051
+> \tScrutarono l'edificio.\n\t"Sembra che abbiamo trovato una locanda," disse @4 sorridendo, indicando i nastrini appuntati alla cornice dell'edificio. "Quelle offerte alla dea protettrice valgono quanto il sigillo d'approvazione di un viaggiatore. Dovrebbe essere un buon posto dove fermarsi."
+@ 79343
+> \t"Una bottega di qualche tipo," azzardò @4, cercando di distinguere qualcosa attraverso le finestre buie. "Non so che cosa vendano."
+@ 79650
+> \tIl colonnato era quello tipico.\n\tCome quasi tutti i luoghi di culto di Midkemia, l'esterno del tempio era privo di qualunque ornamento che potesse essere portato via da ladri di passaggio. "Mi piacerebbe proprio sapere perché i sacerdoti che progettano questi templi non ritengono opportuno far sapere a qualcuno quale dio o dea vi si adori," brontolò @3. "Un'insegna sarebbe davvero chiedere troppo?"
+@ 80058
+> \tLa tenda era piccola.\n\tAnche se non sapeva quanti uomini potesse contenere, era abbastanza grande da ospitare almeno {f1}una persona che li voleva morti...
+@ 80215
+> \tIl vento giocava con la corda.\n\tAlzando lo sguardo verso la volta di rami che si stendeva sopra di loro, @4 vide che la corda dava accesso a una specie di casa.
+@ 80379
+> \tNessun {f1}uomo aveva costruito quella struttura.\n\tFatta di un materiale diverso da qualunque altro @4 avesse mai visto, l'abitazione aveva qualcosa che gli ricordava la tana di un animale.
+@ 80560
+> \t@0 alzò le spalle.\n\t"Sembra che questo edificio sia usato come magazzino," disse. "A parte questo, chiunque potrebbe tirare a indovinare quanto me."
+@ 80703
+> \t@4 alzò le spalle.\n\t"È un edificio," disse. "A parte questo, chiunque potrebbe tirare a indovinare quanto me."
+@ 80811
+> \t@4 fece un passo avanti.\n\t"Dobbiamo avvicinarci a questa casa dal {f1}davanti{f0}," disse deciso.
+@ 80917
+> \t@4 frugò tra i fitti rami del cespuglio.\n\tAssaggiando una piccola bacca scura annuì, poi chiamò gli altri: "Sono commestibili. Aiutatemi a vedere se ce ne sono abbastanza da fare un piccolo fagotto..."
+@ 81125
+> \t@3 frugò tra i fitti rami del cespuglio.\n\tLe piccole bacche colorate gli scaldarono le dita e ne riconobbe subito il potere ristoratore. Chiamò gli altri: "Aiutatemi a vedere se ci sono abbastanza bacche da riempire una delle mie fiale di riserva..."
+@ 81394
+> \t@4 frugò tra i fitti rami del cespuglio.\n\tAssaggiando una piccola bacca scura annuì, poi chiamò gli altri: "Hanno un sapore un po' strano, ma aiutatemi a vedere se ce ne sono abbastanza da fare un piccolo fagotto..."
+@ 81614
+> \tLe foglie erano spente.\n\tDi tinte smorte, marroni e ocra, il cespuglio non era granché da vedere, ma poteva dare bacche commestibili.
+@ 81772
+> \tLe foglie erano spente.\n\tDi tinte smorte, marroni e ocra, il cespuglio non era granché da vedere, ma poteva dare bacche utili.
+@ 81931
+> \tLe foglie erano variopinte.\n\tDi un rosso e un arancio accesi, il cespuglio era di una bellezza mozzafiato.
+@ 82052
+> \tLa cenere era fredda.\n\tPulendosi la sporcizia dalle mani, @4 scosse la testa. "Qualcuno o qualcosa si è accampato qui, è chiaro, ma è difficile dire quando."
+@ 82218
+> \tAlcuni pezzi di legno carbonizzato e un cerchio di sassolini erano tutto ciò che restava del piccolo fuoco da campo.
+@ 82344
+> \tIl modello era quello solito.\n\t@4 esaminò la catapulta con grande interesse, notando che era molto simile ai modelli usati nel Regno. In molte occasioni aveva visto macchine come quella scagliare massi di oltre cinquanta libbre al doppio della lunghezza di un campo da palla.
+@ 82633
+> \t@3 afferrò la spalla di @0.\n\tSorpreso dal gesto improvviso, @0 si fermò e alzò lo sguardo sul compagno. "Che cosa c'è?"\n\t"Il forziere," rispose @3. "Dammi un momento." Concentrando i pensieri, vide un'altra scena sovrapporsi a quella che aveva davanti, diversa solo perché c'era un uomo inginocchiato davanti alla cassa, con un otre di nafta in mano.\n\t"È {f1}protetto da una trappola{f0}," rispose @3, stordito dagli effetti dell'incantesimo. "Qualcuno l'ha preparato per esplodere appena si alza il coperchio. Proviamo a disattivarla?"
+@ 83180
+> \tLa trappola era disattivata.\n\t@4 tirò un sospiro di sollievo e sollevò piano il coperchio della cassa.
+@ 83284
+> \tQualcosa scattò...\n\t...e d'un tratto la cassa {f1}esplose in fiamme e schegge volanti...
+@ 83417
+> \t@3 fissò il forziere.\n\tCon grande concentrazione chiuse gli occhi e si figurò il forziere nella mente, ne studiò le venature del legno e le fasce di metallo finché l'immagine non sembrò avvicinarsi sempre più. Finché non vide non solo il forziere ma {f1}l'interno del forziere.\n\t"Credo che sia sicuro," disse infine. "Proviamo ad aprirlo?"
+@ 83791
+> \tLa cassa era carbonizzata.\n\tTemendo che la trappola che aveva bruciato la cassa la prima volta non fosse del tutto disattivata, @3 guardò i compagni. "Volete rischiare di aprirla {f3:adesso}{f0}?"
+@ 84016
+> \t@4 strinse i denti.\n\tAnche se avevano deciso di aprire la cassa, in cuor suo temeva che chi l'aveva usata prima potesse aver lasciato una sgradevole sorpresa...
+@ 84366
+> \t"Sembra che qualcuno abbia perso un forziere," disse @4. "Forse vale la pena di dare un'occhiata."
+@ 84462
+> \t"È un forziere," disse @0. "Sembra avere una serratura speciale."
+@ 84550
+> \t"Sembra che qualcuno abbia perso una cassa," disse @4. "Forse vale la pena di dare un'occhiata."
+@ 84819
+> \t@0 sollevò appena il coperchio della cassa.\n\t"Sembra aperta," disse. "Pensate che dovremmo aprirla?"
+@ 84970
+> \tIl coperchio non si muoveva.\n\t"Niente da fare," disse @0. "L'unico modo per aprire questa cassa è con un set di grimaldelli."
+@ 85103
+> \t@ sorrise.\n\tRiponendo i grimaldelli, indicò la cassa. "È stato abbastanza facile. Ora apriamo questo coperchio."
+@ 85229
+> \tDopo mezz'ora di sforzi, @ gettò via gli attrezzi disgustato.\n\t"Quel poco che so sullo scassinare le serrature evidentemente non basta," disse. "La serratura è troppo complicata perché io riesca ad aprirla."
+@ 85435
+> \tQualcosa {f1}abitava la colonna.\n\tAllarmato tanto dalla sensazione di essere osservati quanto dalla strana luce che pulsava dentro i pilastri, @4 sentì che dovevano muoversi con cautela tra quelle rovine aliene.
+@ 85677
+> \tIl granturco era troppo acerbo.\n\tGettando via la pannocchia che aveva colto, @4 alzò le spalle. "Mangiare {f1}questo ci farebbe solo star male. Andiamo avanti."
+@ 85828
+> \t@4 fissò il granturco.\n\tTroppo acerbo per essere mangiato, aveva comunque un bell'aspetto.
+@ 85931
+> \tL'animale era morto.\n\t@4 scuoiò la carcassa della creatura, attento ai denti di ferro della trappola, cercando di ricavarne abbastanza carne da avvolgere in un pacchetto di razioni...
+@ 86107
+> \tL'animale era morto.\n\tPreso nella trappola di un cacciatore, non sembrava giacere a terra da molto tempo.
+@ 86236
+> \t@0 fissò la porta.\n\t"Una barriera si mette solo se si vuole tenere qualcuno chiuso dentro o tenere qualcuno fuori," rifletté ad alta voce. "Chissà a che cosa serviva questa."
+@ 86421
+> \t"La porta è troppo spessa per sentire attraverso," osservò @0. "Dovremo attraversarla per scoprire che cosa c'è dall'altra parte."
+@ 86569
+> \t@3 rise.\n\tSubito @4 trafisse l'allegro compagno con uno sguardo velenoso, per niente divertito di essersi colpito la testa cercando di chiudere la porta.\n\t"Credo che sarebbe meglio per la tua {f1}testa se facessi un passo indietro," suggerì @3 in tono di sufficienza.\n\t"Continua a ridere e userò la tua come ariete," rispose @4.
+@ 86918
+> \t"È l'imbocco di una specie di galleria," disse @0.
+@ 86993
+> \tVoltandosi verso @0, @1 disse: "Scaviamo questa tomba?"
+@ 87097
+> \tDopo una breve discussione con @1, @0 scosse la testa.\n\t"So che le spie moredhel usano le tombe come nascondigli segreti," disse, "ma l'idea di dissotterrare per sbaglio dei morti non mi va molto! E poi ci serve una pala. Rovineremmo le spade a scavare."
+@ 87394
+> \tLo scavo fu estenuante.\n\tIn piedi nella buca con la terra fino alla vita, @0 fece leva con la punta della pala per aprire il coperchio della cassa di pino. Quando infine fu aperta, il suo viso si contrasse in un misto di sollievo e delusione.\n\t"Strano," disse @0. "Nessun corpo."

@@ -1,0 +1,637 @@
+# DIAL_Z15.DDX
+
+@ 1194
+< The purchasing counter.
+> Il banco degli acquisti.
+
+@ 1237
+< Return to the road.
+> Torna sulla strada.
+
+@ 1276
+< Leave this establishment.
+> Lascia questo locale.
+
+@ 1321
+< \tExamine the area carefully.
+> \tEsamina con attenzione la zona.
+
+@ 1369
+< \tThe lute was old.\n\tFrom the looks of it, it had probably been beaten over a wandering minstrel's head for an unsatisfactory performance.
+> \tIl liuto era vecchio.\n\tA giudicare dall'aspetto, probabilmente era stato spaccato sulla testa di un menestrello errante per un'esibizione deludente.
+
+@ 1526
+< \tThe patron returned @4's gaze.\n\tWhile it seemed unlikely they would get a knife through the gut for making idle talk, he had known stranger things to happen in taverns.
+> \tL'avventore ricambiò lo sguardo di @4.\n\tAnche se sembrava improbabile prendersi una coltellata nella pancia per due chiacchiere, nelle taverne aveva visto succedere cose più strane.
+
+@ 1715
+< \tThe colonnade was typical.\n\tLike most of Midkemia's places of worship, the temple's exterior was devoid of any kind of adornment that might be carried off by wandering thieves. "I would really like to know why it is that the priests who design these Temples can't see fit to let someone know what god or goddess is being worshipped inside," @4 growled. "Would a sign {f1}really be too much to ask for?"
+> \tIl colonnato era quello tipico.\n\tCome quasi tutti i luoghi di culto di Midkemia, l'esterno del tempio era privo di qualunque ornamento che potesse essere portato via da ladri di passaggio. "Mi piacerebbe proprio sapere perché i sacerdoti che progettano questi templi non ritengono opportuno far sapere a qualcuno quale dio o dea vi si adori," brontolò @4. "Un'insegna sarebbe {f1}davvero chiedere troppo?"
+
+@ 2135
+< \t@4 yawned.\n\t"Looks like this is the way to the sleeping quarters," he said.
+> \t@4 sbadigliò.\n\t"Sembra che da qui si vada alle camere da letto," disse.
+
+@ 2231
+< \tThe building's windows were shoddy.\n\t"Even money says it's a tavern," @4 said. "You don't pay much for windows when you have to replace them often."
+> \tLe finestre dell'edificio erano malridotte.\n\t"Scommetto quello che vuoi che è una taverna," disse @4. "Non si spende molto per le finestre quando bisogna cambiarle spesso."
+
+@ 2400
+< \tTo the repair counter.
+> \tAl banco delle riparazioni.
+
+@ 2443
+< \t@4 scrutinized the person.\n\t"By my guess that's an innkeeper," he whispered to @0, indicating the ring of assorted keys which they twirled.  "This place might offer a more soothing place to rest than the rock-strewn dirt we've seen a lot of lately."
+> \t@4 osservò attentamente la persona.\n\t"A occhio è un locandiere," sussurrò a @0, indicando l'anello di chiavi assortite che faceva girare. "Questo posto potrebbe offrire un riposo più piacevole della terra sassosa che abbiamo visto tanto spesso ultimamente."
+
+@ 2713
+< \t@4 studied the barkeep.\n\tAlthough he couldn't tell by looks alone, he could see no immediate reason not to trust the person.
+> \t@4 studiò l'oste.\n\tAnche se dall'aspetto non poteva dirlo con certezza, non vedeva alcun motivo immediato per non fidarsi di quella persona.
+
+@ 2858
+< \t@4 studied the barmaid.\n\tAlthough he couldn't tell by looks alone, he could see no immediate reason not to trust the person.
+> \t@4 studiò la cameriera.\n\tAnche se dall'aspetto non poteva dirlo con certezza, non vedeva alcun motivo immediato per non fidarsi di quella persona.
+
+@ 3003
+< \tThe path turned.\n\t@4 studied the road before them, saw it slithered into the distance like a giant snake before descending, eventually, into a large town. "LaMut," @0 said. "Do you think we should go in for supplies?"
+> \tIl sentiero piegava.\n\t@4 studiò la strada davanti a loro e la vide serpeggiare in lontananza come un serpente gigante, prima di scendere infine verso una grande città. "LaMut," disse @0. "Pensi che dovremmo entrare a procurarci provviste?"
+
+@ 3251
+< \tThey bid LaMut farewell.\n\tAfter half an hour's journey, they returned once more to the main road.
+> \tDissero addio a LaMut.\n\tDopo mezz'ora di cammino tornarono sulla strada principale.
+
+@ 3359
+< #LaMut#\tIn many ways the town looked like something created on an alcoholic binge; rude dwarven shacks smashed up against delicate elven shops while weird Tsurani taverns grew from a press of Kingdom-style dwellings. A sign outside the city gate had summed it up well: All who visit LaMut are equal for in LaMut all is equally queer.
+> #LaMut#\tPer molti versi la città sembrava creata durante una sbornia: rozze baracche naniche si accalcavano contro delicate botteghe elfiche, mentre bizzarre taverne tsurani spuntavano tra file di abitazioni in stile del Regno. Un cartello fuori dalla porta della città riassumeva bene la cosa: Tutti quelli che visitano LaMut sono uguali, perché a LaMut tutto è ugualmente strano.
+
+@ 3712
+< The Blue Wheel Inn.
+> La Locanda della Ruota Blu.
+
+@ 3751
+< #Blue Wheel Inn#\tUndoubtedly the newest tavern in town, the Blue Wheel was sedate, almost sleepy in comparison with other LaMutian shops. Inside, dark skinned patrons slapped down hard earned sovereigns in exchange for the Blue Wheel's exclusive imports from the far distant Empire of Tsuranuanni.
+> #Locanda della Ruota Blu#\tSenza dubbio la taverna più nuova della città, la Ruota Blu era tranquilla, quasi sonnolenta in confronto agli altri locali di LaMut. Dentro, avventori dalla pelle scura sbattevano sul banco sovrane guadagnate a fatica in cambio delle importazioni esclusive della Ruota Blu dal lontano Impero di Tsuranuanni.
+
+@ 4068
+< The Fletcher's Post.
+> La Bottega del Frecciaio.
+
+@ 4108
+< #Fletcher's Post#\tThe Fletcher's Post had been constructed with elven sensibilities. Within and without, little if anything had been used in a manner that could be called scurrilous and certainly nothing was merely decorative. Along the walls, the shop's array of arrows and other archery goods were finely displayed and each thing seemed precisely in its place.
+> #Bottega del Frecciaio#\tLa Bottega del Frecciaio era stata costruita secondo il gusto elfico. Dentro e fuori, quasi nulla era stato usato in modo che si potesse definire volgare, e di certo niente era soltanto decorativo. Lungo le pareti, l'assortimento di frecce e altri articoli per arcieri era esposto con cura, e ogni cosa sembrava esattamente al suo posto.
+
+@ 4490
+< The LaMutian Garrison.
+> La Guarnigione di LaMut.
+
+@ 4532
+< @4 stared at the water.\nAll in all the flood of the LaMutian river looked ordinary, though he entertained the thought that something might be buried under the stream's bed.
+> @4 fissò l'acqua.\nTutto sommato la corrente del fiume di LaMut sembrava normale, anche se gli venne il pensiero che sotto il letto del fiume potesse esserci sepolto qualcosa.
+
+@ 4724
+< \tFish scattered.\n\tDipping his hand into the cold river, @4 explored the spaces beneath the mossy pebbles of the riverbed, explaining over his shoulder, "I've heard a rhyme that its good luck to throw coins into the LaMutian river. I don't think we'll be cursed for sharing in that fortune..."
+> \tI pesci si sparpagliarono.\n\tImmergendo la mano nel fiume freddo, @4 frugò negli spazi sotto i ciottoli muschiosi del letto del fiume, spiegando da sopra la spalla: "Ho sentito una filastrocca che dice che gettare monete nel fiume di LaMut porta fortuna. Non credo che saremo maledetti se condividiamo un po' di quella fortuna..."
+
+@ 5036
+< \tThe path turned.\n\tAfter a few minutes of travelling, the roadbed began to slope towards the sea, leading eventually through a pair of iron gates and into the majestic seat of the principality.\n\t"Krondor," @4 said with a sigh that seemed to indicate both relief and concern. "If assassins have been sent against us, it seems a safe bet they'll be lying in wait for us between here and the palace. What's your guess, Gorath? Do we go in now or not?"
+> \tIl sentiero piegava.\n\tDopo qualche minuto di viaggio la strada cominciò a scendere verso il mare, passando infine tra due cancelli di ferro ed entrando nella maestosa capitale del principato.\n\t"Krondor," disse @4 con un sospiro che pareva esprimere sollievo e preoccupazione insieme. "Se ci hanno mandato contro degli assassini, scommetto che ci aspetteranno in agguato tra qui e il palazzo. Che ne dici, Gorath? Entriamo adesso o no?"
+
+@ 5514
+< \tThey bid Krondor farewell.\n\tAfter half an hour's journey, they returned once more to the main road.
+> \tDissero addio a Krondor.\n\tDopo mezz'ora di cammino tornarono sulla strada principale.
+
+@ 5624
+< #Krondor#\tGulls wheeled in the skies over the capitol of the Western Realm, weaving daring circles about the parapets of the palace, narrowly avoiding the Prince's standards which fluttered in the salty breeze. Below, the city folk of Krondor took little notice of the majestic display as they hurried about their own affairs.
+> #Krondor#\tI gabbiani volteggiavano nel cielo sopra la capitale del Reame Occidentale, tracciando cerchi audaci intorno ai parapetti del palazzo e sfiorando gli stendardi del Principe che sventolavano nella brezza salmastra. Più in basso, la gente di Krondor badava poco a quello spettacolo maestoso, affaccendata nei propri affari.
+
+@ 5970
+< To the Palace.
+> Al palazzo.
+
+@ 6004
+< \tThe gatemaster let them in.\n\tAnnouncing the small party, he escorted them inside the enclosure of the Krondorian palace...
+> \tIl guardiano della porta li fece entrare.\n\tAnnunciando il piccolo gruppo, li scortò dentro il recinto del palazzo di Krondor...
+
+@ 6147
+< #Palace#\tThe majesty of the palace was impressive, drawing appreciative glances of astonishment from all as they wound through room after room of banquet halls, reception areas and at last a colorfully decorated gymnasium before entering the throne chambers of the Prince of Krondor.
+> #Palazzo#\tLa maestosità del palazzo era impressionante, e strappava a tutti sguardi di ammirato stupore mentre attraversavano una sala dopo l'altra, saloni dei banchetti, sale di ricevimento e infine una palestra dai colori vivaci, prima di entrare nella sala del trono del Principe di Krondor.
+
+@ 6450
+< \tThe room was cramped.\n\t"Locky, Locky, Locky," @4 muttered, looking through the Seigneur's personal effects piled in disorganized heaps. "You may be a fine swordsman, but your personal organization leaves quite a bit to be desired."
+> \tLa stanza era angusta.\n\t"Locky, Locky, Locky," borbottò @4, guardando gli effetti personali del Seigneur ammucchiati alla rinfusa. "Sarai anche un ottimo spadaccino, ma il tuo senso dell'ordine lascia molto a desiderare."
+
+@ 6702
+< \tTo Locklear's Quarters.
+> \tAlle stanze di Locklear.
+
+@ 6746
+< \tThey could be seen.\n\t@4 halted the party to consider. "Let's not give Delekhan any more help than he needs. If we leave through the palace's main gates, we might as well have trumpeters going before us and announcing the fact to everyone within the Kingdom of the Isles. The sewers are probably our best option."
+> \tPotevano essere visti.\n\t@4 fermò il gruppo per riflettere. "Non diamo a Delekhan più aiuto del necessario. Se usciamo dalla porta principale del palazzo, tanto vale avere dei trombettieri davanti ad annunciarlo a tutto il Regno delle Isole. Le fogne sono probabilmente la scelta migliore."
+
+@ 7079
+< #Rainbow Parrot Inn#\tUnaware, until he stepped into the room, that he had been chilled, @4 was glad to have the solid oaken door of the room closed behind him. Others within seemed likewise contented as they chatted quietly among themselves, taking little notice of the new arrivals.
+> #Locanda del Pappagallo Arcobaleno#\tSolo entrando nella stanza @4 si accorse di essere infreddolito, e fu contento di chiudersi alle spalle la solida porta di quercia. Anche gli altri all'interno sembravano soddisfatti mentre chiacchieravano sottovoce tra loro, badando poco ai nuovi arrivati.
+
+@ 7382
+< To The Rainbow Parrot Inn.
+> Alla Locanda del Pappagallo Arcobaleno.
+
+@ 7428
+< To The Shrine of Astalon.
+> Al Santuario di Astalon.
+
+@ 7473
+< #Shrine of Astalon#\tThe meditation chamber was Spartan and strangely cold, seeming all the colder for the heatless flame which burned in the holy censer. Elsewhere within the chapel, it sounded as if a choir of priests were practicing their hymns.
+> #Santuario di Astalon#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. Altrove nella cappella sembrava che un coro di sacerdoti stesse provando i suoi inni.
+
+@ 7740
+< To the Sewers.
+> Alle fogne.
+
+@ 7774
+< \t@4 led the way down.\n\tTwice he nearly lost his footing on the treacherous climb, but at last they arrived safely on a precipice of rock just below the northern gate.
+> \t@4 fece strada nella discesa.\n\tDue volte per poco non mise un piede in fallo nella scalata insidiosa, ma infine arrivarono sani e salvi su uno sperone di roccia proprio sotto la porta settentrionale.
+
+@ 7950
+< #Sewer door#\tToo thick to allow a determined effort at entry, the door was probably set over the sewer entrance to prevent odors from offending visitors passing through the northern gate.
+> #Porta delle fogne#\tTroppo spessa per consentire di forzarla con decisione, la porta era stata probabilmente messa sull'ingresso delle fogne per evitare che i miasmi offendessero i visitatori che passavano dalla porta settentrionale.
+
+@ 8157
+< \tWas there something hidden in the hole?
+> \tC'era qualcosa di nascosto nella buca?
+
+@ 8217
+< \tWas there something hidden in the hole?
+> 
+
+@ 8277
+< Entrance to the Sewers.
+> Ingresso delle fogne.
+
+@ 8320
+< \t@4 took a deep breath and led them into reeking blackness...
+> \t@4 trasse un respiro profondo e li guidò nell'oscurità puzzolente...
+
+@ 8401
+< #Sign of the Eagle#\tThe lay of the goods store was comfortably familiar, arranged in such a common sense fashion that it took only a few moments for @4 to locate the items which interested him.
+> #All'Insegna dell'Aquila#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+
+@ 8614
+< To the Sign of the Eagle.
+> All'Insegna dell'Aquila.
+
+@ 8659
+< \t@0 snorted.\n\t"The market district in Krondor?" he said, containing his amusement. "Why don't we just take all our possessions and GIVE them away instead? The Mockers are thick as porridge in there and the local merchants hike up the prices accordingly. We'd be better off buying OUTSIDE of the city."
+> \t@0 sbuffò.\n\t"Il quartiere del mercato di Krondor?" disse, trattenendo il divertimento. "Perché invece non prendiamo tutto quello che abbiamo e lo REGALIAMO? I Beffardi lì sono fitti come la polenta e i mercanti del posto alzano i prezzi di conseguenza. Faremmo meglio a comprare FUORI città."
+
+@ 8980
+< \t@0 studied the small road.\n\tFollowing it with his eyes he saw the road rise and fall, turning this way and that as it descended into the distance toward a large town.\n\t"Malac's Cross," @0 said. "Do you think we should go in for supplies?."
+> \t@0 studiò la stradina.\n\tSeguendola con lo sguardo, la vide salire e scendere, girare di qua e di là mentre scendeva in lontananza verso una grande città.\n\t"Malac's Cross," disse @0. "Pensi che dovremmo entrare a procurarci provviste?"
+
+@ 9260
+< \tThey bid Malac's Cross farewell.\n\tFor a time it seemed the sounds and smells of the village chased after them, but slowly the sensual remnants faded into the afternoon as they hiked further uphill... 
+> \tDissero addio a Malac's Cross.\n\tPer un po' sembrò che i suoni e gli odori del paese li inseguissero, ma lentamente quei resti svanirono nel pomeriggio mentre continuavano a salire...
+
+@ 9471
+< #Malac's Cross#\tMalac's Cross was a tumultuous town grown fat on the prosperity of centuries. Exotic gewgaws bulged in storefront windows, each mere fractions of the wealth that coursed daily through the busy trading town. Over it all loomed the impressive bulk of the Abbaye Ishap, a temple nearly as ancient as the Kingdom of the Isles itself.
+> #Malac's Cross#\tMalac's Cross era una città tumultuosa, ingrassata dalla prosperità di secoli. Ninnoli esotici gonfiavano le vetrine delle botteghe, ciascuno una minima frazione della ricchezza che ogni giorno scorreva per quella vivace città di commerci. Su tutto incombeva la mole imponente dell'Abbazia di Ishap, un tempio antico quasi quanto il Regno delle Isole.
+
+@ 9836
+< #Queen's Row Inn#\tDespite the fact that light was dim and pooled only in shallow corners, the mood within seemed cheerful as the tavernkeeper animatedly related tales of mischief, reaping gales of laughter from people who had most likely heard his story dozens of times.
+> #Locanda del Viale della Regina#\tAnche se la luce era fioca e si raccoglieva solo negli angoli, l'atmosfera all'interno sembrava allegra mentre il taverniere raccontava animato storie di birbonate, strappando scrosci di risate a persone che probabilmente le avevano sentite decine di volte.
+
+@ 10126
+< The Queen's Row Inn.
+> La Locanda del Viale della Regina.
+
+@ 10166
+< To the Chapel of Ishap.
+> Alla Cappella di Ishap.
+
+@ 10209
+< #Chapel of Ishap#\tThe meditation chamber was Spartan and strangely cold, seeming all the colder for the heatless flame which burned in the holy censer. The only bow that had been made to adornment in the temple appeared to be the strange pattern that had been etched upon the wall.
+> #Cappella di Ishap#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+
+@ 10510
+< \tThe barrel smelled awful.\n\t"Sometimes people will throw out the strangest things," @4 said, wiggling the lid of the refuse barrel loose. "Perhaps there's something in here we can use."
+> \tIl barile puzzava in modo orribile.\n\t"A volte la gente butta via le cose più strane," disse @4, smuovendo il coperchio del barile dei rifiuti. "Forse c'è qualcosa che possiamo usare."
+
+@ 10715
+< It appears to be a large barrel.
+> Sembra un grosso barile.
+
+@ 10767
+< \t@4 tried to look inside.\n\t"Someone's boarded over the inside," he grumbled. "Can't see a thing."
+> \t@4 cercò di guardare dentro.\n\t"Qualcuno ha inchiodato delle assi dall'interno," brontolò. "Non si vede niente."
+
+@ 11001
+< \t@4 tried the door.\n\tWhen it refused to open, he shrugged. "It's been barred from the inside," he said. "I guess that's all the lecturer has to say at the moment."
+> \t@4 provò la porta.\n\tVisto che non si apriva, alzò le spalle. "È sbarrata dall'interno," disse. "Credo che per ora il conferenziere non abbia altro da dire."
+
+@ 11174
+< \tA man halted them.\n\t"Ticket," he barked through gapped teeth. When @4 failed to respond quickly enough, he leaned closer and shouted. "Are you {f3:deaf}{f0}!? I'll need your lecture ticket."\n\t"What if we don't have a ticket?" @4 replied.\n\tThe man smiled an unpleasant smile. Hooking his thumb at four extremely well developed soldiers who looked to be members of Malac's Cross' constabulary, he squinted. "Do you have tickets for this evening's lecture or no?"\n\t"No," @4 said, backing into the street. "We don't want any trouble. We'll be leaving now."\n\tThe door slammed closed...
+> \tUn uomo li fermò.\n\t"Biglietto," latrò tra i denti radi. Quando @4 non rispose abbastanza in fretta, si chinò più vicino e gridò. "Sei {f3:sordo}{f0}!? Mi serve il biglietto per la conferenza."\n\t"E se non abbiamo il biglietto?" rispose @4.\n\tL'uomo sorrise in modo sgradevole. Indicando col pollice quattro soldati estremamente ben piantati che sembravano far parte della guardia cittadina di Malac's Cross, strizzò gli occhi. "Avete i biglietti per la conferenza di stasera o no?"\n\t"No," disse @4, indietreggiando in strada. "Non vogliamo guai. Ce ne andiamo subito."\n\tLa porta sbatté...
+
+@ 11758
+< \tA man took their ticket at the door.\n\tWaving smoke from his face, @4 was surprised by the number of young nobles seated in the lecture hall, most looking as if they would rather be drinking ale in the tavern across the street. He shuffled his way through shoulders and elbows, finding benches for both Owyn and Gorath before taking a seat next to a scrawny soldier wearing a tabard emblazoned with a red stone tor---the colors of Highcastle.\n\tAgainst the back wall a small stage had been set up, its perimeter surrounded by flickering candles, casting an eerie yellowish glow on the faces of Baron Troville and the two men who attended him. When at last they had set up the hardwood podium, the baron stood and looked across the room.\n\t"I wish I could deliver this speech under happier circumstances, but to the north the Dark Brothers are massing for yet another siege against us," the baron started slowly. "I am here not by request of your Abbot, but because I await the arrival of volunteers from Darkmoor and Salador to come and join my forces at Highcastle. We have received word that the moredhel's new prince, Delekhan, has unfurled the war banners of {f3:Murmandamus}{f0}."\n\tA rumble passed through the congregation of nobles, the significance of the old moredhel name not lost on the students. Looking at most of the faces in the room, @4 knew that most in the room had only been children when Murmandamus had led his troops to Sethanon and had likely lost fathers or uncles in that deadly battle.\n\t"I think therefore this lesson will be a little more practical for our purposes and will concentrate on the defenses at Highcastle," Troville continued. "Page, please fetch my maps..."\n\tFor five hours the baron lectured on defensive techniques and the essential tactics known to be of use in Northlands. When at last his energy began to flag, he took a few questions before calling the meeting to an end and exiting the hall through a rear exit.
+> \tUn uomo prese il loro biglietto alla porta.\n\tScacciando il fumo dal viso, @4 fu sorpreso dal numero di giovani nobili seduti nella sala delle conferenze, quasi tutti con l'aria di chi avrebbe preferito bere birra nella taverna dall'altra parte della strada. Si fece strada tra spalle e gomiti, trovando panche per Owyn e Gorath prima di sedersi accanto a un soldato mingherlino con una sopravveste su cui spiccava un picco di pietra rossa---i colori di Highcastle.\n\tContro la parete di fondo era stato allestito un piccolo palco, circondato da candele tremolanti che gettavano un inquietante bagliore giallastro sui volti del Barone Troville e dei due uomini che lo assistevano. Quando ebbero infine sistemato il leggio di legno duro, il barone si alzò e guardò la sala.\n\t"Vorrei poter pronunciare questo discorso in circostanze più liete, ma a nord i Fratelli Oscuri si stanno radunando per un altro assedio contro di noi," cominciò lentamente il barone. "Sono qui non su richiesta del vostro Abate, ma perché attendo l'arrivo di volontari da Darkmoor e Salador che si uniranno alle mie forze a Highcastle. Abbiamo saputo che il nuovo principe dei moredhel, Delekhan, ha spiegato gli stendardi di guerra di {f3:Murmandamus}{f0}."\n\tUn mormorio percorse l'assemblea dei nobili: il peso di quel vecchio nome moredhel non sfuggiva agli studenti. Guardando i volti nella sala, @4 sapeva che la maggior parte dei presenti erano solo bambini quando Murmandamus aveva guidato le sue truppe a Sethanon, e probabilmente avevano perso padri o zii in quella battaglia mortale.\n\t"Credo quindi che questa lezione sarà un po' più pratica per i nostri scopi e si concentrerà sulle difese di Highcastle," continuò Troville. "Paggio, per favore, prendi le mie mappe..."\n\tPer cinque ore il barone tenne lezione sulle tecniche difensive e sulle tattiche essenziali note per essere utili nelle Terre del Nord. Quando infine le energie cominciarono a venirgli meno, rispose a qualche domanda prima di chiudere l'incontro e uscire dalla sala da un'uscita sul retro.
+
+@ 13756
+< \tA man took their ticket at the door.\n\tWaving smoke from his face, @4 was surprised by the number of young nobles seated in the lecture hall, most looking as if they would rather be drinking ale in the tavern across the street. Despite that, they made friendly company as they offered up seats to James and his companions.\n\t"All rise for Guy of Rillanon, First Adviser to the Throne of Kingdom of Isles," a page announced from the rear of the room.\n\tAfter an uncomfortably long wait, a pair of men dressed in purple tabards advanced to the foot of the rude stage and took up station, the looks on their faces stern and watchful. Quick behind them was a man dressed all in black, from tunic to trousers to the patch over his left eye. Mounting the stage between his escorts, he looked out on the assemblage as if they were all his soldiers in the field. Seeing James, a smile touched the First Adviser's face.\n\t"It seems I'm not the only first adviser here, James of Krondor," Guy said, motioning for everyone to take their seats. "I am surprised Prince Arutha could spare your company." James shrugged and covered with a quick lie that seemed to satisfy all in the room, as anxious as the rest for the lecture to begin.\n\tHours passed. After a lengthy discussion of the battles at Deep Taunton and the siege of the Shamata Garrison, the First Adviser finished his lecture and dismissed his boggled students, stepping down from the podium to speak with James. A grave look was upon Guy's face as he grasped the Seigneur's shoulder.\n\t"You are lucky most of the men in this room don't know Arutha," Guy whispered, glancing at Owyn. "If they did, none of them would believe you had been sent to Romney to fetch this puny little squire. I'm am also curious to know why you are travelling in the company of a Dark Brother." Seeing the fire burning in the Adviser's good eye, James realized the old man was asking the questions in deadly earnest and that his two escorts were standing close for reasons other than show. "I'll not have Arutha betrayed."\n\tWaiting until the rest of the students had been shunted out the door, James quickly began to explain the situation, allowing Gorath to fill in the details which he only partially knew. When he mentioned the Nighthawks and Romney, the First Adviser nodded.\n\t"Prince Arutha is right to send you to Romney," Guy said. "There {f3:is} a group of Kingdom men there. I had Duke de Sevigny send them a few months ago when we heard about the guild troubles brewing there. We had suspicions the Guild of Death was involved." Grabbing up his cloak, the First Adviser nodded to his escorts to check the streets. "If anyone in the Kingdom can find the Nighthawks, it will be those men from Bas-Tyra. They've been of great help in the cause of the Kingdom over the past few years. I'll warn you, however, that they've made quite a few enemies along the way. Watch your step between here and the Black Sheep Tavern."\n\tOnce the guards had indicated that the road was clear, Guy was gone and the building's watcher shuffled them outside...
+> \tUn uomo prese il loro biglietto alla porta.\n\tScacciando il fumo dal viso, @4 fu sorpreso dal numero di giovani nobili seduti nella sala delle conferenze, quasi tutti con l'aria di chi avrebbe preferito bere birra nella taverna dall'altra parte della strada. Nonostante ciò si dimostrarono cordiali e offrirono posti a sedere a James e ai suoi compagni.\n\t"Tutti in piedi per Guy di Rillanon, Primo Consigliere del Trono del Regno delle Isole," annunciò un paggio dal fondo della sala.\n\tDopo un'attesa imbarazzante, due uomini con sopravvesti viola avanzarono ai piedi del rozzo palco e presero posizione, con espressioni severe e vigili. Subito dietro di loro c'era un uomo vestito tutto di nero, dalla tunica ai calzoni alla benda sull'occhio sinistro. Salendo sul palco tra le sue scorte, guardò l'assemblea come se fossero tutti suoi soldati sul campo. Vedendo James, il Primo Consigliere sorrise.\n\t"Sembra che io non sia l'unico primo consigliere qui, James di Krondor," disse Guy, facendo cenno a tutti di sedersi. "Mi sorprende che il Principe Arutha possa fare a meno della tua compagnia." James alzò le spalle e si coprì con una rapida bugia che sembrò soddisfare tutti i presenti, ansiosi quanto gli altri che la lezione cominciasse.\n\tPassarono le ore. Dopo una lunga discussione sulle battaglie di Deep Taunton e sull'assedio della guarnigione di Shamata, il Primo Consigliere concluse la lezione e congedò gli studenti sbalorditi, scendendo dal podio per parlare con James. Sul volto di Guy c'era un'espressione grave mentre afferrava la spalla del Seigneur.\n\t"Sei fortunato che la maggior parte degli uomini in questa sala non conosca Arutha," sussurrò Guy, guardando Owyn. "Se lo conoscessero, nessuno crederebbe che ti abbia mandato a Romney a prendere questo scudiero mingherlino. E sono curioso anche di sapere perché viaggi in compagnia di un Fratello Oscuro." Vedendo il fuoco che ardeva nell'occhio buono del Consigliere, James capì che il vecchio faceva quelle domande con mortale serietà e che le sue due scorte gli stavano vicine per motivi che non erano di facciata. "Non permetterò che Arutha sia tradito."\n\tAspettando che il resto degli studenti fosse spinto fuori dalla porta, James cominciò in fretta a spiegare la situazione, lasciando che Gorath completasse i dettagli che conosceva solo in parte. Quando nominò i Falchi Notturni e Romney, il Primo Consigliere annuì.\n\t"Il Principe Arutha fa bene a mandarvi a Romney," disse Guy. "{f3:C'è} un gruppo di uomini del Regno laggiù. Li ho fatti mandare dal Duca de Sevigny qualche mese fa, quando abbiamo sentito dei guai che covavano tra le gilde. Sospettavamo che fosse coinvolta la Gilda della Morte." Afferrando il mantello, il Primo Consigliere fece cenno alle scorte di controllare le strade. "Se qualcuno nel Regno può trovare i Falchi Notturni, sono quegli uomini di Bas-Tyra. In questi ultimi anni sono stati di grande aiuto alla causa del Regno. Vi avverto però che lungo la strada si sono fatti parecchi nemici. Attenti a dove mettete i piedi da qui alla Taverna della Pecora Nera."\n\tQuando le guardie indicarono che la strada era libera, Guy se ne andò e il custode dell'edificio li accompagnò fuori...
+
+@ 16870
+< \tThe road was rocky and rutted.\n\tStaring into the distance he saw that the road snaked its way toward an imposing fortress city. "Sar-Sargoth," @0 said. "Do you think we should go in for supplies?"
+> \tLa strada era sassosa e solcata.\n\tGuardando in lontananza, vide che la strada serpeggiava verso un'imponente città fortezza. "Sar-Sargoth," disse @0. "Pensi che dovremmo entrare a procurarci provviste?"
+
+@ 17107
+< \tThey bid Sar-Sargoth farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio a Sar-Sargoth.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 17225
+< #Sar-Sargoth#\tThough a frosty wind skirled dust around the moredhel stronghold of Sar-Sargoth, no snow or ice formed on its ancient battlements. Instead, there was only a lonely howl that whispered between a thousand pikes which fanned out in every direction from the fortress, each graced with a decapitated head.
+> #Sar-Sargoth#\tAnche se un vento gelido sollevava turbini di polvere intorno alla roccaforte moredhel di Sar-Sargoth, sui suoi antichi bastioni non si formavano né neve né ghiaccio. C'era solo un ululato solitario che sussurrava tra mille picche disposte a ventaglio in ogni direzione intorno alla fortezza, ciascuna adorna di una testa mozzata.
+
+@ 17559
+< #Commons#\tUnaware until he stepped into the room that he had been chilled, @4 was glad to have the solid oaken door of the room closed behind him. Others within seemed likewise contented as they chatted quietly among themselves, taking little notice of the new arrivals.
+> #Sala comune#\tSolo entrando nella stanza @4 si accorse di essere infreddolito, e fu contento di chiudersi alle spalle la solida porta di quercia. Anche gli altri all'interno sembravano soddisfatti mentre chiacchieravano sottovoce tra loro, badando poco ai nuovi arrivati.
+
+@ 17849
+< To the Commons.
+> Alla sala comune.
+
+@ 17884
+< To the Dungeons.
+> Alle segrete.
+
+@ 17920
+< It was a skull.\nThough he couldn't reach it directly, he shook the pike on which it was impaled and was satisfied to hear it make a faint rattle...
+> Era un teschio.\nAnche se non poteva raggiungerlo direttamente, scosse la picca su cui era infilzato e fu soddisfatto di sentirlo tintinnare debolmente...
+
+@ 18087
+< \t@4 shook the skull loose.\n\tFalling to the ground like a wine goblet tumbled from a table, it spilled its contents onto the moredhel soil. Quickly, @4 scrambled to investigate before replacing it...
+> \t@4 fece cadere il teschio.\n\tCadendo a terra come un calice di vino rovesciato da un tavolo, ne sparse il contenuto sul suolo moredhel. In fretta @4 si chinò a esaminarlo prima di rimetterlo a posto...
+
+@ 18305
+< \tThe path turned.\n\tAfter a few minutes of travelling the roadbed began a steady rise, spiralling around the base of a sheer, rock faced hill.\n\t"Sarth," @4 said. "We probably have enough time to drop in for a brief visit, and it might break up the monotony of the road. Want to take a look around?"
+> \tIl sentiero piegava.\n\tDopo qualche minuto di viaggio la strada cominciò a salire con costanza, girando a spirale intorno alla base di una collina a picco dalle pareti rocciose.\n\t"Sarth," disse @4. "Probabilmente abbiamo il tempo per una breve visita, e potrebbe spezzare la monotonia della strada. Volete dare un'occhiata in giro?"
+
+@ 18642
+< \tThey bid Sarth farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio a Sarth.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 18754
+< #Sarth#\tFrom a distance the Abbey of Ishap at Sarth had seemed a fortress, its sheer walled courtyard dominated by an ancient single story keep. But closer inspection revealed that a shop profited where once an iron monger had forged swords, delicate flowers bloomed where soldiers had once mustered.
+> #Sarth#\tDa lontano l'Abbazia di Ishap di Sarth sembrava una fortezza, il cortile dalle mura a picco dominato da un antico mastio a un solo piano. Ma più da vicino si vedeva che dove un tempo un fabbro forgiava spade ora prosperava una bottega, e che delicati fiori sbocciavano dove un tempo si radunavano i soldati.
+
+@ 19074
+< To The Library.
+> Alla biblioteca.
+
+@ 19109
+< #Library#\tA supernatural silence reigned in the vaults under Sarth, a perfect stillness which was unbroken even when a priest would accidentally let fall a book while searching the shelves or when someone would sneeze while opening a dusty volume. It was as if time itself had been frozen here, trapped between the wooden cases like pages within a book.
+> #Biblioteca#\tUn silenzio soprannaturale regnava nelle cripte sotto Sarth, un'immobilità perfetta che non si spezzava nemmeno quando un sacerdote lasciava cadere per sbaglio un libro cercando sugli scaffali, o quando qualcuno starnutiva aprendo un volume polveroso. Era come se il tempo stesso si fosse fermato lì, intrappolato tra gli scaffali di legno come le pagine di un libro.
+
+@ 19482
+< To the Temple of Ishap.
+> Al Tempio di Ishap.
+
+@ 19525
+< #Temple of Ishap#\tThe meditation chamber was Spartan and strangely cold, seeming all the colder for the heatless flame which burned in the holy censer. The only bow that had been made to adornment in the temple appeared to be the strange pattern that had been etched upon the wall.
+> #Tempio di Ishap#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+
+@ 19826
+< \t@4 squinted.\n\tNo matter how he looked at the picture, it didn't seem to represent anything in particular.
+> \t@4 strizzò gli occhi.\n\tPer quanto guardasse l'immagine, non sembrava rappresentare niente di particolare.
+
+@ 19952
+< #Stardock Annex#\tOwyn ogled as he picked through the assortment of magical items which had been laid out in the improvised store. Many of the items were marked by tags which indicated they had been sent from the Academy of Magic run by Pug of Stardock.
+> #Succursale di Stardock#\tOwyn sgranava gli occhi mentre frugava nell'assortimento di oggetti magici disposti nella bottega improvvisata. Molti oggetti avevano cartellini che indicavano che erano stati mandati dall'Accademia di Magia diretta da Pug di Stardock.
+
+@ 20224
+< To Stardock Annex.
+> Alla Succursale di Stardock.
+
+@ 20262
+< \tLight blinded @4.\n\tScreaming, he arched back from the doorway he had been about to press open and covered his eyes, as if averting some great horror. Stumbling backward into @5, he trembled in the warrior's grasp.\n\t"Magic," @4 gasped as last. "Terrible, terrible magic. It was like... like looking into a {f3:nightmare.} Someone has warded the door."\n\tReleasing his hold on the boy, @5 stared at the doorway doubtfully. "Is there anyway you can banish it?"\n\t@4 shook his head. "No, no. It is far too powerful.  We will have to find another way in if we are to enter this place."
+> \tUna luce accecò @4.\n\tUrlando, si ritrasse dalla porta che stava per spingere e si coprì gli occhi, come per evitare un grande orrore. Indietreggiando barcollante contro @5, tremava tra le braccia del guerriero.\n\t"Magia," ansimò infine @4. "Una magia terribile, terribile. Era come... come guardare dentro un {f3:incubo.} Qualcuno ha protetto la porta con un sortilegio."\n\tLasciando andare il ragazzo, @5 fissò la porta dubbioso. "C'è un modo per scacciarlo?"\n\t@4 scosse la testa. "No, no. È troppo potente. Se vogliamo entrare in questo posto dovremo trovare un'altra via."
+
+@ 20847
+< \tThe path turned.\n\tFollowing the river-like course of the small dusty road, @0 saw that it flowed around several small hills, descending eventually toward a large town. "Romney," he said. "Do you think we should go in for supplies?"
+> \tIl sentiero piegava.\n\tSeguendo il corso simile a un fiume della stradina polverosa, @0 vide che scorreva intorno a diverse collinette, scendendo infine verso una grande città. "Romney," disse. "Pensi che dovremmo entrare a procurarci provviste?"
+
+@ 21119
+< \tThey bid Romney farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio a Romney.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 21232
+< #Romney#\tKnown as the City of Guilds, Romney's cobblestone streets were {f3:knotted}{f0}, a labyrinth of closes and wynds, often leading nowhere or into blind alleys populated by disreputable looking drinking establishments. Only the dark main street called the Murky Mile seemed at all inviting to visitor's to the strange town.
+> #Romney#\tConosciuta come la Città delle Gilde, Romney aveva strade lastricate {f3:aggrovigliate}{f0}, un labirinto di vicoli e viuzze che spesso non portavano da nessuna parte o finivano in vicoli ciechi popolati da bettole dall'aria poco raccomandabile. Solo la buia via principale chiamata Miglio Torbido sembrava in qualche modo invitante per chi visitava la strana città.
+
+@ 21574
+< #The Black Sheep Tavern#\tWithin, the accommodations were humble. Several splintering tables had been jammed into the common room and arranged to accommodate perhaps twenty five men, thirty if hunger pressed them. Greasy stains covered benches and walls, evidence of wild days past.
+> #Taverna della Pecora Nera#\tDentro, l'alloggio era modesto. Diversi tavoli scheggiati erano stati stipati nella sala comune e disposti per accogliere forse venticinque uomini, trenta se la fame li spingeva. Macchie unte coprivano panche e pareti, prova di passate giornate selvagge.
+
+@ 21875
+< To the Black Sheep Tavern.
+> Alla Taverna della Pecora Nera.
+
+@ 21921
+< #Port Exchange#\tThe lay of the goods store was comfortably familiar, arranged in such a common sense fashion that it took only a few moments for @4 to locate the items which interested him.
+> #Borsa del Porto#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+
+@ 22130
+< To the Port Exchange.
+> Alla Borsa del Porto.
+
+@ 22171
+< It appears to be a well.
+> Sembra un pozzo.
+
+@ 22215
+< \tThe water was fresh.\n\tSlurping down several handfuls drawn from the well, @4 splashed his face and arms as well for good measure. When at last he felt fully refreshed, he moved away from the bucket so that @0 could do the same.
+> \tL'acqua era fresca.\n\tBevendo a grandi sorsi diverse manciate attinte dal pozzo, @4 si spruzzò anche viso e braccia per buona misura. Quando infine si sentì del tutto ristorato, si scostò dal secchio perché @0 potesse fare lo stesso.
+
+@ 22453
+< \tThe road ramped up the mountain.\n\tPausing to catch his breath, @0 motioned up the road then said, "Highcastle. Do you think we should pay a little visit?"
+> \tLa strada saliva su per la montagna.\n\tFermandosi a riprendere fiato, @0 indicò la strada in salita e disse: "Highcastle. Pensi che dovremmo fare una visitina?"
+
+@ 22648
+< \tThey bid Highcastle farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio a Highcastle.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 22765
+< #Highcastle#\tA grim reminder of the conflict between the Kingdom of the Isles and the Nations of the North, Highcastle drew its name from the heavy stone fortifications built on a tor which guarded the frontier town. To the distant north loomed Cutter's Gap, one of the few gaps in the wall of mountains known as the Teeth of the World.
+> #Highcastle#\tCupo promemoria del conflitto tra il Regno delle Isole e le Nazioni del Nord, Highcastle prendeva il nome dalle massicce fortificazioni di pietra costruite su un picco a guardia della città di frontiera. Lontano, a nord, incombeva il Cutter's Gap, uno dei pochi valichi nella muraglia di montagne nota come Denti del Mondo.
+
+@ 23121
+< #Ranger's Hall#\tDespite the fact that light was dim and pooled only in shallow corners, the mood within seemed cheerful as the tavernkeeper animatedly related tales of mischief, reaping gales of laughter from people who had most likely heard his story dozens of times.
+> #Sala dei Ranger#\tAnche se la luce era fioca e si raccoglieva solo negli angoli, l'atmosfera all'interno sembrava allegra mentre il taverniere raccontava animato storie di birbonate, strappando scrosci di risate a persone che probabilmente le avevano sentite decine di volte.
+
+@ 23409
+< To the Ranger's Hall.
+> Alla Sala dei Ranger.
+
+@ 23450
+< #The Battleworks#\tEverywhere @4 looked, polished metal gleamed. As much a temple to war as any Temple of Tith, the cramped shop offered a startling variety of weapons and armor.
+> #L'Officina di Guerra#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+
+@ 23647
+< To The Battleworks.
+> All'Officina di Guerra.
+
+@ 23686
+< To the Castle.
+> Al castello.
+
+@ 23720
+< To Cutter's Gap.
+> Al Cutter's Gap.
+
+@ 23756
+< \tRain slanted out of the sky.\n\tSquiffing through the muddy pass, @4 stared miserably at the broken remnants of a bridge which had once spanned Highcastle Gorge. Blinking rain out of his eyes, he looked to @0. "The bridge has been sabotaged," he spat. "Three days of this back to Highcastle unless you have any other ideas."\n\t@0 scowled and shook his head. "I don't know what would be {f3:gained} by turning back into the Northlands. I think it just as well the way is blocked."\n\t"I have my reasons," @4 shot back, angry that the trip had been a waste of time. "Let's head back to Highcastle..."
+> \tLa pioggia cadeva obliqua dal cielo.\n\tSciaguattando nel passo fangoso, @4 fissava infelice i resti spezzati di un ponte che un tempo attraversava la Gola di Highcastle. Sbattendo le palpebre per togliersi la pioggia dagli occhi, guardò @0. "Il ponte è stato sabotato," sputò. "Altri tre giorni così per tornare a Highcastle, a meno che tu non abbia altre idee."\n\t@0 si accigliò e scosse la testa. "Non so che cosa ci {f3:guadagneremmo} a tornare nelle Terre del Nord. Credo che sia meglio così, con la strada bloccata."\n\t"Ho le mie ragioni," ribatté @4, arrabbiato per il viaggio inutile. "Torniamo a Highcastle..."
+
+@ 24366
+< \tThe path turned.\n\tThe road before them was well travelled. @0 saw it switchback several times before climbing towards a large garrison. "Northwarden," he said. "Do you think we should go in for supplies?"
+> \tIl sentiero piegava.\n\tLa strada davanti a loro era molto battuta. @0 la vide salire a tornanti diverse volte prima di inerpicarsi verso una grande guarnigione. "Northwarden," disse. "Pensi che dovremmo entrare a procurarci provviste?"
+
+@ 24611
+< \tThey bid Northwarden farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio a Northwarden.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 24729
+< #Northwarden#\tA treacherously narrow path wound its way up to the front gates of Northwarden, Castle, scarcely wide enough to allow two men to walk abreast.
+> #Northwarden#\tUn sentiero insidiosamente stretto saliva serpeggiando fino alle porte del castello di Northwarden, largo appena quanto bastava perché due uomini camminassero affiancati.
+
+@ 24905
+< To the Great Hall
+> Alla Grande Sala
+
+@ 24942
+< #Great Hall#\tLeft as a legacy to Northwarden by a baron who cared more about leisure than practicality, the Great Hall was still maintained with a military discipline, no corner of it left unscrubbed or cluttered by the unnecessary.
+> #Grande Sala#\tLasciata in eredità a Northwarden da un barone che teneva più agli svaghi che alla praticità, la Grande Sala era ancora tenuta con disciplina militare, senza un angolo lasciato sporco o ingombro del superfluo.
+
+@ 25194
+< #The Iron Monger#\tEverywhere @4 looked, polished metal gleamed. As much a temple to war as any Temple of Tith, the cramped shop offered a startling variety of weapons and armor.
+> #Il Ferraiolo#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+
+@ 25391
+< To the Iron Monger.
+> Al Ferraiolo.
+
+@ 25430
+< \t@4 strolled into the trees.\n\tNoting a suspiciously ordered pile of leaves, he suspected that someone may have hidden something underneath.
+> \t@4 passeggiò tra gli alberi.\n\tNotando un mucchio di foglie sospettosamente ordinato, sospettò che qualcuno vi avesse nascosto qualcosa sotto.
+
+@ 25589
+< \t@4 strolled into the trees.\n\tSeeing a suspiciously ordered pile of leaves, he prodded its depths but was relieved to find that no one had left a trap behind. Still curious, he continued to burrow...
+> \t@4 passeggiò tra gli alberi.\n\tVedendo un mucchio di foglie sospettosamente ordinato, ne frugò il fondo e fu sollevato di scoprire che nessuno aveva lasciato una trappola. Ancora curioso, continuò a scavare...
+
+@ 25886
+< \tWeeds and scrub brush lined the road.\n\t"This road leads into the town of Cavall Keep," @0 said. "Do you think we should go in and have a look around?"
+> \tErbacce e sterpaglie fiancheggiavano la strada.\n\t"Questa strada porta al paese di Cavall Keep," disse @0. "Pensi che dovremmo entrare a dare un'occhiata?"
+
+@ 26077
+< \tThey bid Cavall Keep farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio a Cavall Keep.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 26195
+< #Cavall Keep#\tTucked away in the Midkemian countryside like a hidden treasure, Cavall Keep was a rustic ray of sunshine in the stony enclosure of the Kenting hills. Enclosed on all sides by a low stone wall, the sheep herding community was unpresumptuous in most respects, its only true bow to vanity being the small fountain which had been constructed in the village square.
+> #Cavall Keep#\tNascosto nella campagna di Midkemia come un tesoro segreto, Cavall Keep era un rustico raggio di sole nella cerchia pietrosa delle colline di Kenting. Chiusa su tutti i lati da un basso muro di pietra, la comunità di pastori era modesta sotto quasi tutti gli aspetti, e la sua unica vera concessione alla vanità era la piccola fontana costruita nella piazza del paese.
+
+@ 26590
+< #Duck's Head Inn#\tExcept for the drunken reeves who glanced up at them, the common room of the tavern was quiet. Only the restless shuffle of feet on the boards over their heads seemed to indicate anyone else was even conscious.
+> #Locanda della Testa d'Anatra#\tA parte i fattori ubriachi che alzarono lo sguardo su di loro, la sala comune della taverna era silenziosa. Solo lo scalpiccio irrequieto di piedi sulle assi sopra le loro teste sembrava indicare che qualcun altro fosse sveglio.
+
+@ 26838
+< To the Duck's Head Inn.
+> Alla Locanda della Testa d'Anatra.
+
+@ 26881
+< To Cavall Manor.
+> Al maniero di Cavall.
+
+@ 26917
+< #The Manor#\tSigns of recent renovations were everywhere in evidence within what had, until recently, been the Lord Mayor's domicile. The ceiling, once a low and heavy affair, had now been vaulted in imitation of the great palaces of Krondor and Salador. There was no question the Count was spending a fortune.
+> #Il maniero#\tI segni di lavori recenti erano evidenti ovunque in quella che, fino a poco prima, era stata la dimora del Sindaco. Il soffitto, un tempo basso e pesante, era stato ora alzato a volta a imitazione dei grandi palazzi di Krondor e Salador. Non c'era dubbio che il Conte stesse spendendo una fortuna.
+
+@ 27246
+< Examine the area carefully.
+> Esamina con attenzione la zona.
+
+@ 27293
+< \t@4 leaned over the well.\n\tBelow he couldn't see anything, but heard a gentle bumping below as the bucket rode on the crest of the deep water.
+> \t@4 si sporse sul pozzo.\n\tLaggiù non vedeva niente, ma sentiva un leggero urtare mentre il secchio galleggiava sull'acqua profonda.
+
+@ 27455
+< \tA sign creaked in the wind.\n\tTen golden coins were portrayed on its face, a sign obvious to anyone familiar with Midkemia's financial institutions.\n\t"It's a moneylender," @4 said. "Perhaps we should pay them a visit."
+> \tUn'insegna cigolava nel vento.\n\tVi erano raffigurate dieci monete d'oro, un segno evidente per chiunque conoscesse le istituzioni finanziarie di Midkemia.\n\t"È un prestatore di denaro," disse @4. "Forse dovremmo fargli visita."
+
+@ 27693
+< \tThe air smelled awful.\n\tNot sure he wanted to go any further, @0 followed the path before them with his eyes, but a strange mist obscured his vision. "No telling what might be waiting for us up ahead," he said, "Think we should go take a look?"
+> \tL'aria puzzava in modo orribile.\n\tNon sapendo se voleva proseguire, @0 seguì con lo sguardo il sentiero davanti a loro, ma una strana foschia gli offuscava la vista. "Non si sa che cosa potrebbe aspettarci più avanti," disse. "Pensi che dovremmo andare a dare un'occhiata?"
+
+@ 27978
+< \tThey bid Armengar farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio ad Armengar.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 28093
+< #Armengar#\tA funereal pall hung over the broken stone walls of Armengar as a thick oily smoke rose from dark cracks in ground. Scavengers thrived in the ruins, living on the artifacts they found like mushrooms supping on the decayed bones of some old, dead thing. Slowly the moredhel would reclaim their city and restore its ancient name---{f3:Sar-Isbandia.}
+> #Armengar#\tUn velo funebre gravava sulle mura di pietra spezzate di Armengar, mentre un fumo denso e oleoso saliva da crepe scure nel terreno. Gli sciacalli prosperavano tra le rovine, vivendo dei manufatti che trovavano come funghi che si nutrono delle ossa decomposte di qualche vecchia cosa morta. Lentamente i moredhel si sarebbero ripresi la loro città restituendole il suo antico nome---{f3:Sar-Isbandia.}
+
+@ 28467
+< #The Giant's Broth#\tConversation within the room halted briefly as @4 pushed his way inside the room, returning a nod from a rough looking pair of mercenaries who otherwise seemed engaged in a dispute over a lost bet.
+> #Il Brodo del Gigante#\tLa conversazione nella stanza si interruppe per un attimo mentre @4 si faceva strada all'interno, ricambiando il cenno di una coppia di mercenari dall'aria rude che per il resto sembravano impegnati in una disputa su una scommessa persa.
+
+@ 28704
+< To the Giant's Broth.
+> Al Brodo del Gigante.
+
+@ 28745
+< \t@4 investigated.\n\tPeering into the smoke filled hole, he was unable to see anything, although he was certain he smelled something like the burning of oil. For a long moment he stared into the darkness before returning to his companion.\n\t"The fires still burn underground here," he said to Owyn. "Ten years ago past, when this fortress was attacked by Murmandamus, the man who held this ancient moredhel city set it ablaze rather than see the moredhel take it again."\n\t"Do you hate him for it?" Owyn asked, seeing Gorath's pained expression.\n\tThe moredhel shook his head. "No. As much we should have done when Delekhan first raided in our villages."
+> \t@4 indagò.\n\tScrutando nella buca piena di fumo, non riuscì a vedere nulla, anche se era certo di sentire qualcosa come odore di olio bruciato. Per un lungo momento fissò l'oscurità prima di tornare dal compagno.\n\t"Qui i fuochi bruciano ancora sottoterra," disse a Owyn. "Dieci anni fa, quando questa fortezza fu attaccata da Murmandamus, l'uomo che teneva questa antica città moredhel le diede fuoco piuttosto che vederla ripresa dai moredhel."\n\t"Lo odi per questo?" chiese Owyn, vedendo l'espressione addolorata di Gorath.\n\tIl moredhel scosse la testa. "No. Avremmo dovuto fare altrettanto quando Delekhan razziò per la prima volta i nostri villaggi."
+
+@ 29404
+< To the Naphtha Mines.
+> Alle miniere di nafta.
+
+@ 29445
+< #Naphtha Caverns#\t@4 coughed.\nNearly passing out from the intense fumes within the cavern, he was only able to take a few steps inside before the light was completely obscured by oily smoke. Still, there seemed to be a small hole dug in the wall of the cavern next to the entrance which he thought he could just reach...
+> #Caverne di nafta#\t@4 tossì.\nQuasi svenendo per le esalazioni intense della caverna, riuscì a fare solo pochi passi all'interno prima che la luce fosse del tutto oscurata dal fumo oleoso. Eppure, accanto all'ingresso, nella parete della caverna sembrava esserci un piccolo buco che pensava di riuscire appena a raggiungere...
+
+@ 29785
+< \tCuriosity won him over.\n\tPushing rubble out of the way, @4 groped in the hole, hoping that someone might have left something valuable behind...
+> \tLa curiosità ebbe la meglio.\n\tSpostando i detriti, @4 frugò nel buco, sperando che qualcuno avesse lasciato qualcosa di prezioso...
+
+@ 29969
+< \t"{f3:Naphtha}{f0}", @4 coughed, feeling the sticky black substance adhering to his fingers as he grabbed a greasy bottle neck. Feeling that the fumes were beginning to get to him, he stumbled away from the hole.
+> \t"{f3:Nafta}{f0}," tossì @4, sentendo la sostanza nera e appiccicosa aderirgli alle dita mentre afferrava il collo unto di una bottiglia. Sentendo che le esalazioni cominciavano a fargli effetto, si allontanò barcollando dal buco.
+
+@ 30234
+< \tHe could feel nothing in the space beyond, leaning further and further forward to extend his reach but managing only to inhale the fumes coming from the hole. Racked by coughing fits, he stumbled away from the hole, managing to walk only with the assistance of @0.
+> \tNello spazio più in là non sentiva niente, e si sporgeva sempre più per allungare la mano, riuscendo solo a respirare le esalazioni che uscivano dal buco. Scosso da accessi di tosse, si allontanò barcollando dal buco, riuscendo a camminare solo con l'aiuto di @0.
+
+@ 30539
+< \t@4 squinted.\n\tBetween the poor natural lighting and the fact that his eyes had not completely adjusted to the darkness, he was uncertain what might or might not have been inside.
+> \t@4 strizzò gli occhi.\n\tTra la scarsa luce naturale e il fatto che i suoi occhi non si erano ancora del tutto abituati al buio, non era sicuro di che cosa potesse esserci o non esserci dentro.
+
+@ 30748
+< \t@4 squinted.\n\tBetween the poor natural lighting and the fact that his eyes had not completely adjusted to the darkness, he was uncertain what might or might not have been inside.
+> 
+
+@ 30947
+< \t@0 smelled fish.\n\t"Looks like this road will take us into the town of Silden," he said. "Think we should go in for supplies?"
+> \t@0 sentì odore di pesce.\n\t"Sembra che questa strada ci porti al paese di Silden," disse. "Pensi che dovremmo entrare a procurarci provviste?"
+
+@ 31113
+< \tThey bid Silden farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio a Silden.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 31226
+< #Silden#\tSoaked for ages in the rank perfume of fish scales and sea salt, the wharves of Silden seemed more likely a home for a race of fish men than the leather skinned sailors who trod its wooden planked docks. Traditionally the home of the less reputable, it was known for its shady transactions with the slavers of Greater Kesh.
+> #Silden#\tImpregnati da secoli del profumo rancido di squame di pesce e sale marino, i moli di Silden sembravano più adatti a una razza di uomini-pesce che ai marinai dalla pelle di cuoio che ne calcavano le banchine di assi. Da sempre rifugio della gente meno rispettabile, era nota per i suoi loschi traffici con i mercanti di schiavi del Grande Kesh.
+
+@ 31578
+< #Anchorhead Tavern#\tConversation within the room halted briefly as @4 pushed his way inside the room, returning a nod from a rough looking pair of mercenaries who otherwise seemed engaged in a dispute over a lost bet.
+> #Taverna della Testa d'Ancora#\tLa conversazione nella stanza si interruppe per un attimo mentre @4 si faceva strada all'interno, ricambiando il cenno di una coppia di mercenari dall'aria rude che per il resto sembravano impegnati in una disputa su una scommessa persa.
+
+@ 31815
+< The Anchorhead Tavern.
+> La Taverna della Testa d'Ancora.
+
+@ 31857
+< \tThe boat was at anchor.\n\tThough he could see several sailors hurrying about on deck, he was unable to find the name of the ship painted on the hull.
+> \tLa nave era all'ancora.\n\tAnche se vedeva diversi marinai affaccendarsi sul ponte, non riuscì a trovare il nome della nave dipinto sullo scafo.
+
+@ 32075
+< \t@4 shouted at the ship.\n\tAppearing at the railing of the ship, a golden haired man waved down to them, advising them to stand clear of the net that was coming over the side.\n\t"What ship is this?" @4 shouted.\n\t"The {f3:Mist Devil}{f0}, this is," the sailor replied proudly, pounding the railing with a fist. "Only ship fast enough to have slipped away from Captain Trenchard! We're readying sail for the Isle of Eortis at the moment."\n\t@4 considered for a moment. "How much for passage to the Isle?"\n\t"30 golden sovereigns," the sailor called down. "Are you interested in making the trip? If so, come on up the gangplank."
+> \t@4 gridò verso la nave.\n\tComparendo al parapetto della nave, un uomo dai capelli dorati li salutò con la mano, avvertendoli di stare lontani dalla rete che stava calando dal fianco.\n\t"Che nave è questa?" gridò @4.\n\t"Il {f3:Diavolo della Nebbia}{f0}, è questa," rispose fiero il marinaio, battendo il pugno sul parapetto. "L'unica nave tanto veloce da sfuggire al Capitano Trenchard! Ci stiamo preparando a salpare per l'Isola di Eortis."\n\t@4 rifletté un momento. "Quanto per un passaggio fino all'Isola?"\n\t"30 sovrane d'oro," gridò il marinaio. "Vi interessa fare il viaggio? Se sì, salite dalla passerella."
+
+@ 32760
+< \tThey boarded the ship.\n\tWithin minutes of weighing anchor, the {f3:Mist Devil} sped across the narrow channel which separated the Isle of Eortis from the mainland. After an eternity of the distant horizon seeming to grow no closer, they eventually docked with the help of a river pilot...
+> \tSalirono a bordo.\n\tPochi minuti dopo aver levato l'ancora, il {f3:Diavolo della Nebbia} sfrecciò attraverso lo stretto canale che separava l'Isola di Eortis dalla terraferma. Dopo un'eternità in cui l'orizzonte lontano sembrava non avvicinarsi mai, attraccarono infine con l'aiuto di un pilota fluviale...
+
+@ 33076
+< \t@4 shook his head.\n\t"Though we would like to sail with you, I regret we haven't the funds," @4 said. "Some other time perhaps."
+> \t@4 scosse la testa.\n\t"Anche se ci piacerebbe salpare con voi, purtroppo non abbiamo il denaro," disse @4. "Magari un'altra volta."
+
+@ 33224
+< \t@4 shook his head.\n\t"It is too much," @4 said. "Some other time perhaps."
+> \t@4 scosse la testa.\n\t"È troppo," disse @4. "Magari un'altra volta."
+
+@ 33318
+< \t@4 shouted at the ship.\n\tAppearing at the railing of the ship, a golden haired man waved down to them, then cupped his hands over his mouth. "Unless one of you are in need of a trip to the priestess on the Isle of Eortis, I can't help you," he shouted. "I've got to get the {f3:Mist Devil} ready for sailing out within the week. Is one of you critical ill?"\n\t"No, but..." @4 spluttered, but was cut off by the first mate.\n\t"Sorry, mates," the retreating man shouted, ringing a bell on deck. "I've got to get these swabs moving..."
+> \t@4 gridò verso la nave.\n\tComparendo al parapetto della nave, un uomo dai capelli dorati li salutò con la mano, poi si portò le mani a coppa intorno alla bocca. "A meno che uno di voi non abbia bisogno di andare dalla sacerdotessa sull'Isola di Eortis, non posso aiutarvi," gridò. "Devo preparare il {f3:Diavolo della Nebbia} a salpare entro la settimana. Qualcuno di voi è gravemente malato?"\n\t"No, ma..." balbettò @4, ma fu interrotto dal primo ufficiale.\n\t"Spiacente, compari," gridò l'uomo allontanandosi e suonando una campana sul ponte. "Devo far muovere questi mozzi..."
+
+@ 33866
+< \t@4 shouted at the ship.\n\tAppearing at the railing of the ship, a golden haired man waved down to them, then cupped his hands over his mouth. "Unless one of you are in need of a trip to the priestess on the Isle of Eortis, I can't help you," he shouted. "I've got to get the {f3:Mist Devil} ready for sailing out within the week. Is one of you critical ill?"\n\t"No, but..." @4 spluttered, but was cut off by the first mate.\n\t"Sorry, mates," the retreating man shouted, ringing a bell on deck. "I've got to get these swabs moving..."
+> 
+
+@ 34414
+< \tThey boarded the ship.\n\tWithin minutes of weighing anchor, the {f3:Mist Devil} sped across the narrow channel which separated the Isle of Eortis from the mainland. After an eternity of the distant horizon seeming to grow no closer, they eventually docked with the help of a river pilot...
+> 
+
+@ 34720
+< #Isle of Eortis#\tMysterious as the terns and plovers who made their homes in the stony cliffs of the island, the Temple of Eortis' origins were clouded in myth. Inhabited by a splinter faction of the Temple of Killian, the priestesses who took up residence on the desolate isle believed their prayers would one day summon the ancient sea god from oblivion.
+> #Isola di Eortis#\tMisteriose come le sterne e i pivieri che facevano il nido sulle scogliere dell'isola, le origini del Tempio di Eortis erano avvolte nel mito. Abitato da una fazione scissionista del Tempio di Killian, le sacerdotesse che si erano stabilite sull'isola desolata credevano che un giorno le loro preghiere avrebbero richiamato dall'oblio l'antico dio del mare.
+
+@ 35096
+< \tIncense swirled.\n\t@4 made for the heavy wooden doors which had been sealed to preserve the privacy of any ceremonies in progress. Pulling a tasseled rope which hung next to the door, he awaited the response of the door warden.
+> \tL'incenso turbinava.\n\t@4 si diresse verso le pesanti porte di legno, sigillate per proteggere la riservatezza delle cerimonie in corso. Tirando una corda con le nappe che pendeva accanto alla porta, attese la risposta del portinaio.
+
+@ 35343
+< #Temple of Eortis#\tThe meditation chamber was Spartan and strangely cold, seeming all the colder for the heatless flame which burned in the holy censer. Only the distant sounds of the ocean lapping outside gave @4 any comfort.
+> #Tempio di Eortis#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. Solo i suoni lontani dell'oceano che lambiva l'esterno davano a @4 un po' di conforto.
+
+@ 35589
+< \t@4 squinted.\n\tNo matter how he looked at the picture, it didn't seem to represent anything in particular.
+> 
+
+@ 35715
+< \tThe road before them was strange.\n\tThough @0 wasn't sure what unnerved him about it, there was something sinister about the whole area and he wasn't too sure he wanted to follow the dusty road they were on much further. "Sethanon ahead," he said. "Should we continue on and take a look around?"
+> \tLa strada davanti a loro era strana.\n\tAnche se @0 non sapeva che cosa lo inquietasse, c'era qualcosa di sinistro in tutta la zona, e non era molto sicuro di voler seguire ancora a lungo quella strada polverosa. "Più avanti c'è Sethanon," disse. "Proseguiamo e diamo un'occhiata in giro?"
+
+@ 36050
+< \tThey bid Sethanon farewell.\n\tAfter half an hour's journey, they had returned once more to the main road.
+> \tDissero addio a Sethanon.\n\tDopo mezz'ora di cammino erano tornati sulla strada principale.
+
+@ 36165
+< #Sethanon#\tAs much a fixture in the myths and legends of Midkemia as the stories of the gods told by priests in the Temples, Sethanon was nothing more now than a sad old ghost town. In passing a low brick wall which had been overgrown with ivy, they were struck by the words that had been painted there in sheep's blood: {f3:REMEMBER US.}
+> #Sethanon#\tPresente nei miti e nelle leggende di Midkemia quanto le storie degli dei narrate dai sacerdoti nei templi, Sethanon non era ora altro che una triste vecchia città fantasma. Passando accanto a un basso muro di mattoni coperto d'edera, furono colpiti dalle parole che vi erano state dipinte con sangue di pecora: {f3:RICORDATECI.}
+
+@ 36520
+< To the Ruins.
+> Alle rovine.
+
+@ 36553
+< \t@4 stared into the crevice.\n\tStanding on the rubble of Sethanon's ancestral keep, he was shaken by the sight of the thousands of moredhel bones which had been used to fill the gap into the undergrounds. However interested he was in finding out what lay below, he had no desire to burrow through the moldering bodies.
+> \t@4 fissò la fenditura.\n\tIn piedi sulle macerie dell'antico mastio di Sethanon, fu scosso alla vista delle migliaia di ossa moredhel usate per riempire il varco verso i sotterranei. Per quanto gli interessasse scoprire che cosa ci fosse sotto, non aveva alcuna voglia di scavare tra i corpi in decomposizione.
+
+@ 36880
+< \tRubble littered the ground.\n\tMoving closer, @4 tried to see what was between the cracks of the fallen stone, but was unable to tell more simply by looking.
+> \tLe macerie ingombravano il terreno.\n\tAvvicinandosi, @4 cercò di vedere che cosa ci fosse tra le crepe della pietra caduta, ma solo guardando non riusciva a capire di più.
+
+@ 37056
+< \tCuriosity got the best of him.\n\tDropping to his hands and knees, @4 began pulling the rocks aside in hopes of finding something of interest...
+> \tLa curiosità ebbe la meglio.\n\tMettendosi carponi, @4 cominciò a spostare le pietre nella speranza di trovare qualcosa di interessante...
+
+@ 37248
+< \tLocklear made a face as he shook the bars.\n\tFor all the troubles he had been through to get them all alive to Krondor, the locked palace gates simply added insult to injury. Calling out to the gatemaster angrily, he pounded the hilt of his sword against the portcullis.\n\tStirred by the racket, a young man liveried in the colors of the Krondorian Lancers strode out of his watch house and squinted at them, snapping up his bardiche which leaned against the interior wall.\n\t"Would you get this gate open, please?" Locklear said. "We have business with the Prince."\n\t"Can't help you, Seigneur," the guard replied. "The gate mechanism's broken, has been since three nights ago. Unless you and your companions have a mind of climbing the walls, there won't be any getting through here until we can find the plans for the portcullis. The castle engineer is absolutely livid."\n\tLocklear accepted the news with irritation, but knew of nothing else that could be done. "Could you go and get Prince Arutha for me then? It's a rather urgent matter."\n\tAgain the guard shook his head. "He's meeting with Pug of Stardock and some Tsurani fellow named Makala. Gave explicit instructions he wasn't to be disturbed unless the castle was burning down around their ears."\n\t"Could you at least find Seigneur James..."\n\tThe guard cut him off with a shake of his shaggy head. "Been missing for two days. No one knows quite where he's off to, but you {f3:know} how James can be."\n\tLocklear nodded. "All too well. My bump of trouble tells me he's looking for whoever sabotaged the gate."\n\t"Sabotaged?" The guard looked puzzled, as if the thought hadn't occurred to him. "Why would anyone do that?"\n\t"I'm not sure, but if the thought occurs to me, I can guarantee that it has occurred to Seigneur James." Resheathing his sword, Locklear bid the guard farewell and motioned for his companions to follow him.\n\t"I have a feeling that the only way to solve both our problems is by going through the sewers that lead beneath the city," Locklear whispered, hurrying them to the northern gate. "There is a secret passage that will lead us into the palace, and I also suspect that we may bump into Seigneur James down there as well."
+> \tLocklear fece una smorfia scuotendo le sbarre.\n\tDopo tutti i guai che aveva passato per portarli vivi a Krondor, i cancelli chiusi del palazzo erano la beffa dopo il danno. Chiamando con rabbia il guardiano della porta, picchiò l'elsa della spada contro la saracinesca.\n\tScosso dal baccano, un giovane con la livrea dei Lancieri di Krondor uscì dal suo casotto di guardia e li guardò strizzando gli occhi, afferrando l'alabarda appoggiata alla parete interna.\n\t"Potresti aprire questo cancello, per favore?" disse Locklear. "Abbiamo affari con il Principe."\n\t"Non posso aiutarvi, Seigneur," rispose la guardia. "Il meccanismo del cancello è rotto, da tre notti. A meno che voi e i vostri compagni non abbiate voglia di scalare le mura, non si passerà di qui finché non troveremo i disegni della saracinesca. L'ingegnere del castello è furioso."\n\tLocklear accolse la notizia con irritazione, ma non vedeva che altro si potesse fare. "Allora potresti andare a chiamarmi il Principe Arutha? È una faccenda piuttosto urgente."\n\tDi nuovo la guardia scosse la testa. "È a colloquio con Pug di Stardock e un tizio tsurani di nome Makala. Ha dato ordini precisi di non essere disturbato a meno che il castello non stia bruciando intorno a loro."\n\t"Potresti almeno trovare il Seigneur James..."\n\tLa guardia lo interruppe scuotendo la testa arruffata. "È sparito da due giorni. Nessuno sa bene dove sia andato, ma {f3:sapete} com'è James."\n\tLocklear annuì. "Fin troppo bene. Il mio fiuto per i guai mi dice che sta cercando chi ha sabotato il cancello."\n\t"Sabotato?" La guardia parve perplessa, come se l'idea non gli fosse venuta in mente. "Perché qualcuno dovrebbe farlo?"\n\t"Non ne sono sicuro, ma se l'idea è venuta a me, posso garantirti che è venuta anche al Seigneur James." Rinfoderando la spada, Locklear salutò la guardia e fece cenno ai compagni di seguirlo.\n\t"Ho la sensazione che l'unico modo per risolvere entrambi i problemi sia passare per le fogne che corrono sotto la città," sussurrò Locklear, guidandoli in fretta verso la porta settentrionale. "C'è un passaggio segreto che porta dentro il palazzo, e sospetto anche che laggiù potremmo imbatterci nel Seigneur James."
+
+@ 39456
+< \tThe gate was broken.\n\t"Once {f1}again{f0}," Locklear stressed, "I have a feeling that the only way to solve both our problems is by going through the sewers that lead beneath the city. There is a secret passage that will lead us into the palace, and I also suspect that we may bump into Seigneur James down there as well."
+> \tIl cancello era rotto.\n\t"Ancora una {f1}volta{f0}," insistette Locklear, "ho la sensazione che l'unico modo per risolvere entrambi i problemi sia passare per le fogne che corrono sotto la città. C'è un passaggio segreto che porta dentro il palazzo, e sospetto anche che laggiù potremmo imbatterci nel Seigneur James."
+
+@ 39783
+< \t@4 stared at @0.\n\t"After all the trouble we went through to avoid being noticed, don't you think it would be a bit stupid to stroll back through the gates," @4 fumed. "Let's get headed to Romney before we are spotted."
+> \t@4 fissò @0.\n\t"Dopo tutta la fatica che abbiamo fatto per non farci notare, non pensi che sarebbe un po' stupido ripassare tranquillamente dai cancelli?" sbottò @4. "Andiamo verso Romney prima che ci vedano."
+
+@ 40012
+< \t@4 narrowed his eyes.\n\tToo many times on the road he had discovered that nothing was what it had seemed, so it was natural he had developed an instinctive tendency to scrutinize his hosts. On this occasion, however, he found nothing out of the ordinary.
+> \t@4 socchiuse gli occhi.\n\tTroppe volte lungo la strada aveva scoperto che niente era come sembrava, ed era naturale che avesse sviluppato l'istinto di scrutare chi lo ospitava. Questa volta, però, non trovò nulla di insolito.
+
+@ 40315
+< \tA tattooed dwarf stared at them.\n\tSmiling, he revealed a mouth full of teeth which had been filed into shark- like points and his black eyes seemed just as deadly. "{f3:Sa a'kai, enconsi}{f0}," he said, speaking with a thick Keshian lilt. He motioned to a table that was nearby. "Please, gentlemen. The game awaits you."\n\tNot feeling like beginning an argument with the strange skashakan cannibal, @4 allowed himself to be escorted to a table where a deck of pokiir cards was stacked...
+> \tUn nano tatuato li fissava.\n\tSorridendo, mostrò una bocca piena di denti limati a punta come quelli di uno squalo, e i suoi occhi neri sembravano altrettanto letali. "{f3:Sa a'kai, enconsi}{f0}," disse con una spiccata cadenza keshiana. Indicò un tavolo lì vicino. "Prego, signori. La partita vi attende."\n\tNon avendo voglia di cominciare una discussione con lo strano cannibale skashakan, @4 si lasciò accompagnare a un tavolo dove era posato un mazzo di carte da pokiir...

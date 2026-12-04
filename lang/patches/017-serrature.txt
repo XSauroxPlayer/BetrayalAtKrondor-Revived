@@ -1,0 +1,305 @@
+# DIAL_Z17.DDX
+@ 1306
+> LUCE BUIO\n#\nGPVI PDFO\nLGCM DNDI\nVCEE BBGA\nBUBB CUIV\n#\nLa chiara spunta ma non cala mai.\nIl suo fratello cala ma non spunta mai.
+@ 1453
+> BOIA\n#\nPTRN\nOSII\nUOSA\nBAOU\n#\nSwollag, il famoso artigiano\nmoredhel, garantisce il suo lavoro\nfino alla fine dei tuoi giorni.
+@ 1599
+> FUOCO\n#\nBAMCO\nNUIME\nREENI\nFROSL\n#\nIl gelo della sua morte\npresto potresti piangere.\nMa anche se muore,\nnon può nascere.
+@ 1730
+> PIOGGIA\n#\nOVIGGOB\nPCOISIU\nSFMRETI\nAINPILA\n#\nLa vedi nei campi e in città,\nnon si può alzare,\nma spesso cade.
+@ 1856
+> I MORTI\n#\nI MOOAI\nA LLREO\nL TNCNN\nB UUGTM\n#\nNon provano dolore,\nné tristezza, né avidità.\nNon hanno rabbia,\nné odio, né bisogni.
+@ 2005
+> FUMO\n#\nGAPA\nEPMU\nOINO\nFUAI\n#\nFacile da vedere\nquando può salire,\nè difficile da scorgere\nse resta chiuso in una stanza.
+@ 2142
+> OCCHI\n#\nREGHP\nLOCNI\nAASTF\nOCTOL\n#\nPer quanto tu sia svelto,\ne acuta la tua vista,\nnoi, da te stesso,\nnon siamo mai visti.\nA meno che per caso\nnon ti accada\ndi vedere il nostro riflesso\nin uno specchio.
+@ 2350
+> ANELLO\n#\nFEITRC\nADALFM\nOTECLR\nTNFOCO\n#\nUn dono prezioso, questo,\neppure non ha né fine né inizio,\ne in mezzo, niente.
+@ 2481
+> OMBRA\n#\nPADGA\nOOBRE\nAMLMG\nNIFDI\n#\nIn silenzio mi segue,\ncorre se corro,\nstriscia se striscio.\nVestita di nero,\nsparisce di notte\ne torna col sole.
+@ 2672
+> GUANTI\n#\nDBFNTB\nIUAEDE\nAATMUI\nGERGIN\n#\nSecchi, barili, ceste e scodelle;\ncosa riempi a mani vuote?
+@ 2800
+> FRECCIA\n#\nFRSITIO\nGEAACGE\nBAECNPA\nOGVBITU\n#\nVola senza ali,\ncolpisce senza becco, denti\nné artigli. Non ha occhi\nnella testa appuntita,\nma uccide gli uccelli in volo.
+@ 2986
+> SCALE\n#\nLSORE\nUOACB\nSCTEO\nDIFLP\n#\nSalgono e scendono,\nma non si muovono mai...
+@ 3083
+> CANDELA\n#\nCNDPEAA\nMTNAUVN\nEAEIVRG\nAIBDILI\n#\nSi accorcia quando invecchia.\nSi spegne e fa freddo.
+@ 3204
+> VENTO\n#\nIBITE\nMERUO\nVINFI\nUFSPC\n#\nLe catene più forti non lo legano,\nfossati e bastioni non lo frenano.\nMille soldati non lo battono,\nabbatte alberi con una spinta sola.
+@ 3412
+> SANGUE\n#\nSECEUE\nAAEGIC\nGDTFDA\nUINNOO\n#\nFratelli moredhel, fatelo piovere,\nfiumi del Regno, dolore cremisi!
+@ 3528
+> FIUME\n#\nADPNI\nDCUMO\nFIVTC\nORTBE\n#\nÈ un servo instancabile,\nporta carichi per terre fangose.\nMa una cosa non gli si può imporre:\ntornare al luogo dove è nato.
+@ 3719
+> SPADA\n#\nFSMPC\nEPAIR\nUFUDA\nSGVBI\n#\nCon arguzia affilata\ne contegno appuntito,\nrisolve le dispute\nsenza un rumore.
+@ 3854
+> GHIACCIO\n#\nOIIMAALA\nAHFACVBS\nGDBEPCIO\nPVAFEPUB\n#\nAbbastanza forte da spezzare navi\ne schiacciare tetti. Eppure\ndeve temere il sole.
+@ 3974
+> ALCOL\n#\nBICIL\nCCBNN\nEVOLV\nALLOS\n#\nOggi è lì per farti inciampare,\ne domani ti tormenterà.\nMa è anche lì ad alleviare il dolore,\nquando sei perso nel lutto e nel pianto.
+@ 4183
+> DELEKHAN\n#\nBREETOEW\nFLRUSNVN\nDOLTRHPR\nAEKOKDAM\n#\nDistruggi i nemici! nessun\nEssere vivo sfuggirà\nal Leggendario nuovo re di\nqueste isole. Egli ci guiderà\nalla gloria fino a Krondor,\nHarlech sarà nostra, e\nAvremo Nuove terre per il\nnostro popolo!
+@ 4398
+> TESORO\n#\nERRIES\nTESRUG\nNAIURO\nPGMOOU\n#\nOgni Ricchezza Occultata\nEsige Mani Accorte,\nPazienza, Più Astuzia.
+@ 4540
+> BUCA\n#\nBTIO\nOAAF\nLUVU\nEFCA\n#\nTi può contenere,\nma tu non puoi contenerla.\nE più ne togli,\npiù diventa grande.
+@ 4678
+> RUGGINE\n#\nSUUDISI\nRAMGTBE\nADGUNAN\nFLNABNM\n#\nPuò trapassare l'armatura migliore\ne sbriciolare le spade al tocco.\nMa con tutto il suo potere\nnon può nuocere a un bastone.
+@ 4837
+> VITTORIA\n#\nGOSEECVA\nVLNDOAGI\nEEETTSIN\nRITCURMS\n#\nCon questa sola cosa\navrai sconfitto\nanche il nemico più forte.
+@ 4974
+> UNO A UNO\n#\nUAR A AVO\nINS B UMR\nDVO U FGS\nAPV C SNF\n#\nTre stolti si sacrificarono\nper vincere una gara, tanto tempo fa.\nSean Gunou, un ragazzo del Regno,\ndiede il sangue per primo.\nUn goblin, Acuero,\ngli strappò il cuore morente.\nNaima Nuo, sorella di Sean, vinse:\ngettò via la sua anima.
+@ 5267
+> SPINA\n#\nSNANA\nIRIAN\nAFMFU\nPPRGV\n#\nL'ha presa nel bosco e\nportata a casa nella mano\nperché non riusciva a trovarla.\nPiù la cercava, più\nla sentiva. Quando infine\nla trovò, la buttò via.
+@ 5494
+> BUCHI\n#\nBTVHI\nTUCTA\nEIGIN\nCPBET\n#\nUn barile d'acqua piovana\npesa venti libbre.\nCosa devi aggiungere\nperché ne pesi quindici?
+@ 5635
+> CAPELLI\n#\nAIPIEAU\nMBLEOCB\nCAIDINI\nESNALLR\n#\nSenza nascono gli stolti del Regno,\nma poi ne hanno in abbondanza.
+@ 5749
+> UOVA\n#\nBISO\nILDA\nUGVL\nNOIE\n#\nSalgono bianche,\nma scendono gialle e bianche.
+@ 5847
+> NIENTE\n#\nNSEOGF\nMEBNEE\nTONINL\nIIIATP\n#\nLo amiamo più della vita.\nLo temiamo più della morte.\nI ricchi ne hanno bisogno.\nI poveri ne hanno in abbondanza.
+@ 6018
+> BATTENTE\n#\nBULICNDM\nVTITESTA\nCAOCSTMC\nTOTSBGAE\n#\nNon fa domande,\nma esige molte risposte.\nNon bussare finché\nnon sei pronto a vedere\nche cosa aspetta dall'altra parte.
+@ 6201
+> CASSA\n#\nNVSSA\nEBUEU\nCAAFL\nIIICS\n#\nCRIPTA\nANIMA\nSPIRITO\nSANGUE\nALTARE\nDall'inizio potrai risolverlo.
+@ 6312
+> LATTE\n#\nFTIME\nILTAV\nCDVIF\nLAOTC\n#\nPuoi girarlo, rigirarlo e torcerlo.\nMa può girare senza muoversi.
+@ 6423
+> BARDO\n#\nBDIGO\nRGRFU\nFSSDA\nTAOUI\n#\nChi lavora quando suona,\ne suona quando lavora?
+@ 6521
+> MORIRE\n#\nMNAVEI\nIFDIOO\nEORERE\nTGGAUG\n#\nIl Principe Arutha, dall'alto castello,\nvedrà le nostre truppe senza cercarle.\nCadranno i suoi uomini, e il castello con loro,\ne allora che cosa toccherà ad Arutha?
+@ 6712
+> SILENZIO\n#\nFDSENZEO\nSCDLMNPL\nIIMALMLI\nPRLURTIN\n#\nI nomi danno potere.\nMagia per controllare.\nMa che cosa si rompe\nnominandolo?
+@ 6845
+> SBAGLIATO\n#\nCVCETONIL\nTBPTLGTNF\nSEAAVIAFO\nVNLGDALTA\n#\nLa lingua degli uomini\nsi può padroneggiare.\nMa quale parola del Regno\nsi pronuncia sempre sbagliato?
+@ 6986
+> CARTE\n#\nDDBIE\nALFMD\nCARTS\nFUDOV\n#\nPortate al tavolo.\nTagliate e servite.\nMai mangiate.
+@ 7090
+> PACE\n#\nAAAL\nPREI\nBTCE\nGOSB\n#\nVedove e orfani,\ngenitori e parenti.\nÈ turbata soprattutto\nda rivolte e guerre.
+@ 7221
+> OMBRA\n#\nOMBRG\nTOLIA\nNFSOC\nICGUO\n#\nPuò muoversi sull'acqua,\nma non sa volare.\nPuò muoversi sott'acqua,\nma resta asciutta.
+@ 7364
+> CARRO\n#\nEAMRN\nOLNVO\nCPPEV\nFTRGA\n#\nHa un timone,\nma non naviga.\nCorre,\nma non cammina.
+@ 7469
+> SEGHE\n#\nOVFSM\nUIOHG\nFUGNE\nSERGI\n#\nNon ci serve il vino,\nnon ci serve la carne.\nAbbiamo denti aguzzi,\nma non mangiamo.
+@ 7594
+> TAVOLO\n#\nOSCTET\nEAVBLU\nDFUOVR\nTUDLOO\n#\nSta in piedi mentre gli altri siedono.\nGeme quando è troppo pieno.\nHa quattro gambe, ma non corre.
+@ 7740
+> MURA\n#\nOBEV\nGUFD\nCGRA\nMIUC\n#\nPassano accanto ai cancelli\nsenza chiedere permesso.\nCorrono tutto intorno ai castelli\nsenza fare un passo.
+@ 7886
+> SOLE\n#\nAUCE\nOIMT\nMOPM\nSBLA\n#\nMai a riposo, mai fermo.\nSi muove in silenzio, di colle in colle.\nNon cammina, non corre, non trotta,\ne dove non c'è, è tutto fresco.
+@ 8073
+> NOME\n#\nIOTE\nNCMI\nOEAR\nMAPB\n#\nPassa di padre in figlio\ne si divide tra fratelli.\nLa sua importanza è indiscussa,\neppure lo usano più gli altri.
+@ 8243
+> RUMORE\n#\nPRARRU\nANMGOC\nCUTOET\nRMPTVE\n#\nChe cosa accompagna il carro\nsenza giovargli,\nma senza cui il carro non si muove?
+@ 8386
+> BARA\n#\nIPAA\nOLOO\nNFLB\nBARD\n#\nChi l'ha fatta\nnon la voleva.\nChi l'ha comprata\nnon ne aveva bisogno.\nChi l'ha usata\nnon l'ha mai vista.
+@ 8555
+> PULEDRI\n#\nNEEMDUF\nPRBTOAI\nIDLAVDU\nMUIEIRM\n#\nChe cosa ha la cavalla\nche la mucca non ha?
+@ 8647
+> FUORI\n#\nAFEME\nFUONU\nGDFBI\nNONRR\n#\nDa quale lato un levriero\nha più pelo?
+@ 8754
+> CANDELA\n#\nSCEAPUI\nCLNPUIE\nAOREELM\nDADDDAA\n#\nIl suo occhio arancio ammicca.\nLe lacrime ardenti scorrono.\nMa quale sia il suo dolore,\nnessuno mai lo saprà.
+@ 8903
+> CARRIOLA\n#\nOCNENECG\nUEARIUIR\nCNRLCOEC\nIAEFOCLA\n#\nHa due gambe,\ne questo ti confonderà:\nsolo quando riposa\ntoccano terra.
+@ 9042
+> CIPOLLA\n#\nDFGCTUO\nMIPFLFD\nCBTTBLA\nOLLODDU\n#\nHa amici saporiti\ne nemici insipidi.\nSi versano spesso lacrime per lei,\neppure non ha mai spezzato un cuore.
+@ 9213
+> RAGNO\n#\nRASOE\nDOGNS\nNSDAO\nVLILA\n#\nIn tutto il mondo nessuno è pari\na questo piccolo tessitore, la sua tela mortale\ncosì setosa e bella.
+@ 9364
+> FIATO\n#\nTGANI\nFOFTD\nERLOG\nLIDBO\n#\nLo vedi d'inverno,\nmai d'estate.\nAnche se è leggero\ncome una piuma, il moredhel più forte\ndel Nord non lo trattiene a lungo.
+@ 9566
+> IERI\n#\nPGOV\nAEGE\nIURI\nUSPT\n#\nOgni creatura al mondo l'ha visto.\nMa fino al giorno della morte non rivedrà\nmai lo stesso.
+@ 9741
+> BOTTIGLIA\n#\nENEDACOTE\nUOIGRSBSA\nBTTMVGLFU\nRERTIDCII\n#\nI soldati del Regno le somiglieranno\nquando il boia darà il suo colpo.\nPerché allora, come lei, avranno il collo,\nma niente testa in cima.
+@ 9934
+> GUANTO\n#\nDUAOAV\nEVCDNP\nMFUPCE\nGCPNTO\n#\nChe cos'è la cosa\ndalle dita lunghe\nche stringe forte\nle nostre spade mortali?
+@ 10079
+> CAVALIERE\n#\nFVVOVODNE\nIMPVLDCON\nTETANAVAP\nCADTUIERT\n#\nSei gambe, due teste,\ndue mani, un naso lungo.\nEppure usa solo quattro gambe\novunque vada.
+@ 10239
+> CARBONI\n#\nAARBOSN\nGOFEDVU\nCFTVSNI\nDIOIICE\n#\nNeri quando li compri.\nRossi quando li usi.\nGrigi quando li butti.
+@ 10349
+> SEGRETO\n#\nIMPRTTB\nSALOOLO\nBLUNECM\nAEGUVVF\n#\nÈ troppo per uno.\nÈ fatto per due.\nMa non esiste più\nquando i due diventano di più.
+@ 10503
+> FUTURO\n#\nFILUGU\nIUREFV\nELOSSS\nSGTBRO\n#\nNon è mai stato prima.\nNon è adesso.\nGli stolti lo aspettano per sempre.
+@ 10624
+> PENSIERO\n#\nMSSMRERM\nPLNICNUN\nFEAUIAIO\nLBTSBIBL\n#\nChe cosa vaga lontano\ne non può essere rinchiuso,\neppure resta in un punto?\nQuello giusto\naprirà questo forziere.
+@ 10788
+> PAGAIA\n#\nSAMTFD\nPUPLOO\nIBAGIM\nDTGABA\n#\nStretta saldamente in mano,\ncome una spada taglia a fondo.\nColpi senza sangue, tutti,\npoi balziamo in avanti.
+@ 10945
+> CHIOCCIOLA\n#\nCBDIOCUSTO\nECSMCDIDIP\nGHEPRECLPA\nVOIOMNBOLL\n#\nSenza sangue e senza ossa\nva in giro.\nEppure non lascia mai casa.
+@ 11065
+> CAMPANA\n#\nCPMECNA\nIIGPOOL\nSUCMMIF\nDADUABO\n#\nLa senti parlare,\nperché ha una lingua dura.\nMa non può respirare,\nperché non ha polmoni.
+@ 11204
+> SCARPA\n#\nFCTNDA\nEOSTIM\nSLABPC\nNVORLL\n#\nHa una lingua,\nma non parla mai.\nNon ha gambe,\nma a volte cammina.
+@ 11317
+> STUFA\n#\nSOTFD\nABUAV\nTNETA\nITGMR\n#\nLa cerchi\nquando la fame è matura.\nSta su quattro gambe\ne fuma la pipa.
+@ 11453
+> MATERASSO\n#\nMAPFERSSE\nSPUEPAPUR\nICTCUDILT\nOIMURMBCO\n#\nHa le piume\nma non vola.\nPoggia sulle gambe\nma non cammina.
+@ 11579
+> QUADRATO\n#\nEUELRATL\nQFADUFEO\nODGMOBSN\nBALCTCDC\n#\nUn passo a nord.\nDue passi a est.\nDue passi a sud.\nDue passi a ovest.\nUn passo a nord.
+@ 11753
+> NEVE\n#\nTTVI\nMEFE\nLAGF\nNFRL\n#\nVola senza ali,\ncade senza paura,\nma stretta in mani calde\npresto sparisce.
+@ 11918
+> PULCI\n#\nGUEFI\nDLMTO\nPDIIT\nMGLCP\n#\nQuando le prendi\nle butti via.\nQuando scappano\nti gratti tutto il giorno.
+@ 12051
+> CARDO\n#\nSEENM\nLARDV\nGOMEA\nCVAGO\n#\nSta sul ciglio della strada con un\nberretto viola e un mantello verde a brandelli.\nChi lo tocca, lo maledice.
+@ 12214
+> SCOPA\n#\nTUOPR\nFCFAO\nSAGME\nNPINA\n#\nPer tutta la casa\nballa con la padrona.\nEppure lavora sempre\ne non amoreggia mai.
+@ 12354
+> SENTIERO\n#\nRSNEOOAG\nEASIEDIU\nSERTAMDO\nLBUUIERB\n#\nAttraversa tutte le campagne,\nfino alle porte di casa viaggia.\nMa non lo inviti mai a entrare.
+@ 12486
+> CHIAVE\n#\nGFMAAB\nEGBBVF\nVHCVEE\nCDIEOV\n#\nAsce e spade\nnon ti aiuteranno a passare.\nMa lei e una piccola spinta basteranno.\nAlcuni per strada avrebbero\ncombattuto e presto sarebbero morti,\nse non fosse stata a portata di mano\nper farli entrare.
+@ 12704
+> ONDE\n#\nATVM\nVNGE\nMAEU\nODDF\n#\nBattono tutto il giorno,\npicchiano tutta la notte,\nnon riposano mai.
+@ 12798
+> CASCATA\n#\nIIGDIRA\nCAPABNO\nECSCSTD\nBNANAAC\n#\nQuesta vecchia corre per sempre,\nma non si muove affatto.\nNon ha polmoni né gola,\neppure lancia un possente ruggito.
+@ 12982
+> DADI\n#\nTOMI\nVMAV\nNADM\nDIOP\n#\nPuoi contarci, anche se\nqualcuno preferirebbe maledirli.\nPuoi parlar loro con dolcezza,\nanche se tutti sappiamo che è\ntutto inutile.
+@ 13158
+> CEPPI\n#\nEFRON\nCADAB\nAOASF\nOEPPI\n#\nNon hanno labbra né lingua,\neppure portali verdi alla fossa,\ne mentre muoiono li sentirai\nscoppiettare, sibilare e sputare.
+@ 13330
+> MANISCALCO\n#\nMANIIOLMAD\nTNEAVCBTPO\nNCDBERALVA\nBURFSFEECP\n#\nC'è un calzolaio nella valle.\nFa le scarpe con acciaio e chiodi.\nAnche se la sua merce dura bene,\nla gente ne vuole due paia, sempre.
+@ 13535
+> PONTE\n#\nPENEM\nEOUTT\nAVCAO\nLPPOE\n#\nQuando è robusto,\nla gente ci passa volentieri.\nQuando è sottile,\nla gente ci cammina col terrore.
+@ 13671
+> SPECCHIO\n#\nSPEBCHIM\nAOOLSRES\nVDDCDNOP\nEALVPPDO\n#\nGuardami in faccia,\nsono qualcuno.\nGuardami di schiena,\nnon sono nessuno.
+@ 13791
+> TRAPPOLE\n#\nFCEIAOBM\nTRAFCCIG\nMUFOPAAO\nSIRPVNLE\n#\nLe ossa dei morti\npossono servire a catturare i vivi.
+@ 13904
+> TROLL\n#\nARBFF\nLVOOP\nVPRIL\nTBELM\n#\nState lontani da queste orende\nbestie, ucidono le nostre femmine\ne i bambbini.
+@ 14031
+> LIBRO\n#\nLIOCI\nTFERO\nETREL\nCPBNM\n#\nÈ un viaggio il cui percorso\ndipende dalla visione di un altro\nsu dove finisce.
+@ 14153
+> LAMA\n#\nUAGA\nFVFG\nIDME\nLSIF\n#\nLieti sono i primi.\nSaggi sono i secondi.\nImmobili sono i terzi.\nFidati sono i quarti.
+@ 14315
+> CENERI\n#\nFENCDI\nNCRBUL\nCMTERT\nBGAFIM\n#\nDopo il fuoco finale\nsoffieranno i venti.\nE queste, già morte,\ncopriranno chi deve\nancora morire.
+@ 14487
+> ARANCIA\n#\nMLGNAIE\nEMFSVUA\nAUAOOSP\nORECCLO\n#\nGli uomini la strappano alla sua casa,\nne lacerano la carne,\nne bevono il dolce sangue,\npoi ne gettano via la pelle.
+@ 14644
+> GHIACCIOLO\n#\nIROECCAPAO\nEHNANBDOLN\nATIOGMIERS\nGBGULLPDUT\n#\nMi vedi spesso\nnei boschi e in città.\nCon le radici in alto,\ndevo crescere in giù.
+@ 14776
+> TOMBA\n#\nTOSDO\nEIMAS\nGLEIP\nOUUBA\n#\nUna strana casa di terra\nche porta solo disprezzo.\nEppure chi ci abita\nnon si lamenta mai.
+@ 14935
+> OCCHI\n#\nRORST\nOLMHP\nGCDEI\nEICMO\n#\nGemelli ai due lati\ndi una cresta che annusa.\nNon si vedranno mai\ndirettamente l'un l'altro.
+@ 15070
+> PIOGGIA\n#\nPNECIRG\nOMANNCU\nDISGGIA\nEROIPAS\n#\nCon spada lampeggiante e grido tonante,\ncon il buio che macchia terra e cielo,\nl'esercito avanza, pronto a morire.\nI soldati cadono in veste lucente,\nin battaglie senza via di scampo,\nse non il conforto dell'abbraccio della terra.
+@ 15334
+> STELLE\n#\nONBLVO\nVEEINL\nSOTEIE\nITUSLI\n#\nIl timone si governa\nanche di notte.\nSeguono la nostra guida\npiù che la luce.
+@ 15471
+> SELLA\n#\nSIDLA\nNOLMF\nOEPTP\nLBOSS\n#\nQuando è giù\nè più in basso della pancia del cavallo.\nQuando è su\nè più in alto della groppa del cavallo.
+@ 15629
+> SPUGNA\n#\nLEATNU\nTMUICP\nSISGVN\nEPGUOA\n#\nBuchi in cima.\nBuchi in fondo.\nBuchi nel mezzo.\nEppure tiene l'acqua.
+@ 15773
+> ROVI\n#\nPUEC\nAPUP\nROVI\nUCRE\n#\nArtigli come un gatto,\nstorti come il sibilo di un serpente.\nMetti insieme le tue ipotesi,\nnon li indovinerai.
+@ 15927
+> SETACCIO\n#\nEOLGMAMT\nMEUVTCSO\nSMRCCILI\nFATAVDIA\n#\nRotondo come una mela,\nfondo come una tazza,\ntutto il Mare Amaro\nnon lo può riempire.
+@ 16052
+> TAMBURO\n#\nSAMFTSI\nTGLOUNO\nRPELVPA\nPLPBIRE\n#\nAnche se la mia mucca è morta,\ncontinuo a batterla.\nChe baccano fa!
+@ 16174
+> BOTTONE\n#\nUOFODEO\nCTBTRAE\nSNELONL\nBATRISP\n#\nPiatto come una foglia,\ntondo come un anello,\nha due occhi\nma non vede niente.
+@ 16302
+> SCAMBIARLE\n#\nEAGMEUANME\nCCARIIRRLB\nSIEAVELOOL\nFORIBNEVVI\n#\nDue fratelli volevano fare una corsa\nper vedere chi avesse il cavallo più lento.\nPoiché nessuno voleva spronare la sua cavalla,\ncosa devono fare per essere giusti?
+@ 16533
+> NOCE\n#\nNGEA\nPPAE\nASCG\nBOIU\n#\nUna scatola sotto un albero,\ndentro della carne gustosa.\nConservata per un mese o più,\nha ancora lo stesso sapore.
+@ 16694
+> PIPA\n#\nRAAA\nPOII\nDICM\nATPT\n#\nLa sua coda è tonda e cava,\nsembra un po' masticata,\nma raramente la vedrai\nse l'altra estremità non è accesa.
+@ 16862
+> PORTA\n#\nPGDAV\nGIRCA\nUOBFO\nBTFTG\n#\nNon vive dentro una casa,\nné vive fuori.\nQuasi tutti la usano quando entrano,\ne di nuovo quando escono.
+@ 17032
+> PALO\n#\nOVCO\nPGNS\nCELL\nIAAR\n#\nAnche se più basso di uno steccato\ne più sottile di una sbarra,\npuò ancora tenere un cavallo:\nzoccoli, criniera e coda.
+@ 17200
+> LIBRO\n#\nODORA\nAEBAB\nVIEEO\nLFUFI\n#\nNon è una pianta, ma ha i fogli.\nNon è una bestia, ma ha il dorso.\nAnche se a molti non serve,\nvale più del vino.
+@ 17379
+> ARATRO\n#\nASOFFO\nTIUTRA\nMFALOI\nLRCSAD\n#\nQuattro gambe davanti, due dietro.\nLa sua armatura d'acciaio è graffiata e\nammaccata da sassi e bastoni.\nEppure fatica per aiutare a sfamare\ngli affamati.
+@ 17562
+> TORO\n#\nTRRR\nUSMB\nLOVS\nIDPO\n#\nNei campi è una cosa spaventosa,\nguardalo e scoprirai\nche ha un forcone davanti\ne una scopa dietro.
+@ 17729
+> PROMESSA\n#\nGBPMCSFA\nLEIIGESG\nOROVEAGE\nPTGODVUP\n#\nI nostri valorosi capi la manterranno.\nMa solo dopo averla fatta.
+@ 17872
+> MORTE\n#\nMSGSE\nERUAM\nUORIA\nGEETI\n#\nChe cos'è questa cosa che, se ce l'hai,\nnon la puoi più dare,\nma se ti manca, almeno per il momento,\npuoi darla a chi deve pagare?
+@ 18072
+> LITE\n#\nPTOS\nEIAU\nCUMC\nLBTE\n#\nChi ce l'ha è arrabbiato,\nchi la perde è più arrabbiato,\nchi la vince non ce l'ha più.
+@ 18221
+> MUSICA\n#\nPEITEE\nALOACA\nLUEILG\nMTSOUF\n#\nQuesta cosa meravigliosa, pur non essendo\nun'erba, può confortare i deboli\ne i morenti. Può persino servire\na radunare le truppe, o far scoppiare\na ridere o a piangere.
+@ 18435
+> BOLLA\n#\nBICLO\nUNVMA\nDBLAV\nEOEEI\n#\nQuesto globo scintillante\npuò galleggiare sull'acqua,\ne non pesa più\ndi una piuma.\nEppure, nonostante il peso, dieci\ngiganti non potrebbero\nmai sollevarla.
+@ 18628
+> CORDA\n#\nCSRBV\nIEORT\nOFFDU\nNOEAA\n#\nForza di dieci troll,\nlunga dieci troll,\nun troll la può sollevare,\nnessun troll la tiene dritta.
+@ 18770
+> OCEANO\n#\nOUEUVM\nICBONA\nUOGNCC\nDBIAGO\n#\nUn campo scintillante che arriva lontano.\nEppure non ha tracce\ne si attraversa senza sentieri.
+@ 18912
+> SCARPE\n#\nTNCGPO\nSSBROP\nACAOTE\nDLESCU\n#\nLe allacci\nprima di partire.\nE le slacci\ndopo esserti fermato.
+@ 19034
+> BUIO\n#\nBOVP\nAAIE\nDUTB\nIIEO\n#\nQuesta cosa che inghiotte\nè davvero strana.\nPiù cresce,\nmeno vedi.
+@ 19183
+> VITA\n#\nAETA\nUPOV\nVIGD\nSAIO\n#\nNon affezionarti troppo a questa cosa.\nSenza di lei non saprai nemmeno\nche se n'è andata. Ma attento, amico,\nè molto più facile perderla sul suolo del Regno.
+@ 19384
+> PARI\n#\nAMNE\nPIOL\nNAPV\nDSRI\n#\nChe cosa vedi dei tuoi\nogni giorno, mentre il nostro Capo\nli vede solo di rado?
+@ 19519
+> GLAMREDHEL\n#\nRCONCADGSR\nMMAHOOONEY\nATRMGNTARN\nSANDIBURDS\nGEIORIRQUT\nILUVASHELL\nCIESDELAAE\nKRSPMUBHBD\n#\nDove un tempo erano tre,\nora sono solo due,\nantica stirpe nostra,\nche mandammo alla rovina.
+@ 19734
+> GIACCA\n#\nBABITA\nLIPCOO\nGECBCL\nCMANAE\n#\nCollo, ma niente testa.\nBraccia, ma niente mani.\nVita, ma niente gambe.
+@ 19851
+> SEGATURA\n#\nDSGSRABP\nIEIAOPOA\nSBLDTURE\nLRDOSFPU\n#\nUn falegname lasciò del legno,\nnon volle riprenderlo.\nDove l'aveva lasciato vidi polvere,\nma della sua catasta nessuna traccia.
+@ 20029
+> CAPPIO\n#\nPGLAOO\nTAITVF\nCMPOFG\nLNRPIN\n#\nUn tempo viva, ora attorcigliata.\nLa usano moredhel e uomini\nper punire i loro simili.
+@ 20175
+> UOVA\n#\nPDIF\nUABT\nMSUI\nCOVA\n#\nNiente carne visibile,\nné sangue, né ossa,\nma col tempo\ncammineranno da sole.
+@ 20318
+> FUOCO\n#\nBOOVE\nUUUCL\nSIERI\nFVTTO\n#\nMesso in una fossa.\nChiuso dietro una grata d'acciaio.\nSorvegliato tutta la notte,\neppure si spegne.
+@ 20461
+> ECO\n#\nECB\nNEO\nOAL\nAVG\n#\nRisponde a chi chiama senza che\nglielo chiedano. Risponde in un attimo e\nparla tutte le lingue con la stessa facilità.
+@ 20616
+> ALFABETO\n#\nALFMVIIL\nNTOVBETO\nUULENMDC\nCBPAISEU\n#\nQuesta cosa meravigliosa,\nper quanto sembri assurdo,\ncontiene tutte le nostre lettere,\nma è una parola sola.
+@ 20786
+> PRETE\n#\nVRLRE\nPOEPF\nOERTT\nLAPCP\n#\nQuesto stolto del Regno ha sposato\nmolte donne. Eppure non si è mai\nsposato.
+@ 20917
+> TELO\n#\nTALS\nOLCO\nGIVI\nREAU\n#\nQuesta strana cosa sembra bagnarsi\npiù asciuga.
+@ 21025
+> BASTONE\n#\nABPUIIE\nSRSMBEG\nPEOTONO\nBAUOCAM\n#\nAnche se cieco pure lui,\nsa guidare bene i ciechi.
+@ 21129
+> GATTO\n#\nALUDI\nGETUE\nOOSSU\nLAGTO\n#\nChe cosa scende in cantina\ncon quattro zampe\ne torna con otto?
+@ 21259
+> CALMA\n#\nSGIMP\nISLLI\nCAAEA\nGRPRG\n#\nDevi conservarla.\nPerderla toccherà i tuoi fratelli,\nperché una volta persa la tua,\npresto la perderanno anche gli altri.
+@ 21435
+> MIELE\n#\nMIDNF\nIONLG\nDSERE\nNNOBM\n#\nAnche se è una ghiottoneria,\nfatto in torri a spirale,\nraramente si mangia da solo.
+@ 21564
+> ACQUA\n#\nSAQEA\nACODU\nFBPLE\nIMEUI\n#\nQuesta grande cosa si può inghiottire,\nma può anche inghiottire noi.
+@ 21686
+> FRETTA\n#\nFVAOEI\nAEESTR\nIBGTOO\nMRLRDA\n#\nDentro una casa che brucia\nè la cosa migliore da avere.\nE conviene averne molta, prima\nche il fuoco ti raggiunga.
+@ 21856
+> STANCO\n#\nOTORCL\nRAIOOP\nSUMNAO\nPNAELE\n#\nAra e zappa, mieti e semina,\nche cosa diventa presto ogni contadino?
+@ 21989
+> CONSIGLIO\n#\nIODOAIBUL\nEBNIIPLIG\nCGESVSOGO\nGTIEOGROE\n#\nTutti lo offrono.\nMa pochi lo accettano quando\nè un altro a offrirlo.
+@ 22159
+> ESTRANEO\n#\nFIPDANCO\nVOTREBEF\nISLBNTBL\nEFIIOEFV\n#\nLo inviterai in casa tua,\neppure non lo conosci.\nUna volta che lo conoscerai,\nnon sarà più questa cosa.
+@ 22345
+> LAGO\n#\nLBEO\nGSIP\nEAME\nFNGG\n#\nL'ho visto dove non è mai stato,\ne dove non poteva essere.\nEppure in questo luogo\nho visto un volto tremolante\nche mi fissava.
+@ 22520
+> SPERONI\n#\nCNCEOOI\nFPERUIO\nSEPVPNB\nUOMODAD\n#\nViaggiamo molto, eppure siamo prigionieri,\ne per giunta ben legati.\nTeniamo il passo di qualunque cavallo,\ne andiamo sempre a piedi.
+@ 22698
+> FORCA\n#\nCSDCU\nTOMPP\nFVRIA\nRMVRI\n#\nQuando la gente viene a incontrarmi,\nviene da me con passo pesante.\nChi tengo stretto,\nquando ne ho l'occasione,\nsi gira e volteggia\ne comincia a ballare.
+@ 22905
+> NEBBIA\n#\nNEEOUI\nBSGBPO\nFNFPEM\nIVBCIA\n#\nQuando arriva\ndal mare alla riva,\nvedrai venti passi,\nné meno né più.
+@ 23028
+> PIANTA\n#\nIVPPOT\nPDTNTF\nRIASIA\nVOMLDV\n#\nCresce nell'orto e nel vaso,\ndi una città mostra le strade.\nSta sotto il tuo piede,\ne a volte ti lascia in asso.
+@ 23199
+> 6478\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 1 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+@ 23340
+> 9216\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 2 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+@ 23481
+> 7702\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 3 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+@ 23622
+> 2132\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 4 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+@ 23763
+> 5052\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 5 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+@ 23903
+> 0680\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 6 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+@ 24044
+> 0194\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 7 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+@ 24185
+> 4743\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 8 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+@ 24326
+> 9995\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 9 richiede\nquesto codice,\nper raggiungere\nil tesoro.

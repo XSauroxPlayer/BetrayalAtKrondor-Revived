@@ -1,0 +1,91 @@
+# DIAL_Z30.DDX
+@ 92168
+> \tGrazie ancora per l'aiuto, Barone. Le vostre risposte ci chiariscono almeno un paio di cose...
+@ 93054
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Baron_Gabot
+@ 93213
+> \tPare che il nostro tempo per i preparativi sia finito. Due dei miei capitani da campo sono stati trovati morti in zone da cui probabilmente arriverebbe una forza d'assalto moredhel. Mi restano una compagnia di guarnigione e due compagnie da campo agli ordini di comandanti inesperti. Non è un vantaggio, in un assedio.
+@ 93546
+> \tE il Duca Martin? So che era in visita qui...
+@ 93618
+> \tÈ già sul campo con i miei esploratori. Voglio che voi due lavoriate con lui per trovare il modo di rallentare o fermare le compagnie nemiche in arrivo. I nostri esploratori stimano che i moredhel abbiano schierato circa millecinquecento uomini.
+@ 93857
+> \tAvete qui trecento uomini e un castello! È molto più di quanto serva per fermare tanti soldati...
+@ 93981
+> \tSe ci sono Falchi Notturni infiltrati tra le mie truppe, probabilmente prima che tutto questo finisca perderemo più dei capitani da campo. Per il momento dobbiamo presumere che i moredhel sappiano qualcosa che noi non sappiamo. Se riusciamo a fermarne anche solo la metà, immagino che potremo sventare qualunque piano abbiano. Allora, domande prima di cominciare?
+@ 94369
+> \tBe', tenendo conto di tutto questo, credo che probabilmente possiamo cavarcela con i nostri incarichi.
+@ 94466
+> \tEccellente. Sarò lieto di vedere te e Locklear all'opera. Patrus, tu resta con loro e aiutali in ogni modo possibile. Conosci la zona molto meglio e sei chiaro nel dare indicazioni quanto qualunque altro dei miei uomini.
+@ 94713
+> \tAllora andiamo. Torneremo a farvi rapporto più tardi, se troviamo qualcosa di importante o se ci manda il Duca Martin...
+@ 94878
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C5_Baron_Gabot
+@ 95009
+> \tAbbiamo trovato Tamney come avevate chiesto. Ci ha detto che tornerà qui il più in fretta possibile.
+@ 95141
+> \tApprezzo i vostri sforzi, ma al momento ho altro di cui preoccuparmi. Questa battaglia continua a non piacermi. Vi serve qualcosa da me?
+@ 95323
+> \tQuesta battaglia continua a non piacermi, Seigneur James. Che cosa vi serve?
+@ 95451
+> \tProbabilmente dovremmo tornare a cercare il Duca Martin. Si starà chiedendo dove siamo finiti.
+@ 95572
+> \tAllora andate con la mia benedizione, ma badate a dove siete e a quello che fate. Al momento non posso permettermi di perdere un uomo.
+@ 95709
+> \tVe ne siamo grati. Salute a voi, Barone Gabot.
+@ 95806
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C5_Baron_Gabot
+@ 96106
+> \tSentite un po', teppisti...Non sarete mica studenti---dell'Abbaye, dico? Con quelli ho avuto un sacco di grane.
+@ 96257
+> \tNo, no. Solo viaggiatori di passaggio.
+@ 96321
+> \tMmh. Questa l'ho già sentita, ma avete l'aria abbastanza onesta. Qui c'abbiamo un paio di regole. Rispettatele e sono sicuro che diventeremo subito amici. Infrangetele e vi faccio infilzare e arrostire tutti e tre.
+@ 96541
+> \tTi ascoltiamo...
+@ 96580
+> \tSpade, pugnali e roba simile restano nel fodero. Nel mio locale non tollero nessun tipo di ammazzamento, a meno che non sia necessario. Due, non ammetto animali, specie se sono bandicoot, tassi o sa-la-mandre. Finiscono nelle zuppe e mi agitano i cani, e non voglio una baraonda di latrati all'ora di cena. E per ultimo, in nessun caso e per nessun motivo dovete mai, mai usare un {f3:en passah} in questo locale.
+@ 97044
+> \tUn che? Un {f3:en passah?}
+@ 97088
+> \tBe', se non sapete nemmeno che cos'è, allora non devo preoccuparmene, no? Allora, che cosa posso fare per voi?
+@ 97260
+> \tÈ stato bello chiacchierare con te. Credo che resteremo un po' in giro a chiacchierare con qualche studente.
+@ 97382
+> \tCome vi pare. Io c'ho i piatti da lavare.
+@ 97453
+> \tGrazie ancora. Magari chiacchieriamo più tardi...
+@ 97544
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Ivan_Skaald
+@ 97816
+> \tChe cosa desiderate, signori? Posso fare qualcosa per voi?
+@ 98204
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Ivan_Skaald
+@ 98504
+> \tSpero che non siate venuti per la partita. È già finita!
+@ 98592
+> \tPartita? Che genere di partita?
+@ 98639
+> \tSiete al Viale della Regina e fate una domanda del genere? Una partita a scacchi, naturalmente. È stata meravigliosa. Jamie Tiller difendeva il suo titolo contro quel moccioso presuntuoso dell'Abbaye, Kyle Fischer. Jamie ha aperto, ha portato il pedone della regina in quarta traversa. Fischer ha aperto con il Gambetto di Abbar---quel borioso ruminante---ma Jamie ci è proprio entrato dentro con il cavaliere. Pensavo che puntasse alla regina...
+@ 99065
+> \tMa ha sacrificato la torre del re e ha preso il sacerdote...È una mossa brillante, ma ha lasciato scoperta la sua regina, no?
+@ 99212
+> \tAvete una buona testa per il gioco, Seigneur.
+@ 99279
+> \tAl Principe piace giocare, ma non sempre abbiamo una scacchiera a portata di mano. Una volta imparato a giocare a mente, la scacchiera diventa quasi superflua. Devo ammettere che è più difficile all'inizio della partita. Ci sono più pezzi da tenere a mente.
+@ 99518
+> \tÈ comunque divertente da guardare, però. È per questo che esiste il Viale della Regina. Magari vi racconto il resto della partita davanti a una birra, sempre che offriate voi, signori. Che cosa vi porto oggi?
+@ 100030
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Ivan_Skaald
+@ 100302
+> \tDatemi una gomitata nelle costole quando volete sentire il resto della partita. Che spettacolo corroborante. Allora, che cosa vi porto?
+@ 100780
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Ivan_Skaald
+@ 101080
+> \tDitemi un po'. Che cosa ha fatto Malac's Cross per meritarsi l'Abbaye Ishap? Abbiamo fatto qualche torto grave al Re perché ci scaricasse in mezzo un carro intero di piccoli spalaletame irrispettosi, fastidiosi ed egocentrici? Che c'è adesso?
+@ 101369
+> \tDeduco che gli studenti dell'Abbaye Ishap ti diano dei grattacapi.
+@ 101457
+> \tNo. Il cane del vicino che ti scava le begonie e ti fa la pipì sul gradino di casa, quello è un grattacapo. No, quello che l'Abbaye e i suoi benedetti studenti mi hanno dato è un'ulcera che pizzica e una testa piena di capelli grigi!
+@ 101682
+> \tStrano. Penserei che gli studenti fossero ottimi clienti.

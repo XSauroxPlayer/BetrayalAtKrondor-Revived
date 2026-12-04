@@ -1,0 +1,81 @@
+# DIAL_Z15.DDX
+@ 1194
+> Il banco degli acquisti.
+@ 1237
+> Torna sulla strada.
+@ 1276
+> Lascia questo locale.
+@ 1321
+> \tEsamina con attenzione la zona.
+@ 1369
+> \tIl liuto era vecchio.\n\tA giudicare dall'aspetto, probabilmente era stato spaccato sulla testa di un menestrello errante per un'esibizione deludente.
+@ 1526
+> \tL'avventore ricambiò lo sguardo di @4.\n\tAnche se sembrava improbabile prendersi una coltellata nella pancia per due chiacchiere, nelle taverne aveva visto succedere cose più strane.
+@ 1715
+> \tIl colonnato era quello tipico.\n\tCome quasi tutti i luoghi di culto di Midkemia, l'esterno del tempio era privo di qualunque ornamento che potesse essere portato via da ladri di passaggio. "Mi piacerebbe proprio sapere perché i sacerdoti che progettano questi templi non ritengono opportuno far sapere a qualcuno quale dio o dea vi si adori," brontolò @4. "Un'insegna sarebbe {f1}davvero chiedere troppo?"
+@ 2135
+> \t@4 sbadigliò.\n\t"Sembra che da qui si vada alle camere da letto," disse.
+@ 2231
+> \tLe finestre dell'edificio erano malridotte.\n\t"Scommetto quello che vuoi che è una taverna," disse @4. "Non si spende molto per le finestre quando bisogna cambiarle spesso."
+@ 2400
+> \tAl banco delle riparazioni.
+@ 2443
+> \t@4 osservò attentamente la persona.\n\t"A occhio è un locandiere," sussurrò a @0, indicando l'anello di chiavi assortite che faceva girare. "Questo posto potrebbe offrire un riposo più piacevole della terra sassosa che abbiamo visto tanto spesso ultimamente."
+@ 2713
+> \t@4 studiò l'oste.\n\tAnche se dall'aspetto non poteva dirlo con certezza, non vedeva alcun motivo immediato per non fidarsi di quella persona.
+@ 2858
+> \t@4 studiò la cameriera.\n\tAnche se dall'aspetto non poteva dirlo con certezza, non vedeva alcun motivo immediato per non fidarsi di quella persona.
+@ 3003
+> \tIl sentiero piegava.\n\t@4 studiò la strada davanti a loro e la vide serpeggiare in lontananza come un serpente gigante, prima di scendere infine verso una grande città. "LaMut," disse @0. "Pensi che dovremmo entrare a procurarci provviste?"
+@ 3251
+> \tDissero addio a LaMut.\n\tDopo mezz'ora di cammino tornarono sulla strada principale.
+@ 3359
+> #LaMut#\tPer molti versi la città sembrava creata durante una sbornia: rozze baracche naniche si accalcavano contro delicate botteghe elfiche, mentre bizzarre taverne tsurani spuntavano tra file di abitazioni in stile del Regno. Un cartello fuori dalla porta della città riassumeva bene la cosa: Tutti quelli che visitano LaMut sono uguali, perché a LaMut tutto è ugualmente strano.
+@ 3712
+> La Locanda della Ruota Blu.
+@ 3751
+> #Locanda della Ruota Blu#\tSenza dubbio la taverna più nuova della città, la Ruota Blu era tranquilla, quasi sonnolenta in confronto agli altri locali di LaMut. Dentro, avventori dalla pelle scura sbattevano sul banco sovrane guadagnate a fatica in cambio delle importazioni esclusive della Ruota Blu dal lontano Impero di Tsuranuanni.
+@ 4068
+> La Bottega del Frecciaio.
+@ 4108
+> #Bottega del Frecciaio#\tLa Bottega del Frecciaio era stata costruita secondo il gusto elfico. Dentro e fuori, quasi nulla era stato usato in modo che si potesse definire volgare, e di certo niente era soltanto decorativo. Lungo le pareti, l'assortimento di frecce e altri articoli per arcieri era esposto con cura, e ogni cosa sembrava esattamente al suo posto.
+@ 4490
+> La Guarnigione di LaMut.
+@ 4532
+> @4 fissò l'acqua.\nTutto sommato la corrente del fiume di LaMut sembrava normale, anche se gli venne il pensiero che sotto il letto del fiume potesse esserci sepolto qualcosa.
+@ 4724
+> \tI pesci si sparpagliarono.\n\tImmergendo la mano nel fiume freddo, @4 frugò negli spazi sotto i ciottoli muschiosi del letto del fiume, spiegando da sopra la spalla: "Ho sentito una filastrocca che dice che gettare monete nel fiume di LaMut porta fortuna. Non credo che saremo maledetti se condividiamo un po' di quella fortuna..."
+@ 5036
+> \tIl sentiero piegava.\n\tDopo qualche minuto di viaggio la strada cominciò a scendere verso il mare, passando infine tra due cancelli di ferro ed entrando nella maestosa capitale del principato.\n\t"Krondor," disse @4 con un sospiro che pareva esprimere sollievo e preoccupazione insieme. "Se ci hanno mandato contro degli assassini, scommetto che ci aspetteranno in agguato tra qui e il palazzo. Che ne dici, Gorath? Entriamo adesso o no?"
+@ 5514
+> \tDissero addio a Krondor.\n\tDopo mezz'ora di cammino tornarono sulla strada principale.
+@ 5624
+> #Krondor#\tI gabbiani volteggiavano nel cielo sopra la capitale del Reame Occidentale, tracciando cerchi audaci intorno ai parapetti del palazzo e sfiorando gli stendardi del Principe che sventolavano nella brezza salmastra. Più in basso, la gente di Krondor badava poco a quello spettacolo maestoso, affaccendata nei propri affari.
+@ 5970
+> Al palazzo.
+@ 6004
+> \tIl guardiano della porta li fece entrare.\n\tAnnunciando il piccolo gruppo, li scortò dentro il recinto del palazzo di Krondor...
+@ 6147
+> #Palazzo#\tLa maestosità del palazzo era impressionante, e strappava a tutti sguardi di ammirato stupore mentre attraversavano una sala dopo l'altra, saloni dei banchetti, sale di ricevimento e infine una palestra dai colori vivaci, prima di entrare nella sala del trono del Principe di Krondor.
+@ 6450
+> \tLa stanza era angusta.\n\t"Locky, Locky, Locky," borbottò @4, guardando gli effetti personali del Seigneur ammucchiati alla rinfusa. "Sarai anche un ottimo spadaccino, ma il tuo senso dell'ordine lascia molto a desiderare."
+@ 6702
+> \tAlle stanze di Locklear.
+@ 6746
+> \tPotevano essere visti.\n\t@4 fermò il gruppo per riflettere. "Non diamo a Delekhan più aiuto del necessario. Se usciamo dalla porta principale del palazzo, tanto vale avere dei trombettieri davanti ad annunciarlo a tutto il Regno delle Isole. Le fogne sono probabilmente la scelta migliore."
+@ 7079
+> #Locanda del Pappagallo Arcobaleno#\tSolo entrando nella stanza @4 si accorse di essere infreddolito, e fu contento di chiudersi alle spalle la solida porta di quercia. Anche gli altri all'interno sembravano soddisfatti mentre chiacchieravano sottovoce tra loro, badando poco ai nuovi arrivati.
+@ 7382
+> Alla Locanda del Pappagallo Arcobaleno.
+@ 7428
+> Al Santuario di Astalon.
+@ 7473
+> #Santuario di Astalon#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. Altrove nella cappella sembrava che un coro di sacerdoti stesse provando i suoi inni.
+@ 7740
+> Alle fogne.
+@ 7774
+> \t@4 fece strada nella discesa.\n\tDue volte per poco non mise un piede in fallo nella scalata insidiosa, ma infine arrivarono sani e salvi su uno sperone di roccia proprio sotto la porta settentrionale.
+@ 7950
+> #Porta delle fogne#\tTroppo spessa per consentire di forzarla con decisione, la porta era stata probabilmente messa sull'ingresso delle fogne per evitare che i miasmi offendessero i visitatori che passavano dalla porta settentrionale.
+@ 8157
+> \tC'era qualcosa di nascosto nella buca?

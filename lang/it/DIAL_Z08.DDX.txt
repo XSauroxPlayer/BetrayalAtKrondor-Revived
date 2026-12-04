@@ -1,0 +1,25 @@
+# DIAL_Z08.DDX
+
+@ 29
+< \tGorath halted.\n\tBlinking slowly, he put a hand over his stomach, then looked towards his confused looking companion...
+> \tGorath si fermò.\n\tSbattendo lentamente le palpebre, si portò una mano allo stomaco, poi guardò il compagno, che pareva confuso...
+
+@ 178
+< \tHold for a moment, Owyn. I wish to speak to you.
+> \tAspetta un momento, Owyn. Voglio parlarti.
+
+@ 247
+< \tWhy? What is it?
+> \tPerché? Che c'è?
+
+@ 284
+< \tI merely wished to prepare you for things that may transpire before we reach Elvandar. There are {f3:magics} ---things ancient--- which have kept the moredhel from crossing into the forests of the eledhel, but I feel those things have been awakened. I may have some {f3:difficulty} in completing our journey.
+> \tVolevo solo prepararti a ciò che potrebbe accadere prima di raggiungere Elvandar. Ci sono {f3:magie} ---cose antiche--- che hanno impedito ai moredhel di entrare nelle foreste degli eledhel, ma sento che quelle cose si sono risvegliate. Potrei avere qualche {f3:difficoltà} a portare a termine il nostro viaggio.
+
+@ 605
+< \tDifficulty...What do you mean?
+> \tDifficoltà...Che cosa vuoi dire?
+
+@ 656
+< \tIt was not my intent to alarm you. Only to reassure you that no matter what may happen between here and Elvandar, I have come to consider you a friend.
+> \tNon volevo allarmarti. Solo rassicurarti che, qualunque cosa accada da qui a Elvandar, ormai ti considero un amico.

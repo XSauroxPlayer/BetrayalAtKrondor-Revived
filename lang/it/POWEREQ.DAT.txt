@@ -1,0 +1,9 @@
+# POWEREQ.DAT
+
+@ 0
+< OK
+> OK
+
+@ 3
+< Default
+> Predefinito

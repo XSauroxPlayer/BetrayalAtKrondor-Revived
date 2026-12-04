@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 102595
+> \tUna volta qualcuno mi ha detto che qualche ammaccatura nell'armatura può essere perfino utile. Qualcosa sul fatto che fermano i colpi che di solito scivolerebbero sulla superficie fino alle giunture? A pensarci, immagino che abbia un certo senso. \n\tForse sarebbe una buona idea fare armature che abbiano già delle bozze, delle sfaccettature! Se le avesse già incorporate, allora l'armatura... \n\tAvete già finito?
+@ 103014
+> \tSì, finito. Vedrai che la tua armatura è nelle migliori condizioni possibili, ragazzo, anche se oserei dire che avresti imparato molto di più se avessi passato più tempo ad ascoltare e meno a parlare.
+@ 103266
+> \tMi dispiace, ma non abbiamo abbastanza con noi per coprire la spesa.
+@ 103345
+> \tBe', nun troverete un altro armaiolo abile quanto me col martello. Quando avrete tempo e soldi, io sarò in giro da queste parti. Ho un bel po' di commissioni da sbrigare, adesso che il Cadal è stato riaperto.
+@ 103612
+> \tVi dispiace se prima controlliamo i prezzi degli altri?
+@ 103693
+> \tSuppongo che sia un vostro diritto, ma io sono il migliore che ci sia da questa parte delle Grey Towers. Peggio per voi se un moredhel vi pianta la spada nelle budella fino all'elsa.
+@ 104084
+> \tMi sorprende che siate riusciti a sopravvivere da soli con i moredhel che fanno scorrerie oltre i vostri confini. Come vi siete salvati?
+@ 104219
+> \tI moredhel possono fare poco male agli eledhel dentro Elvandar, e sarebbero sciocchi a provarci. Ci vorrebbe una forza di volontà straordinaria perché un moredhel entri nella foresta con intenzioni malvagie, e una volontà ancora più straordinaria per sopravvivere a un simile tentativo. Fa parte della magia che protegge la nostra casa.
+@ 104548
+> \tE Gorath? Lui non ha avuto problemi a entrare nella foresta.
+@ 104635
+> \tNon l'hai detto al ragazzo?
+@ 104682
+> \tIl mio ritorno non lo riguarda. Ha una sua missione da compiere.
+@ 104777
+> \tRitorno? Vuoi dire che sei già stato qui?
+@ 104842
+> \tCapirai certe cose più tardi, se gli eventi si svolgeranno come immagino. C'è però ancora la questione della tua sopravvivenza. Anche se nostro cugino Gorath si muove con grande grazia, tu non hai il piede così sicuro. Per la tua parte nel mio salvataggio, vorrei insegnarti a muoverti come gli elfi.
+@ 105163
+> \tE Gorath?
+@ 105202
+> \tNon è un'usanza tra la nostra gente, ma se lo desideri... gli insegnerò ciò che so sull'uso della balestra. \n\tVieni. Non possiamo dedicarci molto tempo.
+@ 105363
+> \tCalin attendeva.\n\tSeduto a gambe incrociate sul terreno, osservava con gli occhi socchiusi Owyn che si avvicinava da un fitto boschetto. Anche se si muoveva ancora con poca grazia, in poco tempo aveva fatto notevoli progressi.\n\t"Mi muovo come un elfo, adesso?" chiese Owyn, con un'espressione di impaziente attesa sul viso.\n\t"Non proverei ancora ad avvicinarmi di soppiatto al Signore della Guerra, ma sì, hai imparato qualcosa," rispose l'elfo. "Perché non fai il giro e riprovi? Mentre ti avvicinavi facevi ancora frusciare le foglie."\n\tQuando il ragazzo se ne fu andato, Calin spostò lo sguardo per studiare i progressi di Gorath con la balestra. Anche se era evidente che il moredhel era capace di fare gran danno con quell'arma, la sua concentrazione era altrove.\n\t"Mi dicono che il richiamo può essere doloroso se uno non è sicuro dei propri sentimenti," disse Calin. "Non devi sopportare il dolore. Ti accoglieremo chiunque o qualunque cosa tu possa essere stato per noi in passato."\n\tGorath annuì senza guardare l'elfo, lo sguardo fisso davanti a sé mentre riprendeva la mira con mani tremanti e tirava nel sottobosco.\n\t"Ehi!" gridò Owyn in lontananza. Riattraversando il sottobosco con fracasso, rientrò nella radura. "Potresti stare un po' più attento a dove tiri con quel coso? L'ultimo colpo è passato fin troppo vicino."\n\tAlzandosi in piedi, Calin scosse la testa. "Allora è ora che le lezioni finiscano."
+@ 106869
+> \tUna cosa bella del viaggiare sottoterra: almeno ci sono meno probabilità che qualcosa ci piombi addosso dall'alto. Con tutte queste viverne in volo, mi aspetto quasi che ne spunti una dal nulla ogni volta che giro la testa.
+@ 107121
+> \tPotresti scoprire di non essere poi così entusiasta dell'antica rovina, una volta attraversata. Noi la usiamo poco.
+@ 107260
+> \tTi prego, dimmi che non è infestata da un Brak Nurr o da qualcosa di altrettanto ripugnante...
+@ 107364
+> \tInfestata? Una descrizione interessante, ma non nel senso che pensi. Nessuno di sangue elfico può percorrere facilmente i suoi corridoi senza una certa dose di terrore.
+@ 107541
+> \tÈ dei Valheru, allora.
+@ 107589
+> \tIl Signore della Guerra ci assicura che nessuna della loro antica essenza può toccarci qui, ma la malvagità che pervade quel luogo non si può liquidare facilmente. Non siamo stati però così sciocchi da lasciarla aperta a chiunque desideri semplicemente entrarci. C'è un pericolo troppo grande che lì ci sia qualcosa di non ancora scoperto che sfugge al nostro controllo. Solo pochi elfi hanno una chiave che apre le sue porte.
+@ 108001
+> \tE allora come faremo a entrare?
+@ 108055
+> \tDarò a Gorath la chiave che porto. Non serve altro.
+@ 108141
+> \tCosì semplice?
+@ 108180
+> \tNon c'è niente di semplice. La forza di volontà che è servita a Gorath anche solo per avvicinarsi tanto a Elvandar è enorme. Se la ragione per cui è qui non fosse della massima importanza, sarebbe fuggito da questa foresta molto tempo fa. \n\tMi fido di lui.
+@ 108518
+> \tCome avete tenuto a bada le viverne? Avrei pensato che così tante avrebbero potuto radere al suolo Elvandar col fuoco.
+@ 108662
+> \tPer fortuna gli incantesimi che i moredhel usano per controllarle non sono troppo forti né troppo complicati. Anche con le poche conoscenze di magia che ho, Tathar è riuscito a insegnarmi una formula che le respinge.
+@ 108904
+> \tSembra che potrebbe tornare utile. Se hai tempo, pensi di potermela insegnare?
+@ 109018
+> \tPuoi avere il rotolo che ho studiato. Non credo che mi servirà più, anche se ti avverto che ogni volta che lanci l'incantesimo dovrai trovare un uovo di una di quelle bestie. Tathar ha cercato di spiegarmi il principio, ma ho fatto fatica a seguirne le complessità.
+@ 109373
+> \tQual è la via più rapida per Elvandar?
+@ 109445
+> \tSe si trattasse solo di quale via sia la più breve, ti suggerirei di prendere il ponte settentrionale, ma i miei esploratori mi dicono che le viverne si posano in gran numero da quelle parti. Sarebbe molto meno pericoloso andare al ponte più a occidente e da lì attraversare le radure del sonno, anche se potresti avere qualche difficoltà con quelle. Da lì, va' dritto a nord finché non raggiungi il Corno Grigio. Lì troverai l'ingresso di un'antica rovina sotterranea. Una volta uscito, sarai vicinissimo al cuore stesso di Elvandar.
+@ 110103
+> \tHai detto che potremmo avere qualche difficoltà con le radure del sonno?
+@ 110193
+> \tSono una delle difese naturali di Elvandar. Chi ci entra si sente d'un tratto molto assonnato e dorme per giorni di fila. Molti muoiono nel sonno per mancanza di nutrimento.
+@ 110396
+> \tEfficaci, anche se non selettive. Immagino che ci sia un modo per attraversarle...
+@ 110492
+> \tNon sarebbe pratico vivere in una casa senza porta. Anche se le dimensioni delle radure variano, quando ti avvicini proverai una leggera sensazione di smarrimento.\n\tC'{f1}è{f0}, però, un sentiero poco noto che può portarti sano e salvo attraverso di esse. Le radure corrono parallele a una catena di montagne a sud-ovest di qui, a nord della biforcazione del fiume. Sono difficili da attraversare, ma puoi aggirarle. Se vai alla biforcazione del fiume e poi resti vicino alle montagne a nord, le radure non {f1}dovrebbero darti fastidio.
+@ 111184
+> \tCom'è stata l'attività nemica nella regione? Segni di aumento?
+@ 111280
+> \tPossiamo almeno confermare i timori del Principe Arutha che i moredhel progettino un attacco. Alcuni dei miei esploratori si sono infiltrati a Raglam e hanno scoperto una catapulta e diverse macchine d'assedio in costruzione. Un buon numero di mercenari queghiani è già arrivato in paese, anche se nessuno sa ancora dove verranno mandati. Pare che i moredhel del posto abbiano deciso di aspettare e vedere come va la battaglia prima di impegnarsi con le forze d'attacco di Delekhan.
+@ 111755
+> \tGorath ce l'ha detto. Pare che la corsa contro Sethanon abbia lasciato l'amaro in bocca ai clan moredhel, e questo Delekhan non ha la lingua d'argento di Murmandamus. Ha dovuto costringere con la forza diversi clan a unirsi a lui, anche se alcuni dei clan più grandi hanno giurato di negargli il loro appoggio finché Delekhan non avrà dato prova di sé.
+@ 112105
+> \tNon mi preoccupano tanto i queghiani in battaglia quanto la possibilità che i moredhel si inventino qualcosa di inaspettato. Si dice che Delekhan abbia una cerchia di consiglieri noti come i Sei, maghi di qualche ordine. Non mi piace l'idea di scontrarmi con qualcuno dei trucchi che Murmandamus usò durante la battaglia che distrusse Armengar. Il Duca Martin me ne ha parlato, anche se mi risulta che fosse assente prima che cominciasse l'assalto finale...
+@ 112592
+> \tIl Duca Martin è qui?
+@ 112633
+> \tÈ arrivato in visita di cortesia poco prima del tuo amico. Io ero il Maestro di Caccia di Carse quando lui lavorava ancora per il Duca di Crydee, ed è stato lui a raccomandarmi per questo incarico dopo la morte del Barone Rossol. Quando il tuo amico è arrivato da Krondor con la notizia di un altro possibile attacco, ha deciso di restare e di aiutare come poteva qui finché il Principe Arutha non gli darà altre istruzioni. In questo momento lui e il Seigneur Locklear guidano una piccola spedizione di ricognizione sulle colline alte.
+@ 113120
+> \tE questo problema della magia? Ingaggerai dei maghi?
+@ 113211
+> \tTempo fa ho capito la saggezza del Duca Borric nell'avere Kulgan e Pug nel suo ducato. È stata una delle prime cose che ho fatto quando ho assunto il comando qui. Visto che per qualche motivo qui si sentiva a disagio, Patrus è via a lavorare su qualche suo trucco per contrastare la magia moredhel.
+@ 113582
+> \tDove possiamo trovare il Duca Martin? È da qualche parte nel castello?
+@ 113664
+> \tGli ho chiesto di restare abbastanza vicino al castello perché le mie guardie potessero trovarlo in caso d'emergenza. Dovrai cercarlo tu. Già che ci sei, forse puoi anche scoprire che fine ha fatto il nostro menestrello, Tamney.
+@ 113926
+> \tPotrebbe aver lasciato il castello. I menestrelli non sono noti per la loro resistenza durante le grandi battaglie.
+@ 114046
+> \tSe restasse assente, sarebbe un danno per il morale degli uomini. Voglio che tu lo trovi e usi qualunque mezzo a tua disposizione per riportarlo qui, anche se dovessi riportarlo in catene e con un sacco legato sulla testa. Con la battaglia ormai vicina, non voglio che niente divida gli uomini.
+@ 114419
+> \tChi comanda le tue guardie qui? Mi interesserebbe parlargli.
+@ 114519
+> \tLe mie guardie sono al lavoro. Se vuoi parlare con le guardie, posso farti fare un turno di guardia, Seigneur. Altrimenti, non voglio che i loro turni vengano scombinati. Devo far mettere al tenente Aaron il tuo nome per il turno di notte?

@@ -1,0 +1,153 @@
+# DIAL_Z03.DDX
+
+@ 242
+< \tMist floated in the pass.\n\t"This road leads to Krondor and the west," @4 said, "though I believe it also forks to the north and leads through the Dimwood forest. Which way do you think would be best?"
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada porta a Krondor e all'ovest," disse @4, "ma credo che si biforchi anche verso nord e attraversi la foresta del Dimwood. Quale via pensi che sia la migliore?"
+
+@ 483
+< \tThe trip was {f3:dull.}\n\tWith only the occasional cold draft to chill their bones as they moved through the pass, it was a relief to finally feel the more temperate winds typical to the southern coastal reaches of the Kingdom...
+> \tIl viaggio fu {f3:noioso.}\n\tCon solo qualche raro spiffero freddo a gelare loro le ossa mentre attraversavano il passo, fu un sollievo sentire finalmente i venti più miti tipici delle coste meridionali del Regno...
+
+@ 748
+< \tThey moved north.\n\tFor days they moved in mist, the moisture soaking into their clothes and chilling them by night. When at last the mountains sloped downward, the fog lifted and they found themselves standing at the edge of a great wood...
+> \tAndarono verso nord.\n\tPer giorni camminarono nella nebbia, con l'umidità che inzuppava gli abiti e li gelava di notte. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+
+@ 1029
+< \tThey turned back.\n\tIn a few moments they were back on the main road.
+> 
+
+@ 1118
+< KEEP OUT!
+> VIETATO L'INGRESSO!
+
+@ 1147
+< Sloop
+> Sloop
+
+@ 1172
+< Romney
+> Romney
+
+@ 1198
+< The name on the signpost had long worn away.
+> Il nome sul cartello è stato cancellato dal tempo.
+
+@ 1262
+< Lyton
+> Lyton
+
+@ 1287
+< {f3:Malac's Dragon} - \nTurn to the south.
+> {f3:Malac's Dragon} - \nSvoltare a sud.
+
+@ 1345
+< North Trail
+> Sentiero Nord
+
+@ 1376
+< Food and Lodging
+> Vitto e alloggio
+
+@ 1412
+< Darkmoor
+> Darkmoor
+
+@ 1440
+< Temple of Ruthia
+> Tempio di Ruthia
+
+@ 1476
+< Malac's Cross
+> Malac's Cross
+
+@ 1509
+< Leighton Dink\n"No longer can he hate his name."
+> 
+
+@ 1576
+< Penny May\n"Or maybe she won't."
+> Penny May\n"O forse no."
+
+@ 1627
+< Kevyn Pathan\n"Got too close to his work."
+> Kevyn Pathan\n"Si avvicinò troppo al suo lavoro."
+
+@ 1688
+< Dulcima Daggens\n"Mother's womb to earthen tomb."
+> Dulcima Daggens\n"Dal grembo materno alla tomba di terra."
+
+@ 1756
+< Vaness Marlin\n"Couldn't rest in life..."
+> Vaness Marlin\n"In vita non trovò riposo..."
+
+@ 1816
+< Randall Deigh\n"His death has enriched our lives."
+> Randall Deigh\n"La sua morte ha arricchito le nostre vite."
+
+@ 1885
+< Daniel Velecamp\n"Pore pore Danny. Had a bad spell."
+> Daniel Velecamp\n"Povero povero Danny. Un incantesimo gli andò storto."
+
+@ 1956
+< Wayland M. Wasserman\n"Hated everything."
+> Wayland M. Wasserman\n"Odiava tutto."
+
+@ 2016
+< Keisha\n"The traveler's friend."
+> Keisha\n"L'amica del viandante."
+
+@ 2067
+< Mason Moorcamp\n"Had a nasty Alement."
+> Mason Moorcamp\n"Il suo male? La birra."
+
+@ 2124
+< Jalice Riggens\n"Mother. Wife. Lover."
+> Jalice Riggens\n"Madre. Moglie. Amante."
+
+@ 2181
+< Ulandra Maggard\n"Lost her mind before her life."
+> Ulandra Maggard\n"Perse la ragione prima della vita."
+
+@ 2249
+< Lewece Champetier\n"Loved her Kings."
+> Lewece Champetier\n"Amava i suoi Re."
+
+@ 2305
+< Warren Gunther\n"Greatfully Dead."
+> Warren Gunther\n"Grato fino alla morte."
+
+@ 2358
+< J.R. Halbhuber\n"Death by association."
+> J.R. Halbhuber\n"Morto per associazione."
+
+@ 2435
+< \tSince we've come this far north, Gorath, I want to go on up to Cavall Keep.
+> \tVisto che siamo arrivati così a nord, Gorath, voglio salire fino a Cavall Keep.
+
+@ 2531
+< \tPrince Arutha seemed to think that finding this Pug was of importance...
+> \tIl Principe Arutha sembrava ritenere importante trovare questo Pug...
+
+@ 2624
+< \tIt {f3:is} important, but at the same time, we aren't far from there and I need to find out if Ugyne and my uncle are all right.
+> \tÈ {f3:importante}, ma intanto non siamo lontani da lì e devo scoprire se Ugyne e mio zio stanno bene.
+
+@ 2769
+< \tWhy would they not be?
+> \tPerché non dovrebbero?
+
+@ 2812
+< \tWe were captured by moredhel who had penetrated into the Kingdom as far south as Cavall Keep. Since they took us, how can I be certain they didn't ride into Cavall Keep and burn it all to the ground? Maybe Navon du Sandau's Nighthawk friends didn't appreciate their little ring being broken up and decided to take it out on the local count. I've been thinking about it since we escaped from Sar-Sargoth and it's something I just need to know...
+> \tSiamo stati catturati da moredhel che erano penetrati nel Regno fino a sud di Cavall Keep. Visto che hanno preso noi, come posso essere sicuro che non siano piombati su Cavall Keep e non l'abbiano rasa al suolo? Magari gli amici Falchi Notturni di Navon du Sandau non hanno gradito che il loro piccolo giro fosse smantellato e se la sono presa con il conte del posto. Ci penso da quando siamo fuggiti da Sar-Sargoth, ed è una cosa che devo sapere...
+
+@ 3277
+< \tI don't wish to sound indifferent to the fate of your kin, but I think there are rather more important issues to concentrate on. If the Kingdom falls to Delekhan and his supporters, I can {f3:guarantee} your relatives will find their deaths early. I will go wherever you lead, Owyn, but I think you should think with your head rather than your heart...
+> \tNon voglio sembrare indifferente alla sorte dei tuoi parenti, ma credo che ci siano questioni ben più importanti su cui concentrarsi. Se il Regno cade in mano a Delekhan e ai suoi seguaci, ti {f3:garantisco} che i tuoi parenti moriranno presto. Andrò ovunque mi guiderai, Owyn, ma credo che dovresti ragionare con la testa più che con il cuore...
+
+@ 3636
+< \tThe acolyte stopped.\n\t"I... do not fully understand," he started. "A disturbance surrounding Malac's Cross precludes any teleporting there. I am sorry, but from {f3:this} end there is nothing {f3:I} can do."
+> \tL'accolito si fermò.\n\t"Io... non capisco bene," cominciò. "Un disturbo intorno a Malac's Cross impedisce qualunque teletrasporto fin là. Mi dispiace, ma da {f3:questa} parte non c'è nulla che {f3:io} possa fare."
+
+@ 3856
+< \t@4 motioned for some assistance.\n\t"Regretfully, until our problems with the Pantathians are resolved," responded an acolyte, "we will not be able to perform to {f3:any} service, except for vital healings. The Abbot can explain further..."
+> \t@4 chiese aiuto con un cenno.\n\t"Purtroppo, finché i nostri problemi con i Pantathiani non saranno risolti," rispose un accolito, "non potremo offrire {f3:alcun} servizio, tranne le guarigioni indispensabili. L'Abate può spiegarvi meglio..."

@@ -1,0 +1,845 @@
+# DIAL_Z16.DDX
+
+@ 1506
+< \tGorath seemed distant.\n\tThough the moredhel warrior didn't appear grieved about killing the assassin that had followed them from the Northlands, his eyes had a baleful look in them that seemed something between hatred and rage. Several times he glanced back at the corpse that lay behind them in the dust, his thoughts unguessable from his expression...
+> \tGorath sembrava assente.\n\tAnche se il guerriero moredhel non pareva addolorato per aver ucciso l'assassino che li aveva seguiti dalle Terre del Nord, nei suoi occhi c'era uno sguardo torvo, qualcosa tra l'odio e la rabbia. Più volte si voltò a guardare il cadavere che giaceva dietro di loro nella polvere, i pensieri indecifrabili sul suo volto...
+
+@ 1890
+< \tDo you wish to bury him? We could do that.
+> \tVuoi seppellirlo? Potremmo farlo.
+
+@ 1963
+< \tIt is not our way. I simply am somewhat disturbed that he should come after me. He was...a {f3:kinsman.} There are other things that trouble me as well...\n\tDelekhan's assistants are slow but not altogether stupid. Another like Haseth and you'll only have my {f3:corpse} to drag before your Prince Arutha.
+> \tNon è nostra usanza. Mi turba soltanto che sia venuto a cercare me. Era...un {f3:consanguineo.} Ci sono anche altre cose che mi preoccupano...\n\tGli scagnozzi di Delekhan sono lenti, ma non del tutto stupidi. Un altro come Haseth e avrai soltanto il mio {f3:cadavere} da trascinare davanti al tuo Principe Arutha.
+
+@ 2280
+< \tSorry, you don't get off that easy. As long as you are under my command you are forbidden to die, moredhel. I've gone to far too much trouble keeping you alive to bury you now.\n\tIt's time that we took the chains off of you. It'll be far easier for you to defend yourself if your hands are free to swing a sword again.
+> \tMi dispiace, non te la cavi così facilmente. Finché sei ai miei ordini ti è proibito morire, moredhel. Mi sono dato fin troppo da fare per tenerti in vita, per seppellirti adesso.\n\tÈ ora di toglierti le catene. Ti sarà molto più facile difenderti se avrai di nuovo le mani libere per brandire una spada.
+
+@ 2618
+< \tYou're not just going to set him free are you? I thought you said he was your prisoner.
+> \tNon vorrai liberarlo così, vero? Credevo avessi detto che era tuo prigioniero.
+
+@ 2726
+< \tHe is my prisoner, Owyn, but the circumstances are terribly complicated. Even if he chose to sneak off, he'd be lucky to make it to the next town alive. This is the third such assassin we've run into since we left the Northlands and I have a feeling that more will be waiting for us. He will be much safer with me and I with him.
+> \tÈ mio prigioniero, Owyn, ma la situazione è terribilmente complicata. Anche se decidesse di svignarsela, sarebbe fortunato ad arrivare vivo alla prossima città. È il terzo assassino di questo genere che incontriamo da quando abbiamo lasciato le Terre del Nord, e ho la sensazione che altri ci stiano aspettando. Lui sarà molto più al sicuro con me, e io con lui.
+
+@ 3076
+< \tAs the boy would be. If he were to whisper the wrong word in the wrong ear, he could easily be the death of us.
+> \tCome lo sarebbe il ragazzo. Se sussurrasse la parola sbagliata all'orecchio sbagliato, potrebbe facilmente essere la nostra morte.
+
+@ 3208
+< \tMe? Who am I going to talk to? I'm not even heading in the same direction.
+> \tIo? E con chi dovrei parlare? Non vado nemmeno nella vostra direzione.
+
+@ 3303
+< \tIt wouldn't be a matter of who you talked to, Owyn. There will be ears listening for word of a moredhel travelling with a noble. Damnation. I should have thought about this when you entered camp...\n\tFor the time being, you're my squire. Once we arrive safely at the palace, you'll be free to go your own way.
+> \tNon sarebbe questione di con chi parli, Owyn. Ci saranno orecchie in ascolto, pronte a cogliere voci di un moredhel che viaggia con un nobile. Maledizione. Avrei dovuto pensarci quando sei entrato nell'accampamento...\n\tPer il momento sei il mio scudiero. Una volta arrivati sani e salvi a palazzo, sarai libero di andare per la tua strada.
+
+@ 3632
+< \tBut I have pressing business in Tiburn...
+> \tMa ho affari urgenti a Tiburn...
+
+@ 3694
+< \tThis is not a subject of debate! {f3:We must get to Krondor.} My mission is of critical importance and I don't have time to improvise an easy solution. The only other possible option would be to slit your throat and leave you dying. I have absolutely no desire to do that. Now let's get moving before Delekhan's assassins catch our scent again. They'll likely come looking when Haseth doesn't return from his mission.
+> \tNon se ne discute! {f3:Dobbiamo arrivare a Krondor.} La mia missione è di importanza vitale e non ho tempo di improvvisare una soluzione comoda. L'unica altra possibilità sarebbe tagliarti la gola e lasciarti morire. Non ne ho la minima voglia. Ora muoviamoci, prima che gli assassini di Delekhan ritrovino le nostre tracce. Verranno probabilmente a cercarci quando Haseth non tornerà dalla sua missione.
+
+@ 4122
+< \t...Gorath leapt forward, his chains writhing between his wrists like metallic vipers.
+> \t...Gorath balzò in avanti, le catene che si torcevano tra i suoi polsi come vipere di metallo.
+
+@ 4228
+< #Gorath#\n\tGet out from underfoot, Owyn! Assassin in the camp!
+> #Gorath#\n\tLevati di mezzo, Owyn! C'è un assassino nell'accampamento!
+
+@ 4309
+< #Gorath#\n\tDo not struggle so, Haseth. I wish to keep you alive.
+> #Gorath#\n\tNon dibatterti così, Haseth. Voglio tenerti in vita.
+
+@ 4392
+< #Gorath#\n\tBut be glad I do {f3:not.} The goddess of death will show you greater mercy.
+> #Gorath#\n\tMa sii lieto che io {f3:non} lo faccia. La dea della morte ti mostrerà più pietà.
+
+@ 4494
+< #Arutha#\n\tAs glad as I am at the sight of you safely home again, Locklear, I can't say that my nose is as well pleased. I thought we had broken you and Seigneur James of clambering round in the sewers.
+> #Arutha#\n\tPer quanto sia felice di vederti di nuovo a casa sano e salvo, Locklear, non posso dire che il mio naso sia altrettanto contento. Credevo di avervi tolto il vizio, a te e al Seigneur James, di arrampicarvi nelle fogne.
+
+@ 4715
+< #Locklear#\n\tYou know the way of old habits, highness. We encountered a bit of trouble with the gates and so I chose a more expedient though somewhat more disagreeable path. It came to a happy end, however. James told us to send word that he is well and would see you in the morning.
+> #Locklear#\n\tSapete come sono le vecchie abitudini, Altezza. Abbiamo avuto qualche guaio alle porte, così ho scelto una via più rapida, anche se un po' più sgradevole. Ma è finita bene. James ci ha detto di farvi sapere che sta bene e che vi vedrà domattina.
+
+@ 5017
+< #Arutha#\n\tIncurable sewer rats, the both of you. I shall have to order that each of you be accompanied by a score of washing maidens to keep you presentable enough for court. Welcome home, Locky.
+> #Arutha#\n\tTopi di fogna incurabili, tutti e due. Dovrò ordinare che ciascuno di voi sia accompagnato da una ventina di lavandaie, per tenervi abbastanza presentabili per la corte. Bentornato, Locky.
+
+@ 5232
+< #Locklear#\n\tThank you. As happy as I am to be here, I'm afraid I come with bad news from the Northlands.
+> #Locklear#\n\tGrazie. Per quanto sia felice di essere qui, temo di portare cattive notizie dalle Terre del Nord.
+
+@ 5356
+< #Arutha#\n\tI expected as much. With the false Nighthawks prowling my streets above and below it can only mean the moredhel are up to their old mischief. What do you know?
+> #Arutha#\n\tMe lo aspettavo. Con i falsi Falchi Notturni che si aggirano per le mie strade, sopra e sotto, può solo significare che i moredhel sono tornati ai loro vecchi intrighi. Che cosa sai?
+
+@ 5545
+< \tMotioning to Gorath, Locklear introduced the former moredhel chieftain with a wave. Slowly, Gorath lowered his hood. The gasps and startled reactions of those crowding the hall helped mask the stealthy entrance of a second moredhel in the chamber; this one armed with a longbow!
+> \tCon un cenno verso Gorath, Locklear presentò l'ex capotribù moredhel. Lentamente, Gorath abbassò il cappuccio. Le esclamazioni e i sussulti di chi affollava la sala aiutarono a coprire l'ingresso furtivo di un secondo moredhel nella stanza; questo era armato di arco lungo!
+
+@ 5844
+< #Pug#\n{f3:Assassin! Get down!}
+> #Pug#\n{f3:Un assassino! Giù!}
+
+@ 5892
+< #Arutha#\n\tWhat I must or must not do will not be dictated by a dissident moredhel! If not for Locklear's good faith in you, I would have had your head staked on a pole and paraded up and down the low quarters of Krondor once I saw you!
+> #Arutha#\n\tCiò che devo o non devo fare non me lo detterà un moredhel dissidente! Se non fosse per la fiducia che Locklear ha in te, appena ti ho visto ti avrei fatto infilzare la testa su un palo e portare in giro per i quartieri bassi di Krondor!
+
+@ 6147
+< #Gorath#\n\tWhat evidence? I bear the humiliation of betraying my vow as a moredhel and the indignity of surrendering to a sworn enemy...
+> #Gorath#\n\tQuali prove? Porto l'umiliazione di aver tradito il mio giuramento di moredhel e l'onta di essermi arreso a un nemico giurato...
+
+@ 6302
+< #Makala#\n\tWhy betray Delekhan to the Kingdom of the Isles? Of what benefit to you is it to snare him?
+> #Makala#\n\tPerché tradire Delekhan per il Regno delle Isole? Che vantaggio ne hai a farlo cadere in trappola?
+
+@ 6423
+< #Gorath#\n\tHe is leader in name only. However bitter a draught Delekhan may be for your kith and kin to drink, magician, his rule is black poison in the gullets of me and mine. Already he enslaves my cousins and rapes the land.
+> #Gorath#\n\tÈ capo solo di nome. Per quanto amaro sia il calice che Delekhan offre alla tua gente, mago, il suo dominio è veleno nero nella gola mia e dei miei. Già riduce in schiavitù i miei cugini e saccheggia la terra.
+
+@ 6669
+< #Arutha#\n\tWhere would you have me send my troops? If indeed he intends a strike against one of our northernmost possessions, which castle shall I garrison for the attack? Highcastle? Ironpass? Northwarden? If I am to fight a war, by my teeth tell me where would you have me fight it!
+> #Arutha#\n\tDove vorresti che mandassi le mie truppe? Se davvero intende colpire uno dei nostri possedimenti più a nord, quale castello devo presidiare contro l'attacco? Highcastle? Ironpass? Northwarden? Se devo combattere una guerra, per i miei denti, dimmi dove vorresti che la combattessi!
+
+@ 6972
+< #Gorath#\n\tWould that I could tell you! Delekhan holds in good confidence only a handful of cowering dogs and, among them, only a few are privy to his war plans. His private councils are restricted to choice individuals, his advisers Narab and Nago, his mistress Liallan, his son Moraeulf and---Nighthawks!
+> #Gorath#\n\tVorrei poterlo dire! Delekhan si fida solo di una manciata di cani striscianti, e fra loro pochi conoscono i suoi piani di guerra. Al suo consiglio privato siedono solo pochi eletti: i consiglieri Narab e Nago, la sua compagna Liallan, suo figlio Moraeulf e---i Falchi Notturni!
+
+@ 7297
+< #Arutha#\n\tHe keeps foul company that leader of yours...
+> #Arutha#\n\tFrequenta brutta gente, quel tuo capo...
+
+@ 7372
+< #Gorath#\n\tYour highness, if you give me leave, I believe I can find the evidence of Delekhan's intent. I will need someone to accompany me to Romney and supplies for my journey and a small parcel of gold.
+> #Gorath#\n\tAltezza, se me lo permetti, credo di poter trovare le prove delle intenzioni di Delekhan. Mi serviranno qualcuno che mi accompagni a Romney, provviste per il viaggio e un po' d'oro.
+
+@ 7596
+< #Arutha#\n\tRomney? What do you think you can find in a provincial river town in the heart of the Kingdom?
+> #Arutha#\n\tRomney? Che cosa pensi di trovare in una cittadina di fiume di provincia, nel cuore del Regno?
+
+@ 7720
+< #Gorath#\n\tI aim to catch a bird in flight. Of late Delekhan has emptied a good deal of his treasury to revive the service of the Nighthawks. In exchange he has demanded tactical information about Kingdom holdings...
+> #Gorath#\n\tVoglio catturare un uccello in volo. Di recente Delekhan ha svuotato buona parte del suo tesoro per riprendere al suo servizio i Falchi Notturni. In cambio ha preteso informazioni tattiche sui possedimenti del Regno...
+
+@ 7955
+< #Pug#\n\tHe's turned the Guild of Assassins into a guild of spies?
+> #Pug#\n\tHa trasformato la Gilda degli Assassini in una gilda di spie?
+
+@ 8039
+< #Gorath#\n\tOnly for a time. Although the payments have been left in various hidden locales, the messengers were always sent to a rendezvous in Romney. If I go there, I may be able to intercept information concerning a forthcoming attack. Would such evidence suffice?
+> #Gorath#\n\tSolo per un po'. Anche se i pagamenti sono stati lasciati in vari nascondigli, i messaggeri venivano sempre mandati a un appuntamento a Romney. Se vado là, forse potrò intercettare informazioni su un attacco imminente. Prove simili basterebbero?
+
+@ 8324
+< #Arutha#\n\tPerhaps.\n\tDamn me but I don't trust you Gorath. How do I know that this isn't a plot of yours? We can weigh the evidence to our hearts content and your cousins could be slitting the throats of my serfs as we sit dawdling...
+> #Arutha#\n\tForse.\n\tChe io sia dannato, ma non mi fido di te, Gorath. Come faccio a sapere che non è un tuo complotto? Possiamo soppesare le prove quanto ci pare, e intanto i tuoi cugini potrebbero tagliare la gola ai miei servi mentre noi perdiamo tempo qui seduti...
+
+@ 8577
+< #Arutha#\n\tI have been tolerant while I listened to your vague speculations based on incidental half-heard conversations, but how am I to believe what you say? What evidence have you laid before this council to prove what Delekhan intends to do?
+> #Arutha#\n\tSono stato paziente ad ascoltare le tue vaghe congetture, basate su conversazioni casuali e sentite a metà, ma come posso credere a quello che dici? Quali prove hai portato davanti a questo consiglio per dimostrare che cosa intende fare Delekhan?
+
+@ 8841
+< #Gorath#\n\tBloody his nose, Prince of Krondor. Blunt his swords and the unified tribes will cast him down in wrath. Let him cross your Northern border, however, and ten other clans will join their strength to his and the legacy of Murmandamus will be but a spark next to his glory.
+> #Gorath#\n\tFagli sanguinare il naso, Principe di Krondor. Spunta le sue spade e le tribù unite lo rovesceranno con furia. Ma lasciagli varcare il tuo confine settentrionale, e altri dieci clan uniranno la loro forza alla sua, e l'eredità di Murmandamus sarà solo una scintilla accanto alla sua gloria.
+
+@ 9141
+< #Arutha#\n\tGo to Romney, but you will provide for yourself. If this is part of some secret moredhel scheme, I'll not look the fool before the world. Pug, unroll the map for me...
+> #Arutha#\n\tVa' pure a Romney, ma provvederai da solo a te stesso. Se fa parte di qualche piano segreto dei moredhel, non farò la figura dello stolto davanti al mondo. Pug, srotolami la mappa...
+
+@ 9338
+< #Arutha#\n\tAs I see it, Delekhan could have only two potential targets for attack into the Kingdom: {f3:Highcastle...}
+> #Arutha#\n\tA mio avviso, Delekhan può avere solo due possibili bersagli per un attacco al Regno: {f3:Highcastle...}
+
+@ 9471
+< #Arutha#\n\t...and {f3:Northwarden.}
+> #Arutha#\n\t...e {f3:Northwarden.}
+
+@ 9521
+< #Arutha#\n\tHis fortress at {f3:Sar-Sargoth} is three hundred miles to the North and I doubt he has the resources to defend a line that long.
+> #Arutha#\n\tLa sua fortezza di {f3:Sar-Sargoth} è trecento miglia a nord e dubito che abbia le risorse per difendere una linea così lunga.
+
+@ 9676
+< #Arutha#\n\tSo an attack at Northwarden seems unlikely.
+> #Arutha#\n\tQuindi un attacco a Northwarden sembra improbabile.
+
+@ 9749
+< #Pug#\n\tLeaving {f3:Highcastle...}
+> #Pug#\n\tResta {f3:Highcastle...}
+
+@ 9798
+< #Arutha#\n\tWhich is a viable alternative, but neither target seems to have an obvious goal. I know you are no field strategist and you hate to become involved in state matters but I should like you to delay your return to your home at Stardock for a while. I feel...ill at ease.
+> #Arutha#\n\tChe è un'alternativa possibile, ma nessuno dei due bersagli sembra avere uno scopo evidente. So che non sei uno stratega e che detesti immischiarti negli affari di stato, ma vorrei che rimandassi per un po' il ritorno a casa tua a Stardock. Mi sento...a disagio.
+
+@ 10095
+< #Pug#\n\tYou are not alone in that. I too have sensed something unusual in the air, but I won't ascribe it to anything as dire as magic. More likely we suffer from bad soup.
+> #Pug#\n\tNon sei il solo. Anch'io ho avvertito qualcosa di insolito nell'aria, ma non lo attribuirei a qualcosa di grave come la magia. È più probabile che ci abbia fatto male la zuppa.
+
+@ 10286
+< #Arutha#\n\tFeelings aside, I will call up the militia reserves from {f3:Malac's Cross, Darkmoor,} and {f3:Lyton} and join them to a detachment of the Krondorian Lancers just outside of the Dimwood.
+> #Arutha#\n\tSensazioni a parte, richiamerò le riserve della milizia da {f3:Malac's Cross, Darkmoor} e {f3:Lyton} e le unirò a un distaccamento dei Lancieri di Krondor appena fuori dal Dimwood.
+
+@ 10496
+< #Arutha#\nJames will send word to me there.
+> #Arutha#\nJames mi manderà notizie là.
+
+@ 10558
+< #Pug#\n\tWhat of the garrison?
+> #Pug#\n\tE la guarnigione?
+
+@ 10606
+< #Arutha#\n\tIt will remain in place. I have considered the option of a full push south and it seems unlikely, but I will give Delekhan nothing. Our agreement remains.
+> #Arutha#\n\tResterà dov'è. Ho considerato la possibilità di un'avanzata in forze verso sud e mi sembra improbabile, ma a Delekhan non concederò nulla. Il nostro accordo resta valido.
+
+@ 10790
+< #Arutha#\n\tNow we wait. Gods help Gorath if he betrays us to the moredhel.
+> #Arutha#\n\tOra aspettiamo. Che gli dei aiutino Gorath, se ci tradisce con i moredhel.
+
+@ 10883
+< #Arutha#\n\tAs I see it, Delekhan could have only two potential targets for attack into the Kingdom: {f3:Highcastle...}
+> 
+
+@ 11016
+< #Arutha#\n\t...and {f3:Northwarden.}
+> 
+
+@ 11066
+< #Arutha#\n\tHis fortress at {f3:Sar-Sargoth} is three hundred miles to the North and I doubt he has the resources to defend a line that long.
+> 
+
+@ 11221
+< #Arutha#\n\tFeelings aside, I will call up the militia reserves from {f3:Malac's Cross, Darkmoor,} and {f3:Lyton} and join them to a detachment of the Krondorian Lancers just outside of the Dimwood.
+> 
+
+@ 11431
+< \tEven as they threw the door open, James bit back the impulse to vomit. Kingdom soldiers lay scattered about the room, each lying in his own coagulating pool of blood. Nowhere did there appear to be anyone untouched by murderous hands...
+> \tProprio mentre spalancavano la porta, James dovette trattenere un conato di vomito. Soldati del Regno giacevano sparsi per la stanza, ciascuno nella propria pozza di sangue rappreso. Non sembrava esserci nessuno risparmiato da mani assassine...
+
+@ 11688
+< #James#\n\tI have had it with your mysterious half-answers, moredhel! Now for the sake of your continued good health, I want to hear some explanations fast why you were here in Romney a six-month before you made your appearance at the Inclindel Pass.
+> #James#\n\tNe ho abbastanza delle tue misteriose mezze risposte, moredhel! Ora, per il bene della tua salute, voglio sentire in fretta qualche spiegazione sul perché eri qui a Romney sei mesi prima di comparire al Passo di Inclindel.
+
+@ 11956
+< #Gorath#\n\tThe only explanation Seigneur is that you are mistaken. I have {f3:never} been south of the Inclindel...
+> #Gorath#\n\tL'unica spiegazione, Seigneur, è che ti sbagli. Non sono {f3:mai} stato a sud dell'Inclindel...
+
+@ 12086
+< #James#\n\tWhile we carried the dead from the Black Sheep Tavern, a tavern boy informed me that a man answering to your description called on three unwholesomes dressed in black, all of whom wore the trademark silver rings of the Nighthawks. He heard them refer to the moredhel as {f3:Gorath!}
+> #James#\n\tMentre portavamo fuori i morti dalla Taverna della Pecora Nera, un garzone mi ha detto che un uomo che corrisponde alla tua descrizione si è incontrato con tre loschi figuri vestiti di nero, tutti con i caratteristici anelli d'argento dei Falchi Notturni. Li ha sentiti chiamare il moredhel {f3:Gorath!}
+
+@ 12393
+< #James#\n\tIt seems that this moredhel paid a sizeable sum of money to those Nighthawks before departing, enough perhaps to arrange the death of a company of the King's soldiers?
+> #James#\n\tSembra che questo moredhel abbia pagato una bella somma a quei Falchi Notturni prima di andarsene, abbastanza forse da far uccidere una compagnia di soldati del Re?
+
+@ 12589
+< #Gorath#\n\tHe may well have paid a king's death, but I know nothing of it. I realize it may impress little upon you but Gorath is a passing {f1}common name in the Northlands and oft as not your Kingdom fellow folk have mistaken {f1}me for an elf! The barkeeper was likely deceived by enemies of mine.
+> #Gorath#\n\tAvrà anche pagato la morte di un re, ma io non ne so nulla. Capisco che ti dica poco, ma Gorath è un nome {f1}comune nelle Terre del Nord, e spesso la tua gente del Regno ha scambiato {f1}me per un elfo! L'oste è stato probabilmente ingannato da miei nemici.
+
+@ 12902
+< #Gorath#\n\tIf I had cause to mislead you or your Prince, I would have found a far less convoluted means of confusing the royal sanity. Look elsewhere for your enemies, James. While we may not be friends, I mean you no harm.
+> #Gorath#\n\tSe avessi motivo di ingannare te o il tuo Principe, avrei trovato un modo molto meno contorto per confondere il senno reale. Cerca altrove i tuoi nemici, James. Forse non siamo amici, ma non ti voglio alcun male.
+
+@ 13144
+< #James#\n\tI shall look where I wish until you are no longer my responsibility.
+> #James#\n\tCercherò dove mi pare, finché non sarai più sotto la mia responsabilità.
+
+@ 13241
+< #James#\n\tWe may not be able to strike at the Nighthawk stronghold, but if we can locate it, we may still be able to get inside and find the information Prince Arutha needs.
+> #James#\n\tForse non possiamo colpire la roccaforte dei Falchi Notturni, ma se riusciamo a trovarla potremmo comunque entrare e scoprire le informazioni che servono al Principe Arutha.
+
+@ 13433
+< #Gorath#\n\tThe Nighthawks will shun Romney for a time. However bold they may be in their murderous nights, they flee when daylight breaks.
+> #Gorath#\n\tI Falchi Notturni staranno alla larga da Romney per un po'. Per quanto siano audaci nelle loro notti assassine, fuggono quando spunta il giorno.
+
+@ 13590
+< #James#\n\tNo one walks without leaving footprints and these men are no different. However skilled they may be at assassination, they have never been any good at covering their tracks. Let me see those things you found in the tavern.
+> #James#\n\tNessuno cammina senza lasciare impronte, e questi uomini non fanno eccezione. Per quanto siano abili ad assassinare, non sono mai stati bravi a coprire le proprie tracce. Fammi vedere le cose che hai trovato nella taverna.
+
+@ 13841
+< #Gorath#\nThey are here.
+> #Gorath#\nEccole.
+
+@ 13884
+< #James#\n\tGood. Those are our footprints. Of all the items we found on the dead company, both those items seemed conspicuously out of place and may be related in some way to our elusive murderers.
+> #James#\n\tBene. Ecco le nostre impronte. Di tutti gli oggetti trovati sulla compagnia morta, queste due cose sembravano decisamente fuori posto e potrebbero essere legate in qualche modo ai nostri sfuggenti assassini.
+
+@ 14099
+< #James#\n\tWe begin our hunt for the Nighthawks with a spider and a spyglass.
+> #James#\n\tCominciamo la caccia ai Falchi Notturni con un ragno e un cannocchiale.
+
+@ 14194
+< #Narab#\n\tAs much as I would enjoy delivering your carcass to Delekhan I will reserve the pleasure of your execution for him.
+> #Narab#\n\tPer quanto mi piacerebbe consegnare la tua carcassa a Delekhan, lascerò a lui il piacere della tua esecuzione.
+
+@ 14338
+< #Narab#\nDo not move, Gorath.  You are completely surrounded.
+> #Narab#\nNon muoverti, Gorath. Sei circondato.
+
+@ 14418
+< #Delekhan#\n\tI see my assistants have been overzealous in their efforts to sedate you! It is proper to {f3:tremble} when you are addressed by Delekhan, leader of the unified tribes of the Northlands!
+> #Delekhan#\n\tVedo che i miei aiutanti hanno esagerato con lo zelo nel sedarti! È giusto {f3:tremare} quando ti rivolge la parola Delekhan, capo delle tribù unite delle Terre del Nord!
+
+@ 14632
+< #Delekhan#\n\tWe found this among your things Kingdom dog. Tell me where you were going with it!
+> #Delekhan#\n\tAbbiamo trovato questo tra le tue cose, cane del Regno. Dimmi dove lo stavi portando!
+
+@ 14746
+< #Owyn#\n\tWe weren't taking it anywhere. We just picked up everything we could carry and ran. We needed gold...
+> #Owyn#\n\tNon lo stavamo portando da nessuna parte. Abbiamo solo preso tutto quello che potevamo portare e siamo scappati. Ci serviva oro...
+
+@ 14875
+< #Delekhan#\n\tA lie! The seal that the Nighthawks use for our messages was broken. The new writing at the bottom of the page confirms your guilt. What does Gabot's Folly mean? Who are Arthur and Jimmy the Hand?
+> #Delekhan#\n\tMenzogne! Il sigillo che i Falchi Notturni usano per i nostri messaggi era rotto. La nuova scritta in fondo alla pagina conferma la tua colpa. Che cosa significa la Follia di Gabot? Chi sono Arthur e Jimmy la Mano?
+
+@ 15103
+< #Owyn#\n\tI really have no idea. Someone else must have beaten us to it and opened the scroll before we got there. We took what we found and left before we got nabbed. Do you want us to cut you in on the booty?
+> #Owyn#\n\tDavvero non ne ho idea. Qualcun altro deve esserci arrivato prima e avere aperto la pergamena. Abbiamo preso quello che abbiamo trovato e ce ne siamo andati prima di farci beccare. Volete che vi diamo una parte del bottino?
+
+@ 15331
+< #Delekhan#\n\tWhat I want is information! Your companion Gorath damns you as certainly as your lie does. Until he betrayed his own, he was second in power only to me. He shall die for his disloyalty.
+> #Delekhan#\n\tQuello che voglio sono informazioni! Il tuo compagno Gorath ti condanna con la stessa certezza della tua menzogna. Finché non ha tradito i suoi, era secondo per potere soltanto a me. Morirà per la sua slealtà.
+
+@ 15548
+< #Delekhan#\n\tSince you choose to remain silent, I shall have your tongue and feed it to my rats. Have back your message, spy. It will do you little good in your grave.
+> #Delekhan#\n\tVisto che preferisci tacere, ti farò tagliare la lingua e la darò in pasto ai miei ratti. Riprenditi il tuo messaggio, spia. Ti servirà a poco nella tomba.
+
+@ 15734
+< #Gorath#\n\t...evaded capture and at last we were intercepted by your guards in the Inclindel Pass. The journey south to your camp here outside the Dimwood took many long days but we moved with great haste as our message is vital.
+> #Gorath#\n\t...siamo sfuggiti alla cattura e infine siamo stati intercettati dalle tue guardie al Passo di Inclindel. Il viaggio verso sud fino al tuo accampamento qui fuori dal Dimwood ha richiesto molti lunghi giorni, ma ci siamo mossi in gran fretta perché il nostro messaggio è vitale.
+
+@ 15982
+< #Arutha#\n\tVery interesting tale, but how do I know a word of it is true? How can I believe that this scroll you have given me is the genuine article and not a forgery trumped up by Delekhan?
+> #Arutha#\n\tUna storia molto interessante, ma come faccio a sapere che ne è vera anche una sola parola? Come posso credere che questa pergamena che mi hai dato sia autentica e non un falso architettato da Delekhan?
+
+@ 16192
+< #Arutha#\n\tI was very explicit with you before, Gorath. I refuse to act until I have word from Seigneur James!
+> #Arutha#\n\tSono stato molto chiaro con te, Gorath. Mi rifiuto di agire finché non avrò notizie dal Seigneur James!
+
+@ 16321
+< #Owyn#\n\tHe told us to give you a message, but it's...odd, sire.
+> #Owyn#\n\tCi ha detto di darvi un messaggio, ma è...strano, sire.
+
+@ 16404
+< #Arutha#\n\tWhat {f3:exactly} did he say?
+> #Arutha#\n\tChe cosa ha detto {f3:esattamente}?
+
+@ 16459
+< #Owyn#\n\tHe said to tell you that there's a party at mother's...
+> #Owyn#\n\tHa detto di dirvi che c'è una festa da Mother's...
+
+@ 16542
+< #Arutha#\n\t...and a good time will be had by all. Gods, Laurie and Jimmy used that phrase years ago! All's right then! James has just saved the pair of you your necks and me a good portion of grief.
+> #Arutha#\n\t...e tutti si divertiranno un mondo. Dei, Laurie e Jimmy usavano quella frase anni fa! Allora va tutto bene! James ha appena salvato il collo a tutti e due voi e a me un bel po' di dispiaceri.
+
+@ 16759
+< #Arutha#\n\tNow I must settle down to the matter of finding out what Delekhan is thinking. If this report is correct then the best force he could muster would number at the most two thousands warriors, a pitiful spit in the eye for a castle assault.
+> #Arutha#\n\tOra devo mettermi a capire che cosa ha in mente Delekhan. Se questo rapporto è corretto, la forza più grande che potrebbe radunare conterebbe al massimo duemila guerrieri, uno sputo patetico in un occhio, per assaltare un castello.
+
+@ 17026
+< #Gorath#\n\tYou believe he has something else in mind.
+> #Gorath#\n\tCredi che abbia in mente qualcos'altro.
+
+@ 17098
+< #Arutha#\n\tUndoubtedly. As James indicated in his brief note, it would take some spectacular strategy on Delekhan's part to take the castle, and honestly, he has never displayed that kind of {f1}wit{f0}. We faced him before when he was still a field captain for Murmandamus. Wherever he is going he will no doubt hit fast and run for high ground. Now we have to establish where that high ground is.
+> #Arutha#\n\tSenza dubbio. Come ha indicato James nel suo breve messaggio, a Delekhan servirebbe una strategia spettacolare per prendere il castello, e onestamente non ha mai dimostrato quel genere di {f1}acume{f0}. Lo abbiamo già affrontato quando era ancora un capitano sul campo di Murmandamus. Ovunque sia diretto, colpirà rapido e correrà verso un'altura. Ora dobbiamo stabilire dove sia quell'altura.
+
+@ 17509
+< #Gorath#\n\tShall we accompany you to Northwarden?
+> #Gorath#\n\tTi accompagneremo a Northwarden?
+
+@ 17577
+< #Arutha#\n\tNo. I have a much more important task for you, though I doubt you will find it as exciting. I need you to return to Krondor immediately.
+> #Arutha#\n\tNo. Ho un compito molto più importante per voi, anche se dubito che lo troverete altrettanto emozionante. Ho bisogno che torniate subito a Krondor.
+
+@ 17743
+< #Arutha#\n\tInform Master Magician Pug of the situation. Considering his tactics, I have a feeling Delekhan may have a few surprises in store for us. If that bastard brings anything magical to bear I want to know what it is and how to counteract it.
+> #Arutha#\n\tInformate il Maestro Mago Pug della situazione. Viste le sue tattiche, ho la sensazione che Delekhan abbia in serbo qualche sorpresa per noi. Se quel bastardo mette in campo qualcosa di magico, voglio sapere che cos'è e come contrastarlo.
+
+@ 18010
+< #Arutha#\nYou leave immediately.
+> #Arutha#\nPartite subito.
+
+@ 18061
+< #Gorath#\n\tShall we accompany you to Northwarden?
+> 
+
+@ 18129
+< #Arutha#\n\tNo. I have a much more important task for you, though I doubt you will find it as exciting. I need you to return to Krondor immediately.
+> 
+
+@ 18295
+< #Patrus#\n\t...And if it weren't bad enough I had to chase you, you made me get rocks in my best shoes! I'm blistered! Know how mad I get when my feet hurt? I get river bottom mud sucking badger whacked mad...
+> #Patrus#\n\t...E come se non bastava dovervi correre dietro, m'avete fatto entrare i sassi nelle scarpe buone! Ho le vesciche! Lo sapete quanto m'arrabbio quando mi fanno male i piedi? Divento arrabbiato come un tasso preso a randellate nel fango del fiume...
+
+@ 18522
+< #James#\n\tExcuse us...
+> #James#\n\tScusateci...
+
+@ 18563
+< #Patrus#\n\tGo way. I'm busy right now agitatin' this here moredhel...
+> #Patrus#\n\tAndate via. Adesso ho da fare, sto sistemando 'sto moredhel qua...
+
+@ 18651
+< #James#\n\tBegging your pardon, but I am Seigneur James...and this...and this is...Seigneur Locklear. We have been sent...by the Baron Gabot...to find...you. You are his magical adviser, aren't you?
+> #James#\n\tPerdonate, ma io sono il Seigneur James...e questo...e questo è...il Seigneur Locklear. Siamo stati mandati...dal Barone Gabot...a cercare...voi. Siete il suo consigliere magico, vero?
+
+@ 18867
+< #Patrus#\n\tJust Patrus, please. I don't ken to titles much. Glad to meet you. I've just been out trying to get some information about these moredhel. They've been gettin' too close to the castle and it was makin' my tongue itch. Man can't respectably eat thataways.
+> #Patrus#\n\tSolo Patrus, per favore. I titoli non fanno per me. Piacere di conoscervi. Ero giusto uscito a cercare notizie su 'sti moredhel. Si stavano avvicinando troppo al castello e mi prudeva la lingua. Un uomo non può mangiare in pace, così.
+
+@ 19151
+< #James#\n\tHave you...learned anything about the attack?
+> #James#\n\tAvete...scoperto qualcosa sull'attacco?
+
+@ 19225
+< #Patrus#\n\tOnly that there's six companies of 'em out creepin' in the woods somewhere but I don't know exactly where yet. I think they've got their own magicians, too.
+> #Patrus#\n\tSolo che ce ne sono sei compagnie che strisciano nei boschi da qualche parte, ma ancora non so di preciso dove. Credo che abbiano pure i loro maghi.
+
+@ 19411
+< #James#\n\tMagicians?! The Baron will be sorry to hear that I'll wager. We need to return to the castle. Which way would be quickest?
+> #James#\n\tMaghi?! Scommetto che al Barone dispiacerà saperlo. Dobbiamo tornare al castello. Qual è la strada più breve?
+
+@ 19562
+< #Patrus#\n\tNorthwarden? Oh, well it's THATAWAY...
+> #Patrus#\n\tNorthwarden? Oh, be', è DA QUELLA PARTE...
+
+@ 19630
+< #James#\n\tI was beginning to believe you were going to miss all the fun!
+> #James#\n\tCominciavo a credere che vi sareste perso tutto il divertimento!
+
+@ 19721
+< #Arutha#\n\tDelekhan would think me impolite if I didn't attend his little party. How are the men?
+> #Arutha#\n\tDelekhan mi avrebbe ritenuto scortese se non fossi venuto alla sua festicciola. Come stanno gli uomini?
+
+@ 19837
+< #James#\n\tVery bad. Of the original garrison of four hundred and fifteen men, two hundred twenty seven are dead, thirty five are mortally wounded and the rest are afflicted with dysentery or are too exhausted to wield a sword. Your arrival came none too soon.
+> #James#\n\tMolto male. Della guarnigione originaria di quattrocentoquindici uomini, duecentoventisette sono morti, trentacinque sono feriti a morte e gli altri soffrono di dissenteria o sono troppo sfiniti per brandire una spada. Il vostro arrivo è giunto appena in tempo.
+
+@ 20115
+< #James#\n\tNo discourtesy intended, Prince, but why did you wait so long in coming?
+> #James#\n\tSenza voler essere scortese, Principe, perché avete tardato tanto?
+
+@ 20216
+< #Arutha#\n\tWe made all haste, nearly to the point of calamity! Your well-meaning messengers bumped into trouble and nearly didn't win themselves free. Consequently we didn't receive your word until it was nearly too late for us to respond. We were greatly fortunate to arrive as soon as we did.
+> #Arutha#\n\tAbbiamo fatto tutta la fretta possibile, quasi fino al disastro! I tuoi messaggeri, pieni di buone intenzioni, si sono imbattuti in guai e per poco non sono riusciti a cavarsela. Così non abbiamo ricevuto il tuo messaggio finché non era quasi troppo tardi per rispondere. Siamo stati molto fortunati ad arrivare così presto.
+
+@ 20529
+< #James#\n\tThe moredhel are in retreat?
+> #James#\n\tI moredhel si ritirano?
+
+@ 20586
+< #Arutha#\n\tWhat few of them remain. By the accounts of my scouts, they think there may have been up to at least six companies in the hills.
+> #Arutha#\n\tI pochi rimasti. Secondo i miei esploratori, sulle colline potrebbero esserci state almeno sei compagnie.
+
+@ 20744
+< #James#\n\tAbout that. Since they didn't have the decency to attack all at once, we couldn't tell.
+> #James#\n\tA questo proposito: visto che non hanno avuto la decenza di attaccare tutti insieme, non potevamo saperlo.
+
+@ 20860
+< #Arutha#\n\tIf our trackers are to be believed, four of those companies slipped out a week ago while the other two kept your forces pinned down. The rest apparently turned southwest.
+> #Arutha#\n\tSe c'è da credere ai nostri battitori, quattro di quelle compagnie sono sgusciate via una settimana fa, mentre le altre due tenevano inchiodate le tue forze. Il resto a quanto pare ha piegato a sud-ovest.
+
+@ 21060
+< #James#\n\tSounds like they mean to strike at Highcastle.
+> #James#\n\tSembra che vogliano colpire Highcastle.
+
+@ 21135
+< #Arutha#\n\tUndoubtedly. Since the moredhel leader has mimicked many of the moves that his predecessor Murmandamus made, it stands to reason he may make many of the same mistakes.
+> #Arutha#\n\tSenza dubbio. Visto che il capo moredhel ha imitato molte delle mosse del suo predecessore Murmandamus, è logico che possa commettere molti degli stessi errori.
+
+@ 21332
+< #Arutha#\n\tAs a precaution, I split my forces and diverted half of them to Highcastle. As soon as we are finished cleaning up here, I will take the rest of our companies to engage him there.
+> #Arutha#\n\tPer precauzione ho diviso le mie forze e ne ho dirottato metà a Highcastle. Appena avremo finito di ripulire qui, porterò le altre compagnie ad affrontarlo laggiù.
+
+@ 21541
+< #Pug#\nArrayed in flame the enemy comes,\nTo shriek his cadence on skeleton drums...
+> #Pug#\nAvvolto nel fuoco il nemico verrà,\nsu tamburi d'ossa il suo passo urlerà...
+
+@ 21643
+< #Makala#\n...For thunder's spite we'll raise our call,\nThough down shall crumble Empire all.
+> #Makala#\n...A dispetto del tuono il richiamo alzeremo,\nanche se l'Impero intero crollare vedremo.
+
+@ 21754
+< #Makala#\n\tA Tsurani poet. I believe he was House Omechan...
+> #Makala#\n\tUn poeta tsurani. Credo fosse della Casata Omechan...
+
+@ 21833
+< #Pug#\n\tHouse Minwanabi, reign of the fifty third Light of Heaven.
+> #Pug#\n\tCasata Minwanabi, regno della cinquantatreesima Luce del Cielo.
+
+@ 21918
+< #Pug#\n\tIs there something you need to see me about Makala? I am...busy.
+> #Pug#\n\tC'è qualcosa per cui devi vedermi, Makala? Sono...occupato.
+
+@ 22009
+< #Makala#\n\tBusy? You have been behaving like a needra bull with a burr in his bit! I came to ask what has Pug of Stardock so distracted that he cannot find time to meet with his associate magicians? Has his reputation so inflated that a member of the Tsurani Assembly is no longer worthy of his attention?
+> #Makala#\n\tOccupato? Ti comporti come un toro needra con un riccio nel morso! Sono venuto a chiederti che cosa distrae tanto Pug di Stardock da non trovare il tempo di incontrare i suoi colleghi maghi. La sua fama è cresciuta tanto che un membro dell'Assemblea tsurani non è più degno della sua attenzione?
+
+@ 22333
+< #Pug#\n\tI am sorry. Perhaps you are right, I've just been very preoccupied.
+> #Pug#\n\tScusami. Forse hai ragione, sono solo molto preoccupato.
+
+@ 22427
+< #Pug#\n\tI find myself {f1}obsessed with this storm. All week I've felt it building over the Bitter Sea and all the while I have suspected there is more to it than is immediately perceptible. It doesn't feel natural. Have you seen its like?
+> #Pug#\n\tMi ritrovo {f1}ossessionato da questa tempesta. Per tutta la settimana l'ho sentita crescere sul Mare Amaro, e intanto ho sospettato che ci fosse dietro più di quanto si possa percepire a prima vista. Non sembra naturale. Ne hai mai vista una simile?
+
+@ 22682
+< #Makala#\n\tI have seen its match in destruction. As I recall, you created far more havoc in Tsuranuanni when you disrupted my Emperor's Imperial Games. Several city blocks destroyed, countless lives lost, the Warlord cast down in dishonor...
+> #Makala#\n\tNe ho vista una pari per distruzione. Se ricordo bene, tu hai provocato ben più scompiglio a Tsuranuanni quando hai interrotto i Giochi Imperiali del mio Imperatore. Diversi isolati distrutti, innumerevoli vite perdute, il Signore della Guerra caduto in disonore...
+
+@ 22942
+< #Pug#\n\tI had a {f3:feeling} you didn't summon a rift-door to chastise me about my lack of attention. What is this about, Makala?
+> #Pug#\n\tAvevo la {f3:sensazione} che non avessi evocato una porta della fenditura per rimproverarmi la mia distrazione. Di che si tratta, Makala?
+
+@ 23086
+< #Makala#\n\tYour loyalties, Pug. While you claim loyalty to the Empire, you live your life under the influence of a Midkemian King and took to wife a Thuril highlander. Your judgement is suspect!
+> #Makala#\n\tDella tua lealtà, Pug. Pur dichiarandoti leale all'Impero, vivi sotto l'influenza di un Re di Midkemia e hai preso in moglie una montanara thuril. Il tuo giudizio è sospetto!
+
+@ 23299
+< #Pug#\n\tFrom the day I left the Empire, my judgement and my loyalties ceased to be the concern of the Assembly of Magicians. I do what I see is best for all concerned.
+> #Pug#\n\tDal giorno in cui ho lasciato l'Impero, il mio giudizio e la mia lealtà hanno smesso di riguardare l'Assemblea dei Maghi. Faccio ciò che ritengo meglio per tutti.
+
+@ 23485
+< #Makala#\n\tI see. Then, is any act justifiable to that end?
+> #Makala#\n\tCapisco. Allora ogni atto è giustificabile a quello scopo?
+
+@ 23563
+< #Pug#\n\tIf it serves the common good, yes.
+> #Pug#\n\tSe serve il bene comune, sì.
+
+@ 23624
+< #Makala#\n\tEven if it violates an individual's rights?
+> #Makala#\n\tAnche se viola i diritti di un individuo?
+
+@ 23697
+< #Pug#\n\tWhat do you wish for me to say, Makala?! You lead me as if I were one of your needra cows but I am in no mood for games. State your business.
+> #Pug#\n\tChe cosa vuoi che ti dica, Makala?! Mi conduci come se fossi una delle tue vacche needra, ma non sono in vena di giochi. Di' che cosa vuoi.
+
+@ 23865
+< #Makala#\n\tVery well...Your daughter Gamina has blossomed into a remarkable young woman. She is beautiful, gracious and an honor to your house. Unfortunately, she is also a girl with remarkable powers.
+> #Makala#\n\tMolto bene...Tua figlia Gamina è sbocciata in una giovane donna straordinaria. È bella, garbata, ed è un onore per la tua casata. Purtroppo è anche una ragazza con poteri straordinari.
+
+@ 24085
+< #Pug#\n\tMy estimation of a person's magical talents is not determined by their sex, Makala, and I refuse to murder my child to appease a barbaric tenant of the Assembly! They have no authority in Midkemia!
+> #Pug#\n\tIl mio giudizio sul talento magico di una persona non dipende dal suo sesso, Makala, e mi rifiuto di uccidere mia figlia per compiacere un precetto barbaro dell'Assemblea! Non ha alcuna autorità su Midkemia!
+
+@ 24309
+< #Makala#\n\tIn this instance, I believe they will choose to ignore the geography. At this juncture, the Assembly is troubled--- surrounded by anti-traditionalists who embrace your Midkemian values, led in large part by Mara of the Acoma.
+> #Makala#\n\tIn questo caso credo che sceglieranno di ignorare la geografia. In questo momento l'Assemblea è in difficoltà--- circondata da antitradizionalisti che abbracciano i vostri valori di Midkemia, guidati in gran parte da Mara degli Acoma.
+
+@ 24564
+< #Makala#\n\tAlthough I am equally wary of female abomination, I have no desire to see your daughter dead. I have acted on your behalf and placed her in exile until such a time we can agree upon her ultimate fate...
+> #Makala#\n\tBenché anch'io diffidi degli abomini femminili, non desidero vedere morta tua figlia. Ho agito per conto tuo e l'ho mandata in esilio, finché non potremo accordarci sul suo destino...
+
+@ 24796
+< #Pug#\n\t{e3:Why didn't you consult me? Where have you sent her?!}
+> #Pug#\n\t{e3:Perché non mi hai consultato? Dove l'hai mandata?!}
+
+@ 24927
+< #Makala#\n\tSeek her if you wish, but it will avail you little. Your further interference will likely ensure that the Assembly will carry out its order of death. They will be unable to kill her, however, if they cannot find her. It would be to your advantage to leave her be.
+> #Makala#\n\tCercala, se vuoi, ma ti servirà a poco. Altre tue interferenze faranno probabilmente sì che l'Assemblea esegua il suo ordine di morte. Ma non potranno ucciderla, se non riusciranno a trovarla. Ti converrebbe lasciarla stare.
+
+@ 25220
+< #Pug#\n\tI will not content myself to sit here while the Assembly banters about the value of my daughter's life! I shall find her and then you tell your brethren to expect my visit!
+> #Pug#\n\tNon mi accontenterò di restare qui seduto mentre l'Assemblea mercanteggia sul valore della vita di mia figlia! La troverò, e tu di' ai tuoi confratelli di aspettarsi una mia visita!
+
+@ 25419
+< #Makala#\n\tYou embark on a dangerous road but it is yours to take. Farewell then, Pug...
+> #Makala#\n\tPrendi una strada pericolosa, ma sta a te sceglierla. Addio, dunque, Pug...
+
+@ 25526
+< #Makala#\n\tOpen defiance by you as our most notable member could weaken our position within the Empire and that is something we cannot afford! We would be forced to make you publicly comply.
+> #Makala#\n\tUna tua aperta ribellione, tu che sei il nostro membro più illustre, potrebbe indebolire la nostra posizione nell'Impero, e questo non possiamo permettercelo! Saremmo costretti a farti obbedire pubblicamente.
+
+@ 25735
+< #Makala#\n\tYour love for your daughter has led you into a grievous miscarriage of your duties! {f3:Why have you let her live?}
+> #Makala#\n\tL'amore per tua figlia ti ha portato a venir meno gravemente ai tuoi doveri! {f3:Perché l'hai lasciata vivere?}
+
+@ 25881
+< #Gorath#\n\tWe may not be the strongest or the fastest Tomas, but we are able and we are here. Send us to him.
+> #Gorath#\n\tForse non siamo i più forti né i più veloci, Tomas, ma siamo capaci e siamo qui. Manda noi da lui.
+
+@ 26009
+< #Tomas#\n\tI have little choice. You, Gorath, shall be my emissary in this. May the blessings of Elvandar go with you...and tell Pug I am sorry.
+> #Tomas#\n\tNon ho molta scelta. Tu, Gorath, sarai il mio emissario. Che le benedizioni di Elvandar vi accompagnino...e dite a Pug che mi dispiace.
+
+@ 26171
+< #Gorath#\nWe shall.
+> #Gorath#\nLo faremo.
+
+@ 26209
+< #Arutha#\n\tCooperate now moredhel and I promise you'll live to see your children become adults. Daunt me and I'll have your eyes for necklace beads and your manhood for an inkwell!
+> #Arutha#\n\tCollabora ora, moredhel, e ti prometto che vivrai abbastanza da vedere i tuoi figli diventare adulti. Sfidami e farò dei tuoi occhi perline per una collana e della tua virilità un calamaio!
+
+@ 26408
+< #Moredhel#\n\tMy death will be unimportant...
+> #Moredhel#\n\tLa mia morte non avrà importanza...
+
+@ 26471
+< #Arutha#\n\tIf you think we shall torture you unto death, I would advise that you ponder my mood. Anxious though I am to have answer, I will keep you screaming this side of death a month or a year or until I feel well satisfied that we have heard all that you have to say!
+> #Arutha#\n\tSe pensi che ti tortureremo fino alla morte, ti consiglio di riflettere sul mio umore. Per quanto sia ansioso di avere risposte, ti terrò a urlare al di qua della morte per un mese o un anno, finché non sarò ben sicuro di aver sentito tutto quello che hai da dire!
+
+@ 26761
+< #Moredhel#\n\tA day, a month, you've already lost! Nail my entrails to your door post, feed...my brain to your dogs, it will not matter! Even if you act now, you will be too late!
+> #Moredhel#\n\tUn giorno, un mese, avete già perso! Inchiodate le mie viscere allo stipite della porta, date...il mio cervello ai vostri cani, non importa! Anche se agite adesso, sarà troppo tardi!
+
+@ 26958
+< #Arutha#\n\tYou will win only pain for your trouble! Instruct him, torturer!
+> #Arutha#\n\tCon questi capricci otterrai solo dolore! Istruiscilo, torturatore!
+
+@ 27052
+< #Moredhel#\n\tYou do...not...listen!
+> #Moredhel#\n\tVoi...non...ascoltate!
+
+@ 27106
+< #Moredhel#\n\tWe know...the secret of Se-thanon! We shall free him!
+> #Moredhel#\n\tConosciamo...il segreto di Se-thanon! Lo libereremo!
+
+@ 27191
+< #Arutha#\n\tWhat secret? Why to Sethanon?
+> #Arutha#\n\tQuale segreto? Perché Sethanon?
+
+@ 27250
+< #Moredhel#\n\tTen years ago we attacked...with Murmandamus..you captured, imprisoned him...
+> #Moredhel#\n\tDieci anni fa abbiamo attaccato...con Murmandamus..voi lo avete catturato, imprigionato...
+
+@ 27359
+< #Arutha#\n\tDeluded fool, we killed Murmandamus at Sethanon and burned his bones for potash! There is nothing there for Delekhan to find!
+> #Arutha#\n\tStolto illuso, abbiamo ucciso Murmandamus a Sethanon e abbiamo bruciato le sue ossa per farne potassa! Là non c'è niente che Delekhan possa trovare!
+
+@ 27514
+< #Moredhel#\n\tA lie...we have spied...What else could...you guard so closely?
+> #Moredhel#\n\tMenzogne...abbiamo spiato...Che altro potreste...sorvegliare con tanta cura?
+
+@ 27609
+< #Arutha#\n\tHow does he think he will win past our garrison at Highcastle! He hasn't enough men!
+> #Arutha#\n\tCome pensa di superare la nostra guarnigione a Highcastle! Non ha abbastanza uomini!
+
+@ 27723
+< #Arutha#\nAnswer me!
+> #Arutha#\nRispondimi!
+
+@ 27762
+< #Moredhel#\n\tRiiift-machine!...The Six have a machine...It can take them place to place...like a door between great distances...Even while your troops die at Sethanon...we will walk through the machine!
+> #Moredhel#\n\tLa macchina...della fenditura! I Sei hanno una macchina...Può portarli da un luogo all'altro...come una porta tra grandi distanze...Mentre le vostre truppe moriranno a Sethanon...noi passeremo attraverso la macchina!
+
+@ 27983
+< #Moredhel#\n\tWe shall be through the Dimwood and inside Sethanon a week before you can reach us! Your troops will be exhausted! The day will be ours!
+> #Moredhel#\n\tAttraverseremo il Dimwood e saremo dentro Sethanon una settimana prima che possiate raggiungerci! Le vostre truppe saranno sfinite! La giornata sarà nostra!
+
+@ 28151
+< #Arutha#\n\tA rift-machine inside the Dimwood! That bastard Tsurani magician has been consorting with Delekhan!
+> #Arutha#\n\tUna macchina della fenditura dentro il Dimwood! Quel bastardo di mago tsurani se la intende con Delekhan!
+
+@ 28280
+< #Arutha#\n\tTorturer, tell Seigneurs James and Locklear to ride to the Dimwood. They must find and destroy that rift-machine while I hie to Highcastle and divert our forces once more! Time is of the essence!
+> #Arutha#\n\tTorturatore, di' ai Seigneur James e Locklear di cavalcare fino al Dimwood. Devono trovare e distruggere quella macchina della fenditura mentre io corro a Highcastle a deviare di nuovo le nostre forze! Il tempo stringe!
+
+@ 28505
+< \tAn angry scream of air raked at James and Locklear like the claw of an invisible beast, tugging at them as if to stuff them whole into the insatiable black maw of the collapsing rift machine. Desperately they called out to Patrus to grab on to something, but for him it was too late...
+> \tUn grido furioso d'aria artigliò James e Locklear come la zampa di una bestia invisibile, strattonandoli come per ingoiarli interi nelle fauci nere e insaziabili della macchina della fenditura che crollava. Disperati gridarono a Patrus di aggrapparsi a qualcosa, ma per lui era troppo tardi...
+
+@ 28811
+< #Patrus#\nStay back! Stay back!
+> #Patrus#\nState indietro! State indietro!
+
+@ 28861
+< #Locklear#\nSpellweavers!
+> #Locklear#\nTessitori di incantesimi!
+
+@ 28905
+< #Patrus#\n\tAIGHHHH!!!
+> #Patrus#\n\tAAARGHHH!!!
+
+@ 28945
+< #Pug#\n\tShe lives. Makala has many blessings to count.
+> #Pug#\n\tÈ viva. Makala ha molte benedizioni da contare.
+
+@ 29018
+< #Pug#\n\tGorath, see if you can do something about the cage...
+> #Pug#\n\tGorath, vedi se puoi fare qualcosa per la gabbia...
+
+@ 29098
+< #Gorath#\n\tCover your head and stand back!
+> #Gorath#\n\tCopritevi la testa e state indietro!
+
+@ 29159
+< #Pug#\n\tStay your swords, Seigneurs. I believe it is still considered rude in the Kingdom to skewer your friends.
+> #Pug#\n\tFermate le spade, Seigneur. Credo che nel Regno sia ancora considerato scortese infilzare gli amici.
+
+@ 29291
+< #James#\n\tDuke Pug! Never have I been half so relieved to see a friendly face. We were expecting moredhel magicians...
+> #James#\n\tDuca Pug! Non sono mai stato tanto sollevato di vedere un volto amico. Ci aspettavamo maghi moredhel...
+
+@ 29428
+< #Pug#\n\tTsurani magicians, James, or rather magicians trained by a Tsurani. No moredhel witch would have the capability to make a rift machine nor would they chance going into battle with such poor odds of success.
+> #Pug#\n\tMaghi tsurani, James, o meglio maghi addestrati da un Tsurani. Nessuno stregone moredhel sarebbe in grado di costruire una macchina della fenditura, né rischierebbe una battaglia con così poche probabilità di successo.
+
+@ 29661
+< #Pug#\n\tI still should like to know how exactly it was that Delekhan managed to make contact with Makala? I had hoped that the moredhel would be wary of another such attack following the defeat of Murmandamus ten years ago.
+> #Pug#\n\tVorrei ancora sapere come abbia fatto esattamente Delekhan a mettersi in contatto con Makala. Speravo che i moredhel diffidassero di un altro attacco simile dopo la sconfitta di Murmandamus dieci anni fa.
+
+@ 29903
+< #James#\n\tPrince Arutha said they hope to find Murmandamus and free him. The moredhel are convinced we've been holding him captive all these long years.
+> #James#\n\tIl Principe Arutha ha detto che sperano di trovare Murmandamus e liberarlo. I moredhel sono convinti che lo abbiamo tenuto prigioniero per tutti questi lunghi anni.
+
+@ 30074
+< #Pug#\n\tSo Gorath has told me. Doubtless Makala exploited that belief to his advantage. That at least explains one wrinkle. The moredhel have never forgiven us for that loss.
+> #Pug#\n\tCosì mi ha detto Gorath. Senza dubbio Makala ha sfruttato quella convinzione a proprio vantaggio. Almeno questo spiega un dettaglio. I moredhel non ci hanno mai perdonato quella sconfitta.
+
+@ 30267
+< #James#\n\tBut why is Makala doing all of this? Obviously he isn't in this to rescue a dead moredhel leader.
+> #James#\n\tMa perché Makala fa tutto questo? Ovviamente non lo fa per salvare un capo moredhel morto.
+
+@ 30393
+< #Pug#\n\tFor the moment I believe I know, but I don't wish to say until I have taken a better look at something. This last problem I will have to unravel myself, with some assistance from Gorath and Owyn.
+> #Pug#\n\tPer ora credo di saperlo, ma preferisco non dirlo finché non avrò esaminato meglio una cosa. Quest'ultimo problema dovrò risolverlo io, con un po' di aiuto da Gorath e Owyn.
+
+@ 30615
+< #Pug#\n\tFrom here I think we will be able to teleport into the caverns beneath Sethanon. It is there our objective lies.
+> #Pug#\n\tDa qui credo che potremo teletrasportarci nelle caverne sotto Sethanon. È là che si trova il nostro obiettivo.
+
+@ 30754
+< #James#\n\tWhat of Locklear and myself?
+> #James#\n\tE Locklear e io?
+
+@ 30811
+< #Pug#\n\tOnce Prince Arutha arrives with his reinforcements, deliver my assurance that he will not face anything magical from the moredhel. If Makala indeed has assistants, they will be uninterested in the Prince.
+> #Pug#\n\tQuando il Principe Arutha arriverà con i rinforzi, assicurategli da parte mia che non dovrà affrontare nulla di magico da parte dei moredhel. Se Makala ha davvero degli aiutanti, il Principe non li interesserà.
+
+@ 31042
+< #Pug#\nThey will be waiting for {f1}me{f0}.
+> #Pug#\nAspetteranno {f1}me{f0}.
+
+@ 31098
+< \tDisliking the fact that they would be at a disadvantage against a magical opponent without Patrus, James steeled himself as he grabbed for his weapon...
+> \tPer nulla contento all'idea di essere in svantaggio contro un avversario magico senza Patrus, James si fece forza mentre afferrava l'arma...
+
+@ 31271
+< #Pug#\n\tI hoped more for you, Makala. When first you came to us years ago from the Assembly I sensed your heart full of dark calculation, but I had thought with us you would grow to gentleness.
+> #Pug#\n\tSperavo di più da te, Makala. Quando venisti da noi anni fa dall'Assemblea, sentii il tuo cuore pieno di oscuri calcoli, ma credevo che con noi saresti diventato più mite.
+
+@ 31523
+< #Makala#\n\tWe Tsurani are of course bereft of that quality...
+> #Makala#\n\tNoi Tsurani siamo ovviamente privi di quella qualità...
+
+@ 31623
+< #Pug#\n\tSave your prating for the Assembly! You have returned my friendship with cold contempt, treated with my daughter as a wolf to his prey and have defied my interdict to visit Sethanon. Assume nothing between us now other than the respect due between practitioners. Why has the Assembly of Magicians seen fit to interpose itself into Midkemian affairs?
+> #Pug#\n\tRisparmia le tue chiacchiere per l'Assemblea! Hai ricambiato la mia amicizia con freddo disprezzo, hai trattato mia figlia come un lupo la sua preda e hai sfidato il mio divieto di visitare Sethanon. Tra noi ora non c'è altro che il rispetto dovuto tra praticanti. Perché l'Assemblea dei Maghi ha ritenuto opportuno immischiarsi negli affari di Midkemia?
+
+@ 32019
+< #Makala#\n\tAs a whole, the Assembly was unable to reach consensus on this matter; they hesitate to dabble in matters that might arouse your ire. Otherwise disposed with a small problem concerning House Acoma they decided those who felt this investigation necessary could conduct it of their own volition. I undertook that responsibility.
+> #Makala#\n\tNel suo insieme, l'Assemblea non è riuscita a trovare un accordo su questa questione; esita a impicciarsi di faccende che potrebbero suscitare la tua ira. Occupata d'altra parte da un piccolo problema riguardante la Casata Acoma, ha deciso che chi riteneva necessaria questa indagine poteva condurla di propria iniziativa. Io mi sono assunto quella responsabilità.
+
+@ 32395
+< #Pug#\n\tI should be careful taking such weight upon your shoulders. It may yet crush you.
+> #Pug#\n\tStarei attento a caricarmi sulle spalle un tale peso. Potrebbe ancora schiacciarti.
+
+@ 32523
+< #Makala#\n\tTen years ago you engaged in a battle to bar the Valheru entrance to your world, a battle in which you requested the service of several companies of Tsurani foot soldiers. As such, the battle became a matter of imperial interest and fell within the jurisdiction of the Assembly. You, however, have thwarted all our efforts to gather information about that battle and have forbade our investigation of Sethanon. Many sons of great houses fell but their bodies were never recovered for the proper rites...
+> #Makala#\n\tDieci anni fa hai combattuto una battaglia per sbarrare ai Valheru l'ingresso nel tuo mondo, una battaglia per cui hai chiesto il servizio di diverse compagnie di fanti tsurani. Così la battaglia è diventata una questione di interesse imperiale ed è caduta sotto la giurisdizione dell'Assemblea. Tu però hai ostacolato ogni nostro sforzo di raccogliere informazioni su quella battaglia e hai proibito le nostre indagini su Sethanon. Molti figli di grandi casate sono caduti, ma i loro corpi non sono mai stati recuperati per i riti dovuti...
+
+@ 33076
+< #Pug#\n\tYour attempts at evasion are execrable, Makala! Never has the Assembly concerned itself with the souls of the dead and I don't believe they are practicing a new found piety. You wished to learn how I defeated the Valheru.
+> #Pug#\n\tI tuoi tentativi di eludere sono pessimi, Makala! L'Assemblea non si è mai occupata delle anime dei morti, e non credo che pratichi una pietà appena scoperta. Volevi sapere come ho sconfitto i Valheru.
+
+@ 33344
+< #Makala#\n\tIndeed. How could we not? The Valheru were a race of unspeakable evil and dread power who once nearly destroyed our world. Although my brothers harbor you the greatest respect Pug, you would be incapable of turning aside such monstrous power unaided. Judging by the numerous defenses that ringed this abandoned town, we assumed the only possible solution. You concealed a thing of power in the caverns here.
+> #Makala#\n\tCerto. Come potremmo non volerlo? I Valheru erano una razza di malvagità indicibile e di potere spaventoso, che un tempo quasi distrusse il nostro mondo. Benché i miei confratelli ti portino il massimo rispetto, Pug, non saresti in grado di respingere da solo un potere così mostruoso. A giudicare dalle numerose difese che circondavano questa città abbandonata, abbiamo dedotto l'unica soluzione possibile. Hai nascosto un oggetto di potere nelle caverne qui sotto.
+
+@ 33801
+< #Pug#\n\tI cannot fault your fears, but your methodology has been despicable.\n\tThe Lifestone was created in the darkest days of the Mad God's Rage, a war in which the Valheru strove to destroy the gods of Midkemia. With it they believed they could conquer every corner of the universe, and in all likelihood, they could have. It must be eternally locked away here and its existence must die out with that small handful of us that have looked upon it. You will speak to none of the Assembly about what you have found here or you shall answer to {f1}me{f0}.
+> #Pug#\n\tNon posso biasimare i tuoi timori, ma i tuoi metodi sono stati spregevoli.\n\tLa Pietra della Vita fu creata nei giorni più bui della Furia del Dio Folle, una guerra in cui i Valheru cercarono di distruggere gli dei di Midkemia. Con essa credevano di poter conquistare ogni angolo dell'universo, e con ogni probabilità ci sarebbero riusciti. Deve restare chiusa qui per l'eternità, e la sua esistenza deve morire con quei pochi di noi che l'hanno vista. Non parlerai a nessuno dell'Assemblea di ciò che hai trovato qui, o dovrai risponderne a {f1}me{f0}.
+
+@ 34388
+< #Makala#\n\tI cannot in good conscience keep such a secret. What if such a weapon were wielded against the Empire? Could not such a weapon lay waste to all her children? We cannot simply bury such a weapon. It must be destroyed for the good of all future generations of the Empire {f1}and the Kingdom.
+> #Makala#\n\tIn coscienza non posso mantenere un tale segreto. E se un'arma simile fosse usata contro l'Impero? Non potrebbe devastare tutti i suoi figli? Non possiamo semplicemente seppellire un'arma del genere. Deve essere distrutta per il bene di tutte le future generazioni dell'Impero {f1}e del Regno.
+
+@ 34724
+< #Pug#\n\tImpossible. We have no way to know what would happen if we attempted to destroy it. It may not be tested without potentially disturbing the Valheru whose souls now occupy the stone...
+> #Pug#\n\tImpossibile. Non abbiamo modo di sapere che cosa succederebbe se tentassimo di distruggerla. Non si può metterla alla prova senza rischiare di risvegliare i Valheru, le cui anime ora abitano la pietra...
+
+@ 34954
+< #Makala#\n\tAs I suspected. You have done nothing to study it. Great though your power may be, you haven't an inkling what secrets lie within that stone. It's very existence is obscene! It must not fall into the hands of a hostile power.
+> #Makala#\n\tCome sospettavo. Non hai fatto nulla per studiarla. Per quanto grande sia il tuo potere, non hai la minima idea di quali segreti racchiuda quella pietra. La sua stessa esistenza è un'oscenità! Non deve cadere nelle mani di una potenza ostile.
+
+@ 35229
+< #Pug#\n\tMakala, do not tamper with the stone. It must be left untouched for the good of all!
+> #Pug#\n\tMakala, non toccare la pietra. Deve restare intatta per il bene di tutti!
+
+@ 35360
+< #Makala#\n\tI judge now as is my right as a Great One of the Assembly of Magicians. It must be destroyed, Pug...\n\t{e1:for the good of the Empire!}
+> #Makala#\n\tGiudico ora, come è mio diritto in quanto Grande dell'Assemblea dei Maghi. Deve essere distrutta, Pug...\n\t{e1:per il bene dell'Impero!}
+
+@ 35575
+< #Delekhan#\n\tWhat madness is this?... WHO?...
+> #Delekhan#\n\tChe follia è questa?... CHI?...
+
+@ 35639
+< #Gorath#\n\tSomething within the sword...consumes! Can't fight...it...HIM!...Ashen-Shugar...
+> #Gorath#\n\tQualcosa nella spada...divora! Non riesco a combatterla...LUI!...Ashen-Shugar...
+
+@ 35749
+< #Pug#\n\tThe Valheru souls trapped within the stone are slipping their bonds! We will have to kill them both...
+> #Pug#\n\tLe anime dei Valheru intrappolate nella pietra si stanno liberando dai loro vincoli! Dovremo ucciderli tutti e due...
+
+@ 35878
+< #Owyn#\n\t{e1:But what about Gorath?!}
+> #Owyn#\n\t{e1:Ma e Gorath?!}
+
+@ 35952
+< #Gorath#\n\tYou {f1}must{f0}...Owyn...evil...Can't fight it...HIM much...ll...ON...ger...Can't...hold...him...
+> #Gorath#\n\tDevi {f1}farlo{f0}...Owyn...il male...Non posso combatterlo...LUI ancora...a...lun...go...Non riesco...a trattenerlo...
+
+@ 36074
+< #Pug#\n{e1:NOW!}
+> #Pug#\n{e1:ORA!}
+
+@ 36108
+< His reflexes responding when his sensibility had long since fled, Owyn wedded his magical strength to the blast, feeling a simultaneous sensation of horror and elation as the Lifestone chamber crackled with power. In an instant, all that had been Delekhan or Gorath vanished in a concussive blast...
+> Con i riflessi che rispondevano quando la ragione lo aveva abbandonato da tempo, Owyn unì la sua forza magica all'esplosione, provando a un tempo orrore ed esaltazione mentre la sala della Pietra della Vita crepitava di potere. In un istante, tutto ciò che era stato Delekhan o Gorath svanì in uno scoppio assordante...
+
+@ 36427
+< \tOwyn stared blankly at the Lifestone.\n\t"We killed him," Owyn said, a bitter hurt in his words. "He came to the Kingdom to warn us and we killed him."\n\t"Don't be petulant, Owyn. This isn't a time for it."\n\tGlaring at Pug with shock, Owyn opened his mouth to reply, but found that adequate words failed him. Angered, he turned as if to leave, but felt the master magician's hand on his shoulder.\n\t"Wait," Pug said, his voice more gentle than it had been. Meeting the boy's hateful gaze, he motioned for him to stay. "You must understand. Gorath was dead the minute he touched the sword. If we had hesitated another moment longer, both he and Delekhan would be dead and an unspeakable evil would be loose on our world. When Delekhan began to change you could see the valheru were attempting to mold them into a form they could use. Do you remember the terrible devastation we saw on Timirianya? That would be a paradise compared to the lives we would lead under their dominion. I'm telling you this because you now have knowledge and abilities which come with terrible responsibilities. You will have to make decisions far worse than this someday if you continue down the path you are on. You are going to have to learn to think before you act, but never to regret your decisions, right or wrong. Otherwise, you will slowly begin to not make decisions at all."\n\t"But how can I know which are the right decisions?" Owyn asked. "How can I be sure?"\n\tPug squeezed his shoulder. "You need to live to a ripe old age to know that and I am not nearly old enough to have an answer. All I know is what Macros the Black once told me. He said to train those around me well, to make them powerful, but also to make them loving and generous. I see those things in you."
+> \tOwyn fissava inebetito la Pietra della Vita.\n\t"L'abbiamo ucciso," disse Owyn, con un dolore amaro nella voce. "È venuto nel Regno per avvertirci e noi l'abbiamo ucciso."\n\t"Non fare il bambino, Owyn. Non è il momento."\n\tFissando Pug sconvolto, Owyn aprì la bocca per ribattere, ma non trovò le parole adatte. Arrabbiato, si voltò come per andarsene, ma sentì la mano del maestro mago sulla spalla.\n\t"Aspetta," disse Pug, con voce più gentile di prima. Incontrando lo sguardo pieno di rancore del ragazzo, gli fece cenno di restare. "Devi capire. Gorath era morto nell'istante in cui ha toccato la spada. Se avessimo esitato un momento di più, lui e Delekhan sarebbero morti comunque e un male indicibile si sarebbe scatenato sul nostro mondo. Quando Delekhan ha cominciato a cambiare, hai visto che i valheru cercavano di plasmarli in una forma da usare. Ricordi la terribile devastazione che abbiamo visto su Timirianya? Sarebbe un paradiso in confronto alla vita che faremmo sotto il loro dominio. Te lo dico perché ora hai conoscenze e capacità che portano con sé responsabilità terribili. Un giorno dovrai prendere decisioni ben peggiori di questa, se continuerai sulla strada che hai preso. Dovrai imparare a riflettere prima di agire, ma a non rimpiangere mai le tue decisioni, giuste o sbagliate. Altrimenti, a poco a poco, finirai per non decidere più nulla."\n\t"Ma come posso sapere quali sono le decisioni giuste?" chiese Owyn. "Come posso esserne sicuro?"\n\tPug gli strinse la spalla. "Per saperlo bisogna vivere fino a tarda età, e io non sono abbastanza vecchio per avere una risposta. So solo quello che una volta mi disse Macros il Nero. Mi disse di istruire bene chi mi sta intorno, di renderlo potente, ma anche amorevole e generoso. Io vedo queste cose in te."
+
+@ 38191
+< \tLocklear and Owyn escort Gorath to Krondor. Finding the gates jammed, they are forced to enter the palace through the royal sewers.
+> \tLocklear e Owyn scortano Gorath a Krondor. Trovando le porte bloccate, sono costretti a entrare nel palazzo attraverso le fogne reali.
+
+@ 38343
+< \tJames and Gorath meet Owyn in the sewers under Krondor and the trio travels to Romney to rendezvous with a detachment of King Lyam's troops at the Black Sheep tavern.
+> \tJames e Gorath incontrano Owyn nelle fogne sotto Krondor e il terzetto si reca a Romney per unirsi a un distaccamento delle truppe di Re Lyam alla Taverna della Pecora Nera.
+
+@ 38530
+< \tJames, Owyn, and Gorath solve the mystery of the spyglass and the spider. Following a tangled web of clues they penetrate the Nighthawk's headquarters and discover a chest that should hold the evidence they need to convince Arutha of the impending moredhel attack.
+> \tJames, Owyn e Gorath risolvono il mistero del cannocchiale e del ragno. Seguendo un intricato groviglio di indizi, penetrano nel covo dei Falchi Notturni e scoprono un forziere che dovrebbe contenere le prove necessarie a convincere Arutha dell'imminente attacco dei moredhel.
+
+@ 38815
+< \tHeading south to deliver an important note to prince Arutha, Gorath and Owyn are captured by the moredhel and imprisoned in the dungeons at Sar-Sargoth. They manage to escape and finally fight their way to the Inclindel Pass where they are given an escort to Arutha's camp outside the Dimwood forest.
+> \tDiretti a sud per consegnare un messaggio importante al principe Arutha, Gorath e Owyn vengono catturati dai moredhel e imprigionati nelle segrete di Sar-Sargoth. Riescono a fuggire e infine si aprono la strada combattendo fino al Passo di Inclindel, dove ricevono una scorta fino all'accampamento di Arutha fuori dalla foresta del Dimwood.
+
+@ 39136
+< \tJames, Locklear, and Patrus help Duke Martin prepare for the moredhel siege on Northwarden.
+> \tJames, Locklear e Patrus aiutano il Duca Martin a prepararsi all'assedio moredhel di Northwarden.
+
+@ 39248
+< \tStunned by the sudden disappearance of Pug and Gamina, Owyn and Gorath search desperately for the Book of Macros...their only clue. The quest takes them through the mines of the Mac Mordain to the tree top city of Elvandar.
+> \tSconvolti dall'improvvisa scomparsa di Pug e Gamina, Owyn e Gorath cercano disperatamente il Libro di Macros...il loro unico indizio. La ricerca li porta attraverso le miniere di Mac Mordain fino alla città tra le cime degli alberi, Elvandar.
+
+@ 39492
+< \tRealizing the moredhel attacks at Northwarden and Highcastle were part of a clever ruse to pull his forces into defensive positions along the northern border and away from Sethanon -- Delekhan and Makala's {f2}true objective -- Arutha sends James, Locklear, and Patrus to the Dimwood to find and {f2}destroy the rift machine.
+> \tCapendo che gli attacchi moredhel a Northwarden e Highcastle erano un'astuta finta per attirare le sue forze in posizioni difensive lungo il confine settentrionale, lontano da Sethanon -- il {f2}vero obiettivo di Delekhan e Makala -- Arutha manda James, Locklear e Patrus nel Dimwood a trovare e {f2}distruggere la macchina della fenditura.
+
+@ 39832
+< \tHaving used the Book of Macros to follow Pug to an alien world nearly devoid of magic, Owyn and Gorath finally locate the powerless magician. Together, they are able to find Pug's daughter Gamina...trapped in a crystal cage.
+> \tDopo aver usato il Libro di Macros per seguire Pug in un mondo alieno quasi privo di magia, Owyn e Gorath trovano infine il mago, privo dei suoi poteri. Insieme riescono a trovare la figlia di Pug, Gamina...intrappolata in una gabbia di cristallo.
+
+@ 40077
+< \tHoping to prevent Makala from reaching the Lifestone before them, Pug, Owyn, and Gorath discover that the cavern containing the magical device has been sealed by a group of Tsurani spellcasters known as {f3:The Six.} After finding and killing the last of these magicians, they are shocked to find Makala already in the cavern. Pug and Owyn engage the Tsurani Great One in a spectacular magic battle and, finally, defeat him.
+> \tSperando di impedire a Makala di raggiungere la Pietra della Vita prima di loro, Pug, Owyn e Gorath scoprono che la caverna che contiene il congegno magico è stata sigillata da un gruppo di incantatori tsurani noti come {f3:i Sei.} Dopo aver trovato e ucciso l'ultimo di questi maghi, scoprono sconvolti che Makala è già nella caverna. Pug e Owyn affrontano il Grande tsurani in una spettacolare battaglia magica e infine lo sconfiggono.

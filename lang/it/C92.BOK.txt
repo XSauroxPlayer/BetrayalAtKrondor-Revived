@@ -1,0 +1,65 @@
+# C92.BOK
+
+@ p0.0
+< {s1}he Lifestone pulsed warmth.
+> {s1}iepida, la Pietra della Vita pulsava.
+
+@ p0.1
+< {s1}Rays of emerald light touched Owyn's solemn features, deepening the hollows of his face as he approached the blasted turf occupied moments before by Makala's towering rage. Nearby, Pug spoke softly, his voice diffusing off the cavern walls into a thousand bouncing whispers.
+> {s1}Raggi di luce smeraldo sfioravano i lineamenti solenni di Owyn, scavandogli il volto mentre si avvicinava alla zolla devastata dove pochi istanti prima si era scatenata l'immensa furia di Makala. Lì vicino Pug parlava piano, la voce che si diffondeva sulle pareti della caverna in mille sussurri rimbalzanti.
+
+@ p0.2
+< {s1}"It may be difficult," Pug said, "but don't judge him too harshly, Owyn. I have performed acts nearly as monstrous in the name of common good."
+> {s1}"Potrà essere difficile," disse Pug, "ma non giudicarlo troppo duramente, Owyn. Anch'io ho compiuto atti quasi altrettanto mostruosi in nome del bene comune."
+
+@ p0.3
+< {s1}"I find that hard to believe," Owyn replied. "You're a good man."
+> {s1}"Mi riesce difficile crederlo," rispose Owyn. "Voi siete un uomo buono."
+
+@ p0.4
+< {s1}"So was he, in his own way. Loyalty can sometimes misguide even the finest of men..."
+> {s1}"Anche lui lo era, a modo suo. La lealtà a volte può sviare perfino il migliore degli uomini..."
+
+@ p0.5
+< {s1}Both magicians flinched in unison as muted sword strikes erupted in the corridors outside the chamber. With startling rapidity the sounds approached, dissolved into pattering desperate footfalls and howling half-screamed oaths.
+> {s1}Entrambi i maghi trasalirono all'unisono quando colpi di spada attutiti esplosero nei corridoi fuori dalla sala. Con rapidità sorprendente i suoni si avvicinarono, sciogliendosi in passi disperati e affrettati e in imprecazioni urlate a metà.
+
+@ p0.6
+< {s1}"Watch yourself!" Pug shouted across the cavern. "Someone's coming!"
+> {s1}"Attento!" gridò Pug attraverso la caverna. "Sta arrivando qualcuno!"
+
+@ p0.7
+< {s1}Harried by a shadowy assailant Gorath backed into the chamber, his sword flying in a defensive arc before him. Repeatedly, razor-like fists flashed out of the darkness to challenge him, but he skillfully turned the attacks to his advantage. Finding the rhythm of his opponent, he feinted right when he was expected to move left and a warrior barreled past him.
+> {s1}Incalzato da un assalitore nell'ombra, Gorath indietreggiò nella sala, la spada che volava in un arco difensivo davanti a lui. Più volte pugni affilati come rasoi saettarono dall'oscurità a sfidarlo, ma lui volse abilmente gli attacchi a proprio vantaggio. Trovato il ritmo dell'avversario, finse a destra quando ci si aspettava che si muovesse a sinistra, e un guerriero gli passò accanto travolgendo l'aria.
+
+@ p0.8
+< {s1}"Delekhan!" Owyn exclaimed.
+> {s1}"Delekhan!" esclamò Owyn.
+
+@ p0.9
+< {s1}Tripped up by Gorath, the moredhel leader crashed to the ground, snarling all the while in slavering fury. Attempting to rise, he slashed upward with his gauntleted fist but brutally Gorath stepped inside his guard and delivered a rain of heavy kicks until the older warrior fell quiet.
+> {s1}Sgambettato da Gorath, il capo moredhel crollò a terra, ringhiando senza sosta con furia schiumante. Tentando di rialzarsi, colpì verso l'alto con il pugno guantato, ma Gorath entrò brutalmente nella sua guardia e lo tempestò di calci pesanti finché il guerriero più anziano non si fermò.
+
+@ p0.10
+< {s1}"I suggest you lie still," Gorath snapped, wiping rivulets of blood from his face. "I may decide to kill you yet."
+> {s1}"Ti consiglio di stare fermo," sibilò Gorath, asciugandosi rivoli di sangue dal volto. "Potrei ancora decidere di ucciderti."
+
+@ p0.11
+< {s1}"{s5}{s5}I hear you{s1}{s1}," Delekhan croaked, his voice weak. For a long moment he remained curled in a ball, his breath tearing raggedly from his throat as he clenched and unclenched his fists. With extreme effort he turned his head and looked upon the mesmerizing light of the Lifestone... and froze.
+> {s1}"{s5}{s5}Ti sento{s1}{s1}," gracchiò Delekhan con voce debole. Per un lungo momento rimase raggomitolato, il respiro che gli usciva a strappi dalla gola mentre stringeva e allentava i pugni. Con uno sforzo estremo voltò la testa e guardò la luce ipnotica della Pietra della Vita... e si irrigidì.
+
+@ p0.12
+< {s1}"No!" Pug shook his head, apprehension welling within him like a black lake as he caught the moredhel's expression. Stumbling forward he tried to interpose himself in the way but his failing strength abandoned him.{s5}{s5} "No!"{s1}
+> {s1}"No!" Pug scosse la testa, l'apprensione che gli saliva dentro come un lago nero mentre coglieva l'espressione del moredhel. Avanzando barcollante, cercò di mettersi in mezzo, ma le forze che gli mancavano lo abbandonarono.{s5}{s5} "No!"{s1}
+
+@ p0.13
+< {s1}Swatting Gorath effortlessly aside as he rose, Delekhan's eyes flashed with reflected radiance. Like a puppet on a string, he began to stagger forward, his steps almost childish in their plodding. Undoubtedly something had control of his mind...
+> {s1}Scansando Gorath senza sforzo mentre si alzava, Delekhan aveva negli occhi il riflesso di quel bagliore. Come una marionetta appesa ai fili, cominciò ad avanzare barcollando, con passi quasi infantili nella loro goffaggine. Senza dubbio qualcosa controllava la sua mente...
+
+@ p0.14
+< {s1}Dazed but alive, Gorath leapt to the attack and jolted hard into the moredhel leader, his miscalculated blow carrying the both of them not down but{s5}{s5} forward,{s1}{s1} forward into the Lifestone...
+> {s1}Stordito ma vivo, Gorath si lanciò all'attacco e urtò con forza il capo moredhel; il colpo mal calcolato li trascinò entrambi non a terra ma{s5}{s5} in avanti,{s1}{s1} in avanti, dentro la Pietra della Vita...
+
+@ p0.15
+< {s1}Together they reached for the sword.
+> {s1}Insieme cercarono di afferrare la spada.

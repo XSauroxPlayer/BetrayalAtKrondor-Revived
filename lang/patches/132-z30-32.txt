@@ -1,0 +1,105 @@
+# DIAL_Z30.DDX
+@ 319185
+> \tMi sorprende che non ti abbia fatto decapitare.
+@ 319248
+> \tBe', sua figlia era tutt'altro che una fanciulla illibata, e in secondo luogo quell'anno non aveva di che pagare il tributo. Visto che il Barone Gabot ama la musica, decisero che sarei stato io a saldare il debito.\n\tVedo che siete un nobile di un certo rilievo. Se poteste farmi un favore, forse potreste alleviare le pene della vita di un menestrello.
+@ 319576
+> \tForse. Che cosa ti serve?
+@ 319624
+> \tUn pezzo di corda d'arco leggera. Anche se non mi serve subito, ho trovato una resina da spalmarci sopra che mi permetterà di rimettere le corde al liuto. Ho la sensazione che presto mi serviranno corde nuove.
+@ 319864
+> \tPer fortuna ne abbiamo una con noi e immagino che possiamo farne a meno.
+@ 319981
+> \tTemo che al momento non ne abbiamo una da prestarti. Forse uno dei soldati del Barone Gabot può aiutarti.
+@ 320135
+> \tForse, anche se ne dubito. Addio a voi, signori.
+@ 320211
+> \tAnche a te, Tamney. Credo che ci rivedremo.
+@ 320312
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Tamney_the_Minstrel
+@ 320722
+> \tOh...siete voi tre. Siete riusciti a portarmi quella corda d'arco che vi avevo chiesto?
+@ 321164
+> \tTamney era lì vicino.\n\tAttirato dal debole suono del liuto del {f3:giullare}, @4 lo chiamò perché uscisse da dovunque si nascondesse. Imbronciato, il menestrello obbedì...
+@ 321354
+> \tOh...siete {f3:voi!} Siete riusciti a portarmi quella corda d'arco che vi avevo chiesto?
+@ 321539
+> \tAllora favore per favore! Nelle ultime settimane da Northwarden sono state rubate diverse scrofe, così ho scritto questa canzoncina per commemorare l'evento. È sciocca e breve, ma spero che vi piaccia. Si intitola {f3:I porci di Northwarden...}
+@ 321797
+> \t{f2}-- I porci di Northwarden {f2}--\n\t\n\t{f3:Lassù nel Nord i moredhel}\n\t{f3:son crudeli come lupi,}\n\t{f3:se ti avvicini ti trafiggon}\n\t{f3:da boschi e da dirupi!}\n\t{f3:Ma la notte il Regno è salvo}\n\t{f3:con Warden sopra il passo,}\n\t{f3:però all'alba conta i porci:}\n\t{f3:i soldati li mandano a spasso.}\n\t{f3:Strillan di gioia e grugniscon felici}\n\t{f3:i porcellini del reame,}\n\t{f3:ma contali, testa e tutto:}\n\t{f3:i soldati li mandano a spasso.}
+@ 322297
+> \tGrazie, Tamney. È stato molto piacevole, ma temo che io e i miei compagni dobbiamo ripartire. Abbiamo da fare.
+@ 322435
+> \tAllora vi saluto. Tornate a trovarmi.
+@ 322503
+> \tSe mai tornerò a Northwarden, puoi contarci. Buona giornata.
+@ 322625
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Tamney_the_Minstrel_HAS_STRING
+@ 322754
+> \tPeccato. Oh be', se ne trovate una presto, vi prego, portatemela e forse potrò cantarvi una canzone. Scusatemi, ma devo andare a provare alcuni pezzi che il Barone ha chiesto per l'ora di cena di domani sera.
+@ 323006
+> \tBuona fortuna. Suona bene, bardo.
+@ 323083
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Tamney_the_Minstrel_GIVE_NO
+@ 323268
+> \tLa musica arrivava col vento.\n\tCredendo dapprima di perdere il senno per la fatica del viaggio, James si fermò, poi distinse le note melodiose de {f3:La figlia della pescivendola} che venivano da un gruppo di alberi lì vicino. All'improvviso la musica cessò e un giovane dall'aria infelice saltò giù da un albero, con il liuto a tracolla sulla schiena...
+@ 323632
+> \tVi prego, ditemi che non vi ha mandati {f3:lui}. Sono troppo sfinito per suonare adesso e ho consumato fino all'osso tutto quello che so.
+@ 323786
+> \tMmh. Ho sentito dire che è una giornata nera nella rocca quando il menestrello perde il suo fascino. Che cosa ti affligge?
+@ 323907
+> \tQuando una delle nuove reclute del Barone mi ha chiesto lezioni di musica, ho accettato di cuore, sacrificando le mie passeggiate mattutine per fargli lezione. Abbiamo cominciato subito. Gli ho mostrato una semplice scala reale---ottavi ascendenti, progressione dal Do abdicante al La coronante a semitoni, in tempo del Regno. Dopo due settimane ancora non trovava tutte le note. Si rifiuta di esercitarsi, non distingue un liuto accordato da uno scordato e si rifiuta categoricamente di imparare a leggere le partiture dei menestrelli. Non capisco perché abbia voluto le lezioni.
+@ 324489
+> \tForse pensava che sarebbe stato più facile.
+@ 324548
+> \tLo pensano tutti. Credono che basti prendere in mano uno strumento e quello emetta suoni da solo, per magia, senza un briciolo di concentrazione. Imparare la musica richiede disciplina, proprio come imparare a usare una spada.
+@ 324800
+> \tForse potresti darci una lezione, qualche volta.
+@ 324865
+> \tSiete fortunati, proprio ora sono libero e ho appena rimesso le corde al liuto. C'è, naturalmente, la questione di un piccolo compenso che il Barone Gabot impone per i servizi resi al di fuori della guarnigione. La lezione costa settantacinque sovrane. Mi rendo conto che è un po' cara, ma parte del costo copre il prezzo del liuto per esercitarsi. Volete ancora la lezione?
+@ 325499
+> \tAvete cambiato idea sulla lezione di musica? È utile saper suonare il liuto quando una dama vi fa gli occhi dolci! Settantacinque sovrane potrebbero farvi guadagnare una notte in paradiso. Che ne dite?
+@ 325826
+> \tFINE DEL PERCORSO DI DIALOGO : CX_Tamney_Lesson_1_ENOUGH_GOLD
+@ 325949
+> \tCredo di aver parlato troppo presto. Pare che non abbia portato con me abbastanza fondi per la lezione.
+@ 326075
+> \tDi solito sono da queste parti, quindi se trovate il denaro sarò più che felice di istruirvi. Dovrete scusarmi, ma devo andare. Sto preparando una nuova versione de {f3:I suoi occhi di miele} per gli uomini. Il mio ultimo arrangiamento non gli è piaciuto.
+@ 326351
+> \tBuona fortuna con la nuova versione. Torneremo quando potremo.
+@ 326457
+> \tFINE DEL PERCORSO DI DIALOGO : CX_Tamney_Lesson_1_NOT_ENOUGH_GOLD
+@ 326584
+> \tMi spiace, ma abbiamo impegni altrove. Magari un'altra volta, menestrello.
+@ 326681
+> \tDi solito sono da queste parti, quindi se trovate il denaro sarò più che felice di istruirvi. Dovrete scusarmi, ma devo andare a preparare una nuova versione de {f3:I suoi occhi di miele} per gli uomini. Il mio ultimo arrangiamento non gli è piaciuto.
+@ 327042
+> \tFINE DEL PERCORSO DI DIALOGO : CX_Tamney_Lesson_1_NO_LESSONS
+@ 327213
+> \tLa musica arrivava col vento.\n\tCredendo dapprima di perdere il senno per la fatica del viaggio, James si fermò, poi distinse le note dolenti di {f3:Sethanon, Sethanon insanguinata} che venivano da un gruppo di alberi lì vicino. All'improvviso la musica cessò e un giovane dall'aria infelice saltò giù da un albero, con il liuto a tracolla sulla schiena...
+@ 327581
+> \tÈ un po' che non vi vedo. Voi tre vi siete esercitati su quello che vi ho insegnato?
+@ 327689
+> \tUn po'. Siamo stati occupati a cercare i Falchi Notturni. Sai qualcosa di loro?
+@ 327806
+> \tCerco di non sapere niente della Gilda degli Assassini. Chi ne sa molto sull'argomento tende a passare rapidamente a essere molto morto. Chiamatemi codardo, ma tendo ad attenermi ad argomenti che non mettono in pericolo la mia vita.
+@ 328046
+> \tComprensibile. Dai ancora lezioni di musica?
+@ 328125
+> \tSì. Visto che avete già comprato il vostro liuto per esercitarvi, questa volta sono solo venti sovrane. Volete un'altra lezione?
+@ 328495
+> \tAvete cambiato idea sulla lezione di musica? Vi prometto che imparerete abbastanza da far colpo sui vostri amici a casa. Che ne dite?
+@ 328743
+> \tFINE DEL PERCORSO DI DIALOGO : CX_Tamney_Lesson_2_YES_ENOUGH_GOLD
+@ 328996
+> \tDi solito sono da queste parti, quindi se trovate il denaro sarò più che felice di istruirvi. Dovrete scusarmi, ma devo andare. Uno degli uomini della guarnigione mi ha portato l'intero libretto de {f3:Il regno di Overn Deep} e lo sto studiando per vedere se riesco a semplificarlo abbastanza per un solo esecutore. Sarà un'impresa, ma credo che si possa fare.
+@ 329376
+> \tSe c'è qualcuno che può farcela, sono sicuro che sei tu, Tamney. Buona fortuna.
+@ 329490
+> \tFINE DEL PERCORSO DI DIALOGO : CX_Tamney_Lesson_2_YES_NOT_ENOUGH_GOLD
+@ 329718
+> \tDi solito sono da queste parti, quindi se trovate il denaro sarò più che felice di istruirvi. Dovrete scusarmi, ma devo andare. Uno degli uomini della guarnigione mi ha portato l'intero libretto de {f3:Il regno di Overn Deep} e lo sto studiando per vedere se riesco a semplificarlo abbastanza per un solo esecutore. Sarà un'impresa, ma credo che si possa fare.
+@ 330096
+> \tSe c'è qualcuno che può farcela, sono sicuro che sei tu. Buona fortuna, Tamney.
+@ 330209
+> \tFINE DEL PERCORSO DI DIALOGO : CX_Tamney_Lesson_2_NO

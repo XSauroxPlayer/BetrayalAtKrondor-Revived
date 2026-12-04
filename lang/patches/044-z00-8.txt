@@ -1,0 +1,51 @@
+# DIAL_Z00.DDX
+@ 67035
+> \tRimasto orfano da piccolo, Pug crebbe nelle cucine di Crydee, nel Reame Occidentale. Apprendista del mago Kulgan, all'inizio mostrò poche doti magiche. Durante la Guerra della Fenditura fu catturato e reso schiavo dai Tsurani. Vedendo nel ragazzo un enorme potenziale, i Grandi dell'Impero Tsurani cominciarono ad addestrarlo nella magia del Sentiero Superiore. Tornato su Midkemia, Pug contribuì a porre fine alla Guerra della Fenditura con l'aiuto di Macros il Nero. Fu adottato nella famiglia reale e ricevette delle terre per fondare la sua Accademia di Magia a Stardock. La sua irresistibile cordialità nasconde il fatto che è il maestro di magia incontrastato di Midkemia. Pug ha due figli: una figlia adottiva, Gamina, dotata di poteri telepatici, e William, suo figlio naturale.
+@ 67825
+> \tUn tempo noto come Jimmy la Mano, il Seigneur James è figlio dell'Uomo Retto, il capo della gilda dei ladri di Krondor, anche se James non conosce le sue vere origini. La sua abilità di ladro e la sua rapidità erano leggendarie, ma ora, elevato alla nobiltà dal Principe Arutha, il Seigneur James prende molto sul serio il suo ruolo di autorità, anche se ancora frequenta travestito i vecchi covi dei ladri...di tanto in tanto. È estremamente leale ad Arutha e farà qualunque cosa il suo signore gli chieda.
+@ 68330
+> \tPrima dell'Accademia di Magia di Pug a Stardock, Patrus era tenuto occupato dalle domande ronzanti dei suoi giovani apprendisti. Ora si ritrova senza studenti, cosa che lo infastidisce più di quanto voglia ammettere. Di tanto in tanto gli chiedono di compiere qualche piccola magia, ma pochi compiti mettono davvero alla prova le sue capacità.\n\tAnche se a volte Patrus sembra svampito, è annoverato tra i maghi più capaci di Midkemia. Rugoso come il bucato del giorno prima, ha un volto molto espressivo. Anche se è stempiato, ai lati della testa ha ancora ciuffi di capelli bianchi e il mento appuntito è coperto da un velo di barba. Cammina un po' curvo, è ancora piuttosto arzillo per la sua età e non ha problemi a tenere il passo dei compagni più giovani.
+@ 69108
+> \tUn clic sinistro su un'abilità può {f1}aumentare o {f1}diminuire l'impegno del personaggio nell'apprendere quell'abilità.
+@ 69230
+> Capitolo uno:  {f1}In {f1}una {f1}notte {f1}oscura\nScortate Gorath a Krondor!
+@ 69311
+> Capitolo due:  {f1}L'ombra {f1}dei {f1}Falchi {f1}Notturni\nAndate alla Taverna della Pecora Nera a Romney!
+@ 69413
+> Capitolo tre:  {f1}Il {f1}cannocchiale {f1}e {f1}il {f1}ragno\nRisolvete il mistero del cannocchiale e del ragno!
+@ 69531
+> Capitolo quattro:  {f1}Destinati {f1}a {f1}morire\nFuggite dalle Terre del Nord!
+@ 69613
+> Capitolo cinque:  {f1}Quando {f1}i {f1}fiumi {f1}sanguinano\nDifendete Northwarden!
+@ 69693
+> Capitolo sei:  {f1}Tradimento\nTrovate il Libro di Macros!
+@ 69761
+> Capitolo sette:  {f1}La {f1}lunga {f1}cavalcata\nDistruggete la macchina della fenditura dei moredhel!
+@ 69848
+> Capitolo otto:  {f1}Di {f1}terre {f1}lontane\nSalvate Pug e Gamina!
+@ 69921
+> Capitolo nove:  {f1}Furia {f1}del Dio {f1}Folle\nImpedite a Makala di raggiungere la Pietra della Vita!
+@ 70016
+> \tNon è stato possibile creare un file di dati importante!\n\tForse non c'è abbastanza spazio libero sul disco.
+@ 70123
+> \tClic sinistro su questo pulsante per scegliere gli incantesimi associati al suo simbolo.
+@ 70215
+> \tClic sinistro su questo pulsante per terminare la scelta degli incantesimi.
+@ 70285
+> \tClic sinistro su questo pulsante per scegliere i quadrelli normali.
+@ 70358
+> \tClic sinistro su questo pulsante per scegliere i quadrelli elfici.
+@ 70430
+> \tClic sinistro su questo pulsante per scegliere i quadrelli tsurani.
+@ 70504
+> \tClic sinistro su questo pulsante per scegliere i quadrelli infuocati.
+@ 70578
+> \tClic sinistro su questo pulsante per scegliere i quadrelli avvelenati.
+@ 70653
+> \tClic sinistro su questo pulsante per scegliere i quadrelli elfici avvelenati.
+@ 70734
+> \tClic sinistro su questo pulsante per scegliere i quadrelli tsurani avvelenati.
+@ 70817
+> \tClic sinistro su questo pulsante per scegliere i quadrelli incantati.
+@ 70893
+> \tUn clic sinistro su questo pulsante mostra altri tipi di freccia.

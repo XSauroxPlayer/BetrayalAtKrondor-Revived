@@ -1,0 +1,45 @@
+# C83.BOK
+
+@ p0.0
+< {s1}ug took Gamina into his arms.
+> {s1}ug strinse Gamina tra le braccia.
+
+@ p0.1
+< {s1}Eyes glistening with relieved tears, he hugged the girl tight to his chest and for a long moment he simply held her, his head resting in her silver-white mane of hair, while he mulled through recent events. At last he slipped a finger beneath her chin, gently lifted, and allowed his gaze to lock with hers as they initiated the special mind-speech that had been Gamina's gift since birth.{s5}
+> {s1}Gli occhi lucidi di lacrime di sollievo, si strinse forte la ragazza al petto e per un lungo momento si limitò a tenerla, la testa posata sulla sua chioma bianco argento, mentre ripensava agli ultimi eventi. Infine le mise un dito sotto il mento, glielo sollevò con delicatezza e lasciò che i loro sguardi si incontrassero mentre avviavano lo speciale linguaggio mentale che era il dono di Gamina fin dalla nascita.{s5}
+
+@ p0.2
+< {s5}He was lying father, all that time,{s1}{s1} Gamina thought.{s5}{s5} Even when he brought me here. He was trying to get you away from Krondor!
+> {s5}Mentiva, padre, per tutto il tempo,{s1}{s1} pensò Gamina.{s5}{s5} Anche quando mi ha portata qui. Cercava di allontanarti da Krondor!
+
+@ p0.3
+< {s5}I know, I know,{s1}{s1} Pug thought in return, pushing a stray wisp of her hair into place.{s5}{s5} I shall have to see you better guarded in the future. I had always supposed that your gifts would keep you safe from harm, but I see my pride in you sometimes borders on the dangerously arrogant. We must be more careful. Agreed?
+> {s5}Lo so, lo so,{s1}{s1} rispose Pug col pensiero, rimettendole a posto una ciocca ribelle.{s5}{s5} In futuro dovrò farti proteggere meglio. Avevo sempre creduto che i tuoi doni ti avrebbero tenuta al sicuro, ma vedo che il mio orgoglio per te a volte confina con un'arroganza pericolosa. Dobbiamo essere più prudenti. D'accordo?
+
+@ p0.4
+< {s5}Agreed.{s1}{s1} Again she hugged herself to him. Feeling her faint nod, he released her and kissed her forehead, looked to where Owyn and Gorath stood at the cave mouth. Curiously, the squire was bent double, his face buried in his hands as he shook with violent coughs.
+> {s5}D'accordo.{s1}{s1} Di nuovo lei si strinse a lui. Sentendola annuire appena, la lasciò andare e la baciò sulla fronte, poi guardò verso Owyn e Gorath, fermi all'imboccatura della caverna. Curiosamente lo scudiero era piegato in due, il volto tra le mani, scosso da violenti colpi di tosse.
+
+@ p0.5
+< {s1}"I'm okay," Owyn wheezed, waving his hands, occasionally stealing glances at Gamina. "Really, I'll be fine."
+> {s1}"Sto bene," ansimò Owyn, agitando le mani e lanciando di tanto in tanto occhiate furtive a Gamina. "Davvero, mi passerà."
+
+@ p0.6
+< {s1}Pug smiled. The boy's theatrics were poor, but it was manifestly obvious he wished an introduction before his lungs collapsed. "Gamina, this hacking young ruffian is Squire Owyn Beleforte of Tiburn. Both he and Gorath have been instrumental in helping find you. Perhaps we should have them down to Stardock for dinner someday."
+> {s1}Pug sorrise. La recita del ragazzo era scadente, ma era chiarissimo che desiderava essere presentato prima che gli scoppiassero i polmoni. "Gamina, questo giovane furfante che tossisce è lo Scudiero Owyn Beleforte di Tiburn. Sia lui che Gorath sono stati decisivi per ritrovarti. Forse un giorno dovremmo invitarli a cena a Stardock."
+
+@ p0.7
+< {s1}"Stardock?" Owyn's performance faltered at the mention of Pug's Academy of Magic. Realizing his lapse, he coughed tentatively into his hand. "You mean,{s5}{s5} the{s1}{s1} Stardock?"
+> {s1}"Stardock?" La recita di Owyn vacillò sentendo nominare l'Accademia di Magia di Pug. Accorgendosi della svista, tossicchiò incerto nella mano. "Intendete{s5}{s5} quella{s1}{s1} Stardock?"
+
+@ p0.8
+< {s1}"None other." Pug frowned as he drew out a small multi-faceted stone from the folds of his robe. "This special pattern stone should take us there, but we have to drop off Gamina before we attend to our business."
+> {s1}"Proprio quella." Pug si accigliò mentre estraeva dalle pieghe della veste una piccola pietra sfaccettata. "Questa speciale pietra del disegno dovrebbe portarci là, ma prima di occuparci dei nostri affari dobbiamo lasciare Gamina."
+
+@ p0.9
+< {s1}"We will go to join Prince Arutha?" Gorath asked.
+> {s1}"Andremo a raggiungere il Principe Arutha?" chiese Gorath.
+
+@ p0.10
+< {s1}"No," Pug replied, clapping his hands overhead. "We go to{s5}{s5} Sethanon!{s1}{s1}"
+> {s1}"No," rispose Pug, battendo le mani sopra la testa. "Andiamo a{s5}{s5} Sethanon!{s1}{s1}"

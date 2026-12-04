@@ -1,0 +1,57 @@
+# DIAL_Z18.DDX
+@ 7791
+> \tIspirato alle lame laminate più leggere portate dai Tsurani durante la Guerra della Fenditura, lo spadone elfico era il terrore delle battaglie. Due speroni sporgevano dalla base della lama fiammeggiante, e l'impugnatura era stata dotata di un pomo pesante perché si potesse affondare come uno stocco.
+@ 8103
+> \tPrima con cautela e poi con impazienza, @ strinse le dita intorno all'elsa della spada glamredhel e la sfilò sibilante dal fodero d'argento senza difetti. Sulla lama le rune scintillavano in righe di fiamma spezzata, il cui significato era indecifrabile ai più ma chiaro a chiunque reggesse la lama: {f1}VENDICA{f0}.
+@ 8438
+> \tIncastonata di splendidi lapislazzuli e zaffiri, l'elsa era riccamente ingioiellata, ma la lama della spada si era spezzata da tempo. Eppure, tenendola in mano, @ sentiva che aveva il {f3:potenziale} per diventare un'arma letale...
+@ 8688
+> \t"Sembra una via di mezzo tra un machete e un falcione," disse @, provando qualche fendente. "Con un bel colpo di quest'arma potresti staccare la testa a un goblin."
+@ 8889
+> \tCome arma per tutti la Lampreda Moredhel era scadente. L'equilibrio imperfetto unito al peso ingombrante la rendeva notoriamente difficile da controllare nel corpo a corpo e un'impresa per i soldati del Regno, dalle braccia più corte.
+@ 9152
+> \tNel Regno lo stocco era considerato l'arma degli esperti e degli sciocchi. Con una lama più sottile dei classici spadoni, richiedeva grande abilità e concentrazione, e la sua strategia principale si basava sulla punta affilata più che sul filo per menare fendenti.
+@ 9450
+> \t@ soppesò la spada con rispetto. In mano ai nani che l'avevano forgiata sarebbe stata senza dubbio considerata una spada bastarda a due mani, ma anche l'essere umano più minuto avrebbe faticato a stringere più di una mano e mezza sul suo pomo a spirale.
+@ 9749
+> \tUn brivido corse lungo la schiena di @. Anche se il peso e il gioco della spada erano quelli che si aspettava, nella lama c'era un'oscurità che lo turbava. Per quanto la girasse, la luce si {f3:rifiutava} di riflettersi sulla sua superficie lucidissima.
+@ 10013
+> \tPriva dei bracci affilati e ricurvi dei più semplici spadoni del Regno, la variante a due mani aveva molti pregi. Più pesante di un semplice spadone, aveva la lama più larga e quindi più probabilità di colpire e ferire il bersaglio.
+@ 10314
+> \tDisprezzo e approvazione si contendevano l'animo di @ mentre esaminava la balestra. A prima vista non poteva fare a meno di ammirarne le linee eleganti e la costruzione robusta; si poteva facilmente mettere a tracolla. Ma al momento di menare le mani, non poteva considerarla più che un giocattolo da cacciatore.
+@ 10629
+> \tPer prova @ tirò indietro l'arco, grugnendo mentre quello cigolava protestando violentemente. Era una balestra potente, abbastanza forte che un quadrello scagliato da lei avrebbe probabilmente trapassato l'armatura di un soldato comune.
+@ 10850
+> \tQuel tipo di balestra era diventato leggendario dalla fine della Guerra della Fenditura. Copiata da un modello scoperto nelle Terre del Nord, era impossibile da caricare a mani nude e richiedeva una leva chiamata piede di capra per tendere la sua corda letale. Per fortuna la balestra aveva il congegno attaccato.
+@ 11169
+> \tGià il peso della balestra era rassicurante, come se la sua potenza fosse intessuta nella fibra stessa dell'arma. Ritenute più potenti persino della comune balestra dei fanti di Midkemia, erano tesori rari accumulati dai collezionisti d'armi.
+@ 11447
+> \tGli intarsi d'avorio sul fusto di legno scuro della balestra la indicavano come tsurani, probabilmente un'arma fatta per il signore di una grande casata. Era insolita anche perché l'arco era fatto di un materiale flessibile diverso da qualunque cosa si trovasse nel Regno.
+@ 11726
+> \tApplicando gli stessi principi dei famosi archi lunghi elfici, la balestra aveva un arco composito di legno, osso e tendine, e il fusto era rivestito di pergamena. Se non era elfo lui stesso, @ immaginò che l'artigiano della balestra fosse stato almeno a stretto contatto con gli arcieri di Elvandar.
+@ 12049
+> \tAfferrando un quadrello a un'estremità dietro la punta e all'altra poco prima dell'impennaggio, @ ne saggiò la flessibilità piegandolo delicatamente in una direzione e poi nell'altra. Il fusto sembrava buono, quindi era {f3:probabile} che il quadrello vibrasse poco in volo.
+@ 12371
+> \t@ sorrise esaminando un quadrello. Con il fusto perfettamente impennato e dritto, sarebbe volato infallibile verso il bersaglio, sempre che gli avversari gli facessero la cortesia di stare {f3:fermi.}
+@ 12600
+> \tOpera di un artigiano malvagio, il quadrello tsurani era lungo, quasi quanto l'avambraccio di un uomo, e pesava il doppio dei comuni quadrelli di Midkemia. Due ardiglioni si piegavano all'indietro dalla punta laminata, fatti per lacerare le ferite della vittima, provocando emorragie e infine la morte.
+@ 12920
+> \tIl veleno luccicava sulla punta letale del quadrello. Anche se avesse solo sfiorato la spalla di un avversario con uno di quei dardi, il veleno avrebbe fatto contorcere la vittima dal dolore in pochi secondi.
+@ 13559
+> \tIl quadrello non era fatto per perforare le armature, ma per incendiare qualunque stoffa o pelliccia indossasse la vittima. Al posto di una punta d'acciaio temprato c'era una piccola vescica di tela cerata, fissata al fusto con un laccio di cuoio. La sua forma goffa avrebbe reso difficile colpire.
+@ 13892
+> \tGli arcieri lo riconoscevano a prima vista. Impennaggio storto sul fusto, punta malformata, fusto troppo rigido per un volo diritto: era una vergogna per chiunque fabbricasse frecce. Eppure l'incantesimo intessuto nel dardo deforme dal suo creatore stregone ne faceva un quadrello senza pari.
+@ 14197
+> \tEra semplicemente la migliore armatura mai fatta da mani umane. Una corazza articolata con un sistema di rivetti scorrevoli, un farsetto imbottito all'interno per attutire i colpi secchi, ganci a scatto sotto i gheroni delle braccia per indossarla in fretta: la corazza era una meraviglia da indossare e da guardare.
+@ 14517
+> \tCommissionato dal Conte Kasumi per i suoi soldati di LaMut, il modello era un miglioramento tsurani dell'armatura del Regno. Dove tradizionalmente si rivettavano rigide piastre d'acciaio, l'armaiolo Euliliko aveva usato invece lunghe strisce flessibili di corno, che permettevano all'armatura di piegarsi senza essere perforata.
+@ 14846
+> \tLottando con le complicate fibbie elfiche, @ provò la corazza per vedere se gli andava. Troppo larga per lui sulle spalle, gli piacquero comunque le abili filigrane e le fini volute scanalate, motivi pensati per essere decorativi ma anche per non offrire al nemico una superficie piana da colpire.
+@ 15161
+> \tAnche nel suo avanzato stato di deterioramento, l'armatura nanica valeva due corazze comuni. Scaglie di ruggine bruno-rossastra ne butterano l'antica superficie, ma la sua fattura originale l'aveva resa così realistica che sembrava non una corazza di metallo corroso ma un torso umano canceroso.
+@ 15490
+> \tUn sottile guscio d'acciaio, l'armatura a piastre era pensata per essere indossata sopra un indumento imbottito che purtroppo non avevano. Ma anche se la stoffa sottile della tunica di @ era un povero sostituto di una giubba trapuntata, l'armatura avrebbe deviato molti più colpi di spada della pelle nuda.
+@ 15823
+> \tLucente come nessuna armatura dovrebbe essere, era impensabile che fosse mai stata in battaglia. Incredibilmente leggera, la corazza era forgiata in un materiale che sembrava oro bianco ma era più duro di qualunque acciaio @ avesse mai incontrato.
+@ 16079
+> \tIl liquido nella fiasca era una massa grumosa, di un colore catarroso che non sembrava né sano né invitante. E se l'odore del tappo somigliava anche lontanamente all'aroma dell'intruglio, non aveva alcuna voglia di aprire la bottiglia. Eppure, se li avessero {f3:attaccati,} poteva servire a distrarre un avversario altrimenti fastidioso.

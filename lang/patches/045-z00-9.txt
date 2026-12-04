@@ -1,0 +1,117 @@
+# DIAL_Z00.DDX
+@ 70969
+> \tUn clic sinistro su questo pulsante fa riposare il personaggio attuale per un turno.
+@ 71070
+> \tUn clic sinistro su questo pulsante permette al personaggio attuale di tirare con la balestra.
+@ 71174
+> \tUn clic sinistro su questo pulsante permette al personaggio attuale di lanciare un incantesimo.
+@ 71279
+> \tUn clic sinistro su questo pulsante permette al personaggio attuale di difendersi per un turno.
+@ 71381
+> \tUn clic sinistro su questo pulsante permette al personaggio attuale di esaminare un nemico.
+@ 71481
+> \tUn clic sinistro su questo pulsante attiva il combattimento automatico.
+@ 71550
+> \tUn clic sinistro su questo pulsante fa tentare a tutto il gruppo una ritirata strategica.
+@ 71655
+> \tUn clic sinistro su questo pulsante apre l'inventario del personaggio attuale.
+@ 71756
+> \tSiete sicuri di voler abbandonare questa partita e tornare al menu principale?
+@ 71864
+> \tUn clic sinistro su questo pulsante vi permette di cominciare una nuova partita.
+@ 71957
+> \tSiete sicuri di voler cominciare una nuova partita?
+@ 72046
+> \tUn clic sinistro su questo pulsante vi permette di salvare la partita in corso.
+@ 72158
+> \tSiete sicuri di voler eliminare la cartella evidenziata nell'elenco delle Cartelle, con tutte le partite che contiene?
+@ 72337
+> \tSiete sicuri di voler eliminare la partita evidenziata nell'elenco delle Partite?
+@ 72465
+> \tUn clic sinistro su questo pulsante vi permette di eliminare la cartella scelta e tutte le partite che contiene. La cartella scelta è evidenziata nell'elenco delle Cartelle.
+@ 72660
+> \tUn clic sinistro su questo pulsante vi permette di eliminare la partita scelta. La partita scelta è evidenziata nell'elenco delle Partite.
+@ 72806
+> \tUn clic sinistro su questo pulsante vi permette di salvare la partita scelta o indicata nella casella di testo.
+@ 72940
+> \tUn clic sinistro su questo pulsante vi permette di annullare ogni scelta fatta e tornare alla schermata delle Opzioni.
+@ 73067
+> \tNon c'è nessuna cartella scelta da eliminare.
+@ 73139
+> \tNon è stato possibile eliminare del tutto la cartella scelta. Forse contiene una sottocartella non riconosciuta.
+@ 73288
+> \tNon è stato possibile creare la cartella dei salvataggi!\n\tForse non c'è abbastanza spazio libero sul disco.
+@ 73398
+> \tNon c'è nessuna partita scelta da eliminare.
+@ 73467
+> \tIl nome di cartella inserito non è valido. I nomi delle cartelle possono avere al massimo otto caratteri e solo lettere e numeri. Non sono validi nemmeno i nomi riservati dal sistema operativo.
+@ 73697
+> \tNon è stato possibile salvare la partita!\n\tNon ci sono più posti disponibili per creare una nuova cartella di salvataggio. Per fare posto dovete eliminare una cartella esistente.
+@ 73879
+> \tNon è stato possibile creare la nuova cartella di salvataggio!\n\tForse non c'è abbastanza spazio libero sul disco.
+@ 73986
+> \tNon è stato possibile salvare la partita!\n\tLa cartella attuale è piena. Dovete eliminare una partita da questa cartella o crearne una nuova.
+@ 74131
+> \tNon è stato possibile salvare la partita!\n\tForse non c'è abbastanza spazio libero sul disco.
+@ 74222
+> \tNon è stato possibile salvare la partita!\n\tDovete inserire un nome per la partita salvata prima di scegliere il salvataggio.
+@ 74352
+> \tNon è stato possibile salvare la partita!\n\tDovete inserire il nome di una cartella prima di scegliere il salvataggio.
+@ 74467
+> \tNon è stato possibile salvare la partita!\n\tDovete inserire il nome di una cartella e un nome per la partita salvata prima di scegliere il salvataggio.
+@ 74620
+> \tUn clic sinistro su questo pulsante vi permette di caricare una partita salvata per continuare a giocarla.
+@ 74756
+> \tUn clic sinistro su questo pulsante vi permette di caricare la partita scelta per continuare a giocarla.
+@ 75031
+> \tNon ci sono partite salvate da caricare!
+@ 75088
+> \tIn questa cartella non ci sono partite salvate da caricare!
+@ 75163
+> \tUn clic sinistro su questo pulsante vi permette di modificare le preferenze.
+@ 75260
+> \tSiete sicuri di voler riportare tutte le preferenze ai valori predefiniti?
+@ 75388
+> \tUn clic sinistro su questo pulsante applica le scelte fatte alle preferenze. Il file sarà salvato automaticamente su disco.
+@ 75547
+> \tUn clic sinistro su questo pulsante vi permette di annullare le modifiche fatte e tornare alla schermata delle Opzioni.
+@ 75681
+> \tUn clic sinistro su questo pulsante riporta automaticamente ogni preferenza al valore predefinito.
+@ 75815
+> \tNon è stato possibile salvare il file delle preferenze!\n\tForse non c'è abbastanza spazio libero sul disco.
+@ 75917
+> \tUn clic sinistro su questo pulsante vi porta alla pagina dell'Indice.
+@ 76002
+> \tUn clic sinistro su questo pulsante vi permette di uscire dal gioco e tornare alla riga di comando del DOS.
+@ 76119
+> \tSiete sicuri di voler uscire al DOS?
+@ 76203
+> \tUn clic sinistro su questo pulsante vi permette di riprendere la partita in corso.
+@ 76387
+> \tNon è stata scelta né creata una cartella per il Segnalibro. Potete sceglierne o crearne una con l'opzione Salva partita.
+@ 76518
+> \tNon è stato possibile salvare il Segnalibro!\n\tForse non c'è abbastanza spazio libero sul disco.
+@ 76603
+> \t@4 aprì con cautela lo zaino di tela leggera.\n\tPregando che il contenuto non fosse già stato scoperto da qualche viandante avido, sbirciò dentro...
+@ 76761
+> \tEra una sacca.\n\tCucita in una tela leggera, sembrava che {f1}potesse contenere un gran numero di cose.
+@ 76996
+> \t@0 controllò il cadavere.\n\t"Non ha senso fare gli schizzinosi," disse, frugando in uno zaino che giaceva accanto al corpo. "Le provviste sono provviste, ovunque le trovi. A questo tizio non serviranno più."
+@ 77213
+> \t@0 cercò delle provviste.\n\tSentendosi un po' un avvoltoio, girò il corpo di qua e di là cercando qualunque cosa potesse servire nel viaggio. Tutto sommato, pensò che se il morto fosse stato {f1}lui, non gli sarebbe più importato niente di che fine facevano le sue cose.
+@ 77515
+> \tPensarci peggiorava solo le cose.\n\tMettendo da parte gli scrupoli sul derubare i caduti, decise di prendere ciò che la dea della fortuna aveva concesso loro. Per quanto immorale potesse sentirsi, era certo che lo stomaco avrebbe placato in fretta il suo senso di colpa se avesse trovato un po' di cibo.
+@ 77813
+> \t@0 si accigliò.\n\t"È un cadavere," disse. "Forse dovremmo dargli un'occhiata."
+@ 77903
+> \t"Credo che sia morto," disse @0, guardando il cadavere del @1.
+@ 77987
+> \tIl @1 non li aveva notati.\n\t"Chissà se vuole ucciderci o se sta solo facendo una passeggiata," disse @4. "Probabilmente è meglio cercare di evitarlo."
+@ 78173
+> \tDecisero di attaccare.\n\tRipassando il piano più in fretta possibile, @4 illustrò una strategia semplice.\n\t"Allora siamo pronti," disse. "Speriamo solo che la nostra avanzata non venga scoperta, o perderemo il vantaggio."
+@ 78385
+> \t@5 scosse la testa, fissando @3 incredulo.\n\t"Sì, {f1}è quello il gruppo che abbiamo scelto," disse. "Non stavi ascoltando prima? Ora sta' zitto e attieniti al piano, o perderemo il vantaggio."
+@ 78589
+> \t@4 contò.\n\tAnche se nelle sue varie avventure aveva superato situazioni disperate, sapeva che il solo numero degli avversari poteva facilmente sopraffarli. "Non riusciremo a battere tutti questi tizi. Forse possiamo tentare un'altra tattica per superarli."
+@ 78959
+> \t"Abitazione privata," disse @0. "Non so se ci sia qualcuno o no."

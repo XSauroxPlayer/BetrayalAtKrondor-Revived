@@ -1,0 +1,37 @@
+# C71.BOK
+
+@ p0.0
+< {s1}ells tolled in the towers of Northwarden.
+> {s1}e campane suonavano su Northwarden.
+
+@ p0.1
+< {s1}Jubilant guards shouted from the walls, slapped backs, exchanged war stories only days old. Already a bard was milling through the crowd, gathering names and places, scribbling them down as fast as he could. Tonight they would gather, and they would drink, and they would pay old Tamney the Minstrel each time he sang their names.
+> {s1}Le guardie esultanti gridavano dalle mura, si davano pacche sulle spalle, si scambiavano storie di guerra vecchie di pochi giorni. Già un bardo si aggirava tra la folla raccogliendo nomi e luoghi, annotandoli più in fretta che poteva. Quella sera si sarebbero riuniti, avrebbero bevuto e avrebbero pagato il vecchio menestrello Tamney ogni volta che avesse cantato i loro nomi.
+
+@ p0.2
+< {s1}Listening to the general hubbub drifting in through an opened shutter, Seigneur James allowed himself a grim smile as he dropped down to where Arutha and Locklear conferred over a battle map.
+> {s1}Ascoltando il trambusto che entrava da un'imposta aperta, il Seigneur James si concesse un sorriso cupo mentre scendeva fin dove Arutha e Locklear si consultavano su una mappa di battaglia.
+
+@ p0.3
+< {s1}"By days end, I warrant that Delekhan will have died on the sword point of every man here," James said. "It's a shame he wasn't really leading that raid."
+> {s1}"Entro stasera, scommetto, Delekhan sarà morto sulla punta della spada di ogni uomo qui," disse James. "Peccato che non fosse davvero lui a guidare quell'incursione."
+
+@ p0.4
+< {s1}"Indeed," Arutha agreed, his eyes shrouded as he brooded about something. "I would like to ask him a few questions.
+> {s1}"Già," convenne Arutha, lo sguardo velato come se rimuginasse su qualcosa. "Mi piacerebbe fargli qualche domanda.
+
+@ p0.5
+< {s1}"I leave for Highcastle at noon. Even though the moredhel have turned from here, I am certain that the first of them will be upon our troops there by sunup tomorrow. Fortunately, my army will be there to greet them. Still, I wish I knew what they were up to..."
+> {s1}"Parto per Highcastle a mezzogiorno. Anche se i moredhel si sono allontanati da qui, sono certo che i primi raggiungeranno le nostre truppe laggiù entro l'alba di domani. Per fortuna il mio esercito sarà lì ad accoglierli. Eppure vorrei sapere che cosa hanno in mente..."
+
+@ p0.6
+< {s1}Arutha glanced up, startled, as a page boy skidded into the chamber.
+> {s1}Arutha alzò lo sguardo, sorpreso, mentre un paggio entrava di corsa nella stanza scivolando sul pavimento.
+
+@ p0.7
+< {s1}"Your p-p-ardon my lord!" the boy stuttered. "They have captured the moredhel raiding leader!"
+> {s1}"Pe-pe-perdonate, mio signore!" balbettò il ragazzo. "Hanno catturato il capo dell'incursione moredhel!"
+
+@ p0.8
+< {s1}Without pause, Arutha's eyes hardened. "Prepare him for questioning."
+> {s1}Senza esitare, Arutha indurì lo sguardo. "Preparatelo per l'interrogatorio."

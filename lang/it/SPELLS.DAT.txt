@@ -1,0 +1,181 @@
+# SPELLS.DAT
+
+@ 0
+< Dragon's Breath
+> Soffio del Drago
+
+@ 16
+< Dannon's Delusions
+> Illusioni di Dannon
+
+@ 35
+< Candle Glow
+> Luce di Candela
+
+@ 47
+< Despair Thy Eyes
+> Dispera dei Tuoi Occhi
+
+@ 64
+< Flamecast
+> Getto di Fiamma
+
+@ 74
+< Skyfire
+> Fuoco del Cielo
+
+@ 82
+< Hocho's Haven
+> Rifugio di Hocho
+
+@ 96
+< Gift of Sung
+> Dono di Sung
+
+@ 109
+< Scent of Sarig
+> Odore di Sarig
+
+@ 124
+< Bane of Black Slayers
+> Flagello dei Sicari Neri
+
+@ 146
+< Eagle Wing
+> Ala d'Aquila
+
+@ 157
+< Eyes of Ishap
+> Occhi di Ishap
+
+@ 171
+< Nightfingers
+> Ditanotte
+
+@ 184
+< Grief of 1000 Nights
+> Dolore di 1000 Notti
+
+@ 205
+< Mirrorwall
+> Muro Specchio
+
+@ 216
+< Touch of Lims-Kragma
+> Tocco di Lims-Kragma
+
+@ 237
+< River Song
+> Canto del Fiume
+
+@ 248
+< The Unseen
+> L'Invisibile
+
+@ 259
+< Nacre Cicatrix
+> Cicatrice di Madreperla
+
+@ 274
+< Wrath of Killian
+> Ira di Killian
+
+@ 291
+< Unfortunate Flux
+> Flusso Sfortunato
+
+@ 308
+< Mad God's Rage
+> Furia del Dio Folle
+
+@ 323
+< Mind Melt
+> Fondimente
+
+@ 333
+< Skin of the Dragon
+> Pelle del Drago
+
+@ 352
+< Aether Bridge
+> Ponte d'Etere
+
+@ 366
+< Steelfire
+> Acciaiofuoco
+
+@ 376
+< Stardusk
+> Crepuscolo Stellato
+
+@ 385
+< Winds of Eortis
+> Venti di Eortis
+
+@ 401
+< Firestorm
+> Tempesta di Fuoco
+
+@ 411
+< Gambit of the Eight
+> Gambetto degli Otto
+
+@ 431
+< Invitation
+> Invito
+
+@ 442
+< Thoughts Like Clouds
+> Pensieri come Nuvole
+
+@ 463
+< Final Rest
+> Ultimo Riposo
+
+@ 474
+< Dawn of Truth
+> Alba della Verità
+
+@ 488
+< Union
+> Unione
+
+@ 494
+< And the Light Shall Lie
+> E la Luce Mentirà
+
+@ 518
+< The Fetters of Rime
+> I Ceppi della Brina
+
+@ 538
+< Black Nimbus
+> Nembo Nero
+
+@ 551
+< Arachnos
+> Arachnos
+
+@ 560
+< Grave's Disquiet
+> Inquietudine della Tomba
+
+@ 577
+< Asphyxiation
+> Asfissia
+
+@ 590
+< Thy Master's Will
+> Volere del Tuo Padrone
+
+@ 608
+< Strength Drain
+> Prosciuga Forza
+
+@ 623
+< Summon Riftmare
+> Evoca Incubo del Varco
+
+@ 639
+< Evil Seek
+> Cerca il Male

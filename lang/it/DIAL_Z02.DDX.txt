@@ -1,0 +1,153 @@
+# DIAL_Z02.DDX
+
+@ 242
+< \tMist floated in the pass.\n\t"This road leads to Loriel and LaMut to the west," @4 said, "though I believe it also forks to the east and leads through the Dimwood forest. Which way do you think would be best?"
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada porta a Loriel e LaMut, verso ovest," disse @4, "ma credo che si biforchi anche verso est e attraversi la foresta del Dimwood. Quale via pensi che sia la migliore?"
+
+@ 490
+< \tDays passed.\n\tDisliking the exposed feeling created by the defile, they moved quickly during the nights and left the days to resting under rocky overhangs and listening for assassin's footsteps. At last, footsore and road weary, they emerged near the town of Hawk's Hollow.
+> 
+
+@ 804
+< \tThey moved east.\n\tFor days they moved in mist, the moisture soaking into their clothes and chilling them by night. When at last the mountains sloped downward, the fog lifted and they found themselves standing at the edge of a great wood...
+> \tAndarono verso est.\n\tPer giorni camminarono nella nebbia, con l'umidità che inzuppava gli abiti e li gelava di notte. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+
+@ 1084
+< \tThey turned back.\n\tIn a few moments they were back on the main road.
+> 
+
+@ 1173
+< \tMist floated in the pass.\n\t"This road leads to Sethanon to the east," @4 said, "though I believe it also forks to the north and leads through the Dimwood forest. Which way do you think would be best?"
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada porta a Sethanon, verso est," disse @4, "ma credo che si biforchi anche verso nord e attraversi la foresta del Dimwood. Quale via pensi che sia la migliore?"
+
+@ 1414
+< \tThe landscape flattened.\n\tSlowly the hills and trees began to thin, becoming far more sparse in the grassy midlands of the Kingdom...
+> 
+
+@ 1588
+< \tThey moved north.\n\tFor days they moved in mist, the moisture soaking into their clothes by day and chilling them by night. When at last the mountains sloped downward, the fog lifted and they found themselves standing at the edge of a great wood...
+> \tAndarono verso nord.\n\tPer giorni camminarono nella nebbia, con l'umidità che di giorno inzuppava gli abiti e di notte li gelava. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+
+@ 1876
+< \tThey turned back.\n\tIn a few moments they were back on the main road.
+> 
+
+@ 1965
+< Tanneurs
+> Tanneurs
+
+@ 1993
+< Eggley
+> Eggley
+
+@ 2019
+< North to Dimwood
+> A nord: Dimwood
+
+@ 2055
+< East to Eggley
+> A est: Eggley
+
+@ 2089
+< Questor's View
+> Questor's View
+
+@ 2123
+< South to Krondor
+> A sud: Krondor
+
+@ 2159
+< Dersham Pruitt\n"His end justified the means."
+> Dersham Pruitt\n"La sua fine giustificò i mezzi."
+
+@ 2224
+< Barlow Flinn\n"May the Death Goddess treat him well."
+> Barlow Flinn\n"Che la Dea della Morte lo tratti bene."
+
+@ 2296
+< Stell Larim\n"She died in her lover's arms."
+> Stell Larim\n"Morì tra le braccia del suo amante."
+
+@ 2359
+< Unknown\n"A lovely lass. Found beside the road."
+> Sconosciuta\n"Una bella ragazza. Trovata sul ciglio della strada."
+
+@ 2426
+< Algon Trent\n"Wanted to be a prince."
+> Algon Trent\n"Voleva essere un principe."
+
+@ 2482
+< Melba Kane\n"Outlived her kids."
+> Melba Kane\n"Sopravvisse ai suoi figli."
+
+@ 2533
+< Timothy Boyer\n"First in everything."
+> Timothy Boyer\n"Primo in tutto."
+
+@ 2589
+< Bursha Amberton\n"Lost his wife, then took his life."
+> Bursha Amberton\n"Perse la moglie, poi si tolse la vita."
+
+@ 2661
+< Olive Amberton\n"Rest easy my darling."
+> Olive Amberton\n"Riposa in pace, amore mio."
+
+@ 2719
+< Parker Biddle\n"Dug his own grave."
+> Parker Biddle\n"Si scavò la fossa da solo."
+
+@ 2773
+< WARNING!\nThe fiend beneath this stone is trapped by dirt, not by death. Stay away!
+> ATTENZIONE!\nIl demonio sotto questa pietra è imprigionato dalla terra, non dalla morte. State lontani!
+
+@ 2875
+< Neblon Hunt\n"Our loving father."
+> Neblon Hunt\n"Nostro amato padre."
+
+@ 2927
+< Thomas Brooke\n"Fought with his neighbors. Lost."
+> Thomas Brooke\n"Litigò con i vicini. Perse."
+
+@ 2995
+< Timothy Weyant\n"Suffers no longer."
+> Timothy Weyant\n"Non soffre più."
+
+@ 3050
+< Alana Roberts\n"Sleep, sweet. Sweet sleep."
+> Alana Roberts\n"Dormi, dolcezza. Dolce sonno."
+
+@ 3112
+< Todor Milbo\n"The townsfolk strung him up."
+> Todor Milbo\n"I paesani lo impiccarono."
+
+@ 3174
+< Hatfield Tucker\n"Drank his own poison."
+> Hatfield Tucker\n"Bevve il suo stesso veleno."
+
+@ 3233
+< Larston Dewey\n"I TOLD you I was sick!"
+> Larston Dewey\n"Ve l'avevo DETTO che stavo male!"
+
+@ 3291
+< Anthony Rankin\n"Fell off his high horse."
+> Anthony Rankin\n"Cadde dal piedistallo."
+
+@ 3352
+< Ryan Wingard\n"Lost at dice. Lost his temper. Lost his life."
+> Ryan Wingard\n"Perse ai dadi. Perse la pazienza. Perse la vita."
+
+@ 3432
+< Baylor Dalatail\n"Drank his milk everyday."
+> Baylor Dalatail\n"Beveva il suo latte ogni giorno."
+
+@ 3533
+< \tGorath stopped.\n\tWith a face bearing signs of frustration, he turned to Owyn.
+> \tGorath si fermò.\n\tCon il volto segnato dalla frustrazione, si voltò verso Owyn.
+
+@ 3641
+< \tOur path seems futile. We {f1}need to find the {f1}Book {f1}of {f1}Macros{f0}... Perhaps a scribe might be our best source of information. What do {f1}you know of scribes in southern Midkemia?
+> \tLa nostra strada sembra inutile. Dobbiamo {f1}trovare il {f1}Libro {f1}di {f1}Macros{f0}... Forse uno scrivano sarebbe la fonte migliore. Che cosa sai {f1}tu degli scrivani nel sud di Midkemia?
+
+@ 3836
+< \tThe Vaults of Sarth are, of course, replete with scribes. Brother Marc could help us there. Also, I've heard Abbot Graves at Malac's Cross is well known for such knowledge.
+> \tLe Cripte di Sarth, naturalmente, sono piene di scrivani. Là potrebbe aiutarci Fratello Marc. E ho sentito dire che l'Abate Graves di Malac's Cross è famoso per conoscenze del genere.

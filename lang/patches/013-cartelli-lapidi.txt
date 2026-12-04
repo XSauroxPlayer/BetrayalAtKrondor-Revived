@@ -1,0 +1,103 @@
+# DIAL_Z11.DDX
+@ 10
+> Il transito in queste fogne è severamente vietato! Solo per affari ufficiali del Regno! - Maestro d'armi Corby -
+
+# DIAL_Z10.DDX
+@ 18
+> \tDall'imboccatura della caverna filtrava la luce del giorno.\n\t"Di qui si torna sulla strada principale," disse @0. "Pensi che dovremmo andarcene?"
+@ 178
+> \tLa luce li guidava.\n\tSeguendo il pozzo in salita del Mac Mordain Cadal fino alla luce del giorno, sbucarono infine su una strada che portava a est, verso la Strada Maestra del Re.
+@ 353
+> "La morte coglierà presto chi si introduce qui. Andatevene ora, o le vostre sofferenze saranno mille volte peggiori di quelle di colui che è sepolto sotto questa lapide."
+
+# DIAL_Z12.DDX
+@ 34
+> I Sei
+@ 61
+> "In questo luogo Delekhan unì i clan del nord. Chiunque venga qui si inginocchi e lodi gli dei per il suo grande potere e la sua saggezza."
+@ 219
+> Latham McCann "Amava le miniere. Non avrebbe mai voluto lasciarle."
+@ 343
+> \tI pensieri gli riempirono la mente.\n\tRallentando per ricordare, Gorath si concentrò su ciò che lo circondava. Le caverne in sé non sembravano niente di speciale, eppure erano rovine di cose antiche... Che cosa c'era scritto nel Diario dell'Abate? Un forziere... una conchiglia... Possibile?
+
+# DIAL_Z05.DDX
+@ 114
+> Dencamp On The Teeth
+@ 154
+> Eldpoint
+@ 182
+> A sud: Dimwood
+@ 218
+> NO: Highcastle\nSE: Dimwood\nNE: Northwarden
+@ 286
+> Highcastle
+@ 316
+> Wolfram
+@ 343
+> Constance Frohmeyer\n"Ebbe dodici figli. Il tredicesimo la uccise."
+@ 428
+> Manek Ekeland\n"La sua compagnia fu sterminata nelle Terre del Nord."
+@ 505
+> Virginia Ekeland\n"Suo marito non tornò mai a casa."
+@ 572
+> Bradford Ekeland\n"Rese orgogliosi i suoi genitori."
+@ 637
+> Luke Midkiff\n"Presto gli Dei conosceranno il suo nome."
+@ 705
+> Lloyd Brenneman\n"Aveva sempre la testa fra le nuvole."
+@ 770
+> Rue Beal\n"Morta col suo vestito rosso preferito."
+@ 851
+> \t"Stiamo perdendo tempo. Qualunque cosa succeda così a sud non avrà effetti decisivi sulla battaglia di Northwarden. Dobbiamo tornare indietro... "
+
+# DIAL_Z08.DDX
+@ 29
+> \tGorath si fermò.\n\tSbattendo lentamente le palpebre, si portò una mano allo stomaco, poi guardò il compagno, che pareva confuso...
+@ 178
+> \tAspetta un momento, Owyn. Voglio parlarti.
+@ 247
+> \tPerché? Che c'è?
+@ 284
+> \tVolevo solo prepararti a ciò che potrebbe accadere prima di raggiungere Elvandar. Ci sono {f3:magie} ---cose antiche--- che hanno impedito ai moredhel di entrare nelle foreste degli eledhel, ma sento che quelle cose si sono risvegliate. Potrei avere qualche {f3:difficoltà} a portare a termine il nostro viaggio.
+@ 605
+> \tDifficoltà...Che cosa vuoi dire?
+@ 656
+> \tNon volevo allarmarti. Solo rassicurarti che, qualunque cosa accada da qui a Elvandar, ormai ti considero un amico.
+
+# DIAL_Z04.DDX
+@ 114
+> Prank's Stone
+@ 147
+> Kenting Rush
+@ 179
+> Cavall Keep
+@ 210
+> Leighton Dink\n"Ora non potrà più odiare il suo nome."
+@ 277
+> Jason Verchew\n"Cantava stonato."
+@ 329
+> Nat Delars\n"Che la Dea della Morte sia clemente."
+@ 397
+> Marty Hippler\n"Amato da tutti."
+@ 448
+> Jenny Gray\n"Oh, sentire ancora il suo dolce bacio."
+@ 508
+> Lincoln Albervant\n"Anche lui giace qui."
+@ 565
+> Sher Perlance\n"Amava ballare."
+@ 620
+> Corey Perlance\n"Perse la vita spegnendo un incendio."
+@ 687
+> Damon Boyersmith\n"Non voleva andarsene."
+@ 747
+> Kyle Bruning\n"Per sempre nostro amato figlio."
+@ 833
+> \tÈ sparito! Dei, l'intero castello è sparito!
+@ 894
+> \tChe cosa è sparito?
+@ 927
+> \tTi ricordi quando ti ho detto che avevo uno zio che viveva qui vicino, il conte di Cavall Keep? Tutto il suo castello è sparito! Dovrebbe essere proprio davanti a noi!
+@ 1095
+> \tSei sicuro di non aver solo dimenticato la strada? Forse abbiamo sbagliato a svoltare da qualche parte.
+@ 1212
+> \tNo, no, no. Ne sono certo. Qui intorno sta succedendo qualcosa di molto strano...Forse dovremmo andare a nord, fino a Cavall Keep. Almeno lì potremmo avere qualche risposta...

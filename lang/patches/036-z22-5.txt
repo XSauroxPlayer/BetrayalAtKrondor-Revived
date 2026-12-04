@@ -1,0 +1,43 @@
+# DIAL_Z22.DDX
+@ 43142
+> \t@4 si avvicinò a un moredhel.\n\tQuello li squadrò con sospetto, poi alzò le spalle. Anche se parlava la lingua del Regno, il suo modo di esprimersi era stentato e un po' impastato.\n\t"Vi ha assoldato il fratello di Narab? Com'è che si chiama...Nago?" chiese il moredhel.\n\t@4 annuì. "Sì, siamo... mercenari... di Queg, appena arrivati. Che notizie hai dell'avanzata verso sud?"\n\tIl moredhel abbassò la testa, poi sussurrò: "Dicono che il Capitano Kroldech ha ricevuto gli ordini finali per l'attacco a Northwarden. A parte questo, non ho la minima idea di cosa succede."\n\tRassegnandosi al fatto che il moredhel non aveva altro di utile da dire, @4 restò ancora un po' ad ascoltare, per non attirare troppa attenzione su di loro. Infine si congedò dal tavolo.
+@ 43931
+> \tIl moredhel si avvicinò.\n\tA quanto pare convinto dalla loro storia di mercenari di Queg, il moredhel raccontò di essere un mercante che faceva spesso viaggi in diverse città vicine al confine tra il Regno e le Terre del Nord, il che spiegava la sua padronanza della loro lingua.\n\t"Che cosa sai dirci dell'avanzata verso sud?" chiese @4.\n\t"Si dice che il Capitano Kroldech abbia ricevuto gli ordini finali per l'attacco a Northwarden. Inutile. Con i nostri numeri non abbiamo speranza di sopravvivere alla marcia e poi sfondare le mura. Quel barone del Regno ci schiaccerà del tutto, a meno che l'ingegnere non si sia inventato qualcosa."\n\tCercando di non sembrare troppo interessato, @4 incalzò il moredhel. "Segersen?"\n\tIl moredhel lo fissò in modo strano. "Avevo sentito che era stato ucciso in una battaglia queghiana vicino a Palanque."\n\t"Non saprei," si riprese @4 con disinvoltura. "Non vado a piedi da otto anni o più. Ho lavorato con una banda di reclutatori."\n\t"Mmm," rispose il moredhel. "Be', comunque per ora è una questione oziosa. Kroldech si è chiuso nel posto di comando che ha requisito a lavorare ai piani di battaglia per un'offensiva goblin, e l'ingegnere se ne sta in casa sua a disegnare progetti. Speriamo che il Regno non decida di vendicarsi quando questa follia sarà finita."\n\tLo ringraziarono per le informazioni che aveva potuto dare e tornarono con disinvoltura vicino alla porta della taverna.
+@ 45389
+> \t@4 posò una mano sul mostro di legno.\n\tEra una meraviglia dell'ingegneria moredhel e, anche se povera di valore artistico -- una delle cose che distinguevano i moredhel dai loro cugini elfi --, mostrava i segni di una lavorazione di precisione.\n\t"È giusto che potessimo rivolgere la loro stessa arma contro di loro," disse @5.\n\tAnche se avevano già fatto il danno per cui erano venuti, @4 voleva vedere la macchina funzionare un'ultima volta...
+@ 45825
+> \t@5 rimase a bocca aperta davanti alla pesante catapulta di legno.\n\tGirarono intorno all'arma e la studiarono da ogni angolazione, soffermandosi sui meccanismi di tiro e di sgancio. Nel complesso sembrava in buone condizioni, anche se uno degli ingranaggi di torsione era rotto...
+@ 46124
+> \t"Sti moredhel devono aver costruito 'sto giocattolo lanciarospi per dar fastidio al Barone. Nun l'avrebbero mai portato su pel passo prima che quel vecchio brontolone li impallinasse!"
+@ 46282
+> \t"Forse, ma ora non serve loro a niente, a meno che qualcuno non lo ripari per tirare pietre su {f3:Raglam."}
+@ 46403
+> \t"Ora che ci penso, {f3:questo} è strano. Dimmi, Locky, se dovessi lasciare una cosa del genere abbandonata in un campo, anche se non funzionasse, la lasceresti {f3:puntata} verso casa tua?"
+@ 46642
+> \t"Dove vuoi arrivare?"
+@ 46689
+> \t"L'unico motivo per cui questa cosa non funziona è che uno degli ingranaggi di torsione è rotto, niente di così complicato da riparare. Ora supponi che l'ingranaggio non si sia rotto da solo. Gorath mi ha detto che molti clan moredhel avevano delle riserve a combattere sotto i vecchi colori di battaglia di Murmandamus. Ora, se tu fossi uno di quei clan e volessi un piano di riserva nel caso volessi tirarti indietro dall'attacco, basterebbe montare un ingranaggio di ricambio..."
+@ 47189
+> \t"...e tirare la leva di sgancio! Ha persino un carico nel cesto! Naturalmente, se trovassimo noi il pezzo, potremmo scatenare un po' di guai. Magari trovare il modo di arrivare ai piani che servono al Duca Martin nella confusione."
+@ 47440
+> \t"Forse, ma prima ci serve un pezzo di ricambio per la catapulta. Dubito che ce ne sia uno abbandonato qui intorno, ma diamo un'occhiata..."
+@ 47604
+> \tPerlustrarono la zona per mezz'ora, sperando di trovare un pezzo di ricambio per l'ingranaggio rotto. Visto che non saltava fuori, raccolsero gli zaini e si prepararono a partire.
+@ 47792
+> \t@5 trasse un respiro profondo.\n\tTenendo il pezzo di catapulta che avevano trovato nella cassa, e usando qualche attrezzo improvvisato, si inginocchiò davanti alla macchina e si mise al lavoro.\n\tCi vollero quasi due ore per montare il pezzo, e anche se @5 non era sicuro che la macchina avrebbe funzionato, fece un passo indietro per ammirare il suo lavoro.
+@ 48136
+> \t"Non sono un ingegnere, ma credo che dovrebbe funzionare," disse, facendo cenno agli altri di raggiungerlo.\n\tInsieme si fermarono davanti alla strana creatura di legno, con il suo unico braccio in posizione, pronto a scagliare il suo carico speciale sulla sonnolenta città moredhel di Raglam.\n\t@5 trasse un respiro profondo. "Proviamo?" chiese.
+@ 48478
+> \t@4 scosse la testa.\n\t"Forse torneremo più tardi a provarla," disse. "Per ora dovremmo andarcene prima che ci vedano."
+@ 48609
+> \t@3 si allontanò dalla catapulta.\n\tAsciugandosi la fronte con il dorso della mano, @5 si chinò ad afferrare la maniglia di legno che avrebbe dato vita al mostro...
+@ 48800
+> \t"Non avere tanta fretta, giovane amico."
+@ 48864
+> \t"Che cosa c'è?"
+@ 48900
+> \t"Soldati più avanti. Fedeli a Delekhan, senza dubbio. Anche se io so maneggiare una spada e tu padroneggi grandi arti, non credo che da soli ce la caveremmo bene contro questi guerrieri, perché altri saranno accampati molto vicino. Probabilmente la cosa più sicura è scegliere un'altra strada per tornare nel Regno. Torniamo indietro."
+@ 49220
+> \tBe', sembra che non andremo oltre. Troppe guardie dall'altra parte di quel ponte per passare inosservati. Comunque non credo che sia così importante andare da quella parte. Il nostro obiettivo è prendere quei piani per il Duca. Forza, torniamo verso Raglam.
+@ 49501
+> \t@4 tirò la grata.\n\t"Niente da fare, non si muove," disse @4. "Credo che dovremo uscire dalla porta principale. Il mio naso ne sarà comunque più contento."

@@ -1,0 +1,57 @@
+# C21.BOK
+
+@ p0.0
+< {s1}whisper led him through madness.
+> {s1}ttraverso la follia lo guidava un sussurro.
+
+@ p0.1
+< {s1}He stumbled forward with unfamiliar feet ten times too small to belong to a warrior. There were lights on the hills around him, fires, voices shouting through a downpour of sloshing hoof beats. He reached for his sword then remembered that he hadn't a sword that night. He had only been a boy of twelve Midsummers. Only a boy and yet he led the ragged remains of his father's tribe.{s5}
+> {s1}Avanzò barcollando su piedi estranei, dieci volte troppo piccoli per appartenere a un guerriero. C'erano luci sulle colline intorno a lui, fuochi, voci che gridavano in un diluvio di zoccoli nel fango. Cercò la spada, poi ricordò che quella notte non aveva una spada. Era solo un ragazzo di dodici estati. Solo un ragazzo, eppure guidava i resti laceri della tribù di suo padre.{s5}
+
+@ p0.2
+< {s5}Who leads the moredhel?{s1}{s1} the whispering voice insisted in his head.{s5}{s5} I must see more.{s1}
+> {s5}Chi guida i moredhel?{s1}{s1} insisteva la voce sussurrante nella sua testa.{s5}{s5} Devo vedere di più.{s1}
+
+@ p0.3
+< {s1}Years. A river of men coursed together in a bleeding tide and he was amidst them. Screams rang. A howling figure silhouetted himself against the moon and brandished a bloody sword aloft. The wolfish figure screamed words of wrath and damnation as he cleaved his way through his moredhel brothers. He was Delekhan, former general of Murmandamus, leader of the unified tribes of the Northlands, and he was the enemy...{s5}
+> {s1}Anni. Un fiume di uomini scorreva insieme in una marea di sangue e lui era in mezzo a loro. Risuonavano urla. Una figura ululante si stagliò contro la luna e levò in alto una spada insanguinata. La figura lupesca gridava parole di collera e dannazione mentre si apriva la strada a colpi di spada tra i suoi fratelli moredhel. Era Delekhan, già generale di Murmandamus, capo delle tribù unite delle Terre del Nord, ed era il nemico...{s5}
+
+@ p0.4
+< {s5}Gorath!\n{s1}
+> {s5}Gorath!\n{s1}
+
+@ p0.5
+< {s1}The memory detonated into a million fading thoughts, each fleeing after the faint echoes of a weak whisper. Before him now there was a new image, the face of a fair young girl whose pale blue eyes watched him with weary interest. There were others too, all seated like himself around a polished council table, all studying, all dissecting. And Gorath was the object of their scrutiny.
+> {s1}Il ricordo esplose in un milione di pensieri evanescenti, ciascuno in fuga dietro gli echi tenui di un debole sussurro. Davanti a lui ora c'era un'immagine nuova, il volto di una giovane fanciulla dalla pelle chiara, i cui occhi azzurri lo osservavano con stanco interesse. C'erano anche altri, tutti seduti come lui intorno a un lucido tavolo del consiglio, tutti intenti a studiarlo, a sezionarlo. E Gorath era l'oggetto del loro esame.
+
+@ p0.6
+< {s1}"I cannot find the truth, my Prince," the tired girl whispered finally, quietly. "His mind is...chaotic. I find images but I cannot hold them long enough to understand."
+> {s1}"Non riesco a trovare la verità, mio Principe," sussurrò infine la ragazza stanca, a bassa voce. "La sua mente è...caotica. Trovo delle immagini, ma non riesco a trattenerle abbastanza a lungo da capirle."
+
+@ p0.7
+< {s1}Narrowing his dark eyes, Prince Arutha glared at Gorath. "He hides his thoughts?"
+> {s1}Socchiudendo gli occhi scuri, il Principe Arutha fissò Gorath con ira. "Nasconde i suoi pensieri?"
+
+@ p0.8
+< {s1}"Gorath is moredhel." Pug quickly interceded for his exhausted daughter. "Even with Gamina's exceptional talent for sensing thoughts, his mind may have many innate psychic defenses. I may need to send for one of my advanced students..."
+> {s1}"Gorath è un moredhel." Pug intervenne subito in difesa della figlia esausta. "Anche con lo straordinario talento di Gamina nel percepire i pensieri, la sua mente potrebbe avere molte difese psichiche innate. Forse dovrò mandare a chiamare uno dei miei allievi più avanzati..."
+
+@ p0.9
+< {s1}"No need to disturb studies, master magician Pug. The moredhel speaks truly."
+> {s1}"Non c'è bisogno di disturbare gli studi, maestro mago Pug. Il moredhel dice il vero."
+
+@ p0.10
+< {s1}Council members exchanged surprised glances then turned their attention to the aged magician seated next to Pug. Lowering his eyes, the man made a dismissive gesture.
+> {s1}I membri del consiglio si scambiarono occhiate sorprese, poi rivolsero l'attenzione all'anziano mago seduto accanto a Pug. Abbassando lo sguardo, l'uomo fece un gesto noncurante.
+
+@ p0.11
+< {s1}"Forgive me, I do not mean to presume, but I have looked into his mind as well," Makala continued. "War in the Kingdom would have many wide ranging effects, not the least of which could lead to a disruption of trade between our two worlds. My Emperor of Tsuranuanni would be most displeased if our rift-making secrets were seized by barbarians in warfare."
+> {s1}"Perdonatemi, non intendo essere presuntuoso, ma anch'io ho guardato nella sua mente," proseguì Makala. "Una guerra nel Regno avrebbe conseguenze di vasta portata, non ultima un'interruzione dei commerci tra i nostri due mondi. Il mio Imperatore di Tsuranuanni sarebbe assai contrariato se i nostri segreti per aprire le fenditure cadessero in mano ai barbari durante una guerra."
+
+@ p0.12
+< {s1}Gorath glowered at the Tsurani magician. "Trading agreements notwithstanding, the moredhel watch your borders, Nighthawks spy on your imperial cousins and before the snows there shall be an army come to the Kingdom! Heed my words Prince of Krondor! You must prepare your troops!"
+> {s1}Gorath guardò torvo il mago tsurani. "Accordi commerciali a parte, i moredhel sorvegliano i vostri confini, i Falchi Notturni spiano i vostri cugini imperiali e prima delle nevi un esercito giungerà nel Regno! Ascolta le mie parole, Principe di Krondor! Devi preparare le tue truppe!"
+
+@ p0.13
+< {s1}Anger flashed in the thunderheads of Arutha's eyes as he rose to his feet...
+> {s1}La collera balenò nelle nubi tempestose degli occhi di Arutha mentre si alzava in piedi...

@@ -1,0 +1,113 @@
+# DIAL_Z00.DDX
+@ 87680
+> \tPassò un'ora.\n\tCoperto di sudiciume e muffa di tomba, @0 spalancò con disgusto il pesante coperchio della bara per guardarne il contenuto. Subito ebbe un conato quando un denso odore d'ammoniaca si sprigionò dai resti in decomposizione.\n\t"Solo un cadavere," disse, trattenendo i conati.
+@ 87959
+> \tDalla terra filtrava del fumo.\n\tIndietreggiando dalla tomba profanata, @0 guardò con orrore il gas che cominciava a vorticare in un turbine di scintille...
+@ 88114
+> \tLo affascinava.\n\tDi solito non incline a umori morbosi, @4 si concesse di studiare la lapide, con il nome e l'epitaffio che vi erano incisi.
+@ 88277
+> \tLa scala sembrava abbastanza robusta da reggere il peso di un uomo senza rompersi.
+@ 88375
+> \tSotto la terra era stato sepolto qualcosa.\n\t"La buca non è abbastanza grande per metterci un uomo, quindi possiamo supporre che non sia una tomba," disse @4. "Potrebbe essere un nascondiglio segreto di cibo o provviste. Diamo un'occhiata."
+@ 88589
+> \tIl piccolo cumulo di terra sembrava indicare che qualcuno avesse scavato di recente una buca qui. Non era chiaro, però, se vi fosse sepolto davvero qualcosa di prezioso.
+@ 88775
+> \tLa ricerca fu inutile.\n\tEsasperato, @4 rimise in pila le pietre, in parte sollevato che almeno sotto non ci fosse una trappola ad aspettarli.
+@ 88964
+> \t@4 era sospettoso.\n\tAnche se sembrava abbastanza innocuo, il mucchio di pietre poteva significare un'infinità di cose: trappole, tesori, tombe, forzieri... {f1}qualunque cosa{f0}.
+@ 89164
+> \tDavanti a loro si apriva una fossa.\n\tAttento a non avvicinarsi troppo e cadere, @4 scosse la testa. "L'unico modo per superare {f1}quella è oscillare dall'altra parte," disse. Alzando lo sguardo verso un piccolo gancio sul soffitto, annuì. "A quanto pare non siamo i primi ad affrontare questo dilemma. Credo di poter legare una corda lassù. Proviamo a passare dall'altra parte?"
+@ 89558
+> \tDavanti a loro si apriva una fossa.\n\tAttento a non avvicinarsi troppo e cadere, @4 scosse la testa. "L'unico modo per superare {f1}quella è oscillare dall'altra parte," disse. Alzando lo sguardo verso un piccolo gancio sul soffitto, sospirò: "Se solo avessimo una corda, probabilmente potremmo superare questa fossa."
+@ 89851
+> \tLa corda si era sfilacciata.\n\t"Addio alla nostra corda buona," disse @4, gettando nella fossa l'inutile pezzo di canapa. "Speriamo di non dover più attraversare questa fossa."
+@ 90032
+> \t@4 annaspò.\n\tLe sue ultime impressioni furono un pozzo buio e la terra battuta che gli veniva incontro...
+@ 90151
+> \tLa fossa cavernosa si stendeva da un lato all'altro dello stretto corridoio.\n\tFermo vicino al bordo, @4 capì subito che era troppo larga per saltarla e troppo profonda per tentare di scendere.
+@ 90358
+> \tLe dita di @4 formicolavano.\n\tAfferrando gli strani cristalli, tirò più forte che poteva...
+@ 90463
+> \tI cristalli erano {f1}strani{f0}.\n\tDiverse da qualunque cosa @4 avesse mai visto su Midkemia, quelle formazioni sembravano pulsare di un'energia interna.
+@ 90611
+> \tLa macchina della fenditura ronzava.\n\tFormata da due pali piantati nel terreno e sormontati da due oggetti metallici a forma di fungo, a volte vi prendevano forma le ombre dei moredhel che aspettavano dall'altra parte del varco...
+@ 90850
+> \t@4 grugnì.\n\tNonostante i ripetuti tentativi di strappare lo spaventapasseri dal terreno, quello non si muoveva.
+@ 90962
+> \tStava cadendo a pezzi.\n\tA giudicare dal fieno che usciva dalla camicia del fantoccio, lo spaventapasseri era stato messo insieme in fretta da un contadino disperato.
+@ 91131
+> \tLa curiosità ebbe la meglio.\n\tScostando la spessa pelle che copriva l'intelaiatura, @0 azzardò un'occhiata dentro...
+@ 91257
+> \tEra una macchina d'assedio.\n\tGrande abbastanza da proteggere tre uomini, la macchina era coperta da una spessa pelle a cui era stato tolto tutto il pelo. Strette feritoie, tagliate vicino alla cima della torre, avrebbero permesso agli arcieri di tirare sugli avversari in arrivo.
+@ 91526
+> \t"Direi che è un cippo," disse @0.
+@ 91596
+> \tLa lastra era strana.\n\tPoco più grande di un nano adulto, la pietra sembrava molto antica, e @0 si chiese se avesse fatto parte di qualche antico rito religioso.
+@ 91784
+> \t@4 si avvicinò con cautela al ceppo di legno.\n\tVedendo che era cavo, guardò dentro...
+@ 91884
+> \tUn tempo era stato un albero.\n\tMarcio e ammuffito, del tronco di quercia restava solo un guscio vuoto di corteccia.
+@ 92004
+> \tAttingendo un po' d'acqua dal pozzetto, bevvero avidamente.\n\tPoi, fermandosi solo il tempo di riempire le borracce, raccolsero le loro cose e si prepararono a partire.
+@ 92199
+> \t@4 studiò il pozzo.\n\tAveva sperato che il pozzo avesse un cartello con qualche indicazione sulla bontà dell'acqua, ma ovunque guardasse non sembrava esserci alcuna informazione del genere.
+@ 92432
+> \t@0 alzò le spalle.\n\t"Non dev'essere molto importante," disse voltandosi per andarsene.
+@ 92522
+> \t@5 guardava sbalordito.\n\tDense nubi di nebbia uscivano dalla bocca di @3, come se un fuoco terribile gli bruciasse nello stomaco e il fumo si precipitasse fuori dalla bocca in preda al panico pur di lasciare il suo corpo.\n\tIn meno di un minuto, la zona fu completamente coperta da una fitta nebbia.
+@ 92830
+> \tUna luce artificiale dissolse l'oscurità.\n\t@3 scosse la testa, cercando disperatamente di rompere la concentrazione. Sbattendo rapidamente le palpebre, lasciò che gli occhi si abituassero alla strana luce artificiale.\n\t"Sto bene. Andiamo."
+@ 93055
+> \tIn alto, le stelle divamparono.\n\t@3 descrisse un ampio arco con la mano sopra la testa, e intorno a loro crebbe una luce simile a polvere scintillante. Sbattendo rapidamente le palpebre, lasciò che gli occhi si abituassero alla strana luce artificiale.\n\t"Un piccolo prestito dall'alto," spiegò @3. "Rimettiamoci in cammino."
+@ 93337
+> \t@3 non si sentiva diverso.\n\tTutto sembrava normale, a parte il debolissimo bagliore che pareva circondargli il corpo. Alzò la mano e mosse le dita mentre @5 guardava con interesse divertito.\n\t"Temo che il tuo incantesimo non abbia funzionato," disse. "Forse dovresti riprovare."\n\t"Ma {f1}ha funzionato. Non ne vedi gli effetti perché l'incantesimo è stato creato apposta per Moraeulf. Andiamo."
+@ 93737
+> \t@3 sentì qualcosa spostarsi nella mente.\n\tEra come se il cervello si fosse d'un tratto rovesciato, e i pensieri nella testa si affannassero a rimettere ordine nel caos e a ritrovare un equilibrio.\n\tInfine cominciarono a formarsi delle immagini, e alla fine...parole e lettere, anche se non erano i pensieri a cui era abituato. Erano {f1}moredhel{f0}!
+@ 94113
+> \t@3 mormorò l'incantesimo.\n\tSapendo che gli effetti sarebbero stati invisibili a tutti tranne che a lui, @3 spiegò mentre finiva l'incantesimo: "Finché non svanisce, potrò...percepire...se un forziere è protetto da una trappola."
+@ 94340
+> \t@3 sbagliò.\n\tSperando che non fosse tutto perduto, cercò di completare il resto dell'incantesimo, ma capì troppo tardi che non c'era più speranza. "Rovinato," sbottò amaro. "Tempo completamente sprecato."
+@ 95009
+> \tIl personaggio scelto non sa lanciare incantesimi!
+@ 95083
+> \tGrezzo nella fattura e cerchiato di ferro, il forziere moredhel sarebbe stato impossibile da aprire senza risolverne la serratura a parole, e a giudicare dai segni sulla facciata, altri lo avevano imparato a caro prezzo.
+@ 95321
+> \t@0 scorse le rune in rilievo sulla targa dell'indizio moredhel, il cui testo era la loro unica speranza di aprire la difficile serratura a parole.
+@ 95469
+> \t@0 si massaggiò le tempie.\n\tLe parole moredhel erano come muri invalicabili. Qualunque cosa ci fosse nel forziere sarebbe rimasta intatta mentre lui rifletteva sull'enigma.
+@ 95673
+> \tIl forziere fece un tonfo.\n\tSoddisfatto che le serrature magiche si fossero sbloccate, @2 sollevò il grande coperchio di legno...
+@ 95824
+> \tClic sinistro su una rotella per girarla alla posizione successiva. Ogni rotella ha quattro lettere.
+@ 95943
+> \tClic sinistro su questo pulsante per lasciare l'enigma e tornare alla vista principale.
+@ 96037
+> \tUn clic sinistro su questo pulsante fa avanzare il gruppo di un passo, se non ci sono ostacoli.
+@ 96155
+> \tUn clic sinistro su questo pulsante fa indietreggiare il gruppo di un passo, se non ci sono ostacoli.
+@ 96274
+> \tUn clic sinistro su questo pulsante fa girare il gruppo a sinistra.
+@ 96346
+> \tUn clic sinistro su questo pulsante fa girare il gruppo a destra.
+@ 96419
+> \tQuando questo pulsante è attivo vedrete comparire un piccolo tratto di strada. Clic sinistro perché il gruppo segua automaticamente la strada. Clic sinistro di nuovo per muoversi liberamente.
+@ 96615
+> \tUn clic sinistro su questo pulsante permette a uno dei vostri maghi di lanciare un incantesimo.
+@ 96706
+> \tUn clic sinistro su questo pulsante mostra la mappa dall'alto.
+@ 96776
+> \tUn clic sinistro su questo pulsante fa accampare il gruppo.
+@ 96848
+> \tUn clic sinistro su questo pulsante salva la partita in corso come Segnalibro. Per caricare un Segnalibro salvato usate le opzioni Carica partita del menu Opzioni.
+@ 97020
+> \tUn clic sinistro su questo pulsante mostra il menu Opzioni.
+@ 97090
+> \tUn clic sinistro su questo pulsante allontana la vista della mappa.
+@ 97158
+> \tUn clic sinistro su questo pulsante avvicina la vista della mappa.
+@ 97224
+> \tUn clic sinistro su questo pulsante mostra la mappa completa di Midkemia.
+@ 97304
+> \tUn clic sinistro su questo pulsante vi riporta alla vista del mondo.
+@ 97378
+> \tEra finita.\n\tPug fissò il corpo senza vita di Makala, steso in silenzio sul duro pavimento di pietra. Sfuggendo al dolore che minacciava di sopraffare la sua sofferenza e la sua stanchezza, si voltò verso Owyn; vide che il ragazzo era in ginocchio. Pug stava per aiutarlo ad alzarsi quando notò una strana luce che riempiva la sala...

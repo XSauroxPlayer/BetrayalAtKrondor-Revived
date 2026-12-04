@@ -1,0 +1,179 @@
+# DIAL_Z06.DDX
+@ 314
+> Harlech
+@ 341
+> Sar Sargoth
+@ 372
+> Caern
+@ 397
+> Wyke
+@ 421
+> Raglam EST
+@ 452
+> Bronwynn Alpress\n"Il mio primo amore."
+@ 505
+> Delynne Malpress\n"Morta nella battaglia di Armengar."
+@ 575
+> Braddock Alwynne\n"Morto per il Protettore."
+@ 637
+> Larston Alwynne\n"La morte della città lo consumò."
+@ 710
+> Quentin Alwynne\n"Un buon soldato."
+@ 763
+> Walton Dannis\n"Combatté con valore nella battaglia di Armengar."
+@ 842
+> Trell Dannis\n"Ucciso da un troll nella battaglia di Armengar."
+@ 921
+> Keshia Marne\n"Madre. Amante. Soldato."
+@ 979
+> Indall Marne\n"Lo uccise Murmandamus."
+@ 1037
+> Peller Caldwynne\n"Morto combattendo per il Protettore."
+@ 1108
+> Oliver Caldwynne\n"Le sue vittorie superarono i suoi anni."
+@ 1181
+> "Qui fu combattuta la battaglia di Sar Sargoth. Chiunque visiti questo luogo ricordi la forza e il coraggio dei nostri antenati. Che la loro eredità resti in eterno. "
+@ 1350
+> Gorath del Clan Cuorverde\n"La sua morte fu lenta e straziante."
+@ 1435
+> Owyn Belleforte\n"Alla fine la fortuna lo abbandonò."
+@ 1498
+> Gorath del Clan Cuorverde\n"Un traditore del suo popolo."
+@ 1574
+> Gorath del Clan Cuorverde\n"Morì in ginocchio."
+@ 1647
+> Owyn Belleforte\n"Si faceva chiamare mago."
+@ 1711
+> Gorath del Clan Cuorverde\n"Tradì il suo popolo. Soffocò nel suo stesso sangue."
+@ 1817
+> Owyn Belleforte\n"Solo una pedina in un grande gioco."
+@ 1885
+> Gorath del Clan Cuorverde\n"Delekhan lo trafisse."
+@ 1962
+> Gorath del Clan Cuorverde\n"Il sangue umano lo rese debole."
+@ 2044
+> Gorath del Clan Cuorverde\n"Giacque con le bestie."
+@ 2112
+> Eldoban\n"Clan Beldogal"
+@ 2155
+> Weldaam\n"Clan Beldogal"
+@ 2198
+> Nundekamp\n"Clan Beldogal"
+@ 2243
+> Indabul Laz\n"Clan Golbandek"
+@ 2291
+> Mobalgalf\n"Clan Golbandek"
+@ 2337
+> Slubnovak\n"Clan Yulvend"
+@ 2381
+> Culdenvalk\n"Clan Yulvend"
+@ 2426
+> Plubneband\n"Clan Pobel"
+@ 2469
+> Vell Hulbandek\n"Clan Pobel"
+@ 2516
+> Olvundekai\n"Clan Pobel"
+@ 2559
+> \t@3 trasalì.\n\tPassando con lo sguardo da una lapide all'altra, vide con orrore che ognuna portava il suo nome o quello di @5...
+@ 2701
+> \tCome hanno fatto a preparare queste pietre così in fretta?
+@ 2769
+> \tSono pervase da una magia malvagia, queste pietre. Sono note come le Pietre del Terrore. A volte i condannati di Sar-Sargoth, alla vigilia dell'esecuzione, vengono portati in questo luogo e sepolti in modo che solo la testa resti fuori dal terreno. Finché non giunge l'ora di morire, fissano i loro nomi e spesso impazziscono. Posso solo supporre che Delekhan intendesse farci portare qui...
+@ 3170
+> \tE dopo l'esecuzione, la gente viene sepolta qui?
+@ 3239
+> \tNei riguardi dei morti siamo simili agli Eledhel. Quando un moredhel cade morto, ciò che giace a terra non è più una cosa viva, solo carne che marcisce, indegna di ulteriori attenzioni. Seppelliamo i nostri solo quando intendiamo arrecare un grave insulto.
+@ 3527
+> \tDavanti a noi c'è Harlech. Dovremo piegare a est e costeggiare i monti...
+@ 3647
+> \tPerché? Ci farebbe comodo procurarci qualche provvista. Di sicuro possiamo passare, se entriamo e usciamo in fretta...
+@ 3786
+> \tNon è così semplice. Fra la mia gente, il mio aspetto è...ben noto.
+@ 3874
+> \tPerché? Sei un principe o qualcosa del genere?
+@ 3930
+> \tA parte Delekhan, c'è un solo altro moredhel di alto rango oltre a me. Sospetto che sia morto da tempo, ucciso da Moraeulf quando fuggii dalle Terre del Nord e incontrai il tuo Seigneur Locklear...
+@ 4151
+> \tMa se sei così importante, di sicuro possiamo trovare {f3:aiuto!}
+@ 4230
+> \tNo...qualunque diritto potessi avere un tempo si è spezzato quando ho lasciato le Terre del Nord. Con gran parte della mia gente ho divergenze insanabili.\n\tNon è il momento di parlare di queste cose. {f3:Dobbiamo} piegare a est. Fa' attenzione a dove metti i piedi, Owyn.
+@ 4518
+> \tNon ci siamo allontanati abbastanza da Harlech. Dovremmo costeggiare i monti più a est per aggirarla.
+@ 4661
+> \tSe il naso non m'inganna, dobbiamo essere vicini alle caverne di nafta di cui parlava Irmelyn. Sarà fondamentale che tu faccia tutto ciò che dico, se vogliamo portare Obkhar fuori vivo da queste caverne.
+@ 4882
+> \tMa perché lo facciamo? Perché non andiamo semplicemente {f1}verso {f1}sud{f0}?
+@ 4965
+> \tObkhar è un nome che conosco, e credo che la sua libertà possa servire a uno scopo. Simile a me nel dare fastidio, ha stuzzicato l'ira di Delekhan abbastanza volte da poter {f3:contare} sul fatto che si vendicherà di chi lo tiene prigioniero.
+@ 5200
+> \tAllora speri che dia a Delekhan tanto fastidio quanto Narab... E noi che cosa dovremo fare?
+@ 5318
+> \tVenutrier di Lan opera da queste parti ed è noto come mercante di schiavi. Ti offrirò come schiavo...
+@ 5448
+> \tTu farai {f1}cosa{f0}?!
+@ 5493
+> \tNon allarmarti troppo. A Venutrier non servirebbe un ragazzino gracile nelle sue caverne di nafta, e insisterà di sicuro perché {f3:io} veda come lavora---a garanzia che non sarai maltrattato---e quando saremo entrati nelle caverne, senza dubbio ci faranno prigionieri tutti e due.
+@ 5798
+> \tSarebbe questo il tuo piano geniale? Siamo appena sfuggiti a Delekhan a Sar-Sargoth e vuoi farci catturare di nuovo?
+@ 5937
+> \tPerò abbiamo una via d'uscita. Come forse capisci dal fetore di questo fiume che scorre qui vicino, la nafta vi si mescola da un fiume sotterraneo che attraversa le caverne---succede dal giorno in cui Guy du Bas-Tyra diede fuoco ad Armengar. Lo so perché ho parlato con altri che un tempo furono prigionieri di Venutrier. Quando saremo pronti ad andarcene, ci tufferemo nel fiume sotterraneo e riemergeremo da qualche parte più a valle.
+@ 6369
+> \tE nessuno è mai morto facendolo?
+@ 6422
+> \tNon ne ho mai conosciuto nessuno. Vieni, abbiamo da fare.
+
+# DIAL_Z21.DDX
+@ 82
+> La capacità di @1 del gruppo è aumentata.
+@ 159
+> Le capacità del gruppo sono aumentate.
+@ 226
+> La capacità di @1 di @ è aumentata.
+@ 295
+> Le capacità di @ sono aumentate.
+@ 354
+> \tMeglio attraversare il paese il più in fretta possibile. Non molto tempo fa ho piantato in asso un corteo nuziale qui, e se mi vedessero di nuovo potrebbero fare domande spiacevoli.
+@ 554
+> \tPotrebbero servirci provviste...
+@ 598
+> \tQui c'è una bottega chiamata il Crocevia dove potremmo procurarci qualcosa. A parte questo, dovremmo essere prudenti.
+@ 1084
+> \tIl giocatore alzò lo sguardo.\n\tStringendo il pugno, lo agitò sotto il naso di @4, poi sorrise malizioso aprendo il palmo per mostrare un paio di dadi. "Si gioca a dadi, amico mio," disse il giocatore, tornando a sedersi. "Chi vince prende metà di quanto scommette. Quanto oro vuoi puntare?"
+@ 1526
+> \t@4 scosse la testa.\n\t"A quanto vedo hai avuto una bella serie fortunata," disse. "Noi, ahimè, non siamo stati altrettanto fortunati. Forse qualcun altro giocherà con te."
+@ 1714
+> \tIl giocatore scosse la testa.\n\t"Temo di aver finito i soldi," disse. "Forse quando avrò recuperato le perdite potremo giocare di nuovo."\n\t@4 annuì. "Mi piacerebbe molto. Buona giornata."
+@ 1941
+> \t@4 controllò i loro fondi.\n\tPrima che l'avversario potesse tirare i dadi, @4 posò la mano sul tavolo. "Ho appena controllato quanto abbiamo, ed è meno di quanto pensassi," spiegò, sperando che il giocatore non la prendesse male. "Ti auguriamo buona giornata."
+@ 2204
+> \tRuthia sorrise loro.\n\tRaccogliendo con tutta la grazia possibile la sua vincita scintillante, @4 ripose le sovrane vinte con la massima discrezione. "Spero che in futuro tu abbia più fortuna," disse @4 con un cenno del capo.
+@ 2454
+> \t@4 fece un brutto tiro.\n\tAccigliandosi per la sfortunata piega degli eventi, consegnò a malincuore le sovrane che aveva scommesso. "La partita è vostra, signore," disse.
+@ 2636
+> \tI tiri si equivalevano.\n\t"Pari. Sembra che la dea Ruthia ci favorisca allo stesso modo," disse @4, riprendendosi la posta. "Forse potremo giocare ancora."
+@ 2890
+> \tIl giocatore picchiettò su un mazzo di carte.\n\t"Per una piccola posta, giocherò con te a Lin-Lan," disse. "Chi vince prende quanto ha scommesso. Quanto punti?"
+@ 3617
+> \t@4 controllò i loro fondi.\n\tPrima che l'avversario potesse distribuire le carte, @4 posò la mano sul tavolo. "Ho appena controllato quanto abbiamo, ed è meno di quanto pensassi," spiegò, sperando che il giocatore non la prendesse male. "Ti auguriamo buona giornata."
+@ 4135
+> \t@4 fissò le sue carte.\n\tDi gran lunga una delle mani peggiori che gli fossero mai capitate a Lin-Lan; si accigliò mentre consegnava a malincuore le sovrane che aveva scommesso. "La partita è vostra, signore," disse.
+@ 4358
+> \tLe carte erano sul tavolo.\n\t"Pari. Sembra che la dea Ruthia ci favorisca allo stesso modo," disse @4, riprendendosi la posta. "Forse potremo giocare ancora."
+@ 4619
+> \tIl giocatore picchiettò su un mazzo di carte.\n\t"Pashawa," disse, spingendo il mazzo dai colori vivaci verso @4. Vedendo che l'offerta non sembrava abbastanza allettante, rese la scommessa più dolce. "Se vinci, ti pagherò una volta e mezza quello che punti. Quanto vuoi scommettere?"
+@ 5973
+> \t@4 fissò le sue carte.\n\tDi gran lunga una delle mani peggiori che gli fossero mai capitate a Pashawa; si accigliò mentre consegnava a malincuore le sovrane che aveva scommesso. "La partita è vostra, signore," disse.
+@ 6457
+> \tL'uomo era un giocatore d'azzardo.\n\tTirando fuori un mazzo più spesso di quelli usati per il Lin-Lan o il Pashawa, lo sbatté sul tavolo, ne estrasse una carta dall'aspetto strano e la girò. Sulla faccia della carta era disegnata una donna.\n\t"Si chiama Dama Azzurra," disse l'uomo strascicando le parole. "Il gioco è il {f3:Pokiir,} l'ultima moda tra i soldati-cane keshiani. Ne hai sentito parlare?"\n\t@4 annuì. "Mi è anche capitato di giocarci con dei mercenari di passaggio alla taverna del posto."\n\tAnche se il giocatore sembrava deluso, continuò. "Scommessa squilibrata. Visto che sai già giocare, ti pagherò metà di quanto punti. Che cosa metti in palio?"
+@ 8197
+> \t@4 fissò le sue carte.\n\tDi gran lunga una delle mani peggiori che gli fossero mai capitate a {f3:Pokiir,} si accigliò mentre consegnava a malincuore le sovrane che aveva scommesso. "La partita è vostra, signore," disse.
+@ 8681
+> \tL'uomo era accigliato.\n\tSul tavolo davanti a lui c'era una piccola scacchiera con pezzi di legno intagliato, disposti in modo che chiunque giocasse con il bianco sembrava in una brutta situazione. Senza alzare lo sguardo, mosse un pezzo. "Giochi?"\n\t@4 alzò le spalle e si sedette. "Non me la cavo male."\n\t"Eccellente. Allora non ti dispiacerà fare una piccola scommessa sulla nostra partita," disse l'uomo con un sorriso, muovendo stavolta un pezzo dell'altro schieramento. "Scommessa alla pari. Vinci quanto punti. Quanto vuoi scommettere?"
+@ 9897
+> \t@4 controllò i loro fondi.\n\tPrima che l'avversario finisse di risistemare i pezzi, @4 lo fermò. "Ho appena controllato quanto abbiamo, ed è meno di quanto pensassi," spiegò, sperando che il giocatore non la prendesse male. "Ti auguriamo buona giornata."
+@ 10165
+> \tIl suo gambetto funzionò.\n\tSorridendo per come aveva demolito le difese del giocatore, raccolse con grazia la vincita. "Spero che in futuro tu abbia più fortuna," disse @4 con un cenno del capo.
+@ 10394
+> \tScacco matto.\n\tIrritato dalla facilità con cui il giocatore si era infilato e lo aveva distrutto, @4 cercò di ricordare le mosse della partita mentre gli consegnava la posta. "Bella partita," borbottò.\n\t"Già," rispose il giocatore. "Anche se credo di essermela goduta più di te."
+@ 10699
+> \tStallo.\n\tAnche se il risultato era ben lontano da ciò che sperava all'inizio della partita, era comunque contento che la sua posta non finisse nella borsa dell'avversario.\n\t"Pari. Sembra che la dea Ruthia ci favorisca allo stesso modo," disse @4, riprendendosi la posta. "Forse potremo giocare ancora."

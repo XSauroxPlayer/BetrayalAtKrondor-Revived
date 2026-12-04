@@ -1,0 +1,119 @@
+# DIAL_Z30.DDX
+@ 135286
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Sumani
+@ 135581
+> \tSiamo sempre lieti di avere ospiti della vostra eminenza. In che modo la Locanda della Ruota Blu può servirvi?
+@ 135745
+> \tPer quanto mi piacerebbe restare, ci sono diversi morti di cui dobbiamo trovare gli assassini. Abbiamo apprezzato la vostra ospitalità.
+@ 135892
+> \tSpero che troviate coloro che cercate. Non vorrei vedere il Gioco del Consiglio diventare una cosa comune nel vostro mondo.
+@ 136038
+> \tNon conosco bene questo Gioco del Consiglio, ma da quel poco che me ne hanno detto altri tsurani, credo di dover essere d'accordo. Grazie ancora.
+@ 136254
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Sumani
+@ 136521
+> \tLa Ruota Blu è onorata di avere ospiti così illustri. Come può servirvi Sumani?
+@ 136661
+> \tÈ ora di andarcene. Dobbiamo ancora trovare degli uomini.
+@ 136727
+> \tChe Chochoan vegli su di voi.
+@ 136776
+> \tImmagino che sia un dio tsurani. Non so se qui a Midkemia abbia qualche influenza, ma a questo punto prendo la fortuna da dovunque arrivi. Grazie, Sumani.
+@ 137005
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Sumani
+@ 137300
+> \tSpero che troverete piacevole la vostra esperienza qui alla Locanda della Ruota Blu.
+@ 137413
+> \tSiete tsurani, vero? Facevate parte della guarnigione qui a LaMut? Ho sentito che molte truppe del Conte Kasumi venivano un tempo da Tsuranuanni.
+@ 137579
+> \tÈ così...
+@ 137611
+> \tPerché avete lasciato la guarnigione per mandare avanti una taverna? Di certo nella guarnigione avreste avuto più occasioni di avanzare. Un giorno avreste potuto ottenere delle terre o perfino un titolo.
+@ 137822
+> \tIl Conte Kasumi è stato così benevolo da congedarmi dal mio posto, perché il mio disonore non macchiasse la reputazione della guarnigione di LaMut.
+@ 137978
+> \tChe cosa avete fatto?
+@ 138015
+> \tPerdonatemi, ma credo di sentire il mio cuoco che mi chiama dalla cucina. Tornerò da voi più tardi.
+@ 138127
+> \tMolto bene...Spero di non aver...ne riparleremo presto.
+@ 138233
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Sumani
+@ 138954
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Sumani //////////////////////////////////////////////////
+@ 139401
+> \tDa qui in poi è un macello. Le viverne so' arrivate da oltre le montagne e hanno abbrustolito un po' de roba. Se nun avessimo passato 'ste ultime settimane a ricaccià indietro le fiamme, avremmo sfondato un mese prima! Nun so quante strade so' percorribili a 'sto punto. Quelli de la gente tua che so' venuti a aiutacce a ripulì er macello nella miniera se ne so' annati appena c'è arrivata la voce che li incendi s'avvicinavano a Elvandar.
+@ 139841
+> \tDa dove sono arrivate le Viverne?
+@ 139894
+> \tE da dove sennò, ragazzo? Dalle Terre del Nord! Un novo bastardo de capo moredhel, me dicono, che tormenta la gente tua. Spero che nun c'hai cuccioli in pericolo.
+@ 140052
+> \tNo...E i Moredhel?
+@ 140099
+> \tQuei pochi che hanno avuto er fegato de passà da Moraelin se so' già fatti infilzà, anche se so che er Principe Calin è stato sulla frontiera a cercà l'antri. La preoccupazione più grossa pe' ora è spegne le fiamme e portà aiuto a quelli rimasti intrappolati de là.
+@ 140460
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_McCannur_Ban_Dok
+@ 140838
+> \tN'antro paio d'occhi e de braccia e, se va bene, un cervello in mezzo! So' contento de vedé che l'incendi nun v'hanno ridotti in cenere tutti e due! Potremmo avè bisogno d'aiuto co' la gente su ar Nord. Un corridore elfo è passato de qui manco un battito de ciglia fa e ha detto che er Principe Calin e la sua scorta so' stati assaliti dalle Viverne. Er giovane Principe forse è sopravvissuto, ma tre uomini der Signore della Guerra so' morti e er Signore della Guerra Tomas è stato avvelenato da 'na freccia moredhel!
+@ 141386
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_McCannur_Ban_Dok
+@ 141662
+> \tSeigneur Locklear! Che piacere vederti. Notizie interessanti. Notizie interessanti.
+@ 141754
+> \tNivek, vecchia canaglia. Di nuovo con l'orecchio teso alle voci, eh? Che c'è stavolta?
+@ 141861
+> \tSono stato a trovare Nia alla Taverna dei Sei Diti vicino a Sethanon. Ah... adesso non posso proprio parlarne. Perché non torni più tardi a trovarmi?
+@ 142020
+> \tLo faremo, buon amico! Abbi cura di te.
+@ 142179
+> \tJames sorrise.\n\tSeduto dietro una delle panche c'era un vecchio conoscente, Nivek, Lord Ministro delle Finanze del Reame Occidentale. Leale suddito di Arutha, aveva fatto amicizia sia con lui sia con il Seigneur Locklear durante le loro scorribande per le strade di Krondor e aveva insegnato a entrambi parecchio sul funzionamento delle finanze del Regno.\n\tGuardandoli dall'alto del suo naso considerevole, li salutò allegramente...
+@ 142631
+> \tSeigneur James! Che piacere vederti!
+@ 142705
+> \tIl piacere è reciproco. Come vanno i registri del Regno, Nivek? Pensi che avremo abbastanza denaro per mandare avanti il Regno per quest'anno?
+@ 142867
+> \tI registri sono in pareggio, ma oserei dire che la mia sete soffre di un disavanzo di proporzioni catastrofiche. Anche se maneggio migliaia di sovrane al giorno, temo di non disporne di più di una manciata per uso personale al momento. Non è che per caso tu sia in condizione di...
+@ 143163
+> \tNivek li scrutò strizzando gli occhi.\n\tAlzandosi a fatica dal tavolo, andò a salutare James...
+@ 143297
+> \tChe bello vederti. Che cosa ti porta al Pappagallo Arcobaleno?
+@ 143395
+> \tAh, vedo che sei ancora in posizione verticale...
+@ 143464
+> \tSolo perché sei tra i favoriti di Arutha, James, non essere impertinente. Bevo un po' troppo solo in {f3:qualche} occasione, ma è da parecchio che non mi concedo quel piacere. Saresti forse disposto a offrirmi da bere?
+@ 143755
+> \tChe ne dici, Owyn? Offriamo da bere all'onorevole esattore o lo lasciamo morire di sete?
+@ 143956
+> \tAhimè, i nostri fondi sono esauriti. Tutto ciò che sono in grado di offrirti al momento è una manciata di pelucchi. A meno che il proprietario qui non abbia cambiato moneta di scambio, credo che siamo sfortunati tutti e due.
+@ 144192
+> \tUhm!
+@ 144218
+> \tForse la prossima volta potremo offrirti qualcosa da bere. Buona giornata.
+@ 144337
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_Cx_Nivek_YES_DRINK1_NOT_ENOUGH_GOLD
+@ 144489
+> \tOste, da bere per l'esattore!\n\tBevi, amico, e dimmi che cosa sai. Hai sempre avuto un buon orecchio per quello che succede dentro e fuori il Regno.
+@ 144670
+> \tVoci? Santo cielo, non sono il tipo da frequentare chi sparge voci. No, signore, dovresti saperlo. Certo, ogni tanto sento qualche fatto che interessa alla gente. La contabilità è un...UHRUP...mestiere affascinante, sai, tutte quelle cifre e così via...
+@ 144959
+> \tQualcosa di un po' più vivace, se non ti dispiace. Mucche rubate, mogli infedeli, mercanti disonesti---quel genere di cose.
+@ 145094
+> \tIl lascivo e lo scatologico, eh? Mmmh. Be', fammi pensare. Credo di aver sentito qualcosa la settimana scorsa---almeno credo che fosse la settimana scorsa. Forse era quella prima. Non può essere stato prima di quell'annessione a Malac's Cross---
+@ 145359
+> \tPer favore, Nivek. Vorremmo uscire di qui prima di domani.
+@ 145451
+> \tSarei...AHHHP...felicissimo di accontentarti, ma pare che mi si sia seccata un po' la bocca. Che ne dici di offrirmi un altro bicchiere?
+@ 145656
+> \tAhh, ecco. Così va molto meglio. Che cosa stavo dicendo? Ah sì, quella storia. C'e-ra...UHRUP...questo tizio che abita vicino a Sethanon e che nell'ultimo anno ha registrato tre nuovi titoli su delle terre. Tr-e, capisci?
+@ 145894
+> \tC'è qualcosa di sospetto nei suoi acquisti?
+@ 145962
+> \tOh, le terre che sceglie sono belle. Anzi, terreni di prima scelta, ma lui è senza un...AAHHHP...ti-tolo! Come fa uno di nascita plebea a comprare tre tenute di prima scelta? Dimmelo tu!
+@ 146182
+> \tCome si chiamava questo tizio? Forse dovremmo indagare.
+@ 146263
+> \tChe razza di dom---RUCHH---domanda è questa? Credi che mi porti il registro in testa? Tanto vale che mi chiedi il nome della moglie del Principe Arufa---Arutha.
+@ 146454
+> \tVuoi dirmi che non ti ricordi il nome della Principessa Anita?
+@ 146541
+> \tNo---come si chiama?

@@ -1,0 +1,101 @@
+# DIAL_Z30.DDX
+@ 126049
+> \tSe vedersi più di una volta l'anno si può chiamare spesso. Direi che quel matrimonio a Yabon ci ha trasformati tutti e due in nomadi.
+@ 126209
+> \tIo ne ho quasi abbastanza. Se viaggiare apre la mente, a quest'ora il mio cranio dovrebbe essere grande come un carro da fieno. Sarò contento di tornare a casa e dormire per un po' nel mio letto.
+@ 126421
+> \tPerché sei nella parte orientale del Regno? Pensavo che abitassi a LaMut.
+@ 126519
+> \tOgni tanto, quando mio padre lo permette, dormo a LaMut, ma pare che passi quasi tutto il tempo a percorrere le strade del Regno per affari di famiglia. Secondo i miei calcoli, deve avere le dita in più torte di quanti fornai ci siano in tutta Midkemia! Un mercante ha tante cose da seguire e solo tanti figli quanti ne ha per aiutarlo.
+@ 126857
+> \tPerché non paga un corriere che lo faccia per lui?
+@ 126929
+> \tGliel'hanno suggerito, con molta enfasi, quelli di noi che hanno avuto la sfortuna di nascere suoi figli, ma a lui piace citare un detto queghiano sul matrimonio: perché pagare per ciò che puoi avere gratis? Non voglio dipingerlo male, però---è solo molto pratico con il denaro.
+@ 127286
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Squire_Phillip
+@ 127662
+> \tTi va una gara di corsa, Owyn? Con le gambe che mi sono fatto ti batterei sul quarto di miglio!
+@ 127854
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Squire_Phillip
+@ 128006
+> \tUn ragazzo uscì di corsa dalla casa.\n\tVestito con i colori di uno scudiero, si affrettò a coprire la distanza tra loro, con un'espressione che rivelava quanto fosse contento di vederli. Sbuffando con il fiato grosso, li salutò con la mano...
+@ 128278
+> \tVi prego, non lasciateci ancora. Seigneur, in circostanze normali non avrei l'autorità di chiedere il vostro aiuto, ma al momento le nostre forze sono piuttosto scarse. Ci serve chiunque possa aiutarci in questa impresa, che abbiate giurato fedeltà alla guarnigione segreta di Sethanon o no.
+@ 128587
+> \tLa Guarnigione di Sethanon? Non ho mai sentito Arutha accennare a truppe di stanza vicino a Sethanon, e tu sei troppo giovane per un servizio di grado superiore...
+@ 128754
+> \tQuanti anni pensate che abbia?
+@ 128801
+> \tDiciotto, forse diciannove estati. Più o meno l'età di uno scudiero di Tiburn che conosciamo...
+@ 128909
+> \tQuando Owyn, il figlio del Conte Beleforte, muoveva i primi passi, mia moglie e io avevamo già un figlio di tre anni. Ho trentasette estati e il grado di Capitano nell'Esercito del Regno. Quando il mio comandante notò quanto sembravo giovane, pur essendo un ufficiale veterano, gli venne l'idea che sarei stato un corriere ideale per la guarnigione segreta.
+@ 129282
+> \tAccidenti! Una spia del Regno!
+@ 129334
+> \tAnche se quello che dici di te è vero, il resto della tua storia è impossibile. Arutha mi avrebbe parlato di una guarnigione segreta...
+@ 129495
+> \tVi ha mai spiegato perché c'è un divieto assoluto di visitare Sethanon? Ricordate qualche altra occasione in cui il Principe Arutha o Re Lyam abbiano proibito alla gente di visitare un campo di battaglia?
+@ 129715
+> \tNo, ma ho sempre pensato che volesse conservarlo come memoriale della battaglia che vi fu combattuta.
+@ 129816
+> \tUn memoriale che i suoi veterani non possono visitare? State cercando una spiegazione di comodo, Seigneur. Nemmeno ai membri della guarnigione è permesso avvicinarsi a Sethanon, a meno che non si avvicini una forza armata. I loro ordini sono di distruggere chiunque venga contro di essa. E ora devo trovare il modo di avvertirli che i moredhel stanno avanzando. Avete qualche idea in proposito?
+@ 130223
+> \tDobbiamo tornare alla nostra missione. Riuscirai a tenere insieme le cose qui?
+@ 130326
+> \tA meno che non arrivi un'altra banda di goblin, dovrei cavarmela. Devo restare qui a tenere d'occhio le provviste, ma se avete bisogno di tornare sarete i benvenuti.
+@ 130513
+> \tTe ne siamo grati. Addio, {f3:scudiero...}
+@ 130603
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C7_Squire_Phillip
+@ 130727
+> \tPhillip li chiamò.\n\tCon un'espressione preoccupata, uscì dalla casa adibita a deposito per salutarli...
+@ 130883
+> \tCredo che i moredhel si siano accorti delle mie osservazioni. Ne ho visto una banda in perlustrazione qui vicino, ma per qualche strana ragione non si sono avvicinati alla casa. Però questo non vuol dire che non torneranno. Che cosa vi serviva?
+@ 131166
+> \tC'è ancora quella maledetta macchina là fuori e non credo che Delekhan la distruggerà da {f3:solo,} quindi immagino che dovremmo rimetterci al lavoro.
+@ 131325
+> \tBuona fortuna, allora. Non vi invidio, a entrare dritti nella loro roccaforte.
+@ 131426
+> \tNon posso dire di esserne entusiasta nemmeno io, ma si fa quel che va fatto. Alla prossima, Phillip...
+@ 131587
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C7_Squire_Phillip
+@ 131729
+> \tSumani batté due volte le mani.\n\tD'un tratto l'atmosfera festosa della sala si spense, il tintinnio dei calici e lo stridere dei piatti tacquero mentre l'oste si trascinava tra le panche per inchinarsi ai piedi di Locklear. Toccandosi la fronte e poi il cuore con un pugno nodoso, parlò con solennità.
+@ 132064
+> \tSiate il benvenuto alla Locanda della Ruota Blu. Possiate trovare le bevande di vostro gradimento e piacevole la compagnia dei nostri clienti. Se c'è qualcosa che i nostri servitori o io possiamo fare, dovete solo chiedere a Sumani.
+@ 132294
+> \tAh...onore anche alla vostra casa...Sumani...Ho ragione a credere che questo sia un locale dove si beve?
+@ 132416
+> \tCosì è. Serviamo molte delle vostre bevande midkemiane e anche alcune dell'Impero di Tsuranuanni. Forse posso interessarvi a una tazza di chocha.
+@ 132627
+> \tGrazie dei vostri servigi, Sumani. Avete un locale magnifico. Molto tsurani.
+@ 132739
+> \tLa vostra presenza ci onora.
+@ 132785
+> \tArrivederci. Vi prometto che, se mai tornerò a LaMut, passerò di sicuro per mangiare qualcosa.
+@ 132936
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Sumani
+@ 133042
+> \tSumani rispose prontamente.\n\tAvvicinandosi a passetti, abbassò la voce per non disturbare gli altri che bevevano nella taverna.
+@ 133201
+> \tIl vostro volere, signore?
+@ 133277
+> \tTemo che sia ora di fare qualcosa di diverso dallo starcene seduti a impregnarci dell'atmosfera. Abbiamo da fare.
+@ 133398
+> \tSono lieto che abbiate scelto di visitare la Locanda della Ruota Blu. Spero che tornerete.
+@ 133507
+> \tDirei che è decisamente possibile, sempre che torniamo mai a LaMut. Arrivederci, Sumani.
+@ 133651
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Sumani
+@ 133785
+> \tSumani rispose prontamente.\n\tAvvicinandosi a passetti a James, abbassò la voce per non disturbare gli altri che bevevano nella taverna.
+@ 134002
+> \tUn minuto del vostro tempo, oste, se potete concedercelo.
+@ 134079
+> \tTutte le ore del giorno, se serve, onorevole signore. In che modo posso servirvi?
+@ 134580
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Sumani
+@ 134847
+> \tIn qualunque modo la Locanda della Ruota Blu possa servirvi, vi prego, non esitate a dirlo a Sumani.
+@ 134996
+> \tGrazie dei vostri servigi, Sumani. Avete un locale magnifico.

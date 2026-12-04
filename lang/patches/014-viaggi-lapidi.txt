@@ -1,0 +1,277 @@
+# DIAL_Z07.DDX
+@ 162
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada si biforca poco più avanti," disse @4. "A ovest porta verso Loriel e LaMut. A sud porta verso Eggley e infine Krondor. Che strada pensi che dovremmo prendere?"
+@ 430
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino al paese di Hawk's Hollow.
+@ 744
+> \tIl viaggio fu {f3:noioso.}\n\tCon solo qualche raro spiffero freddo a gelare loro le ossa mentre attraversavano il passo, fu un sollievo sentire finalmente i venti più miti tipici delle regioni meridionali del Regno.
+@ 999
+> \tTornarono indietro.\n\tIn pochi istanti furono di nuovo sulla strada principale.
+@ 1088
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada si biforca poco più avanti," disse @4. "A ovest porta verso Eggley e infine Krondor. A est ci porterà vicino a Sethanon. Che strada pensi che dovremmo prendere?"
+@ 1351
+> \tIl viaggio fu {f3:noioso.}\n\tCon solo qualche raro spiffero freddo a gelare loro le ossa mentre attraversavano il passo, fu un sollievo sentire finalmente i venti più miti tipici delle regioni meridionali del Regno...
+@ 1608
+> \tIl paesaggio si fece pianeggiante.\n\tA poco a poco colline e alberi cominciarono a diradarsi, sempre più radi nelle erbose terre centrali del Regno...
+@ 1871
+> Attenzione! Foresta pericolosa!
+@ 1916
+> Marlen Shephard\n"Tirò un sasso a un drago."
+@ 1980
+> Raoul du Lezanne\n"Commerciava in pelli."
+@ 2040
+> Jarrett Jester\n"Si fermò sotto l'albero sbagliato."
+@ 2106
+> Forrest Walker\n"Dedito fino alla morte"
+@ 2153
+> Christopher Madine\n"Era come un fratello per noi."
+@ 2222
+> James Delittle\n"Ingoiò l'orgoglio e gli fu fatale."
+@ 2297
+> Dell Briddle\n"Seguì il suo amore ovunque andasse."
+@ 2371
+> Sconosciuto\n"Che la sua anima trovi la pace che lui non trovò."
+@ 2442
+> Red du Wied\n"Non ci fu mai uomo più forte."
+@ 2507
+> Julie DeChamp\n"Il suo sorriso scaldava il giorno più freddo."
+@ 2580
+> Paulson Berthold\n"Venne nel Dimwood in cerca di pace."
+@ 2657
+> Barlew Tunns\n"Dimenticò di concentrarsi."
+@ 2717
+> Ashlyn Mecchus\n"Chi la conobbe la amò."
+@ 2781
+> Mitchell Janns\n"Sparì nel bosco. Non tornò mai."
+@ 2862
+> Miller Dubbs\n"Finalmente ha raggiunto l'amata moglie."
+@ 2936
+> Rose Dubbs\n"Nessuna moglie mancherà tanto."
+@ 2996
+> Orson du Bas Fadamor\n"Uccise il gigante che gli inflisse il colpo fatale."
+
+# DIAL_Z02.DDX
+@ 242
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada porta a Loriel e LaMut, verso ovest," disse @4, "ma credo che si biforchi anche verso est e attraversi la foresta del Dimwood. Quale via pensi che sia la migliore?"
+@ 804
+> \tAndarono verso est.\n\tPer giorni camminarono nella nebbia, con l'umidità che inzuppava gli abiti e li gelava di notte. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+@ 1173
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada porta a Sethanon, verso est," disse @4, "ma credo che si biforchi anche verso nord e attraversi la foresta del Dimwood. Quale via pensi che sia la migliore?"
+@ 1588
+> \tAndarono verso nord.\n\tPer giorni camminarono nella nebbia, con l'umidità che di giorno inzuppava gli abiti e di notte li gelava. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+@ 1965
+> Tanneurs
+@ 1993
+> Eggley
+@ 2019
+> A nord: Dimwood
+@ 2055
+> A est: Eggley
+@ 2089
+> Questor's View
+@ 2123
+> A sud: Krondor
+@ 2159
+> Dersham Pruitt\n"La sua fine giustificò i mezzi."
+@ 2224
+> Barlow Flinn\n"Che la Dea della Morte lo tratti bene."
+@ 2296
+> Stell Larim\n"Morì tra le braccia del suo amante."
+@ 2359
+> Sconosciuta\n"Una bella ragazza. Trovata sul ciglio della strada."
+@ 2426
+> Algon Trent\n"Voleva essere un principe."
+@ 2482
+> Melba Kane\n"Sopravvisse ai suoi figli."
+@ 2533
+> Timothy Boyer\n"Primo in tutto."
+@ 2589
+> Bursha Amberton\n"Perse la moglie, poi si tolse la vita."
+@ 2661
+> Olive Amberton\n"Riposa in pace, amore mio."
+@ 2719
+> Parker Biddle\n"Si scavò la fossa da solo."
+@ 2773
+> ATTENZIONE!\nIl demonio sotto questa pietra è imprigionato dalla terra, non dalla morte. State lontani!
+@ 2875
+> Neblon Hunt\n"Nostro amato padre."
+@ 2927
+> Thomas Brooke\n"Litigò con i vicini. Perse."
+@ 2995
+> Timothy Weyant\n"Non soffre più."
+@ 3050
+> Alana Roberts\n"Dormi, dolcezza. Dolce sonno."
+@ 3112
+> Todor Milbo\n"I paesani lo impiccarono."
+@ 3174
+> Hatfield Tucker\n"Bevve il suo stesso veleno."
+@ 3233
+> Larston Dewey\n"Ve l'avevo DETTO che stavo male!"
+@ 3291
+> Anthony Rankin\n"Cadde dal piedistallo."
+@ 3352
+> Ryan Wingard\n"Perse ai dadi. Perse la pazienza. Perse la vita."
+@ 3432
+> Baylor Dalatail\n"Beveva il suo latte ogni giorno."
+@ 3533
+> \tGorath si fermò.\n\tCon il volto segnato dalla frustrazione, si voltò verso Owyn.
+@ 3641
+> \tLa nostra strada sembra inutile. Dobbiamo {f1}trovare il {f1}Libro {f1}di {f1}Macros{f0}... Forse uno scrivano sarebbe la fonte migliore. Che cosa sai {f1}tu degli scrivani nel sud di Midkemia?
+@ 3836
+> \tLe Cripte di Sarth, naturalmente, sono piene di scrivani. Là potrebbe aiutarci Fratello Marc. E ho sentito dire che l'Abate Graves di Malac's Cross è famoso per conoscenze del genere.
+
+# DIAL_Z03.DDX
+@ 242
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada porta a Krondor e all'ovest," disse @4, "ma credo che si biforchi anche verso nord e attraversi la foresta del Dimwood. Quale via pensi che sia la migliore?"
+@ 483
+> \tIl viaggio fu {f3:noioso.}\n\tCon solo qualche raro spiffero freddo a gelare loro le ossa mentre attraversavano il passo, fu un sollievo sentire finalmente i venti più miti tipici delle coste meridionali del Regno...
+@ 748
+> \tAndarono verso nord.\n\tPer giorni camminarono nella nebbia, con l'umidità che inzuppava gli abiti e li gelava di notte. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+@ 1118
+> VIETATO L'INGRESSO!
+@ 1147
+> Sloop
+@ 1172
+> Romney
+@ 1198
+> Il nome sul cartello è stato cancellato dal tempo.
+@ 1262
+> Lyton
+@ 1287
+> {f3:Malac's Dragon} - \nSvoltare a sud.
+@ 1345
+> Sentiero Nord
+@ 1376
+> Vitto e alloggio
+@ 1412
+> Darkmoor
+@ 1440
+> Tempio di Ruthia
+@ 1476
+> Malac's Cross
+@ 1576
+> Penny May\n"O forse no."
+@ 1627
+> Kevyn Pathan\n"Si avvicinò troppo al suo lavoro."
+@ 1688
+> Dulcima Daggens\n"Dal grembo materno alla tomba di terra."
+@ 1756
+> Vaness Marlin\n"In vita non trovò riposo..."
+@ 1816
+> Randall Deigh\n"La sua morte ha arricchito le nostre vite."
+@ 1885
+> Daniel Velecamp\n"Povero povero Danny. Un incantesimo gli andò storto."
+@ 1956
+> Wayland M. Wasserman\n"Odiava tutto."
+@ 2016
+> Keisha\n"L'amica del viandante."
+@ 2067
+> Mason Moorcamp\n"Il suo male? La birra."
+@ 2124
+> Jalice Riggens\n"Madre. Moglie. Amante."
+@ 2181
+> Ulandra Maggard\n"Perse la ragione prima della vita."
+@ 2249
+> Lewece Champetier\n"Amava i suoi Re."
+@ 2305
+> Warren Gunther\n"Grato fino alla morte."
+@ 2358
+> J.R. Halbhuber\n"Morto per associazione."
+@ 2435
+> \tVisto che siamo arrivati così a nord, Gorath, voglio salire fino a Cavall Keep.
+@ 2531
+> \tIl Principe Arutha sembrava ritenere importante trovare questo Pug...
+@ 2624
+> \tÈ {f3:importante}, ma intanto non siamo lontani da lì e devo scoprire se Ugyne e mio zio stanno bene.
+@ 2769
+> \tPerché non dovrebbero?
+@ 2812
+> \tSiamo stati catturati da moredhel che erano penetrati nel Regno fino a sud di Cavall Keep. Visto che hanno preso noi, come posso essere sicuro che non siano piombati su Cavall Keep e non l'abbiano rasa al suolo? Magari gli amici Falchi Notturni di Navon du Sandau non hanno gradito che il loro piccolo giro fosse smantellato e se la sono presa con il conte del posto. Ci penso da quando siamo fuggiti da Sar-Sargoth, ed è una cosa che devo sapere...
+@ 3277
+> \tNon voglio sembrare indifferente alla sorte dei tuoi parenti, ma credo che ci siano questioni ben più importanti su cui concentrarsi. Se il Regno cade in mano a Delekhan e ai suoi seguaci, ti {f3:garantisco} che i tuoi parenti moriranno presto. Andrò ovunque mi guiderai, Owyn, ma credo che dovresti ragionare con la testa più che con il cuore...
+@ 3636
+> \tL'accolito si fermò.\n\t"Io... non capisco bene," cominciò. "Un disturbo intorno a Malac's Cross impedisce qualunque teletrasporto fin là. Mi dispiace, ma da {f3:questa} parte non c'è nulla che {f3:io} possa fare."
+@ 3856
+> \t@4 chiese aiuto con un cenno.\n\t"Purtroppo, finché i nostri problemi con i Pantathiani non saranno risolti," rispose un accolito, "non potremo offrire {f3:alcun} servizio, tranne le guarigioni indispensabili. L'Abate può spiegarvi meglio..."
+
+# DIAL_Z01.DDX
+@ 258
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada si biforca poco più avanti," disse @4. "A sud porta verso Eggley e infine Krondor. A est attraversa la foresta del Dimwood. Che strada pensi che dovremmo prendere?"
+@ 528
+> \tIl viaggio fu {f3:noioso.}\n\tCon solo qualche raro spiffero freddo a gelare loro le ossa mentre attraversavano il passo, fu un sollievo sentire finalmente i venti più miti tipici delle regioni meridionali del Regno...
+@ 785
+> \tAndarono verso est.\n\tPer giorni camminarono nella nebbia, con l'umidità che di giorno inzuppava gli abiti e di notte li gelava. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+@ 1072
+> \tTornarono sui loro passi.\n\tIn pochi istanti furono di nuovo sulla strada principale.
+@ 1167
+> Yabon
+@ 1192
+> LaMut
+@ 1217
+> Zun
+@ 1240
+> Hawk's Hollow
+@ 1273
+> Loriel
+@ 1299
+> Tyr-Sog
+@ 1326
+> Passo di Inclindel
+@ 1360
+> Passo di Zun
+@ 1388
+> Mac Mordain Cadal
+@ 1425
+> Michel Ambazac\n"Ciò che tu sei, io fui. Ciò che io sono, tu sarai."
+@ 1507
+> Rosel LaMutian\n"Il suo volto era dolce e le sue mani sapevano guarire."
+@ 1588
+> Pargus Attacarper\n"Il suo pesce non gli sfuggì."
+@ 1653
+> Straniero\n"Un moredhel gli aprì il petto."
+@ 1719
+> A. R.Cramond\n"Disse una bugia e ne pagò il prezzo."
+@ 1787
+> Klamontala Pechta\n"Toccata dalle fiamme per amore dell'onore."
+@ 1862
+> Goldie Crowe\n"Da morta il suo volto era quello di una sovrana."
+@ 1939
+> Hyden Miller\n"Lo uccise un osso."
+@ 1992
+> Mirriam Haselcalph\n"Portò la sua chiave a Colei che Tira le Reti."
+@ 2072
+> Jad Peebles\n"Becchino fino all'ultima impresa."
+@ 2141
+> Victor Marmallion\n"Un mascalzone. Un furfante. Lo amavamo lo stesso."
+@ 2214
+> Iruna\n"Nelle terre selvagge visse la donna hadati."
+@ 2276
+> Aglus Soggin\n"Un'altra porzione lo mise sottoterra."
+@ 2350
+> David Bouli\n"Sepolto senza una parola."
+@ 2406
+> Pul Dudding\n"Nessuno seppe quando venne né quando se ne andò."
+@ 2481
+> Ceilia deBuellen\n"L'acqua la portò negli abissi."
+@ 2548
+> Piccola Irisa\n"Pianse una settimana prima di addormentarsi."
+@ 2615
+> Una madre\n"Scese nella notte un giorno prima di sua figlia."
+@ 2696
+> Ben Snared\n"Molti furono catturati dal suo spirito."
+@ 2759
+> Jake Careoaq\n"I suoi giorni di bevute sono finiti."
+@ 2821
+> Hubert\n"Non volevamo impiccarti."
+@ 2906
+> \tPer radunarli {f3:tutti} ci è voluto del tempo. Pensavo che gli assassini che ci hanno attaccati finora ci avessero seguiti attraverso l'Inclindel, ma sono troppi, anche per inseguire un rinnegato come Gorath. Delekhan deve aver chiamato spie già infiltrate nel Regno.
+@ 3211
+> \tMa Delekhan siede a Sar-Sargoth. La notizia della mia fuga potrebbe aver viaggiato solo alla nostra velocità...
+@ 3328
+> \tIl fatto che siamo stati attaccati così a sud fa pensare il contrario...
+@ 3421
+> \tNon l'ho mai visto con i miei occhi, ma ho sentito parlare di un talento chiamato {f3:linguaggio mentale.} Pochissimi maghi lo possiedono, ma permette agli uomini di comunicare a distanze grandissime. Forse Delekhan ha assoldato un aiuto del genere.
+@ 3668
+> \tÈ del tutto possibile. Già prima che fuggissi dalla sua fortezza, si diceva che i maghi che frequenta avessero talenti simili. So che il suo aiutante Nago sosteneva di avere tali poteri, anche se non ne ho mai visto la prova...
+@ 3943
+> \tE se Delekhan ne ha la possibilità, di certo userà i suoi aiutanti. Quindi dovremo essere prudenti e guardarci da chiunque sembri un mago mentre andiamo verso Krondor. Tutti e due, tenete gli occhi aperti...

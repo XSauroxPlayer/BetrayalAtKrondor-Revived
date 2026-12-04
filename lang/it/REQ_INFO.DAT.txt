@@ -1,0 +1,9 @@
+# REQ_INFO.DAT
+
+@ 0
+< Exit
+> Esci
+
+@ 5
+< Spells
+> Magie

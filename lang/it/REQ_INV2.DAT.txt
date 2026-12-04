@@ -1,0 +1,9 @@
+# REQ_INV2.DAT
+
+@ 51
+< Share with party
+> Dividi col gruppo
+
+@ 68
+< Select amount:
+> Scegli quantità:

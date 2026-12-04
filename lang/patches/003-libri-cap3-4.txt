@@ -1,0 +1,95 @@
+# C31.BOK
+@ p0.0
+> {s1}utta l'aria era impregnata dell'odore ramato di carne bruciata.
+@ p0.1
+> {s1}Dalla pira funebre le braci balzavano nel crepuscolo che avanzava, unendosi ai punti di luce ammiccanti che più tardi sarebbero diventati uno sfavillio di stelle cristalline. Intorno alle fiamme gli abitanti del villaggio si radunavano in grumi scuri, i volti coperti da espressioni vuote, indecifrabili. Come falene attorno a una candela si avvicinavano e piangevano e pensavano e tiravano su col naso. Erano venuti a guardare le fiamme nutrirsi.
+@ p0.2
+> {s1}Gli insondabili occhi verdi di Gorath sbatterono alla luce del fuoco mentre si voltava a guardare Owyn, che trasalì a disagio al suo fianco.
+@ p0.3
+> {s1}"Non c'è sonno più inquieto di quello di un guerriero assassinato mentre beve," disse Gorath, la voce appena più forte del sibilo crepitante delle ossa bruciate. "Stavano alle calcagna dei Falchi Notturni, puoi starne certo."
+@ p0.4
+> {s1}"Allora pensi che ci stiamo avvicinando?" chiese Owyn.
+@ p0.5
+> {s1}Gorath fece per parlare, ma le parole gli si rappresero sulle labbra quando i suoi occhi incrociarono lo sguardo ardente del Seigneur James.
+
+# C32.BOK
+@ p0.0
+> {s1}ciami di ragni sgusciarono fuori dal forziere aperto.
+@ p0.1
+> {s1}Attento a evitare quelle minacce albine in miniatura, James afferrò dalla cassa una pergamena dall'aria recente e la srotolò sul pavimento. Mentre i suoi occhi scuri scorrevano la pagina, le sue labbra si muovevano in una litania di luoghi, nomi, cifre e date.
+@ p0.2
+> {s1}"Northwarden," sussurrò James. "L'attacco arriverà a Northwarden, e molto presto. Ma...è tutto sbagliato..."
+@ p0.3
+> {s1}"Che cosa c'è?" chiese Gorath, chinandosi anche lui a guardare la pagina.
+@ p0.4
+> {s1}"Queste cifre. Se Delekhan porta a Northwarden una forza così piccola, non ha alcuna speranza di prendere il castello. Troppo pochi soldati. Il Barone Gabot lo farà a pezzi, a meno che Delekhan non metta in campo qualcosa di serio. Che cosa potrebbero avere i moredhel?"
+@ p0.5
+> {s1}"Forse i Falchi Notturni si sono infiltrati nel castello," disse Owyn. "Perché altrimenti sarebbero così disponibili con i moredhel, se non ne andasse anche del loro collo?"
+@ p0.6
+> {s1}Impallidendo, James estrasse di colpo un corno d'inchiostro dalla sacca e cominciò a scarabocchiare un'aggiunta al messaggio dei Falchi Notturni.
+@ p0.7
+> {s1}"È molto importante che questo messaggio arrivi ad Arutha. Anche se non ve l'hanno detto, ha schierato un esercito fuori dal Dimwood ad aspettare mie notizie sull'attacco," disse James, finendo di scrivere. Fissando Gorath, glielo consegnò con fermezza. "Voglio che tu ti assicuri che arrivi a destinazione. Dovrò fidarmi di te."
+@ p0.8
+> {s1}Owyn rimase a bocca aperta. "Ma che ne è di..."
+@ p0.9
+> {s1}"Devo andare a Northwarden. Se ci sono Falchi Notturni nel castello del Barone Gabot, rischiamo seriamente di perderlo in un attacco. Devo impedire che succeda.
+@ p0.10
+> {s1}"Ricordate, Arutha è fuori dalla foresta del Dimwood, vicino a Sethanon. Quando gli darete il messaggio, ditegli che c'è una festa da Mother's."
+@ p0.11
+> {s1}"Cosa?" balbettò Owyn.
+@ p0.12
+> {s1}"Fatelo e basta. Non ho tempo di spiegare. Buona fortuna, a tutti e due."
+@ p0.13
+> {s1}In un attimo il Seigneur era sparito, inseguito dalle sue ombre lungo la galleria buia.
+@ p0.14
+> {s1}Un'ora più tardi Owyn sbadigliò sonoramente, la vista sempre più offuscata a ogni passo lungo la strada. Accanto a lui Gorath arrancava senza lamentarsi, gli occhi fissi sul polveroso sentiero delle vacche.
+@ p0.15
+> {s1}"Basta, basta," mormorò Owyn. "Credo che le gambe mi stiano per cedere. Stanotte non riusciremo a raggiungere Arutha. Fermiamoci un po'."
+@ p0.16
+> {s1}"Silenzio," sibilò Gorath, afferrando Owyn per il braccio. Sotto il cappuccio, i suoi occhi ferini brillavano come smeraldi venati di sangue. "C'è qualcuno qui vicino..."
+@ p0.17
+> {s1}All'improvviso macchie di oscurità si staccarono dal bosco, avanzarono nella pallida luce della luna, si raccolsero sulla strada. Nell'ombra brillavano punte di freccia, allineate in mire letali, fremevano...
+
+# C41.BOK
+@ p0.0
+> {s1}amburi di guerra rullavano fin dall'alba.
+@ p0.1
+> {s1}Aggirandosi in silenzio per i corridoi dell'antica fortezza, Narab reggeva una luce magica per illuminarsi il cammino. Quando si avvicinò alle porte della Grande Sala, due guardie moredhel in completa tenuta da battaglia si fecero da parte. Non emisero un suono mentre lui passava veloce, né batterono ciglio alla sua vista.
+@ p0.2
+> {s1}"Salute, Narab," lo chiamò una voce gelida dal trono. "È da molto che non vedo il tuo volto a Sar-Sargoth. Sei diventato più audace o più stolto?"
+@ p0.3
+> {s1}Narab si inginocchiò ai piedi del trono e baciò il piede di Delekhan. "Sta a te deciderlo. Se le mie parole non saranno di tuo gradimento, la mia vita è tua."
+@ p0.4
+> {s1}"È già mia." Gli occhi lupeschi di Delekhan fiammeggiarono nell'oscurità. "Parla," ordinò.
+@ p0.5
+> {s1}"Sono appena tornato da un viaggio nel Regno. Porto un trofeo."
+@ p0.6
+> {s1}"Non mi interessano i ninnoli senza valore..."
+@ p0.7
+> {s1}"Questo non è un ninnolo," disse Narab, interrompendo Delekhan, "e credo che lo troverai di grande valore."
+@ p0.8
+> {s1}"E avrebbe un nome, questa cosa?"
+@ p0.9
+> {s1}"Sì, mio signore. Il suo nome è Gorath!" Narab sogghignò orgoglioso, in attesa della lode del suo capo, delle parole che gli avrebbero restituito il suo posto nel favore dei moredhel e revocato la condanna a morte che pendeva sul suo capo. Forse avrebbe avuto perfino un posto tra i nuovi signori...
+@ p0.10
+> {s1}Delekhan balzò dal trono, e il suo guanto affilato come un rasoio tracciò un solco sanguinoso sul volto di Narab mentre lo scagliava all'indietro.
+@ p0.11
+> {s1}"Hai rovinato tutto, cane!" ruggì Delekhan.
+@ p0.12
+> {s1}"Ma...ho riportato il nemico delle Terre del Nord!" balbettò Narab, il sangue che gli gocciolava dalle labbra lacerate. "Con Gorath prigioniero possiamo procedere con il nostro..."
+@ p0.13
+> {s1}"Tu...non...sai...niente!"
+@ p0.14
+> {s1}Narab indietreggiò, capendo d'un tratto che i suoi sforzi erano stati vani, che il suo giuramento di lealtà non significava nulla per il suo odioso signore. Risoluto, soffocò una fitta di dolore mentre il capo moredhel si precipitava tuonando verso le porte.
+@ p0.15
+> {s1}"E la mia vita?" sussurrò Narab.
+@ p0.16
+> {s1}Fermandosi, Delekhan si voltò e sibilò: "È perduta!"
+@ p0.17
+> {s1}Owyn non voleva svegliarsi.
+@ p0.18
+> {s1}Forse erano le droghe che gli avevano dato, o l'interminabile camminare dell'ultimo mese e mezzo. Ora riusciva a pensare solo a dormire, a quella quieta non-esistenza che interrompeva le percosse, le fatiche e lo sfinimento. Voleva soltanto dormire, ma quel fastidioso tintinnio non glielo permetteva. Da dove veniva?
+@ p0.19
+> {s1}"Gorath?" chiese Owyn. "Sei lì?"
+@ p0.20
+> {s1}D'improvviso il tintinnio si fece più forte, questa volta accompagnato da un forte cigolio e da un'ondata di luce di torce luminosa come il sole. Da quella corona splendente avanzò pesante il moredhel più grosso che avesse mai visto...

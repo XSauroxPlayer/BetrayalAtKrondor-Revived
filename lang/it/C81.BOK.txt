@@ -1,0 +1,41 @@
+# C81.BOK
+
+@ p0.0
+< {s1}olden sweat traced his jawline.
+> {s1}occe di sudore dorato gli rigavano la mascella.
+
+@ p0.1
+< {s1}Discomforted in the unrelenting heat he stripped back his shirt sleeves and with passing humor noted the development of his sunburns. Within a month he doubted even his closest of kin would recognize him; his moonlight pale skin tinged a light almond color and his brownish hair streaked with golden highlights. All things considered, he felt very differently about himself now, felt more aware that there were bigger problems in the world than his own. Still, it was difficult not to dwell on his sudden...disability.
+> {s1}A disagio in quel caldo implacabile, si arrotolò le maniche della camicia e notò con un lampo di umorismo i progressi delle sue scottature. Entro un mese, pensava, nemmeno i suoi parenti più stretti lo avrebbero riconosciuto: la pelle pallida come la luna si era tinta di un leggero color mandorla e i capelli castani si erano striati di riflessi dorati. Tutto sommato si sentiva molto diverso ora, più consapevole che al mondo c'erano problemi più grandi dei suoi. Eppure era difficile non pensare alla sua improvvisa...menomazione.
+
+@ p0.2
+< {s1}Owyn contemplated resuming the meditations that had occupied him the length of the morning, but decided that in the space of four hours he had learned nothing he hadn't already deduced intuitively. For some reason, his magical abilities were useless in this alien environment and the prospect frightened him nearly beyond reason.
+> {s1}Owyn pensò di riprendere le meditazioni che lo avevano occupato per tutta la mattina, ma concluse che in quattro ore non aveva imparato nulla che non avesse già intuito. Per qualche ragione le sue capacità magiche erano inutili in quell'ambiente alieno, e la prospettiva lo spaventava quasi oltre ogni ragione.
+
+@ p0.3
+< {s1}"Another week beneath this strange sun and I shall seem pale next to you." Gorath shouted as he hiked back up the path, the dark strands of his hair dancing in a hot breeze. "This magician Pug must walk without leaving footprints! I can find no evidence of him. How progress your meditations?"
+> {s1}"Un'altra settimana sotto questo strano sole e accanto a te sembrerò pallido," gridò Gorath risalendo il sentiero, le ciocche scure dei capelli che danzavano nella brezza calda. "Questo mago Pug deve camminare senza lasciare impronte! Non trovo alcuna traccia di lui. Come vanno le tue meditazioni?"
+
+@ p0.4
+< {s1}Owyn shrugged. "No luck. I've tried everything from lesser path cantrips to greater path incantations. Nothing works. It's almost as if there were no manna here."
+> {s1}Owyn alzò le spalle. "Niente. Ho provato di tutto, dai trucchetti del sentiero minore agli incantesimi del sentiero superiore. Non funziona niente. È quasi come se qui non ci fosse mana."
+
+@ p0.5
+< {s1}Arching his brows inquisitively, Gorath motioned for the boy to continue.
+> {s1}Inarcando le sopracciglia con aria interrogativa, Gorath fece cenno al ragazzo di continuare.
+
+@ p0.6
+< {s1}"Most people misunderstand the way that magic works," Owyn explained. "As a magician, I don't have power within me. All I know are a series of words and actions that help me gather the power, or manna, from the natural world. If, however, there is no manna for me to collect, then all of my magical training is futile. I'm powerless."
+> {s1}"Quasi tutti fraintendono il modo in cui funziona la magia," spiegò Owyn. "Come mago, io non ho il potere dentro di me. Conosco solo una serie di parole e gesti che mi aiutano a raccogliere il potere, il mana, dal mondo naturale. Ma se non c'è mana da raccogliere, tutto il mio addestramento magico è inutile. Sono impotente."
+
+@ p0.7
+< {s1}"Would the same be true of Pug?"
+> {s1}"Varrebbe lo stesso per Pug?"
+
+@ p0.8
+< {s1}Owyn nodded. "He would be as helpless as I am, worse perhaps. If I were accustomed to having the kind of command that he has and suddenly lost it..."
+> {s1}Owyn annuì. "Sarebbe indifeso quanto me, forse peggio. Se fossi abituato ad avere il dominio che ha lui e d'un tratto lo perdessi..."
+
+@ p0.9
+< {s1}"He could be in very dire danger," Gorath said, finishing the thought. Leaning over, he fetched Owyn's staff from where it lay discarded in the sand. "I think that makes our journey all the more urgent."
+> {s1}"Potrebbe essere in grave pericolo," disse Gorath, finendo il pensiero. Chinandosi, raccolse il bastone di Owyn da dove giaceva abbandonato nella sabbia. "Credo che questo renda il nostro viaggio ancora più urgente."

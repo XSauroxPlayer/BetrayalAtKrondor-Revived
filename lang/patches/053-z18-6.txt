@@ -1,0 +1,61 @@
+# DIAL_Z18.DDX
+@ 43472
+> \tPremendo il corno contro le labbra, @ soffiò forte, con tutto il corpo che tremava mentre il fiato squillava attraverso il corno di drago. In risposta giunse un suono lontano, come l'ululato di lupi o di segugi, i cui richiami si facevano più vicini mentre rispondevano alla chiamata del loro padrone...
+@ 43768
+> \tAnche se le palpebre dell'idolo d'avorio erano state scolpite chiuse, si aprirono tremolando, rivelando un paio di occhi da ratto. @ si sentì soffocare quando una fredda voce femminile cominciò a parlare attraverso di lui. "{f1}Chiamo {f1}nelle {f1}mie {f1}sale {f1}colui {f1}che {f1}è {f1}stato {f1}scelto {f1}da {f1}chi {f1}porta {f1}la {f1}mia {f1}immagine. {f1}Scegli {f1}chi {f1}deve {f1}morire, {f1}@...{f0}"
+@ 44078
+> \tUna sfera di energia dai raggi sanguigni si levò dal ciondolo, sospesa a pochi pollici dalla punta del naso di @ come se attendesse un ordine. Senza sapere come ne capisse l'intento, ma {f3:capendolo} comunque, @ concentrò i pensieri sugli incantesimi più letali che ricordasse...
+@ 44361
+> \tAl contatto del mana con il bastone cristallino, un debole bagliore si diffuse lungo tutto il bastone...
+@ 44485
+> \tUsando l'anello come fulcro dei suoi poteri, @ scoprì che nella sua mente comparivano le parole di uno strano incantesimo, e ognuna gli infiammava i pensieri mentre le pronunciava una per una. Frenetico, si voltò verso il nemico e cercò di incanalare altrove quell'energia dolorosa...
+@ 44776
+> \tUn lampo di calore rovente vaporizzò la conchiglia quando @ la accostò all'elsa della spada glamredhel, e si allungò in una spirale di fiamma blu. Intorno a essa si rapprese un guscio d'argento e d'acciaio, formando prima una lama e poi un fodero di fattura impareggiabile...
+@ 45072
+> \tTemendo che un'infezione gli circolasse in corpo, @ si curò i vari graffi e tagli con il contenuto dell'impacco di erbe. Anche se non avrebbe fatto sparire le ferite, almeno avrebbe accelerato la guarigione...
+@ 45309
+> \t@ allentò il tappo del barilotto e lo capovolse, incurante che il liquido gli colasse sul viso e sul collo mentre beveva. Asciugandosi la bocca con il dorso della mano, sorrise senza alcun pentimento.\n\t"Roba buona, la birra keshiana."
+@ 45590
+> \t@ pizzicò con attenzione le corde del liuto da esercizio, consapevole che i suoi minimi errori erano causa di grande sofferenza per gli altri. Poteva almeno dire di imparare, anche se di pochissimo, ogni volta che suonava l'unica melodia che conosceva...
+@ 45848
+> \t@ socchiuse il coperchio della scatola.\n\tTravolto da un geyser di luce scintillante che sgorgava dall'interno della scatoletta, gridò sentendosi scagliare in aria come un quadrello nel cielo azzurro...
+@ 46090
+> \tMentre @ faceva scorrere la punta del manufatto magico lungo la spada, sulla lama si formò una scintillante brina blu. Sempre che la vittima non usasse sulla sua armatura qualche forma di flagello di Sarig, l'incantesimo avrebbe reso incredibilmente dolorosa qualunque ferita inferta con la spada.
+@ 46375
+> \tComparve una patina scura mentre @ applicava la tela oliata sacra, strofinando il metallo finché la superficie non ebbe assorbito un po' del residuo. Anche se l'avversario poteva annullarne gli effetti usando lo stesso olio, almeno garantiva di essere alla pari con qualunque nemico avesse incontrato.
+@ 46677
+> \tAttento a non versarsi il veleno sulle mani mentre corrompeva le razioni, @ annuì soddisfatto. "A meno che qualcuno non guardi bene queste razioni, non si accorgerà mai della differenza."
+@ 46896
+> \tCome se il tocco di @ avesse risvegliato una magia nella pietra azzurra, un fluido scuro cominciò a colare da una crepa nella superficie screziata del manufatto e lungo il suo braccio. Versandolo sull'armatura, la trattò con cura: i suoi poteri erano famosi perché spegnevano le spade incendiate da fiamme magiche.
+@ 47222
+> \tCercando di risparmiare quel poco fluido marrone che aveva, @ applicò con parsimonia l'olio di radice di fiamma. Anche se gli capitava di rado di incontrare avversari che trattavano le lame con la nafta, non voleva brutte sorprese se mai ne avesse incontrati. Anche in piccole quantità, quell'olio raro avrebbe spento qualunque nafta che toccasse la sua armatura.
+@ 47591
+> \tComparve una patina scura mentre @ applicava l'olio sacro, strofinando il metallo finché la superficie non ebbe assorbito un po' del residuo. Anche se l'avversario poteva annullarne gli effetti usando lo stesso olio, almeno garantiva di essere alla pari con qualunque nemico avesse incontrato.
+@ 47888
+> \tStappando la bottiglia, @ versò un po' di nafta sulla lama, poi ne pulì via quasi tutto il residuo. Appena un nemico fosse arrivato a tiro, il primo bacio della sua lama contro l'acciaio avrebbe acceso una bella sorpresa per il bersaglio.
+@ 48161
+> \t@ si spalmò in fretta grandi cerchi di unguento giallo sull'armatura, perplesso nel sentire le dita intorpidirsi mentre lo applicava. Sperava che funzionasse altrettanto bene contro qualunque lama incantata che lo toccasse.
+@ 48404
+> \tGirando la decorata miniatura, @ fece scorrere la lama della spada nella scanalatura incisa nel ventre del ragno. Anche se nel piccolo canale non si vedeva alcun liquido, ora dalla sua lama gocciolava un veleno verde.
+@ 48642
+> \tUn'espressione di assoluta concentrazione era scolpita sul viso di @ mentre preparava la lama con la Silverthorn. Staccando una sola bacca, la schiacciò contro la lama, e un fluido simile al sangue colò lungo la scanalatura della spada. Avrebbe dovuto fare molta attenzione a non graffiarsi quando avesse rinfoderato l'arma, o il veleno lo avrebbe ucciso in pochi minuti.
+@ 49044
+> \tAttento a non tagliarsi con le schegge di vetro, @ ruppe un bulbo di antidoto sulla superficie dell'armatura. Anche un sottile strato della sostanza bastava a neutralizzare una lama avvelenata con il letale veleno della Silverthorn.
+@ 49301
+> \tAspettandosi quasi un sapore innaturale, @ trangugiò il liquido benedetto, ma scoprì che non aveva alcun sapore percepibile. Se non fosse stato per la strana sensazione che gli cresceva dentro, avrebbe sospettato che la fiala contenesse semplice acqua di pozzo o qualcosa di altrettanto innocuo.
+@ 49617
+> \t@ bevve un sorso misurato dalla fiala della Formula di Fadamor, trasalendo mentre deboli ondate di calore gli attraversavano i muscoli. D'un tratto si sentì follemente euforico.
+@ 49794
+> \tDensa e allettante nella sua dolcezza, @ succhiò un sorso della pozione dello stregone, poi richiuse la fiala con il palmo della mano. Lentamente la sua percezione del mondo si offuscò, spinta da parte mentre qualcosa dentro di lui cominciava a riordinargli i pensieri. Presto in lui non ci sarebbe stato altro pensiero che i suoi {f3:incantesimi...}
+@ 50118
+> \tChiudendo gli occhi, @ trangugiò un po' del liquido dal sapore amaro. "Disgustoso," gracchiò. "La prossima volta berrò direttamente da una fogna."
+@ 50271
+> \tIl tè aveva un sapore familiare, che gli ricordava vagamente un infuso alla menta preparato nelle taverne per scacciare il freddo nei mesi invernali. Più interessante era che il mondo intorno a lui sembrava acquistare {f3:nitidezza,} come se potesse vedere cose che non aveva notato prima di bere la miscela.
+@ 50571
+> \tPoco curandosi del sapore che poteva avere, @ prese un sorso dalla fiala e inghiottì avidamente; lo strano liquido gli scaldò subito mani e piedi. Quasi altrettanto in fretta, i suoi molti dolori cominciarono ad attenuarsi.
+@ 50825
+> \t@ aprì il foglio piegato e lesse:
+@ 50880
+> \tPer quante volte cercasse di dare un senso ai segni sul rotolo, @ non riusciva a leggere ciò che era scritto su quel pezzo di pergamena.
+@ 51053
+> \tPer quante volte cercasse di dare un senso ai segni sul rotolo, @ non riusciva a leggere ciò che era scritto su quel pezzo di pergamena. "Sembra scritto in una specie di codice di gilda," disse @. "Spero che l'Abate Graves sappia cosa farne."

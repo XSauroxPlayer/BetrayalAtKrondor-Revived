@@ -1,0 +1,5 @@
+# INFOREQ.DAT
+
+@ 4
+< Done
+> Fatto

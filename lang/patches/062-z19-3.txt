@@ -1,0 +1,61 @@
+# DIAL_Z19.DDX
+@ 31308
+> \t"Avete visto il mio oro?" chiese l'uomo alla porta.\n\t"Temo di no," disse @4. "Non siete Chanty il pescatore?" domandò.\n\t"Sì, ma non volevo farlo," rispose l'uomo, stravolto. "Cercavo il mio oro, non sapevo che fosse ancora...vivo." Rabbrividì senza volerlo.\n\t@4 guardò @0, poi proseguì, stando al gioco anche se non sapeva di che cosa parlasse l'uomo. "Ma l'avete {f1}fatto. Perché non ce lo raccontate?"\n\tTremando ancora di più, Chanty disse: "Era una cosa nera...scavavo e scavavo... poi mi ha afferrato il braccio, e io mi sono tirato indietro ma non mollava, e poi è uscito artigliando... e mi ha {f1}parlato. Quel demonio mi ha parlato e... e... mi ha {f1}ringraziato di averlo liberato." Si fermò, quasi in lacrime. "Mi ha perfino dato una ricompensa. Mi ha dato le parole d'ordine di un paio di forzieri fatati della zona. Ha detto che erano: {f1}occhi e {f1}anello{f0}."\n\tIncapace di controllare ancora la paura, si ritirò in casa sbattendo la porta.
+@ 32322
+> \tUn uomo rispose quando @4 bussò.\n\tAveva il viso arrossato e la fronte imperlata di gocce di sudore che minacciavano di fare a gara giù per il viso da un momento all'altro. Respirava affannosamente.\n\t"Siete venuti per {f1}loro, vero?" chiese con gli occhi sbarrati. "Allora?"\n\tDopo parecchi lunghi minuti di caute domande, @4 riuscì ad appurare che l'uomo credeva di aver liberato degli spiriti maligni da un paio dei cimiteri della zona. Più parlava dei suoi incontri con i non morti, più si spaventava, finché alla fine, tremando violentemente, chiuse la porta e si ritirò nella relativa sicurezza della sua casa.
+@ 32974
+> \tLa casetta era abbandonata.\n\t@4 scosse lentamente la testa, poi si voltò e disse: "Speravo di trovare qui Chanty il pescatore, ma a quanto pare è andato ad abitare altrove."
+@ 33433
+> \t@4 guardò il cumulo di terra.\n\tSi chinò ad esaminarlo meglio, poi si rialzò con un'espressione disgustata...
+@ 33572
+> \t"Qualcuno ha aperto questa tomba con le unghie. Non ha usato attrezzi, sembra che l'abbia scavata a mani nude."
+@ 33711
+> \t"Un animale selvatico, forse. Si sa che i lupi affamati scavano nelle tombe poco profonde se l'odore è abbastanza forte."
+@ 33842
+> \t"No. Temo di no. Nella terra c'è del sangue secco... e ho trovato diverse {f1}unghie{f0} umane, perse senza dubbio da qualcuno che scavava freneticamente nel terreno duro."
+@ 34179
+> \tDopo una breve discussione con @1, @0 scosse la testa.\n\t"Non mi va molto l'idea di dissotterrare dei morti per sbaglio! E poi ci serve una pala. Scavando rovineremmo le spade."
+@ 34410
+> \tIl terreno era troppo duro.\n\tAsciugandosi il sudore dalla fronte, @4 alzò le mani frustrato. "Sembra che qualcuno l'abbia battuto apposta," disse. "Probabilmente la famiglia aveva paura dei tombaroli."
+@ 34688
+> \tLa porta era chiusa a chiave.\n\t@4 stava per andarsene quando notò un cartellino appeso a un chiodo arrugginito sulla porta. Diceva: BOTTEGA DI NIA - CHIUSO PER ORA.\n\t"Strana cosa da scrivere su un cartello," disse @4 perplesso.
+@ 34937
+> \t@4 aspettò vicino alla porta.\n\tMeno di un minuto dopo, Nia arrivò di corsa dalla Taverna dei Sei Diti con un grosso mazzo di chiavi che tintinnava su un anello d'ottone.\n\t"Vi apro la porta in un attimo," disse mentre cercava la chiave giusta. "Ah. Eccola..."\n\tInfilò la chiave nella serratura, la scosse qualche volta finché non scattò, e spinse la porta.
+@ 35327
+> \t@4 aspettò vicino alla porta.\n\tMeno di un minuto dopo, Nia arrivò di corsa dalla Taverna dei Sei Diti con un grosso mazzo di chiavi che tintinnava su un anello d'ottone.\n\t"Vi apro la porta in un baleno," disse mentre cercava la chiave giusta. "Ah. Ci siamo..."\n\tInfilò la chiave nella serratura, la scosse qualche volta finché non scattò, poi spinse la porta.
+@ 35829
+> \tLa porta non era chiusa a chiave.\n\t@4 entrò nella casetta e si guardò intorno. Dalla semplicità degli oggetti che ne decoravano l'interno, immaginò che la casa appartenesse a Max Feeber. "Strano," disse, notando alcuni oggetti un po' più costosi di quanto ci si aspetterebbe da un contadino. Messo in allerta da quella stonatura, qualcosa gli disse di esaminare meglio gli averi del contadino...
+@ 36249
+> \t@4 bussò alla porta.\n\tPer un lungo momento rimase appoggiato allo stipite in attesa, mettendosi in modo da sentire qualunque movimento all'interno. Quando fu finalmente chiaro che non veniva nessuno, si fece indietro alzando le spalle.\n\t"Non sembra che ci sia qualcuno," disse @4.
+@ 36630
+> \t@4 bussò alla porta.\n\tDopo parecchi secondi un omone li accolse, presentandosi come 'Hershel'.\n\tLi invitò ad entrare e offrì loro del cibo e birra fresca. Mentre mangiavano scoprirono che la casa di Hershel era una vecchia stazione di posta, e lui li intrattenne con storie su di essa finché non ebbero finito il pasto e furono pronti a ripartire.
+@ 37013
+> \tL'uomo alla porta accolse James con uno sguardo strano.\n\t"Che ci cercavate dietro casa mia una settimana fa o giù di lì?"\n\tJames sembrò sorpreso. "Non ho fatto niente del genere," disse sulla difensiva. "Forse mi avete scambiato per qualcun altro."\n\t"Non importa, credo," brontolò l'uomo, con un'aria poco convinta. Accompagnandoli alla porta, alzò le spalle. "Ho altre cose da fare, quindi se volete scusarmi. E non andate più a girare per la terra di Hershel, capito?"
+@ 37531
+> \tHershel li guardò torvo.\n\t"Di nuovo qui, eh?" disse, dando una pacca sulla spalla di @4. "Ora lo so che qualcosa qui intorno v'interessa parecchio, perché io {f1}so quello che ho visto coi miei occhi. Siete già stato qui a cercare qualcosa dietro la casa. Che cercate, ragazzo?"\n\t"Insisto che non ho cercato niente qui intorno, a parte una risposta su chi sia questa persona a cui pensate che io somigli," disse @4, sbalordito di essere davvero riuscito a dire quella frase.\n\tPassandosi una mano sul cranio calvo, l'uomo emise un suono indefinito. "Non lo so e non m'importa. Ora lasciatemi in pace, va bene?"\n\tNon volendo attaccare briga con lo sconosciuto, @4 si lasciò accompagnare alla porta insieme agli altri.
+@ 38319
+> \tL'uomo alla porta andò su tutte le furie!\n\t"TU!" gridò, puntando il dito contro @4. "Quella mano che mi hai venduto non valeva NIENTE! Non era affatto una mano della gloria!"\n\t@4 fece un passo indietro. "Temo che mi abbiate scambiato per qualcun altro, non ho davvero idea di che cosa parliate. Ma avete detto qualcosa su una mano? Ve la ricompriamo."\n\t"Ho buttato quella cosa inutile nel pozzo secco di Lyton. 150 sovrane! Ecco quanto l'ho pagata. Mi stai dicendo che mi ridai i miei soldi se te la vado a riprendere?"
+@ 38905
+> \t@4 annuì.\n\tL'uomo li guardò con sospetto, minacciò di farli impiccare se non li avesse trovati lì al suo ritorno, poi se ne andò.\n\tDiverse ore dopo tornò con un sacchetto di iuta. Posandolo sul tavolo con un tonfo, si voltò verso @4. "Ecco la tua mano, ora ridammi il mio oro."\n\t"Non ho preso il vostro oro, quindi chiamiamola una 'vendita', d'accordo?" disse James.\n\t"Chiamala come ti pare---dove sono i miei maledetti soldi?" urlò l'uomo.\n\t@4 prese il denaro dal borsellino e lo lasciò cadere sul tavolo. L'uomo lo raccolse avidamente e pretese che restassero finché non avesse finito di contarlo.
+@ 39554
+> \t@4 controllò il borsellino.\n\t"Ehm, a dire il vero. Al momento siamo un po' a corto di fondi."\n\tL'uomo diventò rosso fuoco. "Lo sapevo! Mi hai ingannato per l'ultima volta, mascalzone!"\n\tSi mise a cercare freneticamente la sua arma, e loro decisero che sembrava un ottimo momento per filarsela in fretta.
+@ 39871
+> \t@4 scosse la testa.\n\t"Dobbiamo--" cominciò.\n\t"Lo sapevo!" urlò l'uomo, interrompendolo. "Mi hai ingannato per l'ultima volta, mascalzone!"\n\tSi mise a cercare freneticamente la sua arma, e loro decisero che sembrava un ottimo momento per filarsela in fretta.
+@ 40174
+> \tLa porta del fienile era ben chiusa.\n\t"Voi là dentro," chiamò @4. "Vogliamo parlarvi. Ci manda Ivan Skaald!"\n\tDall'interno del fienile venne un brontolio, e dopo qualche momento la porta cominciò ad aprirsi lentamente.
+@ 40409
+> \tLa porta del fienile era chiusa.\n\tLa porta era bloccata, o qualcuno l'aveva sbarrata dall'interno. Anche se sospettava che dentro ci fosse qualcuno, non ci fu verso di convincerlo a tradire la sua presenza.
+@ 40652
+> \tDegli uomini ridevano.\n\t"Sembra una storia molto divertente," disse @4. "Vi va di ripeterla?" L'uomo si guardò intorno nervoso. "Ehm, no... io..."\n\t"Vi prego," disse @4 con il sorriso più caloroso che riuscì a fare, capendo perché l'uomo potesse essere nervoso.\n\t"Be', va bene. Stavo solo raccontando agli amici del vecchio Glover. Ha pagato 300 sovrane per la mano di un morto---pensava che fosse una 'mano della gloria' o roba del genere...credeva di poterla rivendere per un sacco di soldi, immagino."\n\t@4 ringraziò l'uomo per le informazioni e il tempo che gli aveva dedicato.
+@ 41181
+> Jared Lycrow\nEbbe una bottega e una taverna. Non volle mai di più.
+@ 41263
+> \tVoltandosi verso @4, @0 disse: "Dissotterriamo questa tomba?"
+@ 41406
+> \tPassò un'ora.\n\tCoperto di sudiciume e muffa di tomba, @ spalancò con disgusto il pesante coperchio della bara per guardarne il contenuto. Subito ebbe un conato quando un denso odore d'ammoniaca si sprigionò dai resti in decomposizione.\n\t"Solo un cadavere," disse @4 trattenendo i conati. "Ricopriamolo."
+@ 41726
+> \tPassò un'ora.\n\tCoperto di sudiciume e muffa di tomba, @ spalancò con disgusto il pesante coperchio della bara per guardarne il contenuto. Subito ebbe un conato quando un denso odore d'ammoniaca si sprigionò dai resti in decomposizione.\n\t"Solo un cadavere," disse @4 trattenendo i conati. "Ricopriamolo."\n\t"Aspetta," disse @3, indicando giù nella fossa. "Guarda. Qualcuno gli ha preso la {f3:mano.} Perché un tombarolo dovrebbe rubare un pezzo di cadavere?"\n\t@4 alzò le spalle. "Non avrei mai pensato di mettermi a dissotterrare tombe se Gorath non avesse detto che a volte i moredhel le usano come nascondigli segreti...Comunque sia, ricopriamolo e rimettiamoci in cammino."
+@ 42382
+> \tLa punta della pala di @5 batté sul legno con un tonfo.\n\tScostando con le mani la terra morbida e smossa, si asciugò il sudore dalla fronte con la manica e uscì dalla buca che aveva appena scavato.\n\tFece cenno a qualcuno di portargli la mano mentre sollevava con cura il coperchio di pino della cassa marcescente. Poi, senza guardare dentro, lasciò cadere la mano e richiuse in fretta il coperchio, che in parte gli si sbriciolò tra le dita.\n\t"Ora riposa in pace, Jared," sussurrò @3. "Andiamo, riempiamo la fossa e andiamocene."
+@ 43001
+> \t@4 scosse la testa.\n\t"{f1}Sappiamo che i moredhel non hanno profanato questa tomba," disse @4. "Lasciamo riposare in pace il povero vecchio Jared, d'accordo?"

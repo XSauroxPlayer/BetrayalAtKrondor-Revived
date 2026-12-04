@@ -1,0 +1,71 @@
+# DIAL_Z19.DDX
+@ 93313
+> \tL'antidoto alla Silverthorn scintillò.\n\tMuovendosi in fretta, @4 versò qualche goccia del prezioso liquido nel pozzo. Poi, dopo un attimo di esitazione, capovolse la fiala, versandone tutto il contenuto nel buio della buca piena d'acqua.
+@ 93608
+> \tSperiamo che funzioni. Prego Ishap che l'acqua di questo pozzo non si sia già presa la vita dei padroni. Sospetto che ci saranno piuttosto grati per ciò che abbiamo appena fatto.
+@ 93861
+> \t@4 rimase senza fiato.\n\tIl magazzino era stipato di provviste di cui avevano un gran bisogno. Abbastanza, rifletté in silenzio, da sfamare un esercito privato. Avrebbe dovuto fare un lungo discorso con Arutha sui segreti reali, sempre che sopravvivessero entrambi a questa prova.\n\t"Phillip ha detto che possiamo prendere tutto quello che ci serve," disse. "In questo momento l'unica cosa che ho in {f1}mente è mangiare qualcosa. Facciamo provviste prima di ripartire. Chissà quanto tempo {f3:passerà} prima di rivedere tanto cibo."
+@ 94367
+> \t@4 aprì la porta.\n\t"Vediamo se c'è qualcos'altro di utile che non abbiamo preso l'ultima volta," disse.
+@ 94588
+> \tUna mano rugosa aprì la porta.\n\t"Sì?" gracchiò un ometto, con la voce fragile incrinata dall'età.\n\t@4 sorrise. "Non vogliamo disturbarvi, signore. Che notizie avete della zona?"\n\tIl vecchio abbassò la testa, e mentre parlava gli salirono le lacrime agli occhi. "Non lasciatevi ingannare da ciò che vedete. L'uomo che avete davanti ha molto meno della metà degli anni che dimostra."\n\t"Se ciò che dite è vero, come è potuta succedere una cosa simile?" chiese @0.\n\t"È proprio vero. Mettevo trappole a est di qui---ci ero rimasto circa un mese---quando d'un tratto mi accorsi che diventavo ogni giorno più debole. Decisi di tornare a casa, e durante il viaggio vidi un uomo con una tunica nera e una faccia da serpente."\n\t"Pensate che sia {f1}lui la causa dei vostri problemi?" domandò @4.\n\tL'uomo sospirò. "Vorrei saperlo. Ma ora che cosa devo fare? Come mangerò? Ho lasciato là la mia unica tagliola. Vi sarei tanto grato se me la riportaste. Voi non dovreste risentirne, se non vi fermate a lungo."\n\tCon un'espressione preoccupata @4 si voltò verso @0, poi tornò a guardare l'uomo. "Vedremo che cosa possiamo fare," disse.
+@ 95748
+> \tIl vecchio rispose dopo il quarto colpo.\n\t"Mi avete portato la tagliola?" chiese speranzoso.\n\t@4 scosse la testa. "Siamo venuti a parlarvi."\n\t"Non voglio {f1}parlare{f0}," piagnucolò. "Sono tanto tanto stanco. Voglio solo dormire. La mia tagliola è qualche campo più a est, in una cassetta senza serratura. Tornate quando l'avrete trovata e parleremo." Sparì in casa e chiuse la porta.
+@ 96197
+> \t@4 bussò alla porta e attese una risposta.\n\tDopo quasi un minuto la porta si socchiuse, e una mano nodosa finì di aprirla. "Mi avete portato la tagliola?" chiese il vecchio sulla soglia.
+@ 96446
+> \t@4 annuì.\n\t"Sì," disse, tirando fuori la tagliola.\n\t"Che siate benedetti, signori," ansimò l'uomo. "Non avevo la forza di andarla a prendere da solo. E senza sarei morto di fame di sicuro."\n\tCon la tagliola in mano, l'uomo tornò in casa. Riapparve un momento dopo con qualcosa stretto nel pugno. "Questo è per voi."\n\tLasciò cadere un anello d'oro nel palmo aperto di @4, poi sgattaiolò di nuovo in casa, chiudendosi la porta alle spalle.
+@ 96995
+> \tLa taverna era ben chiusa.\n\t@4 premette il naso contro il vetro, tenendo le mani ai lati del viso per ripararsi dal riverbero, mentre @0 diceva: "Questa targhetta dice che il posto si chiama 'Il Piffero e l'Alloro'."\n\t@4 si allontanò dalla finestra. "Non è stata abbandonata, ma di sicuro qui non c'è nessuno."
+@ 97346
+> \tLa taverna era ben chiusa.\n\t"L'insegna dice che questo posto si chiama 'Il Piffero e l'Alloro'," disse @4.\n\tUn uomo vestito di scuro comparve d'un tratto alle loro spalle. "Il Piffero e l'Alloro è {f1}chiuso{f0}," sibilò. "È chiuso dalla distruzione di Sethanon. Se cercate qualcosa da mangiare, a sud-est c'è buona caccia con le trappole."\n\tPrima che potessero dire un'altra parola, l'uomo era sgusciato via.
+@ 97803
+> \t@3 barcollò.\n\tCadde in ginocchio mentre un'ondata di nausea gli attraversava tutto il corpo. Con la testa che ancora gli girava, si rialzò lentamente, poi si voltò verso gli altri...
+@ 98002
+> \t"C'è qualcosa di... molto strano... in questo posto. Per un momento mi è sembrato che una... grande forza salisse dal terreno e mi prosciugasse le forze."
+@ 98196
+> \t"Anch'io ho sentito qualcosa. Forse dovremmo tornare indietro finché non scopriamo la causa."
+@ 98295
+> \t"Anch'io ho sentito qualcosa. Dev'essere la strana forza di cui parlava Craig quando gli abbiamo parlato. Forse dovremmo tornare indietro finché non scopriamo la causa."
+@ 98602
+> \tIl mistero lo tormentava.\n\tAnche se erano usciti vivi, lo turbava ancora la presenza dei Pantathiani nella zona. Il popolo serpente non gli piaceva per niente, e la sua presenza nel Regno così vicino al campo di battaglia di Sethanon innervosiva parecchio @5.
+@ 98893
+> \t"Che cosa pensi che cercassero i Pantathiani, @3? Credi che stessero frugando in giro in cerca di qualcosa?"
+@ 99026
+> \t"Con i Pantathiani, chi può dirlo? Nessuno nel Regno sa esattamente che cosa vogliano, ma sembrano immischiarsi in quasi tutto ciò che finisce male. Secondo me cercavano di incanalare la forza che rubavano in qualcos'altro. Forse avevano bisogno di potere per un incantesimo."
+@ 99347
+> \t"L'idea non mi piace per niente. Ho sentito i loro poteri quando siamo entrati nella zona, anche se non sapevo che cosa stessi percependo."
+@ 99522
+> \t"Almeno ne siamo usciti senza troppi danni. Immagino che per Craig non ci sia più niente da fare. Per fortuna non ci siamo fermati un mese, come lui."
+@ 99701
+> \t"Be', non so voi, ma io mi sento di nuovo quasi normale. Io almeno sono contento che sia tutto finito."
+@ 99829
+> \t@4 faticava.\n\tIl terreno era adatto al viaggio, ma {f1}lui si sentiva meno adatto a uscire dalla valletta di quanto lo fosse entrandoci.
+@ 100017
+> \tNon mi sento bene. Non so che cosa ci sia successo là dietro, ma mi sento come se oggi avessi camminato per mille miglia...
+@ 100147
+> \tCapisco un po' meglio come quel vecchio, Craig, dicesse di non avere nemmeno la metà degli anni che {f1}dimostrava{f0}. È come se là dietro ci fosse qualcosa che si {f3:nutriva} di noi. Per fortuna non ci siamo rimasti quanto lui.
+@ 100402
+> \tL'aria sapeva di canfora.\n\t@4 fece un passo avanti, deciso a esaminare lo strano congegno che aveva davanti.\n\t"No!" gridò @3, afferrandogli la spalla. "Questa è la macchina della fenditura che stavamo cercando. È molto pericolosa e non ti consiglierei di avvicinarti troppo."\n\t@3 era quasi frenetico. "Dobbiamo trovare un modo per distruggere questa macchina prima che Delekhan faccia passare di qui un intero {f1}esercito!"
+@ 100802
+> \t@4 teneva il waani in mano.\n\t"Prego Ishap che questa gemma di legno funzioni," disse. "Anche se odio pensare che il destino del Regno dipenda da questo piccolo esperimento, temo che sia proprio così." Fece un respiro profondo. "Be'... proviamo?"
+@ 101093
+> \tIl waani descrisse un arco aggraziato nell'aria.\n\t@4 grugnì forte, quasi cadendo per lo slancio del lancio. Alzò lo sguardo appena in tempo per vedere lo strano oggetto di legno passare tra i due pali sormontati di cristallo.\n\tIl waani non arrivò mai a terra.\n\tDa ogni cristallo scaturirono potenti scariche simili a fulmini, che lo ridussero in migliaia di minuscole lucciole di luce, scese dolcemente verso una fredda morte sul suolo polveroso della foresta. La terra tremò, e prima che potessero emettere un suono, un ronzio minaccioso rotolò verso di loro. Crescendo d'intensità a ogni giro, si levò davanti a loro e li colpì come una martellata, facendoli cadere in un'ondata ruggente di energia e di rumore.\n\tAncora storditi, guardarono con orrore la tempesta di energia invertire la direzione. D'un tratto tornava a precipitarsi nella macchina della fenditura, risucchiando foglie, terra e sassolini!
+@ 102060
+> \tIl ponte era sorvegliato da molte guardie.\n\tDiversi goblin li guardarono con sospetto mentre si avvicinavano.\n\t"Delekhan ci ha mandati ad aiutare a sorvegliare la macchina della fenditura," gridò @4 con voce rude.\n\tUno dei goblin si voltò verso gli altri e @4 credette di sentire le parole "mercenari queghiani", seguite da qualche risata, che si spense quasi subito. "Qual è parola d'ordine?" chiese un goblin.
+@ 102494
+> \t@4 scosse la testa.\n\t"L'uomo che ci ha assoldati non ci ha dato nessuna parola d'ordine," si lamentò. Ma il suo bluff cadde nel vuoto, e @4 decise che era meglio non sfidare la fortuna.\n\t"Ah, va bene," disse fingendosi arrabbiato. "Pare che dovremo tornare indietro a prenderla."
+@ 102758
+> \t@4 sembrava sicuro di sé.\n\t"Delekhan in persona ci ha dato una parola d'ordine speciale," disse. "Spero che la conosciate. Non vorrei essere nei vostri panni se non la conoscete. La nuova parola d'ordine è 'Sethanon'."\n\tIl goblin ci pensò un momento, poi gridò: "Oggi giorno molto brutto per bugiardi! Preparate morire, cani del Regno!"
+@ 103096
+> \tIl ponte era sorvegliato da molte guardie.\n\tDiversi goblin li guardarono con sospetto mentre si avvicinavano.\n\t"Delekhan ci ha mandati ad aiutare a sorvegliare la macchina della fenditura," gridò @4 con voce rude.\n\tUno dei goblin si voltò verso gli altri e @4 credette di sentire le parole "mercenari queghiani", seguite da qualche risata, che si spense quasi subito. "Qual è parola d'ordine?" chiese un goblin.\n\t@4 si fece avanti.\n\tCon lo stomaco annodato, cercò disperatamente di ricordare il biglietto che aveva trovato nel forziere fatato...
+@ 103647
+> \t"Forse una bella botta in testa con lama di mia arma aiuta te a ricordare."
+@ 103756
+> \t"Sangue di Narab!"
+@ 103793
+> \t"Passate svelti, uomini di Queg. L'aria puzza di voi."
+@ 103865
+> \tIl ponte era sorvegliato da molte guardie.\n\tDiversi goblin li guardarono con sospetto mentre si avvicinavano, con l'attenzione divisa tra loro e un altro gruppo di goblin che si allenavano svogliatamente lì vicino.\n\t"Delekhan ci ha mandati a sorvegliare la macchina," gridò @4 con voce rude, ricordandosi del suo travestimento da mercenario ottuso. Uno dei goblin si voltò verso gli altri e sputò qualcosa che @4 immaginò significasse "mercenari queghiani". Subito tra i goblin scoppiò una risata, che si spense quasi altrettanto in fretta quando il capo chiese la parola d'ordine...
+@ 104443
+> \t"La parola d'ordine è uguale a prima. Sangue di Narab."

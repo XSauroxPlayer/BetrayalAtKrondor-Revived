@@ -1,0 +1,121 @@
+# DIAL_Z30.DDX
+@ 154113
+> \tLe abbiamo trovate addosso a un morto. Era appena fuori Krondor. Sembrava che gli avessero sfondato un lato della testa con un'arma grossa e contundente. Era un vostro nemico?
+@ 154308
+> \tSe insinuate che nel mio stordimento ho ucciso qualcuno, avete perso il senno. Non sono violento quando sono ubriaco, anzi tendo a perdere i sensi anche solo dopo qualche boccale di birra...Comincio a ricordare qualcosa del mio...episodio...vogliamo chiamarlo così? Ricordo un uomo che è entrato al Pappagallo Arcobaleno e mi ha offerto da bere, e poi pare che io l'abbia seguito da qualche parte...fuori città, forse?
+@ 154736
+> \tDove l'avete ucciso.
+@ 154778
+> \tNo, dove lui...mi ha offerto ancora da bere...e poi mi ha portato da qualche altra parte, o è stato il suo amico a portarmici? E poi...dopo, è ancora tutto vuoto.
+@ 154963
+> \tQuindi questi sconosciuti vi hanno fatto ubriacare e vi hanno rubato la chiave. La chiave di casa vostra apre altre serrature oltre a quella di casa?
+@ 155100
+> \tSì, apre le serrature dell'ufficio del mio corrispondente a Eggley. Il Principe ha fatto fare le mie chiavi apposta perché potessi accedere a tutti gli uffici del tesoro del Regno.
+@ 155286
+> \tVi dispiace se teniamo questa chiave per un po'? Voglio verificare una teoria.
+@ 155371
+> \tFate pure. Qualunque cosa aiuti la mia causa. Vorrei proprio chiarire questa faccenda.
+@ 155475
+> \tFaremo il possibile. Grazie.
+@ 155554
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Nivek_YES_KEY
+@ 155666
+> \tL'esattore russava.\n\tNonostante i ripetuti tentativi di @4 di risvegliarlo dal suo stordimento da ubriaco, gli sforzi si rivelarono vani. "Pare che qualcun altro sia passato a ridurlo così," sospirò Owyn. "Dovremo scoprire da soli che importanza abbia la sua chiave."
+@ 156037
+> \tPotremmo...Potremmo essere...
+@ 156087
+> \t...Gemelli, sì, così sembra. Vedendoti, tutt'a un tratto un gran numero di cose mi sembra chiarissimo. Che legame hai con i Beffardi di Krondor?
+@ 156261
+> \tChe cosa vuoi dire? Io non...
+@ 156310
+> \tSmettila di fare lo scemo, Lysle. So che hai qualcosa a che fare con i Beffardi di Krondor. Qualche mese fa sono stato rapito da una banda di tagliagole vestiti da Falchi Notturni mentre indagavo su una voce nelle fogne. Allora pensai che mi avessero rapito perché ero vicino ad Arutha, ma non era affatto così, vero?
+@ 156661
+> \tQuesto vuol dire che le cose sono andate anche peggio di quanto immaginasse l'Uomo Retto. Quando mi mandò a chiamare nel Kesh...
+@ 156793
+> \tScusa...hai detto il Kesh, nel senso del Grande Impero?
+@ 156870
+> \tProprio tu dovresti sapere che l'Uomo Retto ha contatti dappertutto, anche sotto il naso dell'Imperatrice. Senza di loro non potrebbe certo mandare avanti la gilda più potente di Midkemia. Ma come stavo dicendo---mi mandò a chiamare nel Kesh e mi chiese di prendere una nave per Silden e di controllare un gruppo di ladri che operava lì. Non posso dire di più, ma ho confermato i sospetti dell'Uomo Retto. Se arrivi a Krondor prima di me, di' a uno dei ladri---un ragazzo di nome Limm---che credo che l'Uomo Retto abbia ragione, anche se ora sono certissimo che lo Strisciante {f1}non è Jocko Radburn. Per l'informazione dovrebbe darti una ricompensa...
+@ 157547
+> \tSe c'è in vista qualcosa che minaccia il Principe...
+@ 157632
+> \tNon preoccuparti. I Falchi Notturni a Krondor probabilmente sono stati mandati a uccidere l'Uomo Retto dopo che io ho combinato un pasticcio indagando a Silden, non a dare la caccia ad Arutha. Questo Strisciante che dirige la nuova gilda dei ladri è deciso ad allargare il suo impero, ma si è dato da fare per infiltrarsi in altre gilde. È il principe ombra dietro una mezza dozzina di esse, in particolare la nuova Gilda di Romney. E sta anche addestrando i suoi uomini alla magia...
+@ 158093
+> \tUn'intera banda di ladri addestrati come maghi? Non mi piace per niente.
+@ 158196
+> \tNemmeno a me, anche se per ragioni molto diverse. Sto ancora cercando di scoprire chi li addestri. L'ultima pista che ho seguito diceva che qualcuno a Lyton voleva comprare delle mani della gloria---manufatti magici di cui avevo sentito parlare. Ho trovato questa mano scheletrica vicino a Sethanon e l'ho venduta a un tale di Lyton di nome Glover. Pensavo che, se erano maghi, si sarebbero accorti della sostituzione e forse avrei avuto una pista...
+@ 158638
+> \tMa te l'hanno comprata e hanno ucciso la tua pista. Come hai trovato la mano scheletrica?
+@ 158744
+> \tProbabilmente lo troverai un po' disgustoso, ma...volevo dissotterrare qualcuno dal cimitero di Sethanon e prendere in prestito una mano e basta. Visto che quella parte del mondo è deserta da parecchio tempo, pensavo che fosse la scelta migliore per trovare ciò che mi serviva senza farmi scoprire. Per fortuna un vecchio sciacallo mi ha risparmiato la fatica. Non ho idea di che cosa volesse fare quel tizio con il cadavere, ma lo trascinava attraverso un campo come se fosse diretto al cimitero. A un certo punto a quanto pare si è stancato o gli è venuta sete e ha lasciato il corpo per un po', e io sono andato a {f1}liberare quel morto della sua mano, ma prima che potessi finire il vecchio è tornato. Visto che la mano l'avevo quasi staccata, sono tornato il giorno dopo a vedere se durante il trasporto si era staccata da sola...
+@ 159525
+> \tE così l'hai trovata e l'hai venduta a Glover a Lyton.
+@ 159597
+> \tProprio così, ma i miei guai non sono finiti lì. A Lyton c'erano alcuni uomini che mi hanno riconosciuto, a quanto pare uomini al servizio dello Strisciante. Pare che abbia messo una taglia di morte sulla mia testa dopo che sono stato visto a Silden. Così da allora me ne sto nascosto.
+@ 159865
+> \tComprensibile...Un giorno, se ci rivedremo, vorrei parlare ancora con te. Scoprire di più sulle tue origini.
+@ 160016
+> \tVuoi dire scoprire se siamo fratelli? Non è probabile. Sono nato a Tulan e sono venuto a Krondor solo tre anni fa, quando l'Uomo Retto mi ha mandato a chiamare. Non ho mai capito bene {f1}perché mi abbia chiamato, ma a quanto pare aveva sentito parlare di me. Ma lui è strano, in questo. Dubito che capirò mai come ragiona.
+@ 160343
+> \tSiamo in due. Grazie almeno per questa chiacchierata, Lysle. Ci sei stato di grande aiuto, ed è stato interessante vedere come mi vedono gli altri. Spero che ci rivedremo.
+@ 160564
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_CX_Lysle_Rigger
+@ 160857
+> \tSalve, Seigneur James. Che cosa ti riporta qui?
+@ 160927
+> \tSiamo tornati a controllare dove hai venduto la mano scheletrica che hai trovato vicino a Sethanon. Hai detto di averla venduta a un certo Glover a Lyton?
+@ 161093
+> \tEsatto.
+@ 161125
+> \tVolevo solo controllare di nuovo prima di andare a fare la figura dello sciocco. Grazie ancora, Lysle...
+@ 161267
+> \tFINE DEL PERCORSO DI DIALOGO : HM_CX_Lysle_Rigger
+@ 161437
+> \tUna figura uscì barcollando dalle miniere.\n\tColto alla sprovvista, Owyn trattenne il fiato, ma accanto a lui Gorath restò impassibile, con lo sguardo colmo di aspra sfida per l'improvvisa comparsa del mercenario, come se se l'aspettasse.\n\tL'uomo aveva i capelli neri, tagliati corti sull'ampia fronte, che lasciavano vedere una voglia scura che si arricciava dall'attaccatura dei capelli fin sotto l'occhio sinistro. Squadrandoli, fece un cenno a Gorath...
+@ 161883
+> \tChe affari hai qui, moredhel? Questa è la mia concessione privata...
+@ 161983
+> \tNon sapevamo della vostra concessione. Abbiamo visto la grotta e abbiamo pensato che potesse essere un buon posto per passare la notte.
+@ 162113
+> \tOra della concessione lo {f3:sapete} e vi consiglio di non dimenticare che qui comanda Venutrier di Lan. E ora sparite...
+@ 162249
+> \tCerto. Buona giornata a voi.
+@ 162326
+> \tFINE DEL PERCORSO DI DIALOGO : C4_Venutrier_of_Lan_BeforeQuest
+@ 162460
+> \tUna figura uscì barcollando dalle miniere.\n\tL'uomo aveva i capelli neri, tagliati corti sull'ampia fronte, che lasciavano vedere una voglia scura che si arricciava dall'attaccatura dei capelli fin sotto l'occhio sinistro. Squadrandoli, fece un cenno a Gorath...
+@ 162719
+> \tSei in una proprietà privata, moredhel. Questa zona è riservata al commercio, non a chi bighellona...
+@ 162853
+> \tMa io sono molto interessato al vostro commercio, signore, ed è proprio per questo che vi ho cercato. Voglio vendervi il ragazzo...
+@ 162995
+> \tCosa?!!
+@ 163023
+> \tBah, che pena! Frigna come un vitello! Dovremmo dargli da mangiare una mandria intera per mettergli un po' di carne sulle ossa. È debole, probabilmente malato. Sembra che non mangi da settimane...
+@ 163213
+> \tIl suo aspetto inganna. Da solo ha ucciso il mio socio con un coltello da cucina e ha rotto il braccio al mio compagno. Diventerà un uomo ancora più forte.
+@ 163382
+> \tNotevole, ma sembra un piantagrane. Dovremmo combatterlo ogni giorno per impedirgli di scappare.
+@ 163502
+> \tIo non mi faccio vendere a nessuno!
+@ 163555
+> \tUn mercenario serve a poco se è facile da sopraffare, non credete? Spezzategli la volontà e vi sarà preziosissimo.
+@ 163697
+> \tHa l'aria da nobile e non voglio che il Regno mandi cacciatori di taglie a ficcare il naso nei miei affari...
+@ 163804
+> \tEra un servetto di camera senza importanza. Con lui non avrete problemi.
+@ 163896
+> \tSenza importanza?!
+@ 163935
+> \tCentocinquanta sovrane, prendere o lasciare. Ma prima di stringerci la mano, volete dare un'occhiata alle nostre attività qui?
+@ 164082
+> \tUn'idea intrigante...Se non vi disturba?
+@ 164154
+> \tNessun disturbo. Le mie guardie vi accompagneranno...
+@ 164222
+> \tI moredhel li circondarono.\n\tRidacchiando tra sé, Venutrier squadrò i due come se fossero buoi comprati al mercato, esaminando prima Owyn e poi Gorath con maggiore interesse. "Troppo facile," disse con un sospiro. "Per che razza di sciocco mi hai preso? Il ragazzo non serve a niente, Gorath, ma {f3:tu} sei davvero uno schiavo di prima scelta. Ti godrai la tua nuova vita laggiù."\n\tAfferrati da una miriade di mani, furono trascinati all'imbocco della caverna e gettati dentro. Per quella che sembrò un'eternità inciamparono giù per dei gradini...
+@ 164849
+> \tVenutrier uscì dalle miniere.\n\tCon un'espressione sbalordita stampata in faccia, guardò Gorath e Owyn scuotendo la testa...
+@ 165006
+> \tHo esaminato le vostre grotte, Venutrier, e sono sconcertato da quanto siano gestite male. Delekhan sarà molto deluso da come avete mal amministrato la vostra concessione.
+@ 165182
+> \tChe cosa c'entra {f3:lui} con questo? Vedo solo un moredhel rinnegato e un ragazzino gracile come un virgulto! Che cosa c'entra il vostro capo?

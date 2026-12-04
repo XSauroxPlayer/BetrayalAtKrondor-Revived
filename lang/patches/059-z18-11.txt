@@ -1,0 +1,67 @@
+# DIAL_Z18.DDX
+@ 98605
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Inquietudine {f1}della {f1}Tomba{f0}.
+@ 98756
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Asfissia{f0}.
+@ 98902
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Volere {f1}del {f1}Tuo {f1}Padrone{f0}.
+@ 99055
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Prosciuga {f1}Forza{f0}.
+@ 99204
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Evoca {f1}Incubo {f1}del {f1}Varco{f0}.
+@ 99354
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Cerca {f1}il {f1}Male{f0}.
+@ 99498
+> \tL'aggiustatutto esaminò l'oggetto (@0).\n\t"Credo di poterlo sistemare," disse. "Tenendo conto di tutto, potrei rimetterlo in sesto per...diciamo... @1.\n\tVi interessa ancora?"
+@ 99791
+> \t@ frugò in cerca delle sovrane necessarie.\n\t"Mi sa che non mi bastano," si scusò con l'aggiustatutto che aspettava.\n\t"Allora mi sa che ve ne {f3:andate}{f0}," rispose l'uomo. "Ho altre cento cose da aggiustare oggi e niente tempo per farlo."
+@ 100067
+> \tL'aggiustatutto scosse la testa.\n\t"Non credo di potervi aiutare," disse, restituendo l'oggetto (@0) a @. "Io riparo le cose, ma {f3:questo} va un po' oltre la mia esperienza. Probabilmente gli farei più male che bene. Mi dispiace."
+@ 100302
+> \tL'aggiustatutto strizzò gli occhi.\n\t"Che c'è da {f3:aggiustare}{f0}?" disse, esaminando l'oggetto (@0). "A me sembra in ottime condizioni. Se trovate qualcuno capace di rimetterlo in sesto meglio di così, mi piacerebbe proprio conoscerlo."
+@ 100713
+> \tIl bottegaio fischiò.\n\tTrasalendo a quel suono, @4 alzò lo sguardo per vedere quale affare il bottegaio volesse segnalare, ma sembrava invece che l'uomo stesse chiamando qualcun altro. "Non volevo spaventarvi," disse l'uomo. "Cercavo solo di capire se il mio aggiustatutto è ancora in giro oggi."\n\t"Avete un riparatore alle vostre dipendenze?" chiese @4.\n\t"A volte, quando {f3:decide} di farsi vedere," disse cordiale il bottegaio. "Affila spade e cose simili. Il suo lavoro sembra nuovo di zecca. Volete parlargli?"
+@ 101260
+> Un cartello era appeso al muro.\n{f3:Si affilano spade a prezzi onesti.}
+@ 101337
+> \tIl bottegaio fischiò.\n\tTrasalendo a quel suono, @4 alzò lo sguardo per vedere quale affare il bottegaio volesse segnalare, ma sembrava invece che l'uomo stesse chiamando qualcun altro. "Non volevo spaventarvi," disse l'uomo. "Cercavo solo di capire se il mio aggiustatutto è ancora in giro oggi."\n\t"Avete un riparatore alle vostre dipendenze?" chiese @4.\n\t"A volte, quando {f3:decide} di farsi vedere," disse cordiale il bottegaio. "Ripara armature e cose simili. Il suo lavoro sembra nuovo di zecca. Volete parlargli?"
+@ 101884
+> Un cartello era appeso al muro.\n{f3:Miracoli con le armature rotte. A buon prezzo.}
+@ 101968
+> \tIl bottegaio fischiò.\n\tTrasalendo a quel suono, @4 alzò lo sguardo per vedere quale affare il bottegaio volesse segnalare, ma sembrava invece che l'uomo stesse chiamando qualcun altro. "Non volevo spaventarvi," disse l'uomo. "Cercavo solo di capire se il mio aggiustatutto è ancora in giro oggi."\n\t"Avete un riparatore alle vostre dipendenze?" chiese @4.\n\t"A volte, quando {f3:decide} di farsi vedere," disse cordiale il bottegaio. "Toglie le ammaccature dalle armature e affila le spade. Il suo lavoro sembra nuovo di zecca. Volete parlargli?"
+@ 102539
+> Un cartello era appeso al muro.\n{f3:Qui si riparano spade e armature rotte.}
+@ 102618
+> \tIl bottegaio fischiò.\n\tTrasalendo a quel suono, @4 alzò lo sguardo per vedere quale affare il bottegaio volesse segnalare, ma sembrava invece che l'uomo stesse chiamando qualcun altro. "Non volevo spaventarvi," disse l'uomo. "Cercavo solo di capire se il mio aggiustatutto è ancora in giro oggi."\n\t"Avete un riparatore alle vostre dipendenze?" chiese @4.\n\t"A volte, quando {f3:decide} di farsi vedere," disse cordiale il bottegaio. "Ripara balestre. Il suo lavoro sembra nuovo di zecca. Volete parlargli?"
+@ 103158
+> Un cartello era appeso al muro.\n{f3:Non tenete il broncio---qui vi aggiustiamo la balestra!}
+@ 103249
+> \tIl bottegaio fischiò.\n\tTrasalendo a quel suono, @4 alzò lo sguardo per vedere quale affare il bottegaio volesse segnalare, ma sembrava invece che l'uomo stesse chiamando qualcun altro. "Non volevo spaventarvi," disse l'uomo. "Cercavo solo di capire se il mio aggiustatutto è ancora in giro oggi."\n\t"Avete un riparatore alle vostre dipendenze?" chiese @4.\n\t"A volte, quando {f3:decide} di farsi vedere," disse cordiale il bottegaio. "Ripara balestre e affila spade. Il suo lavoro sembra nuovo di zecca. Volete parlargli?"
+@ 103809
+> Un cartello era appeso al muro.\n{f3:Qui si riparano spade e balestre.}
+@ 103884
+> \tIl bottegaio fischiò.\n\tTrasalendo a quel suono, @4 alzò lo sguardo per vedere quale affare il bottegaio volesse segnalare, ma sembrava invece che l'uomo stesse chiamando qualcun altro. "Non volevo spaventarvi," disse l'uomo. "Cercavo solo di capire se il mio aggiustatutto è ancora in giro oggi."\n\t"Avete un riparatore alle vostre dipendenze?" chiese @4.\n\t"A volte, quando {f3:decide} di farsi vedere," disse cordiale il bottegaio. "Ripara balestre e toglie le ammaccature dalle armature. Il suo lavoro sembra nuovo di zecca. Volete parlargli?"
+@ 104457
+> Un cartello era appeso al muro.\n{f3:Compratori, proteggetevi! Fate riparare qui armature e balestre!}
+@ 104572
+> \tIl bottegaio fischiò.\n\tTrasalendo a quel suono, @4 alzò lo sguardo per vedere quale affare il bottegaio volesse segnalare, ma sembrava invece che l'uomo stesse chiamando qualcun altro. "Non volevo spaventarvi," disse l'uomo. "Cercavo solo di capire se il mio aggiustatutto è ancora in giro oggi."\n\t"Avete un riparatore alle vostre dipendenze?" chiese @4.\n\t"A volte, quando {f3:decide} di farsi vedere," disse cordiale il bottegaio. "Sa aggiustare quasi tutto---balestre, armature, spade. Qualunque cosa. E il suo lavoro sembra nuovo di zecca. Volete parlargli?"
+@ 105157
+> Un cartello era appeso al muro.\n{f3:Aggiustatutto a disposizione. Chiedete al bottegaio!}
+@ 105233
+> \tIl bottegaio andò a chiamare l'aggiustatutto.\n\t"Volete che dia un'occhiata alla vostra roba?" chiese il riparatore. "Che cosa volete che vi aggiusti?"
+@ 105478
+> \t@ annuì.\n\t"Conosco questo tipo di serratura. Credo che si possa aprire con questa chiave: @2," disse.
+@ 105584
+> \t@ si accigliò.\n\t"Conosco questo tipo di serratura, ma non abbiamo la chiave giusta (@2)," disse. "Dovremo rivolgerci a un fabbro di chiavi da qualche parte."
+@ 105824
+> \t@ studiò la serratura.\n\t"Non credo di aver mai visto una serratura come questa," disse. "C'è sempre una piccola possibilità di {f3:forzarla}."
+@ 105985
+> \t@ studiò la serratura.\n\t"La fortuna ci ha un po' abbandonati," disse, dondolandosi sui talloni. "Non ho mai visto una serratura come questa, quindi non ho idea di quale chiave possa aprirla, o se ce ne sia {f3:una} capace di farlo. Poi, potremmo provare a forzarla, ma nessuno di noi ha dei grimaldelli per farlo."
+@ 106327
+> \t@ si accigliò.\n\t"Posso provare a forzarla, ma non garantisco affatto di riuscirci," disse, aprendo il sacchetto dei grimaldelli. "La serratura sembra complicata."
+@ 106504
+> \t@ si accigliò.\n\t"La fortuna ci ha un po' abbandonati," disse, dondolandosi sui talloni. "Non solo la serratura sembra difficile da forzare, ma nessuno di noi ha dei grimaldelli per farlo."
+@ 106706
+> \t@ si accigliò.\n\tSbirciando dal buco nei meccanismi interni della serratura, non vide nulla che gli desse motivo di sperare di riuscire a entrare.\n\t"Questa serratura richiede una chiave molto speciale e non si può proprio forzare," disse. "Se vogliamo entrare, {f3:dobbiamo} trovare la chiave."
+@ 107018
+> \t@ imprecò.\n\tDopo aver esaminato a lungo la serratura, si spolverò le mani e le ginocchia. "Qualcuno prima di noi ha rovinato questa serratura," disse @. "Hanno {f3:rotto} il meccanismo cercando di forzarlo. Nessuno riuscirà più ad aprirla, né con una chiave né con i grimaldelli né in altro modo."

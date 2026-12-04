@@ -1,0 +1,59 @@
+# DIAL_Z00.DDX
+@ 20461
+> \tQualcuno o qualcosa gridò un avvertimento.\n\tQuando arrivò alle orecchie dei compagni, @4 aveva già valutato la situazione ed era pronto a colpire per primo. In pochi secondi la battaglia ebbe inizio.
+@ 20719
+> \tIl nemico non era sorpreso.\n\t"Non ricordo di avervi dato il permesso di stare qui." Un uomo grosso dal collo taurino avanzò verso di loro, con i pugni stretti. "Girate al largo."\n\t"Non vogliamo guai. Siamo solo di passaggio," rispose @4.\n\tSubito l'uomo si voltò e schioccò le dita, e pochi istanti dopo la battaglia ebbe inizio.
+@ 21083
+> \tUn gruppo avanzava strascicando i piedi verso di loro.\n\tAdoratori di {f1}Guiswa{f0}, il cacciatore dalle fauci rosse, si muovevano in un mucchio disordinato, le occhiaie sotto gli sguardi vacui adorne di spirali di pigmento color sangue.\n\tAprendo una mano a tre dita, mutilazione rituale della casta sacerdotale, una figura grossa gracchiò: "Oggi Guiswa ordina che siate la sua preda..."
+@ 21500
+> \tIl nemico li osservava avvicinarsi.\n\t"Fermi là," disse un uomo dall'aria di rapace, alzando un palmo tatuato con una spirale gialla. "Toglietevi vestiti e averi e non avremo altro da spartire."\n\t@4 si grattò il mento. "Dobbiamo proprio venire alle mani per questo? Ci dev'essere un'altra possibilità."\n\t"No," grugnì il capo. "Temo proprio di no..."
+@ 21896
+> \t@4 sorrise.\n\tArmi in pugno, due uomini stavano faccia a faccia, i volti bluastri di barba ispida accesi mentre si scambiavano insulti a gran voce.\n\t"Potete smettere, amici. L'ho già visto fare," disse @4. "Non salterò in mezzo per salvare il collo a nessuno dei due, e di conseguenza non darò la mia borsa a nessuno dei due."\n\t"Molto bene, allora," sorrise uno degli uomini. "Lo faremo nel modo difficile!"
+@ 22692
+> \tLa carica a sorpresa aveva funzionato!\n\tDel tutto impreparato al loro attacco, il @1 cercò freneticamente un'arma mentre @4 stringeva i denti e si preparava al combattimento.
+@ 22885
+> \t@0 inciampò.\n\tMentre @4 gli lanciava un'occhiata di disapprovazione, il @1 sguainò un'arma e si preparò ad affrontare il loro attacco a sorpresa fallito.
+@ 23032
+> \tDavanti a loro c'era un @1 solitario.\n\tCon le mani sui fianchi, l'avversario sembrava del tutto pronto all'attacco, tanto che @0 si chiese se ci fossero rinforzi a portata di mano. In ogni caso immaginò che il @1 fosse ben addestrato e che, anche da solo, avrebbe dato loro del filo da torcere.
+@ 23354
+> \tIl nemico balzò indietro.\n\t@4 sentì un'ondata di fiducia mentre il nemico lottava disperato per far fronte al loro attacco. A giudicare dalla rapidità con cui avevano ritrovato la calma, immaginò che fossero ben addestrati e che potessero dare del filo da torcere.
+@ 23622
+> \t@0 inciampò.\n\tMentre @4 gli lanciava un'occhiata di disapprovazione, il nemico assunse una posizione difensiva, pronto ad affrontare l'attacco a sorpresa fallito.
+@ 23785
+> \tNon erano soli.\n\tGli avversari sembravano del tutto pronti a un attacco, tanto che @0 si chiese se ci fossero rinforzi nelle vicinanze. In ogni caso, a giudicare dal loro atteggiamento, immaginò che fossero ben addestrati.
+@ 24054
+> \tIl @1 sbuffò contrariato.\n\tAllungando il collo dalle scaglie olivastre, accolse gli assalitori in carica con occhi da serpente. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio. @4 era contento di avere un vantaggio momentaneo.
+@ 24360
+> \tIl @1 avvertì il loro avvicinarsi.\n\tAllungando il collo dalle scaglie olivastre, accolse gli assalitori in carica con occhi da serpente. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio. @4 si rammaricò di non averlo colto di sorpresa.
+@ 24669
+> \tUn fetore oleoso riempì l'aria.\n\tUn @1 stava sbuffando davanti a loro. Allungando il collo dalle scaglie olivastre, guardò @4 con occhi da serpente, poi rivolse il suo sguardo penetrante su @0. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio.
+@ 25023
+> \tLa loro presenza era inattesa.\n\tGrato di avere dalla loro l'elemento sorpresa, che aiutava a bilanciare quello scontro impari, @0 si mise in posizione d'attacco.\n\t"Dovremo ucciderli, o almeno metterli in fuga," sussurrò @4. "Se torniamo indietro adesso, ci salteranno addosso come se fossimo topi."\n\t@0 rise amaro. "Credo che i topi avrebbero più possibilità..."
+@ 25415
+> \tIl nemico aveva fiutato il loro odore.\n\tPerso il vantaggio, @4 gridò: "Dovremo combattere, se ci voltiamo adesso ci salteranno addosso come se fossimo topi."\n\t@0 rise amaro. "Credo che i topi avrebbero più possibilità..."
+@ 25674
+> \tIl nemico strisciava verso di loro.\n\t"Dovremo combattere," disse @4. "Se ci voltiamo, ci salteranno addosso come se fossimo topi."\n\t@0 rise amaro. "Credo che i topi avrebbero più possibilità..."
+@ 25940
+> \tNon erano stati visti.\n\tLanciandosi in avanti nell'oscurità torbida, @4 scorse infine la creatura e rimase senza fiato per le sue dimensioni.\n\tGuardando @0 da sopra la spalla, sospirò. "Sarà più difficile di quanto pensassi..."
+@ 26178
+> \tLa terra tremò.\n\tIn qualche modo il Brak Nurr aveva avvertito il loro avvicinarsi e avanzava pesante verso di loro. Sorpreso, @4 si preparò, con gli occhi sgranati fissi sulla creatura titanica.\n\tGuardando da sopra la spalla, deglutì. "Sarà più difficile di quanto pensassi..."
+@ 26448
+> \tLa terra tremò.\n\tSorpreso, @4 si appoggiò alla parete di terra della miniera, con gli occhi sgranati fissi sulla creatura titanica che avanzava pesante verso di loro.\n\t"Il Brak Nurr." Guardando @0 da sopra la spalla, @4 sospirò. "Sarà più difficile di quanto pensassi..."
+@ 26764
+> \tIl nemico era sorpreso.\n\t"Queste creature somigliano agli uomini serpente," sibilò @5 mentre si lanciavano in avanti. "Quando avemmo a che fare con i Pantathiani durante la Grande Insurrezione, persino Delekhan li disprezzava. Se questi sono della stessa razza, li vorrei morti fino all'ultimo."\n\t"Potresti essere accontentato," rispose @3. "Sempre che non ci uccidano prima loro..."
+@ 27117
+> \tIl nemico non era sorpreso.\n\tNon sapendo come affrontare al meglio la situazione, @3 lanciò un'occhiata a @5, ma rimase colpito dallo sguardo di odio maligno negli occhi del guerriero.\n\t"Queste creature somigliano agli uomini serpente. Persino Delekhan li disprezzava. Se questi sono della stessa razza, li vorrei morti fino all'ultimo."\n\t"Potresti essere accontentato," rispose @3. "Sempre che non ci uccidano prima loro..."
+@ 27506
+> \tIl nemico si avvicinò.\n\tNon sapendo come affrontare al meglio la situazione, @3 lanciò un'occhiata a @5.\n\t"Queste creature somigliano agli uomini serpente," osservò @5 gelido. "Quando avemmo a che fare con i Pantathiani durante la Grande Insurrezione, persino Delekhan li disprezzava. Se questi sono della stessa razza, li vorrei morti fino all'ultimo."\n\t"Potresti essere accontentato," rispose @3. "Sempre che non ci uccidano prima loro..."
+@ 27950
+> \tIl nemico era sorpreso.\n\t"Uomini serpente!" gridò @4 mentre si lanciavano in avanti. "Ho la sensazione che non sarà piacevole."
+@ 28088
+> \tIl nemico non era sorpreso.\n\tNon sapendo come affrontare al meglio la situazione, @4 lanciò un'occhiata a @0, ma rimase colpito dallo sguardo di odio maligno nei suoi occhi.\n\t"Queste creature somigliano agli uomini serpente. Li vorrei morti fino all'ultimo."\n\t"Potresti essere accontentato," rispose @4. "Sempre che non ci uccidano prima loro..."
+@ 28416
+> \tIl nemico si avvicinò.\n\tNon sapendo come affrontare al meglio la situazione, @0 lanciò un'occhiata a @4.\n\t"Uomini serpente," osservò gelido. "Li vorrei tutti morti."\n\t"Potresti essere accontentato," rispose @4. "Sempre che non ci uccidano prima loro..."
+@ 28702
+> \tIl loro avvicinarsi non fu notato.\n\tLanciandosi in avanti, @4 vide infine bene l'avversario e avrebbe preferito di no. La sua stranezza gli tolse il fiato, e guardando @0 da sopra la spalla, ansimò: "Potremmo essere nei guai..."
+@ 28946
+> \tUn odore ripugnante riempì l'aria.\n\tIn qualche modo la creatura aveva avvertito il loro avvicinarsi, e ora si voltava per combattere.\n\t@4 rimase senza fiato per la sua stranezza, e guardando @0 da sopra la spalla, gridò: "Potremmo essere nei guai..."
+@ 29181
+> \tUn odore ripugnante riempì l'aria.\n\tIn qualche modo la creatura davanti a loro aveva avvertito la loro presenza, e ora si voltava per attaccare.\n\t@4 rimase senza fiato per la sua stranezza, e guardando @0 da sopra la spalla, gridò: "Potremmo essere nei guai..."

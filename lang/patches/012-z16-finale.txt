@@ -1,0 +1,43 @@
+# DIAL_Z16.DDX
+@ 34724
+> #Pug#\n\tImpossibile. Non abbiamo modo di sapere che cosa succederebbe se tentassimo di distruggerla. Non si può metterla alla prova senza rischiare di risvegliare i Valheru, le cui anime ora abitano la pietra...
+@ 34954
+> #Makala#\n\tCome sospettavo. Non hai fatto nulla per studiarla. Per quanto grande sia il tuo potere, non hai la minima idea di quali segreti racchiuda quella pietra. La sua stessa esistenza è un'oscenità! Non deve cadere nelle mani di una potenza ostile.
+@ 35229
+> #Pug#\n\tMakala, non toccare la pietra. Deve restare intatta per il bene di tutti!
+@ 35360
+> #Makala#\n\tGiudico ora, come è mio diritto in quanto Grande dell'Assemblea dei Maghi. Deve essere distrutta, Pug...\n\t{e1:per il bene dell'Impero!}
+@ 35575
+> #Delekhan#\n\tChe follia è questa?... CHI?...
+@ 35639
+> #Gorath#\n\tQualcosa nella spada...divora! Non riesco a combatterla...LUI!...Ashen-Shugar...
+@ 35749
+> #Pug#\n\tLe anime dei Valheru intrappolate nella pietra si stanno liberando dai loro vincoli! Dovremo ucciderli tutti e due...
+@ 35878
+> #Owyn#\n\t{e1:Ma e Gorath?!}
+@ 35952
+> #Gorath#\n\tDevi {f1}farlo{f0}...Owyn...il male...Non posso combatterlo...LUI ancora...a...lun...go...Non riesco...a trattenerlo...
+@ 36074
+> #Pug#\n{e1:ORA!}
+@ 36108
+> Con i riflessi che rispondevano quando la ragione lo aveva abbandonato da tempo, Owyn unì la sua forza magica all'esplosione, provando a un tempo orrore ed esaltazione mentre la sala della Pietra della Vita crepitava di potere. In un istante, tutto ciò che era stato Delekhan o Gorath svanì in uno scoppio assordante...
+@ 36427
+> \tOwyn fissava inebetito la Pietra della Vita.\n\t"L'abbiamo ucciso," disse Owyn, con un dolore amaro nella voce. "È venuto nel Regno per avvertirci e noi l'abbiamo ucciso."\n\t"Non fare il bambino, Owyn. Non è il momento."\n\tFissando Pug sconvolto, Owyn aprì la bocca per ribattere, ma non trovò le parole adatte. Arrabbiato, si voltò come per andarsene, ma sentì la mano del maestro mago sulla spalla.\n\t"Aspetta," disse Pug, con voce più gentile di prima. Incontrando lo sguardo pieno di rancore del ragazzo, gli fece cenno di restare. "Devi capire. Gorath era morto nell'istante in cui ha toccato la spada. Se avessimo esitato un momento di più, lui e Delekhan sarebbero morti comunque e un male indicibile si sarebbe scatenato sul nostro mondo. Quando Delekhan ha cominciato a cambiare, hai visto che i valheru cercavano di plasmarli in una forma da usare. Ricordi la terribile devastazione che abbiamo visto su Timirianya? Sarebbe un paradiso in confronto alla vita che faremmo sotto il loro dominio. Te lo dico perché ora hai conoscenze e capacità che portano con sé responsabilità terribili. Un giorno dovrai prendere decisioni ben peggiori di questa, se continuerai sulla strada che hai preso. Dovrai imparare a riflettere prima di agire, ma a non rimpiangere mai le tue decisioni, giuste o sbagliate. Altrimenti, a poco a poco, finirai per non decidere più nulla."\n\t"Ma come posso sapere quali sono le decisioni giuste?" chiese Owyn. "Come posso esserne sicuro?"\n\tPug gli strinse la spalla. "Per saperlo bisogna vivere fino a tarda età, e io non sono abbastanza vecchio per avere una risposta. So solo quello che una volta mi disse Macros il Nero. Mi disse di istruire bene chi mi sta intorno, di renderlo potente, ma anche amorevole e generoso. Io vedo queste cose in te."
+@ 38191
+> \tLocklear e Owyn scortano Gorath a Krondor. Trovando le porte bloccate, sono costretti a entrare nel palazzo attraverso le fogne reali.
+@ 38343
+> \tJames e Gorath incontrano Owyn nelle fogne sotto Krondor e il terzetto si reca a Romney per unirsi a un distaccamento delle truppe di Re Lyam alla Taverna della Pecora Nera.
+@ 38530
+> \tJames, Owyn e Gorath risolvono il mistero del cannocchiale e del ragno. Seguendo un intricato groviglio di indizi, penetrano nel covo dei Falchi Notturni e scoprono un forziere che dovrebbe contenere le prove necessarie a convincere Arutha dell'imminente attacco dei moredhel.
+@ 38815
+> \tDiretti a sud per consegnare un messaggio importante al principe Arutha, Gorath e Owyn vengono catturati dai moredhel e imprigionati nelle segrete di Sar-Sargoth. Riescono a fuggire e infine si aprono la strada combattendo fino al Passo di Inclindel, dove ricevono una scorta fino all'accampamento di Arutha fuori dalla foresta del Dimwood.
+@ 39136
+> \tJames, Locklear e Patrus aiutano il Duca Martin a prepararsi all'assedio moredhel di Northwarden.
+@ 39248
+> \tSconvolti dall'improvvisa scomparsa di Pug e Gamina, Owyn e Gorath cercano disperatamente il Libro di Macros...il loro unico indizio. La ricerca li porta attraverso le miniere di Mac Mordain fino alla città tra le cime degli alberi, Elvandar.
+@ 39492
+> \tCapendo che gli attacchi moredhel a Northwarden e Highcastle erano un'astuta finta per attirare le sue forze in posizioni difensive lungo il confine settentrionale, lontano da Sethanon -- il {f2}vero obiettivo di Delekhan e Makala -- Arutha manda James, Locklear e Patrus nel Dimwood a trovare e {f2}distruggere la macchina della fenditura.
+@ 39832
+> \tDopo aver usato il Libro di Macros per seguire Pug in un mondo alieno quasi privo di magia, Owyn e Gorath trovano infine il mago, privo dei suoi poteri. Insieme riescono a trovare la figlia di Pug, Gamina...intrappolata in una gabbia di cristallo.
+@ 40077
+> \tSperando di impedire a Makala di raggiungere la Pietra della Vita prima di loro, Pug, Owyn e Gorath scoprono che la caverna che contiene il congegno magico è stata sigillata da un gruppo di incantatori tsurani noti come {f3:i Sei.} Dopo aver trovato e ucciso l'ultimo di questi maghi, scoprono sconvolti che Makala è già nella caverna. Pug e Owyn affrontano il Grande tsurani in una spettacolare battaglia magica e infine lo sconfiggono.

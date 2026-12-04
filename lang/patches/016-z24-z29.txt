@@ -1,0 +1,109 @@
+# DIAL_Z24.DDX
+@ 210
+> #Hakha's Cajunlo#\t@3 esaminò la bottega. Benché non vedesse alcun segno che il proprietario avesse posto protezioni particolari intorno alla sua merce, {f1}avvertiva vagamente qualcosa di innaturale nella porta da cui erano entrati. In fondo allo stomaco sapeva che i ladri sarebbero finiti vittime di qualche spiacevole sorpresa magica.
+@ 586
+> Verso Hakha's Cajunlo
+@ 624
+> #Gemme Pietra di Paragone#\tAnche se molti oggetti nella bottega brillavano d'oro o d'argento, @4 aveva viaggiato abbastanza da sapere che i pezzi di maggior valore non erano in mostra. Erano invece chiusi altrove, e il proprietario li tirava fuori solo se credeva che i clienti avessero intenzioni oneste.
+@ 943
+> Verso Gemme Pietra di Paragone
+@ 981
+> #L'Armeria#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 1173
+> Verso l'Armeria
+@ 1206
+> #All'Insegna della Spada#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 1405
+> Verso l'Insegna della Spada
+@ 1449
+> #La Fucina#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 1640
+> Verso la Fucina
+@ 1672
+> #Il Rigattiere#\tLa bottega era ingombra di scarti, ninnoli dimenticati, oggetti perduti che pochi avrebbero voluto o avuto bisogno di recuperare. Qui sembrava che la patina e la ruggine fossero le cose di valore, e gli oggetti a cui erano attaccate valessero solo in secondo luogo.
+@ 1945
+> Verso il Rigattiere
+@ 1988
+> #Da Joseph la Bestia#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega conteneva una sorprendente varietà di armature.
+@ 2179
+> \t@4 esaminò il loro equipaggiamento.\n\t"Quali dei vostri oggetti volete far riparare, oggi?" chiese l'artigiano.
+@ 2301
+> #L'Uomo di Lana#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 2511
+> #Il Piffero e l'Alloro#\tLa piccola bottega era coperta di polvere.\nCome delicati arazzi, ragnatele setose decoravano ogni angolo della pittoresca vecchia bottega. Il Dimwood non era certo una zona molto frequentata ed era evidente che il negozio riceveva pochissimi visitatori.
+@ 2791
+> #Da Morgan Hurley#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 2988
+> #Armi di Pierce Perry#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 3192
+> #Empori dell'Albero Spaccato#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 3404
+> #Gioielli di Gallowlees#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 3618
+> #Rygate Forniture#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 3831
+> \tTutti tacevano.\n\tNelle loro menti prevaleva un solo pensiero. "{f3:Chi di loro oserebbe} {f1}barare{f3:?}  {f1}Qualcuno {f3:si} {f1}farà {f3:mai avanti?}{f0}"
+@ 4023
+> \tIo...
+@ 4063
+> \t"Il mio valore di @0 è fermo a un misero @1," pensò @2. "Forse dovrei aumentarlo?"
+@ 4276
+> \tSfidava ogni logica.\n\tVisioni di un forziere con Serratura Moredhel riempivano le loro menti. Delle molte domande che vagavano nei loro sogni... {f3:Come?... Perché?...} la più sfuggente era: {f3:quale codice potrebbe mai aprire questa serratura?}
+@ 4518
+> \tTutti tacevano.\n\tPerplessi per il congegno magico dentro il forziere, continuarono a esaminarlo con più cautela. Il congegno sembrava poter aiutare a superare situazioni che, per errori passati, sarebbero altrimenti insormontabili.\n\t"Dovremmo stare attenti a non {f1}abusare di questo potere," suggerì @4 mentre cominciavano a valutare le possibilità. "D'altra parte," continuò, "forse ci troviamo {f1}proprio in una situazione in cui potrebbe servirci."
+@ 4965
+> \tSi fermò.\n\t"{f1}Perché," pensò, "tentare la via degli imbroglioni? Di certo ci sono {f1}altre strade da prendere..."
+@ 5087
+> \tSi consultarono.\n\t"Forse," suggerì @4, "il viaggio ti ha indebolito la mente?"\n\t"Eppure {f1}è un'opzione se...", ribatté @0.\n\t"{f1}Solo {f1}se {f1}non {f1}c'è {f1}NESSUN'{f1}ALTRA {f1}VIA{f0}," lo interruppe @4. "Dev'essere di certo la nostra {f1}ultima risorsa!"\n\tCi sarebbe voluto un po' prima che prendessero una decisione sulla domanda: 'Concludere ora questo capitolo?'
+
+# DIAL_Z29.DDX
+@ 111
+> \tÈ molto simile ai perimetri magici usati dagli dei di Timirianya. Makala deve averne appreso la natura mentre era là...
+@ 263
+> \tPotete smontarlo?
+@ 307
+> \tNon direttamente. Dovremo andare alla fonte che lo genera ed eliminare il problema là.
+@ 425
+> \tQuindi se troviamo Makala riusciremo a rimuoverlo...
+@ 497
+> \tNo. Makala è già dentro, a studiare la Pietra della Vita mentre parliamo. Avrà sparso tessitori di incantesimi in questo luogo per mantenere uno scudo di questa potenza. Non credo che fosse del tutto certo che avrei trovato la coppa.
+@ 756
+> \tQuindi {f3:sapeva} che l'avreste trovata?
+@ 815
+> \tCirca due anni fa è rimasto lontano da Midkemia per diversi mesi---poco dopo che gli avevo detto che non avrei rivelato altro su questa sala e sugli eventi della fine della Grande Insurrezione dei moredhel. Quando è ricomparso, ha liquidato la sua assenza dicendo che era stato in viaggio.
+@ 1132
+> \tQuindi pensate che abbia trovato lui stesso la coppa?
+@ 1196
+> \tTra le altre cose. È l'unico modo in cui poteva conoscerne i poteri e lasciarla perché la trovassi io. Ed è probabilmente anche il periodo in cui decise di mettersi in contatto con i moredhel...È ora di trovare i Sei.
+@ 1432
+> \tGli aiutanti magici di Delekhan?
+@ 1483
+> \tNon avendoli visti, non posso essere certo se siano di questo mondo o no, ma sospetto che non siano tessitori di incantesimi moredhel, qualunque aspetto assumano. Makala ha preso in giro il tuo signore. Delekhan non ricaverà il minimo vantaggio da questa incursione, qualunque cosa Makala gli abbia fatto credere... Basta congetture...Prima troviamo i Sei, prima potremo abbattere questo scudo.
+@ 1934
+> \tNon so che cosa avessi in mente, Owyn, ma come vedi la barriera è ancora qui. Dovremo trovare i Sei e convincerli ad abbassare questo scudo.
+@ 2115
+> \tVolete dire ucciderli?
+@ 2155
+> \tSe sono Tsurani come sospetto, è molto probabile. Mettiamoci a cercarli...
+@ 2268
+> \tIl corridoio si allargò.\n\tPochi istanti dopo il passaggio svoltava, aprendosi su una grande sala dove un drago giaceva raggomitolato a terra...
+@ 2406
+> \tMakala alzò il bastone.\n\tNon volendo abbattere il Tsurani, ma capendo che la scelta veniva fatta per lui, Pug raccolse le risorse che gli restavano dopo che la coppa timirianyana aveva annullato la sua capacità di lanciare incantesimi. Forse, insieme al ragazzo, poteva ancora sconfiggere Makala...
+@ 2725
+> \tPrima di proseguire, vorrei prepararvi a ciò che incontreremo. In queste sale si trova un manufatto noto come la Pietra della Vita, forgiato dagli antichi Valheru. Ha poteri che vanno oltre la mia stessa comprensione, ma sappiamo che fu creato a scopo di grande distruzione. Era questo che il falso Murmandamus cercava di ottenere durante la Grande Insurrezione...
+@ 3136
+> \tIl falso Murmandamus? Che cosa intendete?
+@ 3193
+> \tNon era davvero un moredhel. Era un Pantathiano che aveva assunto l'aspetto di un moredhel per raggiungere il suo scopo. Ma non ha importanza. Ciò che cercava era attivare la Pietra della Vita. Se ci fosse riuscito, la devastazione di Timirianya sembrerebbe un giardino in confronto a ciò che resterebbe di Midkemia.
+@ 3517
+> \tSe i Valheru sono morti, che importa? Se nessuno sa come usarla, non può essere un pericolo per noi.
+@ 3652
+> \tNon è così. Le anime dei Valheru sono legate alla pietra, e manometterla potrebbe permettere loro di emergere di nuovo, forse perfino di abitare un corpo vivente. Anche in uno stato simbiotico, non abbiamo modo di sapere con certezza quale distruzione potrebbero scatenare.
+@ 3944
+> \tQuindi Makala vuole distruggere tutto?
+@ 4003
+> \tNon è pazzo, ma la sua curiosità potrebbe causare più guai di quanto immagini. Speriamo di trovarlo e fermarlo prima che possa fare qualcosa di catastrofico.
+@ 4175
+> \tMa perché raccontare tutto questo a {f3:noi}? Io sono uno scudiero di Tiburn e Gorath è un rinnegato delle Terre del Nord. Non è pericoloso?
+@ 4324
+> \tIl vostro rango non ha importanza. Un tempo io ero uno sguattero alla corte di Crydee. Mi fido di voi perché a quanto pare Macros aveva {f3:previsto} il vostro coinvolgimento in tutto questo e non ha fatto nulla per avvertirmi prima di lasciare Midkemia. Per qualche ragione credo che ritenga necessario che voi siate coinvolti in questi eventi, e lui agisce sempre per il bene superiore, per quanto misteriose siano le sue ragioni.

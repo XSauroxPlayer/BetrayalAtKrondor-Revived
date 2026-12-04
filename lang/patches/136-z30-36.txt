@@ -1,0 +1,119 @@
+# DIAL_Z30.DDX
+@ 365135
+> \tSe cercate riposo, siete più che benvenuti a sedervi, ma tutto il mio cibo è stato requisito.
+@ 365267
+> \t{f3:Requisito?} Da chi?
+@ 365312
+> \tDai Lancieri di Krondor, o almeno così ha detto il capitano. Ha detto che il Principe chiedeva che consegnassi loro le mie provviste. Naturalmente mi hanno risarcita del disturbo, mille sovrane...
+@ 365558
+> \tCongratulazioni! Progetti per la vostra nuova ricchezza?
+@ 365634
+> \tNo, non proprio. Credo che mi dedicherò a rimettere in ordine le cose qui, magari troverò un giovane seigneur o un baronetto affascinante che abbia bisogno di un'amante ricca.
+@ 365808
+> \tDove mi metto in fila?
+@ 365854
+> \tMi dispiace, ma ho già qualcuno in mente. Che ne dite se mi faccio perdonare con una bottiglia di porto? Ovviamente non potevo lasciare che i soldati si prendessero tutto, quindi ho tenuto qualche bottiglia da vendere finché non mi rifornisco. Perché non date un'occhiata alla merce?
+@ 366159
+> \tUna bottiglia sembra una buona idea, vero, Gor...Thorgath? Mi servirebbe qualcosa per togliermi la polvere dalla gola.
+@ 366286
+> \tCerto. Non c'è problema.
+@ 366343
+> \tNon sono sicuro che sia saggio, Owyn.
+@ 366398
+> \tOh, sciocchezze...Vado a prendervi la bottiglia sul retro.
+@ 366477
+> \tMi piacerebbe accettare la vostra offerta, ma temo di essere a corto di fondi al momento. Magari ripasseremo un'altra volta.
+@ 366662
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Nia
+@ 366746
+> \tPer ora niente, grazie. A dire il vero probabilmente dobbiamo rimetterci in cammino.
+@ 366834
+> \tCome volete. Sarò da queste parti, se vi viene sete. Se volete entrare nella bottega dall'altra parte della strada, verrò ad aprirvi. Arrivederci.
+@ 366995
+> \tLa vostra gentilezza un giorno sarà ricompensata. Grazie.
+@ 367388
+> \tSalve, Owyn. Volete un po' di vino di porto? Ho ancora qualche bottiglia sul retro. Vale proprio i soldi. Ve ne porto una?
+@ 367547
+> \tLa musica in riproduzione è ACNONAGR.SND
+@ 368153
+> \tLa musica in riproduzione è MDGRIMDT.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Che cosa porta dei visitatori da Krondor?"
+@ 368365
+> \tLa musica in riproduzione è MDHAPPY.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Cugino!"
+@ 368549
+> \tLa musica in riproduzione è COMBAT3M.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Che significa tutto questo?"
+@ 368755
+> \tLa musica in riproduzione è MDGENER1.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Benvenuti alla Testa d'Anatra!"
+@ 368960
+> \tLa musica in riproduzione è MDSAD.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Il viaggio non vi fa bene."
+@ 369167
+> \tLa musica in riproduzione è COMBAT.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Rapporto, soldato. Che notizie?"
+@ 369369
+> \tLa musica in riproduzione è MDGenr3A.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Ishap!"
+@ 369553
+> \tLa musica in riproduzione è CAMPASIN.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Bah! Credevo d'avè trovato un Braak Noor."
+@ 369763
+> \tLa musica in riproduzione è MDSERIUS.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Chi va là?"
+@ 369956
+> \tLa musica in riproduzione è CHEAM.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Benvenuti nel nulla, signori."
+@ 370158
+> \tLa musica in riproduzione è ACTMAD.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Volevo parlarvi."
+@ 370359
+> \tLa musica in riproduzione è ACNONAGR.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Attenti alla porta!"
+@ 370551
+> \tLa musica in riproduzione è MDMSTRYS.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Vi aspettavamo, amici."
+@ 370756
+> \tLa musica in riproduzione è SLOBATLE.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Mi chiedevo dove foste finiti voi due."
+@ 370969
+> \tLa musica in riproduzione è CAVERN.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Torna alle tue Terre del Nord, moredhel. Qui non sei il benvenuto."
+@ 371206
+> \tLa musica in riproduzione è TEMPLE.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Le nostre segrete non erano di vostro gradimento?"
+@ 371419
+> \tLa musica in riproduzione è PUZZLE.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Fermi là!"
+@ 371606
+> \tLa musica in riproduzione è ACNONAGR.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Onore alle vostre casate."
+@ 371806
+> \tLa musica in riproduzione è MDOMINUS.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Nun potevate arrivà in un momento mejo!"
+@ 372018
+> \tLa musica in riproduzione è BARDOK.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Salve, vecchio amico!"
+@ 372211
+> \tLa musica in riproduzione è SHNTYTON.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Per i denti di Prandur!"
+@ 372405
+> \tLa musica in riproduzione è EXPABOV1.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Delekhan non ti ha ancora ucciso? Notevole."
+@ 372626
+> \tLa musica in riproduzione è MDROMANC.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Sono lieta di rivederti sano e salvo a Krondor."
+@ 372847
+> \tLa musica in riproduzione è MDGENER1.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Lieto di vedervi."
+@ 373041
+> \tLa musica in riproduzione è MDGENER1.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Entrate, prego."
+@ 373234
+> \tLa musica in riproduzione è MDGENER1.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Sono Abuk, maestro delle serrature."
+@ 373439
+> \tLa musica in riproduzione è MDROMANC.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Eortis attende. Dite che cosa vi porta qui."
+@ 373651
+> \tLa musica in riproduzione è SLOBATLE.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Alt!"
+@ 373834
+> \tLa musica in riproduzione è MDGenr3A.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Avete l'aria di chi porta guai."
+@ 374041
+> \tLa musica in riproduzione è MDGenr3A.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Non vorreste essere qui."
+@ 374245
+> \tLa musica in riproduzione è MDGenr3A.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Salute a voi, seigneur."
+@ 374443
+> \tLa musica in riproduzione è MDGENER1.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Mi chiamo nonnina Petrumh."
+@ 374645
+> \tLa musica in riproduzione è MDGENER1.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Ah, che c'è adesso?"
+@ 374844
+> \tLa musica in riproduzione è LAMUT.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"L'abbaye è al vostro servizio."
+@ 375049
+> \tLa musica in riproduzione è KRONDOR.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Mi pareva di avervi riconosciuto."
+@ 375253
+> \tLa musica in riproduzione è EXPUNDRG.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"È un brutto momento per viaggiare."
+@ 375460
+> \tLa musica in riproduzione è ELVANDRK.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Venite a sedervi e a bere."
+@ 375657
+> \tLa musica in riproduzione è BARDGOOD.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Il Barone mi vuole?"
+@ 375854
+> \tLa musica in riproduzione è CHEAM.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Sah, enconsi?"
+@ 376042
+> \tLa musica in riproduzione è MDROMANC.SND\n\tVuoi riascoltare la battuta di questo personaggio ?\n\t"Compagnia! Che bello!"
+@ 376240
+> \tECCOLI TUTTI

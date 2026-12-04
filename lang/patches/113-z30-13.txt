@@ -1,0 +1,111 @@
+# DIAL_Z30.DDX
+@ 113665
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C5_Duke_Martin
+@ 114066
+> \tJames! Locklear! Che ci fate qui?
+@ 114138
+> \tIl Principe Arutha ci ha detto che un mago tsurani ha consegnato ai moredhel una macchina della fenditura da usare in questa battaglia. Siamo scesi fin qui per trovarla e distruggerla prima che Delekhan possa sfruttarla appieno. Tu come sei arrivato qui? Al castello non ti abbiamo mai visto.
+@ 114414
+> \tQuando una parte della compagnia della Freccia del Sud ha cominciato a ritirarsi da Northwarden, ho deciso di seguirla per assicurarmi che non stesse tramando qualcosa. Come avrete immaginato, avevano montato quella loro macchina infernale qualche miglio a nord, ma mi hanno visto e hanno pensato che fossi un mercenario umano rimasto indietro...
+@ 114784
+> \t...così hai retto il gioco, sei passato dal portale e sei finito qui. Come sapevi che non saresti finito a Sar-Sargoth?
+@ 114925
+> \tNon lo sapevo, ma ero circondato da moredhel. Ho pensato che la mia migliore speranza di sopravvivere fosse dall'altra parte di quella porta, ovunque portasse. Quando siamo sbucati qui, ho detto al capitano che dovevo raggiungere la mia unità e me ne sono andato. Lungo la strada c'è stato qualche momento difficile, ma alla fine me la sono cavata.
+@ 115239
+> \tPerché non hai cercato di distruggerla?
+@ 115293
+> \tCi ho pensato, ma al momento il congegno era circondato da moredhel, così ho deciso di cercare di raccogliere un po' di aiuto. Voi tre siete i primi umani che vedo da una settimana.
+@ 115539
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C7_Duke_Martin
+@ 115912
+> \tSono contento di vedere che Delekhan non vi ha mangiati per cena. L'ultima volta che vi ho visti cominciavo a chiedermelo.
+@ 116110
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C7_Duke_Martin
+@ 116511
+> \tSe non avessi ucciso quella Viverna...Ti sono grato, ma ti prego di andartene da questo luogo, cugino, e di portare con te il male che hai portato. Non puoi prendere ciò che non vuole essere preso, non puoi ferire ciò che non vuole essere ferito. Tu e il tuo popolo appartenete ai vostri.
+@ 116801
+> \tNon partecipo alle razzie della mia gente. Concedimi il passaggio, eledhel. Sono venuto a contemplare il volto della Luna Splendente.
+@ 116930
+> \tL'antica lingua...Allora credo che la tua venuta sarà ben accolta a Elvandar. Di' a mia madre e al Signore della Guerra Tomas che sto bene e che proseguirò verso Moraelin per affrontare là i moredhel. Forse possiamo ancora mettere fine alle loro razzie.
+@ 117185
+> \tChe cos'è la Luna Splendente? Si trova a Elvandar?
+@ 117249
+> \t{f1}Lei{f0}, non {f1}esso{f0}, giovane amico umano. Il tuo compagno si riferisce alla nostra Regina Aglaranna. Nella tua lingua significa qualcosa come Luna Splendente.
+@ 117405
+> \tLa via per Elvandar è percorribile?
+@ 117458
+> \tGli attacchi guidati dai moredhel hanno reso difficile viaggiare. Ci sono incendi in tutta Elvandar e i Tessitori di incantesimi faticano a domarli tutti. Quasi tutte le strade sono impraticabili, ma il sentiero occidentale era sgombro, l'ultima volta che ne ho avuto notizia.
+@ 117781
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Calin
+@ 118148
+> \tOggi Delekhan ci ha dato molti dolori, e in qualche piccola misura dovrà pagarli. Spero che i vostri viaggi oggi vi abbiano fatto più bene di quanto i miei ne abbiano fatto a me.
+@ 118411
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Calin
+@ 118806
+> \tCominciavo a credere che Delekhan ti avesse ucciso. Sarà furioso che tu sia fuggito.
+@ 118927
+> \tSembri estremamente compiaciuta all'idea. Perché questa farsa, Liallan? Non puoi credere nelle attività di Delekhan più di me, eppure sostieni la sua causa. Comandi una tribù rispettabile e hai quasi altrettanto potere...
+@ 119177
+> \tQuasi? Dimentichi chi ha architettato la tua fuga da Sar-Sargoth tanti mesi fa? Chi credi che abbia mandato i ratti di Delekhan nelle pianure innevate mentre la famiglia di Obkhar si metteva in salvo? Fu opera mia. Se non fosse stato per il mio aiuto, i Sei avrebbero di certo schiacciato le tue tribù del Cuorverde.
+@ 119497
+> \tSei stata tu a...
+@ 119545
+> \tNo, questa volta non ho avuto niente a che fare con la tua fuga. Qualunque cosa tu abbia fatto, l'hai ottenuta da solo. La tua prima fuga serviva i miei scopi, ma che tu continui a sopravvivere per me non conta nulla. Non minaccia né favorisce la mia causa.
+@ 119806
+> \tAllora mi aiuterai ancora?
+@ 119855
+> \tConsidererò i miei sforzi un investimento sul futuro delle Terre del Nord, Gorath. Ora mi faranno guadagnare poco, ma forse un giorno il tuo aiuto potrà essermi utile. Avvertirò le mie spie di qualunque cosa ti serva. A dire il vero non credo che otterrai molto più della tua sopravvivenza, ma perfino quella potrebbe rivelarsi un vantaggio per me.
+@ 120272
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C4_Liallan
+@ 120641
+> \tPerché te ne stai qui a ciondolare? La tua unica via sicura verso la libertà passa per l'Inclindel. Ti serve qualcos'altro?
+@ 120843
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C4_Liallan
+@ 120988
+> \tQualcuno li chiamava.\n\tRiconoscendo la cadenza della voce giovane, Owyn si voltò e guardò indietro lungo la strada. Un giovane scudiero che aveva conosciuto a una festa a Yabon arrancava dietro di loro, con una sacca piena di rotoli in spalla. Lo scudiero salutò cordialmente con la mano e Owyn ricambiò il gesto.\n\t"Che cosa credi di fare?! Stiamo cercando di passare inosservati! Maledizione," borbottò Locklear sottovoce. "Cerca di comportarti nel modo più normale possibile. Visto che lo conosci, pensaci tu, Owyn. E ricorda che Gorath si chiama..."\n\t"Thorgath," concluse Owyn, irritato. "Non sono un bambino, sai."\n\tLocklear sussurrò: "Questo è ancora da vedere."
+@ 121660
+> \tNon mi aspettavo di rivederti così presto. Pensavo che a quest'ora fossi già arrivato a LaMut.
+@ 121782
+> \tCi sarei, se la Duchessa non avesse insistito per presentarmi tutte le sue figlie. Amelia era la più carina, credo, anche se penso che tu sia piaciuto parecchio a Katherine...
+@ 121983
+> \tA Katherine piacevano tutti alla festa. È volubile come sua madre. Probabilmente sposerà un conDoin, se ne trova uno non ancora legato dal nodo matrimoniale.
+@ 122164
+> \tVero. Senti, mi pareva che avessi detto di essere di Tiburn. Perché prendi questa strada per tornare a casa? Non è un bel giro lungo?
+@ 122315
+> \tBe', sì, ma dovevo incontrarmi con mio...zio Locklear, qui. E quest'altro mio amico è un elfo, Thorgath. Hanno pensato che sarebbe stato bello farmi fare un giro con loro giù fino a Kron...
+@ 122526
+> \tHawk's Hollow...
+@ 122563
+> \t...giù fino a Hawk's Hollow. Ho sentito dire che in questa stagione è bellissima. E tu che stai facendo?
+@ 122670
+> \tA dire il vero cerco di riscuotere una ricompensa. Il mese scorso, mentre salivo verso Yabon, ho trovato un forziere da queste parti, ma non sono riuscito a forzarne la serratura. Ho pensato che non fosse destino e ho lasciato perdere. Il fatto è che per tutta la festa della Duchessa non ho potuto fare a meno di pensarci. Avevo il forziere fisso in testa. Non m'importa molto di che cosa contenga, ma devo forzare quella serratura.
+@ 123122
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Squire_Phillip
+@ 123246
+> \tOwyn si portò un dito alle labbra.\n\t Sentendo che qualcuno o qualcosa era vicino, usò il segnale convenuto per indicare che serviva cautela. Si prepararono al combattimento, con i nervi tesi come molle.\n\t D'un tratto una figura sbucò allo scoperto davanti a loro.
+@ 123557
+> \tScudiero Phillip!
+@ 123593
+> \tOwyn?...Che...ehm, sorpresa...
+@ 123704
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Squire_Phillip
+@ 123856
+> \tIl crepaccio era occupato.\n\tAllontanandosi da un gruppo di cespugli, lo Scudiero Phillip li trafisse con un'occhiataccia paonazza mentre si riallacciava le cinghie dei pantaloni. Decidendo che la sua dignità non era irrimediabilmente compromessa, si infilò educatamente il lembo della camicia mentre si rivolgeva a Owyn.
+@ 124185
+> \tNon che mi dispiaccia vederti, Owyn, ma hai scelto un momento strano per farti vivo.
+@ 124298
+> \tScusa. Da dietro non ti ho riconosciuto, e quando ti abbiamo visto infilarti in questo buco ci siamo insospettiti. Abbiamo avuto qualche problema con i briganti sulle strade.
+@ 124494
+> \tAnch'io li ho evitati per un pelo. Per fortuna non mi hanno fatto molto caso. Non credo che a mio padre avrebbe fatto piacere se fossi finito in ostaggio per un riscatto...
+@ 124676
+> \tHai poi trovato quel forziere che cercavi?
+@ 124747
+> \tUna mezza delusione. Appena ho alzato il coperchio, ho visto che era vuoto. Avrei dovuto aspettarmi che qualcun altro ci arrivasse prima di me. Probabilmente l'hanno saccheggiato i nostri amici briganti.
+@ 125008
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Squire_Phillip
+@ 125394
+> \tCiao di nuovo. A che cosa pensi?
+@ 125506
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Squire_Phillip
+@ 125910
+> \tSei sicuro di non seguirmi, Owyn? Sembra che ci imbattiamo l'uno nell'altro piuttosto spesso.

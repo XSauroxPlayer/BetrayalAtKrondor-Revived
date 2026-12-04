@@ -1,0 +1,41 @@
+# C91.BOK
+
+@ p0.0
+< {s1}ocklear's eyes hardened.
+> {s1}o sguardo di Locklear si indurì.
+
+@ p0.1
+< {s1}At some level he wanted to believe he'd seen something in the instant of the gate's collapse. It was irrational, no doubt a vision he had conjured for himself to soften the blow of Patrus' death. As a man who had stood against many armies, Locklear knew all too well about last second visions seen on the battlefield. There was absolutely no chance that Patrus could have survived the blast. None.
+> {s1}In una parte di sé voleva credere di aver visto qualcosa nell'istante in cui il portale era crollato. Era irrazionale, senza dubbio una visione che si era creato da solo per attutire il colpo della morte di Patrus. Da uomo che aveva affrontato molti eserciti, Locklear conosceva fin troppo bene le visioni dell'ultimo istante sul campo di battaglia. Non c'era alcuna possibilità che Patrus fosse sopravvissuto all'esplosione. Nessuna.
+
+@ p0.2
+< {s1}By some agency beyond his control, he turned back the melancholy that threatened to overtake him, rationality brooking his grief for the lost magician. There was still an army to contend with, still moredhel to slay, still a Kingdom to defend. There would be time for grieving when it was finished.
+> {s1}Per una forza che sfuggiva al suo controllo, respinse la malinconia che minacciava di sopraffarlo, e la ragione tenne a freno il dolore per il mago perduto. C'era ancora un esercito da affrontare, ancora moredhel da uccidere, ancora un Regno da difendere. Ci sarebbe stato tempo per il lutto quando tutto fosse finito.
+
+@ p0.3
+< {s1}"Such a dumb way to die," Locklear said, biting off the words bitterly.
+> {s1}"Un modo così stupido di morire," disse Locklear, troncando le parole con amarezza.
+
+@ p0.4
+< {s1}Seigneur James nodded. "He died a good death, Locky. I wouldn't have wished for him to go, but he died to save others."
+> {s1}Il Seigneur James annuì. "È morto bene, Locky. Non avrei voluto che se ne andasse, ma è morto per salvare altri."
+
+@ p0.5
+< {s1}"You say that all the time, James, but there's no good way to die. They're all bad."
+> {s1}"Lo dici sempre, James, ma non esiste un buon modo di morire. Sono tutti brutti."
+
+@ p0.6
+< {s1}James stared at his old friend and saw the coldness that glimmered in Locklear's gaze. He had come to know that look over the years, an expression that had first manifested itself at the Battle of Armengar years before when Locklear's girlfriend, Bronwynn, had been slain by a troll. A bit of Locky had died then and in that place had grown the seed that had bloomed into a deadly and superior knight. But in all that time, he had never forgiven himself for letting the girl die.
+> {s1}James fissò il vecchio amico e vide la freddezza che brillava nello sguardo di Locklear. Aveva imparato a conoscere quell'espressione negli anni; si era mostrata per la prima volta alla Battaglia di Armengar, anni prima, quando la ragazza di Locklear, Bronwynn, era stata uccisa da un troll. Allora una parte di Locky era morta, e al suo posto era cresciuto il seme che era fiorito in un cavaliere letale e superiore. Ma in tutto quel tempo non si era mai perdonato di aver lasciato morire la ragazza.
+
+@ p0.7
+< {s1}"You're not mad Patrus is dead," James said finally. "You're angry that you didn't die in his place."
+> {s1}"Non sei furioso perché Patrus è morto," disse infine James. "Sei arrabbiato perché non sei morto tu al suo posto."
+
+@ p0.8
+< {s1}Locklear's eyes flashed protest, but suddenly he reached for his sword as three flashes appeared in the woods.{s5}
+> {s1}Gli occhi di Locklear lampeggiarono di protesta, ma d'un tratto lui portò la mano alla spada mentre tre lampi comparivano nel bosco.{s5}
+
+@ p0.9
+< {s5}"Spellweavers!"{s1}{s1} Locklear shouted.
+> {s5}"Tessitori di incantesimi!"{s1}{s1} gridò Locklear.

@@ -1,0 +1,107 @@
+# DIAL_Z30.DDX
+@ 73466
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Limm
+@ 73786
+> \tDovete sbrigare i vostri affari da un'altra parte, ragazzi. Stanotte non devo far passare nemmeno un moscerino, e nemmeno nelle prossime notti, a nessun prezzo. La Strada Maestra dei Ladri è chiusa.
+@ 73991
+> \tCome, neanche pagando un pedaggio? Dev'essere successo qualcosa di piuttosto grave quaggiù...
+@ 74094
+> \tSe siete amici dei Beffardi, capirete che cosa intendo se vi dico che è una faccenda di famiglia. Riunione al Riposo dei Beffardi.
+@ 74256
+> \tL'Uomo Retto?
+@ 74293
+> \tNon l'avete sentito dalla mia bocca. Io sono solo una sentinella notturna, e pure stupida.
+@ 74397
+> \tCapisco. Chi pensi che sia stato?
+@ 74465
+> \tLo stesso che vi ha messo le mani addosso qualche mese fa. Chiunque sia, doveva avere un complice dentro. L'Uomo Retto è stato avvelenato. Al Riposo lo chiamano lo Strisciante---ancora non si sa bene che cosa speri di ottenere. Non ci sottometteremmo mai a lui, dopo tutto quello che ci ha fatto. Meglio vederlo morto che al comando.
+@ 74839
+> \tAdesso dobbiamo andare, Limm. Grazie dell'aiuto.
+@ 74916
+> \tUn aiuto da poco, ma prego. Salve, signori.
+@ 74997
+> \tAnche a te. Attento che gli uomini dello Strisciante non facciano fuori anche te.
+@ 75112
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Limm
+@ 75404
+> \tFinché non mi arriva la notizia che questo cancello può riaprirsi, nelle fogne non potete entrare. Mi dispiace, Seigneur. Ora, per favore, andatevene.
+@ 75545
+> \tPer il momento non mi interessano tanto le fogne quanto quello che hai tra le {f3:orecchie.} Se posso vorrei farti qualche domanda..., sfruttare il tuo cervello.
+@ 75723
+> \tNon ci vedo niente di male, purché non cerchiate di passare con l'inganno. Che volete sapere?
+@ 76158
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Limm
+@ 76478
+> \tSiete in territorio dei Beffardi. Vi consiglio di girare i tacchi e andarvene prima che sia costretto a farvi parecchio male.
+@ 76610
+> \tTi prego, se potessi solo rispondere a qualche domanda, poi ce ne andremmo.
+@ 76715
+> \tDomande?! L'unica cosa che mi riguarda è ripulire il disastro della tempesta e rimetterci tutti in piedi. Di solito una tempesta ogni tanto non ci dispiace---porta via la puzza, se capite che intendo. Ma questa tempesta ci ha conciati per le feste. L'acqua è entrata dal mare e ha trascinato una ventina di noi nell'oceano, ha distrutto il nostro quartier generale e mandato all'aria il nostro piano per sistemare un problemino locale. E l'avevamo quasi preso...
+@ 77197
+> \tPreso? Chi avevate quasi preso?
+@ 77247
+> \tLo Strisciante, ecco chi, non che vi riguardi. Una volta tolto di mezzo l'Uomo Retto, immagino abbia deciso che era ora di venire a prendersi il premio. Noi avevamo altre idee, naturalmente. Gli avevamo preparato una bella trappolina con l'esca, una di quelle che non poteva rifiutare. L'avremmo fatto scappare di corsa alle Isole del Tramonto o in qualunque altro dei sette inferi da cui è venuto. Purtroppo il tempo non ha collaborato con il nostro pianetto.
+@ 77723
+> \tCi sono maghi tra i vostri Beffardi?
+@ 77778
+> \tNo, almeno nessuno che lo ammetta apertamente. Piuttosto tagliamo la gola a un mago che farlo entrare tra noi, ma a dire la verità negli ultimi mesi ne avremmo accolto volentieri uno. Alcuni degli uomini dello Strisciante sono tipi magici.
+@ 78007
+> \tDavvero? Ce n'è ancora qualcuno quaggiù?
+@ 78065
+> \tChi lo sa? Stiamo ancora frugando tra i nostri morti, figuriamoci se ci preoccupiamo di quali di loro fossero ancora qui. Ampie parti delle fogne sono crollate. Si dice perfino che quando è crollato un pezzo della diga sul mare si sia aperta una nuova scala verso un livello più basso delle fogne.
+@ 78392
+> \tCredo che sia ora di andarcene, Owyn.
+@ 78446
+> \tFa' come ti pare, orecchie a punta, basta che esci dalle fogne prima che qualcuno decida di fare di te un pasticcio di carne.
+@ 78577
+> \tCredimi, non ho nessuna voglia di restare quaggiù. Per quanto mi riguarda sarò felicissimo se non vedrò mai più il sottosuolo di Krondor. Addio, Limm, e buona fortuna.
+@ 78789
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Limm
+@ 79081
+> \tSentite, a meno che non vogliate aiutare a ripulire questo disastro quaggiù, io alzerei i tacchi e me ne andrei. Non sono il tipo che ammazza gente che non conosce per un nonnulla, ma non tutti i nostri fratelli Beffardi sono così ben disposti. Capito? Filate prima di essere fatti a fette.
+@ 79385
+> \tPossiamo almeno farti qualche domanda?
+@ 79448
+> \tMi pare che l'abbiate appena fatto...Che volete sapere?
+@ 79553
+> \tCredo che per ora abbiamo imparato abbastanza.
+@ 79622
+> \tMi stupisce che non vi sia scoppiata la testa, con tutto il sapere che c'avete lassù. Dovete essere proprio un genio...
+@ 79750
+> \tArrive{f3:derci,} Limm. Cerca di non rubare niente che non riesci a portare.
+@ 79863
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Limm
+@ 80035
+> \t@4 fece cenno alla figura dall'altra parte della stanza.\n\tL'uomo venne a raggiungerli. Si fermò davanti a loro, inarcando le sopracciglia con aria interrogativa.
+@ 80196
+> \tChe cosa posso fare per voi oggi?
+@ 80255
+> \tCredo proprio che questa sia la taverna più solitaria che abbia mai visitato. Dove {f1}sono tutti?
+@ 80356
+> \tTutti sono altrove. A parte Rake, me e una manciata di pensionanti arrivati dalla strada, in paese non c'è più stata anima viva dalla Festa.
+@ 80559
+> \tTutti? Perché? Che cosa è successo qui?
+@ 80614
+> \tVerso l'ottava ora di ieri sera, un signore incappucciato è entrato da quella stessa porta e si è seduto. Ha ordinato un pezzo di manzo, una pagnotta e un boccale di birra. Me lo ricordo perché avevo ordinato le stesse cose. Appena finito il pasto è andato dal taverniere e ha buttato sul banco cinquanta sovrane d'oro, si è voltato ed è uscito dalla porta. Prima che la prima di quelle monete smettesse di girare sul banco, il resto della gente nella taverna gli è corsa dietro. Il taverniere non ha nemmeno chiuso la porta col chiavistello.
+@ 81176
+> \tUna specie di affare?
+@ 81215
+> \tMacché. Una specie di dannato rituale locale. Pare che io sia arrivato nel bel mezzo di una cerimonia chiamata Festa dello Straniero. Per tradizione gli anziani del paese si riunivano nella taverna e tiravano a sorte, e quello con il bastoncino più lungo veniva nominato lo Straniero. La prima notte della festa, lo Straniero passa e offre agli abitanti del paese sovrane false---le chiamavano nimptos---e poi gli abitanti se ne vanno a dormire nei campi. Naturalmente io non sapevo che cosa stesse succedendo...
+@ 81758
+> \tE devono restare nei campi?
+@ 81822
+> \tAh, no, no, no. La mattina dopo, lo Straniero eletto deve fare tre volte il giro del villaggio facendo roteare sopra la testa una corda di canapa. Quando ha finito, taglia un pezzo di corda e lo posa sulla strada per far sapere alla gente che può tornare. Così sanno che Killian guarda con favore al loro paese e che non farà morire i loro campi. Se però la corda non viene posata, significa che lei è scontenta, e qualunque abitante tenti di tornare in paese verrà colpito a morte.
+@ 82356
+> \tLo Straniero è stato ucciso da Killian?
+@ 82412
+> \tNo, non da Killian, ma da un uomo chiamato il Collezionista, a cui doveva dei soldi e che non conosceva la tradizione del paese. Ma agli abitanti di Eggley non importava. Hanno voluto vederci comunque un segno di Killian e da allora non sono più tornati: pensano che il posto sia maledetto e non torneranno finché la maledizione non sarà tolta. Si sono trasferiti a Tanneurs, a Hawk's Hollow e alcuni a Malac's Cross. Sono tutti convinti di aver fatto la cosa giusta e mi hanno dato il permesso di fare qui tutto quello che voglio. Per rispetto verso di loro, ho deciso di mantenere il vecchio nome del paese, Eggley.
+@ 83007
+> \tNon so. Mi pare che la gente debba essere piuttosto ottusa per credere a tutto questo.
+@ 83111
+> \tDavvero? Avresti il coraggio di sputare su un santuario di Ishap?
+@ 83198
+> \tNo...ma...credo di capire che cosa intendi.
+@ 83259
+> \tOgnuno ha le sue credenze. Molti in questi villaggi un tempo erano contadini, ed è difficile per loro voltare semplicemente le spalle alla {f1}dea della natura. Hanno bisogno della sua benedizione prima di poter cominciare una nuova vita. Dovresti ricordartelo, prima di giudicare qualcosa come ignoranza. Allora---visto il mio nuovo lavoro di oste di questa taverna, immagino sia mio dovere vedere se vi serve qualcosa. Posso servirvi qualcosa?
+@ 83723
+> \tGrazie dell'ospitalità, Devon. È stata una piacevole pausa dal viaggiare per le strade

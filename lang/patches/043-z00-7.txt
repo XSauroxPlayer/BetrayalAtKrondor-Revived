@@ -1,0 +1,67 @@
+# DIAL_Z00.DDX
+@ 55479
+> \tLa serratura era semplice.\n\t"Come dice il vecchio proverbio, le serrature sono per i bambini e gli sciocchi," disse @. Dopo qualche secondo lanciò in aria i grimaldelli e li riprese al volo. "{f1}Io non sono uno sciocco."
+@ 55687
+> \tLa serratura era semplice.\n\t"Come dice il vecchio proverbio, le serrature sono per i bambini e gli sciocchi," disse @. Dopo qualche secondo fece volteggiare i grimaldelli e li riprese al volo. "{f1}Io non sono uno sciocco."
+@ 56090
+> \tEra strano.\n\t@0 esaminò con cura la serratura. "Questa serratura non avrebbe mai dovuto essere scassinata," disse infine.
+@ 56268
+> \t@ scosse la testa.\n\t"Il fabbro sapeva il fatto suo," disse. "È oltre le mie capacità. Non riesco ad aprirla."
+@ 56845
+> \tI grimaldelli si spezzarono.\n\tImprecando, @ fece sparire ogni traccia del suo tentativo fallito di scassinare la serratura e gettò via gli arnesi da scasso rotti. "Addio a quel paio di grimaldelli!"
+@ 57658
+> \t@ si sentiva debole.\n\tFrugando nello zaino in cerca di un pacchetto di razioni, si accigliò rendendosi conto di aver già finito la sua scorta. "Se non mangio qualcosa presto, crollerò."
+@ 57860
+> \tLo stomaco di @ brontolò.\n\tControllando la borsa in cerca di un pacchetto di razioni, fu sgomento di scoprire che non era l'unico ad avere le provviste agli sgoccioli. "Dobbiamo procurarci del cibo al più presto. Non arriveremo da nessuna parte se siamo troppo deboli per camminare."
+@ 58109
+> \t@ sbadigliò.\n\t"Ci serve riposo," disse, cercando un buon posto per accamparsi. "Se andiamo avanti ancora molto senza dormire, potremmo non riuscire ad affrontare sorprese inattese lungo la strada."
+@ 58297
+> \t@0 cadde in ginocchio.\n\tSopraffatto dalle sue condizioni, non riuscì ad alzarsi da terra, incapace di aiutare mentre qualcun altro cadeva vicino a lui. Un amico? Un nemico? Riusciva a capirlo dal rumore?\n\t"Avremmo dovuto...," sussurrò @4, respirando polvere mentre la vista cominciava a offuscarsi. "Avremmo dovuto essere...più...cauti..."\n\tLa morte arrivò in silenzio...
+@ 58662
+> \tA @ girava la testa.\n\t"Non mi sento bene," ansimò, premendosi una mano sul fianco intriso di sangue. "Le mie ferite potrebbero...essere mortali. Mi servono le cure di un tempio...presto."
+@ 58837
+> \tA @0 girava la testa.\n\t"Non mi sento bene," ansimò, premendosi una mano sul fianco intriso di sangue. "Le mie ferite potrebbero...essere mortali." Voltandosi, vide che @1 era nelle stesse condizioni, con il viso pallido come un cadavere. "Forse dovreste lasciarci. Non facciamo che rallentare tutto."\n\t@2 scosse la testa. "Troveremo un guaritore o un tempio o {f1}qualcosa{f0}. Questa {f3:non} sarà la fine della strada."
+@ 59288
+> \t@ aveva mal di stomaco.\n\tGettò indietro la testa e strinse i denti, cercando di ricacciare la nausea che sentiva salirgli dentro. Con il viso privo di colore, inghiottiva l'aria a grandi boccate, solo per espellerla di nuovo a brevi sbuffi tra le labbra serrate.
+@ 59563
+> \t@ aveva mal di stomaco.\n\tGettò indietro la testa e strinse i denti, cercando di ricacciare la nausea che sentiva salirgli dentro. Con il viso privo di colore, inghiottiva l'aria a grandi boccate, solo per espellerla di nuovo a brevi sbuffi tra le labbra serrate. Lì vicino sentì qualcuno vomitare, ma non ebbe voglia di voltarsi a guardare. Gli bastava sapere di non essere l'unico colpito dalla malattia.
+@ 60005
+> \tNessuno voleva parlarne.\n\tVedendo gli sguardi vitrei negli occhi degli altri e il pallore malsano che ognuno cominciava a mostrare, era più che evidente che erano caduti preda di una peste virulenta. In silenzio, @4 sperò che raggiungessero presto un tempio, prima di morirne tutti.
+@ 60314
+> \t@ bruciava.\n\tLe viscere gli ardevano come carboni accesi nel braciere di un maniscalco, in netto contrasto con l'intorpidimento che sentiva alla bocca e alle labbra. Il veleno diffuso nel suo corpo gli toglieva lentamente le forze, prosciugandolo di tutto tranne della volontà di sopravvivere.
+@ 60595
+> \t@ bruciava.\n\tLe viscere gli ardevano come carboni accesi nel braciere di un maniscalco, in netto contrasto con l'intorpidimento che sentiva alla bocca e alle labbra. Il veleno diffuso nel suo corpo gli toglieva lentamente le forze, prosciugandolo di tutto tranne della volontà di sopravvivere. Vedendo gli sguardi negli occhi dei compagni, capì di non aver subito gli effetti del veleno {f3:da solo...}
+@ 60989
+> \t@ pizzicò le corde del liuto.\n\t"Prima che cominciate, credo che dobbiate sapere che abbiamo esaurito i fondi per gli spettacoli," disse piano il taverniere. "Se suonate qui, sarà solo per vostro divertimento."
+@ 61202
+> \t@ lottava con il liuto.\n\tAppena cominciò a suonare, sentì che più che suonare una canzone stava lottando con una bestia cento volte più grande di lui. Più volte la canzone gli sfuggì, gli scivolò dalle mani solo per cadere in un oscuro abisso di rumore.\n\t"{f1}Fuori, {f1}fuori, {f1}fuori{f0}," lo incalzò il taverniere, strappando il liuto dalle mani di @. "Ringraziate che questa gente non sia di umore peggiore. Lasciate che si calmino e poi potrete tornare, ma solo se tornate per {f1}mangiare{f0}."
+@ 61696
+> \tLa fortuna sorrise.\n\tAnche se incespicava negli accordi di {f1}Questo {f1}Regno {f1}Mio{f0}, la scarsa maestria musicale di @ fu coperta dal baccano degli avventori ubriachi della taverna, che battevano i boccali a tempo di musica.\n\t"È stato...{f3:interessante}{f0}," disse il taverniere. "Non credo di aver mai sentito torturare tanto quella canzone in una sola sera. Siete fortunato che stasera i clienti siano ubriachi. Contro il mio buon senso {f3:pretendono} che vi paghi. Ecco." Tirando fuori @1 monete da una borsa, il taverniere le porse a @.
+@ 62259
+> \t@ suonò.\n\tPerdendosi nel fluire della musica, ogni tanto storpiava una nota o due, ma nel complesso rese giustizia a {f1}Questo {f1}Regno {f1}Mio{f0}, l'unica melodia che conoscesse a memoria.\n\t"Molto bello," disse il taverniere con un sorriso, porgendo @1 a @. "Dovrete suonare di nuovo per noi qualche volta."
+@ 62571
+> \t@ suonò.\n\tLe sue dita scivolavano agili sulla tastiera del liuto passando tra gli accordi di {f1}Questo {f1}Regno {f1}Mio{f0}, e le note lo riempivano e insieme lo guidavano. Piano, cominciò a cantare il ritornello...
+@ 62806
+> {f3:Questo regno mio,}\n{f3:col mio sangue l'ho pagato,}\n{f3:per difenderlo da chi gli si oppone...}
+@ 62923
+> \tQuando infine ebbe finito la melodia, scoprì che il pubblico sedeva in un silenzio sbalordito, con gli sguardi tutti fissi su di lui.\n\t"È stato bellissimo," disse il taverniere. Infilando la mano nella borsa, ne tirò fuori @1 e li posò nella mano di @.
+@ 63185
+> \tQualcosa si mosse.\n\t"Ripensandoci, {f1}non dormiamo qui," sussurrò @4, raccogliendo lo zaino. "Ho la sgradevole sensazione che qualcuno ci osservi. Raccogliete le vostre cose più piano che potete e andiamocene."
+@ 63412
+> \tUn clic sinistro su questa pietra fa scorrere il tempo perché il gruppo possa dormire. Il gruppo si sveglierà quando il tempo raggiungerà la pietra scelta.
+@ 63588
+> \tUn clic sinistro su questo pulsante chiude la schermata dell'accampamento.
+@ 63656
+> \tUn clic sinistro su questo pulsante fa scorrere il tempo perché il gruppo possa dormire. Continueranno a dormire finché ognuno non sarà guarito.
+@ 63822
+> \tUn clic sinistro su questo pulsante ferma lo scorrere del tempo.
+@ 63896
+> \tUn clic sinistro in quest'area mostra le scene del capitolo indicato.
+@ 63992
+> \tUn clic sinistro su questo pulsante chiude la pagina dell'Indice.
+@ 64139
+> \tFiglio del Barone di Land's End, Locklear ha raggiunto grande fama al servizio di Arutha conDoin, Principe di Krondor. Decorato per il suo servizio nelle battaglie di Armengar e Sethanon durante la guerra nota come Grande Insurrezione, è uno dei nobili più onorati alla corte di Krondor e per molti aspetti è considerato un membro non ufficiale della famiglia reale.\n\tNel nono anno del regno di Re Lyam I, Locklear entrò al servizio di una guarnigione settentrionale del Regno per indagare sulle notizie di un conflitto che infuriava nelle Terre del Nord. Poco dopo il suo arrivo, la sua scorta militare fu attaccata da predoni moredhel e Locklear si ritrovò separato dai compagni. In seguito, vedendo qualcuno che fuggiva da un guerriero moredhel, Locklear uccise l'aggressore, solo per scoprire che l'uomo che aveva salvato era a sua volta un moredhel, Gorath del Clan Ardanien.
+@ 65003
+> \tAnche se può legittimamente aspirare al trono moredhel di Sar-Sargoth, Gorath non ha mai desiderato immischiarsi nella politica delle Terre del Nord, ma spesso ha avuto poca scelta. Ha criticato apertamente il comando di Delekhan, un moredhel che si distinse durante la Grande Insurrezione come uno dei generali di Murmandamus e in seguito rivendicò per sé il trono di Sar-Sargoth.\n\tGorath stesso ha avuto un'impressionante carriera militare, e durante la Guerra della Fenditura guidò una delle poche difese moredhel che resistettero con successo all'aggressione tsurani. Mentre respingeva gli invasori, migliaia di moredhel fuggirono dalle loro case nella foresta del Cuorverde verso la salvezza delle Terre del Nord. Solo la fame e la superiorità numerica dei Tsurani costrinsero infine Gorath e la sua tribù degli Ardanien a fuggire oltre le Grandi Montagne del Nord, dai cugini che li aspettavano.
+@ 65900
+> \tIl più delle volte Owyn Beleforte è stato un imbarazzo politico per suo padre, il Conte di Tiburn. Di conseguenza gli è stata concessa una libertà che persino i fratelli maggiori gli invidiano, anche se il padre spera che un giorno metta abbastanza giudizio da diventare un pretendente degno della figlia del Duca di Euper. Molto più astuto di quanto spesso gli si riconosca, Owyn ha un occhio acuto per i dettagli e sa vedere schemi invisibili a chi gli sta intorno.\n\tPer tutta la vita Owyn ha sognato di studiare la magia, e in molte occasioni ha ordito piani elaborati per passare del tempo con maestri delle arti arcane. L'impresa più notevole la compì quando aveva solo quattordici anni ed era in vacanza nella città di Ran. Dopo aver passato l'estate precedente a punzecchiare la servitù sui conti del padre, Owyn scoprì un modo per dirottare una parte delle ricchezze paterne e riuscì a pagarsi un precettore di magia per quasi sette mesi. Alla fine il padre scoprì le sue attività e lo richiamò a casa a Tiburn. Da allora alla servitù dei Beleforte fu ordinato il silenzio assoluto in presenza del signorino Owyn.

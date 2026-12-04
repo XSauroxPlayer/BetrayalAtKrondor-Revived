@@ -1,0 +1,49 @@
+# C52.BOK
+
+@ p0.0
+< {s1}he portcullis creaked.
+> {s1}remando e cigolando, la saracinesca si sollevò.
+
+@ p0.1
+< {s1}An ashen faced soldier trembled as he labored at the monolithic peg wheel, his back arched backwards taut as a bowstring as he hauled the iron gate upwards. With a jerk of his neck, he gasped between clenched teeth for James and his companions to hurry inside.
+> {s1}Un soldato dal volto cinereo tremava mentre faticava all'enorme ruota a pioli, la schiena inarcata all'indietro, tesa come la corda di un arco, per tirare su il cancello di ferro. Con uno scatto del collo, ansimò a denti stretti a James e ai suoi compagni di sbrigarsi a entrare.
+
+@ p0.2
+< {s1}Within, a handful of soldiers hurried to various tasks on the battlements and panicked captains attempted to rally the surviving contingents of the day's fighting.
+> {s1}All'interno, un pugno di soldati correva alle varie mansioni sui bastioni, e capitani in preda al panico cercavano di radunare i reparti sopravvissuti ai combattimenti della giornata.
+
+@ p0.3
+< {s1}"Something's wrong," James muttered, observing the disarray. "What's happened?"
+> {s1}"Qualcosa non va," mormorò James, osservando lo scompiglio. "Che cosa è successo?"
+
+@ p0.4
+< {s1}"Baron Gabot's been murdered, that's what's happened!" a nearby soldier shouted, glancing up from where he worked feverishly at unplugging a keg of oil. "We found a bloody nest of Nighthawks in our midst! They murdered the Baron's staff and three of the captains before we cornered 'em in a storeroom."
+> {s1}"Il Barone Gabot è stato assassinato, ecco cosa è successo!" gridò un soldato lì vicino, alzando lo sguardo dal barile d'olio che cercava febbrilmente di stappare. "Abbiamo trovato un maledetto nido di Falchi Notturni in mezzo a noi! Hanno ucciso lo stato maggiore del Barone e tre capitani prima che li mettessimo all'angolo in un magazzino."
+
+@ p0.5
+< {s1}"Torch those corpses immediately," James ordered. "They might be Black Slayers. Where is Duke Martin?"
+> {s1}"Bruciate subito quei cadaveri," ordinò James. "Potrebbero essere Sicari Neri. Dov'è il Duca Martin?"
+
+@ p0.6
+< {s1}"Don't know. You're the closest thing we have to nobility at the moment. Guess that puts you in command, Seigneur."
+> {s1}"Non lo so. Al momento siete la cosa più vicina a un nobile che abbiamo. Credo che questo vi metta al comando, Seigneur."
+
+@ p0.7
+< {s1}James said nothing as a rumble of thunder split the sky.
+> {s1}James non disse nulla mentre un rombo di tuono squarciava il cielo.
+
+@ p0.8
+< {s1}Half dead soldiers trumped past, their eyes hollowed with exhaustion as they traded places with equally worn men brought from the dining hall-turned-infirmary. Few men still possessed clothing unstained by blood.
+> {s1}Soldati mezzi morti passavano arrancando, gli occhi scavati dalla stanchezza, dandosi il cambio con uomini altrettanto sfiniti portati dalla sala da pranzo trasformata in infermeria. Pochi uomini avevano ancora abiti non macchiati di sangue.
+
+@ p0.9
+< {s1}Dour with the turn of events, James eyed the horizon for any sign of help. In all likelihood, the moredhel would attempt to breach the wall today and there was little he could do about it. Nighthawk treachery had silenced their cannons and too many men had fallen in four days of heavy fighting.{s5}
+> {s1}Cupo per la piega degli eventi, James scrutava l'orizzonte in cerca di un segno di soccorso. Con ogni probabilità i moredhel avrebbero tentato di sfondare le mura quel giorno stesso, e lui poteva farci ben poco. Il tradimento dei Falchi Notturni aveva messo a tacere i loro cannoni e troppi uomini erano caduti in quattro giorni di duri combattimenti.{s5}
+
+@ p0.10
+< {s5}"Attack!"{s1}{s1} a voice screamed in the stillness.{s5}{s5} "Attack! Men on the south face!"{s1}
+> {s5}"All'attacco!"{s1}{s1} gridò una voce nell'immobilità.{s5}{s5} "All'attacco! Uomini sul lato sud!"{s1}
+
+@ p0.11
+< {s1}James cast a fuming curse into the sunrise. He might die, but he would send as many moredhel as he could reach into the halls of the Death Goddess before he would go down...
+> {s1}James lanciò una furiosa maledizione verso l'alba. Poteva anche morire, ma prima di cadere avrebbe mandato nelle sale della Dea della Morte quanti più moredhel avesse potuto raggiungere...

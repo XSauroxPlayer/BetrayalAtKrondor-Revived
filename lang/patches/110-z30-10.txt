@@ -1,0 +1,97 @@
+# DIAL_Z30.DDX
+@ 83834
+> \tRicordatevelo la prossima volta che parlate con qualcuno di Eggley. È ora di mettere in giro qualche {f1}voce {f1}nuova.
+@ 83944
+> \tLo faremo. Arrivederci, Devon.
+@ 84023
+> \tFINE DEL PERCORSO DI DIALOGO : CX_HNM_Devon_Town_UNpopulated
+@ 84155
+> \tDevon sputò.\n\tEvidentemente poco soddisfatto della mano di {f1}pokiir solitario che si era dato, tamburellava le dita sulla gamba.
+@ 84321
+> \tTornati per un'altra notte dell'ospitalità di Devon, eh? Entrate. Mi serve qualcuno da imbrogliare a {f1}pokiir{f0}! Che cosa posso fare per voi?
+@ 84803
+> \tFINE DEL PERCORSO DI DIALOGO : CX_HM_Devon_Town_UNpopulated
+@ 85115
+> \tEntrate e unitevi alla festa! Benvenuti allo Straniero!
+@ 85194
+> \tChe cosa festeggiate?
+@ 85240
+> \tUna nuova vita qui a Eggley! Ricordate che vi ho detto che la notte in cui sono arrivato è successa una cosa molto strana? Tutti gli abitanti sono scomparsi, svaniti senza lasciare traccia. Quando non sono tornati, ho deciso di restare qui a vedere che cosa succedeva, magari prendere in mano la taverna...E che mi venga un colpo se non hanno deciso di tornare tutti!
+@ 85583
+> \tÈ una buona notizia, no?
+@ 85631
+> \tTutto sommato credo di sì, anche se non so che fine farà il mio lavoro in questa taverna. Ancora non ho saputo che ne è stato del taverniere, ma finché sono qui immagino che dovrei comportarmi da taverniere. Che cosa vi porto?
+@ 85919
+> \tCongratulazioni per la rinascita di Eggley, Devon. Spero che tutto vada bene, così potrai tenerti la taverna.
+@ 86050
+> \tIn un modo o nell'altro è stato divertente, quindi non ho rimpianti, comunque vada.
+@ 86150
+> \tMi fa piacere sentirlo. Alla prossima, oste!
+@ 86238
+> \tFINE DEL PERCORSO DI DIALOGO : CX_HNM_Devon_Town_Repopulated
+@ 86370
+> \tDevon sputò.\n\tEvidentemente poco soddisfatto della mano di {f1}pokiir solitario che si era dato, alzò lo sguardo sui nuovi clienti che si accalcavano sulla porta. Vedendo @4, fece un mezzo sorriso svogliato.
+@ 86609
+> \tNon so se questo paese mi piaccia di più ora che la gente sta tornando. Adesso faccio fatica a trovare un minuto per pensare. Immagino sia il prezzo da pagare per i propri sogni. Che cosa vi porto?
+@ 86851
+> \tCredo che ora ce ne andremo. Abbiamo da fare. Vuoi che continuiamo a spargere la voce su Eggley?
+@ 86960
+> \tCredo che per il momento di gente ne abbiamo abbastanza. Sarò contento quando finalmente arriveremo a una via di mezzo tra un paese fantasma e una città.
+@ 87117
+> \tSono sicuro che un giorno il tuo desiderio si avvererà, Devon. Grazie ancora.
+@ 87231
+> \tFINE DEL PERCORSO DI DIALOGO : CX_HM_Devon_Town_Repopulated
+@ 87391
+> \tDovete sapere che non sono molte le cose che mi fanno arrabbiare. Ma, a quanto sento, non sono mai stato arrabbiato fino a questo preciso momento!
+@ 87546
+> \tSe vi ho offeso...
+@ 87597
+> \tOffeso?! Ogni giorno i miei uomini cavalcano fino al confine delle Terre del Nord per trattenere gli osceni cani di Delekhan, ogni giorno gettano la vita nella breccia per comprare un altro giorno di libertà al Regno! Queste cime sono disseminate dei corpi di uomini che hanno dato la vita per quella causa, e voi sputate sulle loro tombe portando un moredhel nel mio castello! Dovrei impiccarvi alle mura del cortile!
+@ 88014
+> \tHa un motivo per essere qui. Il Principe Arutha crede che questo moredhel possa avere informazioni che ci porteranno ai Falchi Notturni.
+@ 88153
+> \tAl diavolo il Principe Arutha! Non ha idea di come siano i moredhel, e il fatto che abbia preso per buona la parola di questo moredhel lo dimostra. Il Seigneur Locklear mi ha raccontato la storia di questo moredhel, e io credo nella sua virtù quanto credo nella forza di Delekhan!
+@ 88439
+> \tBarone, ho un dovere da compiere, e se in nome di quel dovere devo offendere un Barone, così sia! Visto che ho avuto motivo di venire qui, mi servono alcune risposte, e credo sinceramente che aiutarci a vicenda gioverebbe a entrambi. Se scegliete di ostacolarmi, sono sicuro che il Principe Arutha sarà più che felice di informare Re Lyam che uno dei suoi sudditi si ritiene al di sopra della cortesia reale!
+@ 88876
+> \tSeigneur, come barone di confine devo fedeltà a Re Lyam e a lui soltanto! Quello che il Principe Arutha fa o non fa è affar suo. Ma se rispondendo alle vostre domande potrò liberarmi di voi più in fretta, sono a vostra disposizione! Che cosa volete?
+@ 89168
+> \tCredo che sappiamo ciò che siamo venuti a scoprire. Mi farebbe piacere sapere che, se mai ci rivedremo, accoglierete i vostri ospiti reali con un po' più di cortesia.
+@ 89355
+> \tLo terrò in considerazione. Vi prego, trovate da soli l'uscita.
+@ 89438
+> \tMolto bene. Vi ringrazio per la vostra straordinaria {f1}ospitalità{f0}. Ora ce ne andiamo...
+@ 89570
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Baron_Gabot
+@ 89691
+> \tSono lieto di rivedervi. Mi dispiace per il mio comportamento di prima. Poco prima del vostro arrivo ero stato informato che alcuni dei miei uomini erano stati uccisi, e la cosa mi pesava ancora. Vi prego, fatemi sapere in che modo posso esservi d'aiuto...
+@ 89988
+> \tGrazie ancora per l'aiuto, barone. Le vostre risposte ci chiariscono almeno un paio di cose...
+@ 90107
+> \tLieto di essere stato utile. Perdonatemi se non ho il tempo di accompagnarvi alla porta.
+@ 90211
+> \tCertamente. Non credo che sarà troppo difficile trovare la strada...
+@ 90331
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Baron_Gabot
+@ 90480
+> \tSeigneur, vorrei parlare con voi, ma la presenza del moredhel non mi mette del tutto a mio agio. Potrebbe uscire dalla stanza?
+@ 90640
+> \tAspetterò nell'anticamera.
+@ 90698
+> \tCi vorrà solo qualche momento.\n\tJames, che cosa sai dei progetti sperimentali che portiamo avanti qui a Northwarden?
+@ 90852
+> \tMolto poco. Credo che il Principe abbia accennato al fatto che avete scoperto una polvere esplosiva simile alla nafta, ma oltre a questo non so molto.
+@ 91009
+> \tLa nostra polvere è simile alla nafta, sì, ma molto più potente. Con una dose che riempirebbe appena la mia mano possiamo far piovere palle di ferro da duecento libbre sulle forze nemiche. Distruggerebbe qualunque cosa colpisca. Purtroppo a una squadra di dieci uomini serve mezz'ora per ricaricare l'arma, e per ora la sua precisione non è tale che vorrei farci affidamento in battaglia. Fra molti anni potrebbe diventare un'arma di potenza mostruosa, ma prima dovremo imparare a padroneggiarla.
+@ 91513
+> \tSarà un grande contributo all'arsenale del Regno.
+@ 91591
+> \tSì, e sarebbe un contributo ancora più grande per Delekhan. Quello che non ti ho detto è che negli ultimi sei mesi sono stati rubati trenta maiali di Northwarden.
+@ 91778
+> \tMaiali?...Non capisco, che cosa c'entrano dei maiali scomparsi?
+@ 91873
+> \tL'urina di maiale è un componente principale nella formula della polvere, e i nostri suini non sopravvivono al freddo delle Terre del Nord. Se qualcuno nel castello ha passato loro la formula, potrebbero benissimo cercare di accumulare scorte per i loro esperimenti.
+@ 92511
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Baron_Gabot
+@ 92632
+> \tChe cosa posso fare per te, James?

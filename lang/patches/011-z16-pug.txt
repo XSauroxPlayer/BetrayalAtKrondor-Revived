@@ -1,0 +1,141 @@
+# DIAL_Z16.DDX
+@ 22333
+> #Pug#\n\tScusami. Forse hai ragione, sono solo molto preoccupato.
+@ 22427
+> #Pug#\n\tMi ritrovo {f1}ossessionato da questa tempesta. Per tutta la settimana l'ho sentita crescere sul Mare Amaro, e intanto ho sospettato che ci fosse dietro più di quanto si possa percepire a prima vista. Non sembra naturale. Ne hai mai vista una simile?
+@ 22682
+> #Makala#\n\tNe ho vista una pari per distruzione. Se ricordo bene, tu hai provocato ben più scompiglio a Tsuranuanni quando hai interrotto i Giochi Imperiali del mio Imperatore. Diversi isolati distrutti, innumerevoli vite perdute, il Signore della Guerra caduto in disonore...
+@ 22942
+> #Pug#\n\tAvevo la {f3:sensazione} che non avessi evocato una porta della fenditura per rimproverarmi la mia distrazione. Di che si tratta, Makala?
+@ 23086
+> #Makala#\n\tDella tua lealtà, Pug. Pur dichiarandoti leale all'Impero, vivi sotto l'influenza di un Re di Midkemia e hai preso in moglie una montanara thuril. Il tuo giudizio è sospetto!
+@ 23299
+> #Pug#\n\tDal giorno in cui ho lasciato l'Impero, il mio giudizio e la mia lealtà hanno smesso di riguardare l'Assemblea dei Maghi. Faccio ciò che ritengo meglio per tutti.
+@ 23485
+> #Makala#\n\tCapisco. Allora ogni atto è giustificabile a quello scopo?
+@ 23563
+> #Pug#\n\tSe serve il bene comune, sì.
+@ 23624
+> #Makala#\n\tAnche se viola i diritti di un individuo?
+@ 23697
+> #Pug#\n\tChe cosa vuoi che ti dica, Makala?! Mi conduci come se fossi una delle tue vacche needra, ma non sono in vena di giochi. Di' che cosa vuoi.
+@ 23865
+> #Makala#\n\tMolto bene...Tua figlia Gamina è sbocciata in una giovane donna straordinaria. È bella, garbata, ed è un onore per la tua casata. Purtroppo è anche una ragazza con poteri straordinari.
+@ 24085
+> #Pug#\n\tIl mio giudizio sul talento magico di una persona non dipende dal suo sesso, Makala, e mi rifiuto di uccidere mia figlia per compiacere un precetto barbaro dell'Assemblea! Non ha alcuna autorità su Midkemia!
+@ 24309
+> #Makala#\n\tIn questo caso credo che sceglieranno di ignorare la geografia. In questo momento l'Assemblea è in difficoltà--- circondata da antitradizionalisti che abbracciano i vostri valori di Midkemia, guidati in gran parte da Mara degli Acoma.
+@ 24564
+> #Makala#\n\tBenché anch'io diffidi degli abomini femminili, non desidero vedere morta tua figlia. Ho agito per conto tuo e l'ho mandata in esilio, finché non potremo accordarci sul suo destino...
+@ 24796
+> #Pug#\n\t{e3:Perché non mi hai consultato? Dove l'hai mandata?!}
+@ 24927
+> #Makala#\n\tCercala, se vuoi, ma ti servirà a poco. Altre tue interferenze faranno probabilmente sì che l'Assemblea esegua il suo ordine di morte. Ma non potranno ucciderla, se non riusciranno a trovarla. Ti converrebbe lasciarla stare.
+@ 25220
+> #Pug#\n\tNon mi accontenterò di restare qui seduto mentre l'Assemblea mercanteggia sul valore della vita di mia figlia! La troverò, e tu di' ai tuoi confratelli di aspettarsi una mia visita!
+@ 25419
+> #Makala#\n\tPrendi una strada pericolosa, ma sta a te sceglierla. Addio, dunque, Pug...
+@ 25526
+> #Makala#\n\tUna tua aperta ribellione, tu che sei il nostro membro più illustre, potrebbe indebolire la nostra posizione nell'Impero, e questo non possiamo permettercelo! Saremmo costretti a farti obbedire pubblicamente.
+@ 25735
+> #Makala#\n\tL'amore per tua figlia ti ha portato a venir meno gravemente ai tuoi doveri! {f3:Perché l'hai lasciata vivere?}
+@ 25881
+> #Gorath#\n\tForse non siamo i più forti né i più veloci, Tomas, ma siamo capaci e siamo qui. Manda noi da lui.
+@ 26009
+> #Tomas#\n\tNon ho molta scelta. Tu, Gorath, sarai il mio emissario. Che le benedizioni di Elvandar vi accompagnino...e dite a Pug che mi dispiace.
+@ 26171
+> #Gorath#\nLo faremo.
+@ 26209
+> #Arutha#\n\tCollabora ora, moredhel, e ti prometto che vivrai abbastanza da vedere i tuoi figli diventare adulti. Sfidami e farò dei tuoi occhi perline per una collana e della tua virilità un calamaio!
+@ 26408
+> #Moredhel#\n\tLa mia morte non avrà importanza...
+@ 26471
+> #Arutha#\n\tSe pensi che ti tortureremo fino alla morte, ti consiglio di riflettere sul mio umore. Per quanto sia ansioso di avere risposte, ti terrò a urlare al di qua della morte per un mese o un anno, finché non sarò ben sicuro di aver sentito tutto quello che hai da dire!
+@ 26761
+> #Moredhel#\n\tUn giorno, un mese, avete già perso! Inchiodate le mie viscere allo stipite della porta, date...il mio cervello ai vostri cani, non importa! Anche se agite adesso, sarà troppo tardi!
+@ 26958
+> #Arutha#\n\tCon questi capricci otterrai solo dolore! Istruiscilo, torturatore!
+@ 27052
+> #Moredhel#\n\tVoi...non...ascoltate!
+@ 27106
+> #Moredhel#\n\tConosciamo...il segreto di Se-thanon! Lo libereremo!
+@ 27191
+> #Arutha#\n\tQuale segreto? Perché Sethanon?
+@ 27250
+> #Moredhel#\n\tDieci anni fa abbiamo attaccato...con Murmandamus..voi lo avete catturato, imprigionato...
+@ 27359
+> #Arutha#\n\tStolto illuso, abbiamo ucciso Murmandamus a Sethanon e abbiamo bruciato le sue ossa per farne potassa! Là non c'è niente che Delekhan possa trovare!
+@ 27514
+> #Moredhel#\n\tMenzogne...abbiamo spiato...Che altro potreste...sorvegliare con tanta cura?
+@ 27609
+> #Arutha#\n\tCome pensa di superare la nostra guarnigione a Highcastle! Non ha abbastanza uomini!
+@ 27723
+> #Arutha#\nRispondimi!
+@ 27762
+> #Moredhel#\n\tLa macchina...della fenditura! I Sei hanno una macchina...Può portarli da un luogo all'altro...come una porta tra grandi distanze...Mentre le vostre truppe moriranno a Sethanon...noi passeremo attraverso la macchina!
+@ 27983
+> #Moredhel#\n\tAttraverseremo il Dimwood e saremo dentro Sethanon una settimana prima che possiate raggiungerci! Le vostre truppe saranno sfinite! La giornata sarà nostra!
+@ 28151
+> #Arutha#\n\tUna macchina della fenditura dentro il Dimwood! Quel bastardo di mago tsurani se la intende con Delekhan!
+@ 28280
+> #Arutha#\n\tTorturatore, di' ai Seigneur James e Locklear di cavalcare fino al Dimwood. Devono trovare e distruggere quella macchina della fenditura mentre io corro a Highcastle a deviare di nuovo le nostre forze! Il tempo stringe!
+@ 28505
+> \tUn grido furioso d'aria artigliò James e Locklear come la zampa di una bestia invisibile, strattonandoli come per ingoiarli interi nelle fauci nere e insaziabili della macchina della fenditura che crollava. Disperati gridarono a Patrus di aggrapparsi a qualcosa, ma per lui era troppo tardi...
+@ 28811
+> #Patrus#\nState indietro! State indietro!
+@ 28861
+> #Locklear#\nTessitori di incantesimi!
+@ 28905
+> #Patrus#\n\tAAARGHHH!!!
+@ 28945
+> #Pug#\n\tÈ viva. Makala ha molte benedizioni da contare.
+@ 29018
+> #Pug#\n\tGorath, vedi se puoi fare qualcosa per la gabbia...
+@ 29098
+> #Gorath#\n\tCopritevi la testa e state indietro!
+@ 29159
+> #Pug#\n\tFermate le spade, Seigneur. Credo che nel Regno sia ancora considerato scortese infilzare gli amici.
+@ 29291
+> #James#\n\tDuca Pug! Non sono mai stato tanto sollevato di vedere un volto amico. Ci aspettavamo maghi moredhel...
+@ 29428
+> #Pug#\n\tMaghi tsurani, James, o meglio maghi addestrati da un Tsurani. Nessuno stregone moredhel sarebbe in grado di costruire una macchina della fenditura, né rischierebbe una battaglia con così poche probabilità di successo.
+@ 29661
+> #Pug#\n\tVorrei ancora sapere come abbia fatto esattamente Delekhan a mettersi in contatto con Makala. Speravo che i moredhel diffidassero di un altro attacco simile dopo la sconfitta di Murmandamus dieci anni fa.
+@ 29903
+> #James#\n\tIl Principe Arutha ha detto che sperano di trovare Murmandamus e liberarlo. I moredhel sono convinti che lo abbiamo tenuto prigioniero per tutti questi lunghi anni.
+@ 30074
+> #Pug#\n\tCosì mi ha detto Gorath. Senza dubbio Makala ha sfruttato quella convinzione a proprio vantaggio. Almeno questo spiega un dettaglio. I moredhel non ci hanno mai perdonato quella sconfitta.
+@ 30267
+> #James#\n\tMa perché Makala fa tutto questo? Ovviamente non lo fa per salvare un capo moredhel morto.
+@ 30393
+> #Pug#\n\tPer ora credo di saperlo, ma preferisco non dirlo finché non avrò esaminato meglio una cosa. Quest'ultimo problema dovrò risolverlo io, con un po' di aiuto da Gorath e Owyn.
+@ 30615
+> #Pug#\n\tDa qui credo che potremo teletrasportarci nelle caverne sotto Sethanon. È là che si trova il nostro obiettivo.
+@ 30754
+> #James#\n\tE Locklear e io?
+@ 30811
+> #Pug#\n\tQuando il Principe Arutha arriverà con i rinforzi, assicurategli da parte mia che non dovrà affrontare nulla di magico da parte dei moredhel. Se Makala ha davvero degli aiutanti, il Principe non li interesserà.
+@ 31042
+> #Pug#\nAspetteranno {f1}me{f0}.
+@ 31098
+> \tPer nulla contento all'idea di essere in svantaggio contro un avversario magico senza Patrus, James si fece forza mentre afferrava l'arma...
+@ 31271
+> #Pug#\n\tSperavo di più da te, Makala. Quando venisti da noi anni fa dall'Assemblea, sentii il tuo cuore pieno di oscuri calcoli, ma credevo che con noi saresti diventato più mite.
+@ 31523
+> #Makala#\n\tNoi Tsurani siamo ovviamente privi di quella qualità...
+@ 31623
+> #Pug#\n\tRisparmia le tue chiacchiere per l'Assemblea! Hai ricambiato la mia amicizia con freddo disprezzo, hai trattato mia figlia come un lupo la sua preda e hai sfidato il mio divieto di visitare Sethanon. Tra noi ora non c'è altro che il rispetto dovuto tra praticanti. Perché l'Assemblea dei Maghi ha ritenuto opportuno immischiarsi negli affari di Midkemia?
+@ 32019
+> #Makala#\n\tNel suo insieme, l'Assemblea non è riuscita a trovare un accordo su questa questione; esita a impicciarsi di faccende che potrebbero suscitare la tua ira. Occupata d'altra parte da un piccolo problema riguardante la Casata Acoma, ha deciso che chi riteneva necessaria questa indagine poteva condurla di propria iniziativa. Io mi sono assunto quella responsabilità.
+@ 32395
+> #Pug#\n\tStarei attento a caricarmi sulle spalle un tale peso. Potrebbe ancora schiacciarti.
+@ 32523
+> #Makala#\n\tDieci anni fa hai combattuto una battaglia per sbarrare ai Valheru l'ingresso nel tuo mondo, una battaglia per cui hai chiesto il servizio di diverse compagnie di fanti tsurani. Così la battaglia è diventata una questione di interesse imperiale ed è caduta sotto la giurisdizione dell'Assemblea. Tu però hai ostacolato ogni nostro sforzo di raccogliere informazioni su quella battaglia e hai proibito le nostre indagini su Sethanon. Molti figli di grandi casate sono caduti, ma i loro corpi non sono mai stati recuperati per i riti dovuti...
+@ 33076
+> #Pug#\n\tI tuoi tentativi di eludere sono pessimi, Makala! L'Assemblea non si è mai occupata delle anime dei morti, e non credo che pratichi una pietà appena scoperta. Volevi sapere come ho sconfitto i Valheru.
+@ 33344
+> #Makala#\n\tCerto. Come potremmo non volerlo? I Valheru erano una razza di malvagità indicibile e di potere spaventoso, che un tempo quasi distrusse il nostro mondo. Benché i miei confratelli ti portino il massimo rispetto, Pug, non saresti in grado di respingere da solo un potere così mostruoso. A giudicare dalle numerose difese che circondavano questa città abbandonata, abbiamo dedotto l'unica soluzione possibile. Hai nascosto un oggetto di potere nelle caverne qui sotto.
+@ 33801
+> #Pug#\n\tNon posso biasimare i tuoi timori, ma i tuoi metodi sono stati spregevoli.\n\tLa Pietra della Vita fu creata nei giorni più bui della Furia del Dio Folle, una guerra in cui i Valheru cercarono di distruggere gli dei di Midkemia. Con essa credevano di poter conquistare ogni angolo dell'universo, e con ogni probabilità ci sarebbero riusciti. Deve restare chiusa qui per l'eternità, e la sua esistenza deve morire con quei pochi di noi che l'hanno vista. Non parlerai a nessuno dell'Assemblea di ciò che hai trovato qui, o dovrai risponderne a {f1}me{f0}.
+@ 34388
+> #Makala#\n\tIn coscienza non posso mantenere un tale segreto. E se un'arma simile fosse usata contro l'Impero? Non potrebbe devastare tutti i suoi figli? Non possiamo semplicemente seppellire un'arma del genere. Deve essere distrutta per il bene di tutte le future generazioni dell'Impero {f1}e del Regno.

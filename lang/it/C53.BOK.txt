@@ -1,0 +1,17 @@
+# C53.BOK
+
+@ p0.0
+< {s1}he moredhel thrashed.
+> {s1}ra spasmi e convulsioni, il moredhel si dibatteva.
+
+@ p0.1
+< {s1}As life dimmed in his horrified eyes he toppled backwards into a wooden balustrade. With an ear splitting shriek the railing sundered into flying splinters, tumbled after his flailing feet as he disappeared into nothingness.
+> {s1}Mentre la vita gli si spegneva negli occhi inorriditi, crollò all'indietro contro una balaustra di legno. Con uno schianto assordante la ringhiera esplose in schegge e lo seguì mentre spariva nel nulla.
+
+@ p0.2
+< {s1}Almost too dazed to breathe, James bolted to the wall to sight his fallen opponent. A crumpled heap of armor lay far below, splashed in gore and a spreading stain of red. Close by, a grim looking figure lowered his crossbow and tilted up his shaggy dark head to favor the Seigneur with a rare smile.{s5}
+> {s1}Quasi senza fiato, James corse al muro a cercare con lo sguardo l'avversario caduto. Molto più in basso giaceva un mucchio accartocciato di armatura, in una pozza rossa che si allargava. Lì vicino, una figura cupa abbassò la balestra e alzò la testa scura e arruffata per rivolgere al Seigneur un raro sorriso.{s5}
+
+@ p0.3
+< {s5}Arutha!{s1}
+> {s5}Arutha!{s1}

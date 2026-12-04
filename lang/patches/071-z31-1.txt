@@ -1,0 +1,61 @@
+# DIAL_Z31.DDX
+@ 2015
+> \tL'oste li accolse alla porta.\n\tGuidandoli dentro verso un gruppo di tavoli, tirò fuori un fascio di fogli su cui erano scritti a inchiostro i nomi di varie pietanze e bevande, sotto il nome della taverna, {f1}Il {f1}Gatto {f1}Verde{f0}.\n\t"Niente male, eh?" disse l'oste con evidente ammirazione. "Ho sentito che diventerà di moda in tutte le taverne e le locande. Credo che la parola sia {f1}menù{f0}. Purtroppo per un po' non ci sarà niente sopra. Allora, signori, vi porto qualcosa da mangiare?"
+@ 2564
+> \t"Tanto oggi non c'è granché di buono da mangiare," sorrise l'oste. "Buona giornata, allora."
+@ 2679
+> \t"Pagamento anticipato, se non vi dispiace," disse, strofinando le dita.
+@ 2831
+> \t@4 bussò alla porta della casetta di legno, poi attese paziente che qualcuno rispondesse. Dopo parecchi secondi comparve una donna che li fece entrare. "Non ho tempo per chiacchierare, signori, a meno che non sia davvero importante. Devo finire di preparare dei funghi che ho raccolto per il bottegaio di Kege. Ieri per poco non è rimasto senza ricostituenti curativi, e sapete come si dice: 'Puoi uccidermi ma non puoi mangiarmi'."\n\t"Strano modo di dire," disse @0. "Che cosa significa?"\n\t"A dire il vero, non lo so," rispose la donna, illuminandosi in un gran sorriso. "Era una cosa che diceva il Barone Kevin. Non ci ho mai capito niente. Ora, se volete scusarmi, devo proprio scappare."
+@ 3637
+> \t@4 tempestò di colpi la porta.\n\tNessuno rispose.\n\tRassegnato al fatto che l'ubriaco non l'avrebbe affrontato in un combattimento leale, alzò le spalle e voltò le spalle alla porta. "Non credo che aprirà adesso," disse, toccandosi un punto dolente sulla testa. "Andiamo avanti."
+@ 3930
+> \tLa porta si spalancò.\n\tCon gli occhi cisposi e puzzando d'alcol, un uomo sulla quarantina li guardò con un ghigno. "Be', che volete?" gridò. "Sputate il rospo!"\n\t"Speravamo che poteste darci delle indicazioni."\n\t"Indicazioni?! Indicazioni?!" Gli occhi dell'uomo fiammeggiarono mentre afferrava una bottiglia di vino dal pavimento. "Ve le do io le indicazioni!"\n\tPrima che @4 potesse reagire, sentì l'urto della bottiglia di vino contro il cranio...
+@ 4502
+> \t@4 bussò sul vetro della finestra.\n\t"Non risponde," disse.
+@ 4595
+> \t@4 bussò alla porta della casetta e dopo parecchi minuti una donna arrabbiata comparve alla finestra e cominciò a urlare contro di loro...
+@ 4792
+> \tTenetevi le vostre maledette sovrane! Ho deciso: non me ne vado.
+@ 4872
+> \tPerché dovremmo volere che ve ne andiate?
+@ 4925
+> \tMi rifiuto, avete capito, MI RIFIUTO! Ora andatevene!
+@ 5020
+> \t@4 sorrise.\n\t"Lucan ha chiuso la porta a chiave," disse. "Non posso dargli torto."
+@ 5147
+> \tAccanto alla porta era appeso un cartello.\n\t"Pare che Lucan sia via per un po'," lesse @0. "Questo biglietto promette che tornerà molto presto."
+@ 5293
+> \tUn uomo li invitò a entrare.\n\t"Entrate. Mi chiamo Lucan," si presentò, dando pacche sulla schiena agli ospiti. "Piacere di conoscervi. È da un po' che non ricevo visite. Sapete, quassù ci si sente un po' soli, e i ragazzi non scendono spesso. Avete figli? Sono una meraviglia, non trovate? E..."\n\t@4 afferrò il polso di Lucan e glielo torse con violenza, facendo cadere una sovrana lucente dalle dita doloranti dell'uomo. Tutti guardarono in un silenzio sbalordito l'oro che tintinnava sul pavimento.\n\t"Per poco non sentivo che me la sfilavi dal borsellino," disse @4. "Non sei un cattivo ladro, ma non abbastanza bravo."\n\t"Non uccidetemi," supplicò Lucan. "Vi prego. Non ho niente da darvi, ma farò qualunque cosa. Io...io vi insegnerò!"\n\t"Tu che cosa?" farfugliò @5.\n\t"Vi insegnerò, sì, ecco!" disse Lucan, illuminandosi. "Risparmiatemi la vita e...e vi insegnerò tutto quello che so sulle serrature! Tutto! Che ne dite?"
+@ 6272
+> \t@4 inarcò un sopracciglio.\n\t"D'accordo, Lucan," disse. "Puoi insegnarci, ma se usciamo di qui con meno di quello che avevamo entrando..."\n\t"No, no, no. Avete la mia parola. Sedetevi qui e torno subito. Vado a prendere le mie serrature per esercitarmi e torno subito."\n\t"Bel tentativo, ma no. Tu resti qui." @4 spinse Lucan a sedere. "Di' solo a @5 dove sono le tue serrature per esercitarti e andrà a prenderle lui. Poi cominceremo le lezioni..."\n\tRassegnato al fatto che non sarebbe riuscito a scappare, Lucan spiegò e dimostrò per buona parte della giornata prima di mettere da parte le sue serrature.\n\t"Ecco," borbottò, asciugandosi il sudore dalla fronte. "È tutto quello che so."\n\t"Può bastare," disse @4. "Credo che ora ci rimetteremo in cammino. E Lucan, per la tua salute, ti suggerirei di lasciar perdere il mestiere di ladro."
+@ 7156
+> \tLucan sudava.\n\tFissando il ladro con disprezzo, @4 si accigliò. "Ora ce ne andiamo. Ti suggerirei di sparire da queste parti. Sono certo che le autorità del posto saranno molto interessate ai tuoi programmi d'istruzione."
+@ 7420
+> \tNessuno rispose alla porta.\n\t@4 alzò le spalle. "Pare che non sia dell'umore di parlare ancora dei rotoli. Chissà che cos'era tutta quella storia del segno."
+@ 7608
+> \tLa porta si aprì di un dito.\n\t"Le mani," ordinò una voce.\n\t"Prego? Che cosa avete detto?" chiese @4.\n\t"Mostratemi le MANI," ripeté la voce dal buio. "Palmi in su, pollice in fuori. E niente movimenti bruschi."\n\tVagamente divertito, @4 obbedì e fece come gli era stato chiesto, tendendo entrambe le mani perché lo sconosciuto le esaminasse. A un comando girò le mani, aspettando di nuovo il giudizio della voce nella casa.\n\t"Passate," sentenziò infine la voce nella casa, ma non sembrava sollevata. "Va bene, allora ascoltate bene e non fate domande."\n\t"Che cos'era tutta quella storia delle mani?"\n\t"Ho detto niente domande," sbottò la voce. "Basti dire che so di potervi affidare ciò che devo dirvi perché non portate il segno. Tenete gli occhi aperti per i rotoli o per chiunque porti dei rotoli. Leggeteli con attenzione. Potrebbero salvarvi la vita. State attenti."\n\t"Rotoli?" chiese @4. "Perché? Che cosa c'è su questi rotoli? Ha qualcosa a che..."\n\tLa porta si chiuse di colpo.
+@ 8666
+> \t@4 spinse la porta.\n\t"Sembra una taverna abbandonata," disse @5, guardandosi intorno. "Forse i vecchi proprietari si sono lasciati dietro qualcosa che possiamo usare."
+@ 8879
+> \tMichele li fece entrare.\n\tLa casa era piccola ma ben arredata, con mobili di gusto davvero raffinato per una che sembrava una semplice popolana.\n\t"Avete bisogno dei miei servigi," affermò. "Siete malati."\n\t@4 si agitò sulla sedia. "Sembrate molto sicura di voi..."\n\t"Avete i segni. Posso guarirvi, ma voglio essere pagata. 25 sovrane. Pagherete?"
+@ 9273
+> \t@4 scosse la testa.\n\t"Per ora credo che ce la caveremo da soli," disse @4 ringraziando la padrona di casa. "Siete stata molto gentile."
+@ 9442
+> \t@4 rovesciò il borsellino vuoto.\n\t"Pare che non possiamo pagare," disse.\n\t"Allora pare che morirete," rispose lei. "Dopo che la febbre vi avrà preso la mente, naturalmente. Addio, viandanti. Mi dispiace per voi."
+@ 9647
+> \tAvvenne lo scambio.\n\t"Molto bene," disse lei, prendendo il denaro da @4. "Sdraiatevi un momento e farò il mio lavoro."\n\tStappando una fialetta di liquido trasparente, la passò sotto il naso dei pazienti e poi diede a ciascuno un colpetto sulla testa. "Siete tutti guariti. Ora potete andare."
+@ 9982
+> \tAccanto alla porta era appeso un cartello: chiuso.\n\t"Pare che al momento non abbiano molta voglia di fare affari," disse @0.
+@ 10137
+> \tL'abitante della casa era loquace.\n\tAttento a non rivelare dettagli sul loro viaggio, @4 portò la conversazione sugli abitanti del paese. "Qui sono tutte brave persone, tutte tranne Michele la Guaritrice. Spero che non abbiate intenzione di andare da lei."\n\t"Perché?" chiese @4.\n\t"È una serpe," disse. "Mi ha detto che sarei morto, ma sapete una cosa? Sono guarito. Oh, sono stato malissimo per tre o quattro giorni e pensavo di morire, ma no, ne sono uscito vivo. Ve lo dico io, credo che lei e Orno il Pallido abbiano una specie di accordo. Lui attacca alla gente una specie di contagio e poi lei le somministra una specie di medicina fasulla. È una vergogna."
+@ 10866
+> \tEntrarono in un'allegra sala comune.\n\tCome spuntato dalle assi del pavimento, un uomo di mezza età comparve sul posto e li accompagnò a un tavolo accanto a un camino scoppiettante.\n\t"Geoffrey, il padrone di questa taverna," disse con un sorriso piacevole. "Posso tentarvi con qualcosa da mangiare, oggi?"
+@ 11186
+> \tL'oste alzò le spalle.\n\tUnendosi a loro al tavolo, si scambiarono barzellette per buona parte di un'ora prima che cominciassero ad arrivare altri clienti.\n\t"...e dentro c'erano quattro galline!" concluse Geoffrey con una risata fragorosa. Battendo la mano sul tavolo, si alzò e si avviò verso la porta. "Non voglio essere inospitale, ma ho clienti paganti e pochi tavoli, quindi se non vi dispiace..."\n\t"Certamente," disse @4 sorridendo. "Tanto dobbiamo andare."
+@ 11664
+> \tL'oste sorrise.\n\t"Splendido!" disse. "Che cosa desiderate?"
+@ 11812
+> \tUn uomo uscì barcollando.\n\t"Sono Murray...il becchino del paese...Chi è che ha tirato le cuoia?" chiese, poi si corresse: "Io...voglio dire...chi è passato all'altro mondo?"\n\t"Non sembrate credere alla vita dopo la morte."\n\t"L'unica cosa vivace nei cimiteri è merito dei vivi," disse ridacchiando. "Proprio il mese scorso parlavo con il becchino che si occupa del camposanto di LaMut. Mi ha detto che qualcuno è entrato nel suo cimitero e ha scavato una tomba nuova! Non ha idea di chi ci sia sotto la lapide."\n\t"Perché non va a scavare e a vedere?" chiese @4.\n\tSi batté un dito sulla tempia. "Ha paura che uno spettro lo acchiappi. Fandonie soprannaturali, se volete il mio parere. Ciò che è morto resta morto. Non ho mai visto un fantasma in vita mia. Arrivederci, signori."
+@ 12543
+> \tNessuno rispose alla porta.\n\t"Probabilmente è svenuto là dentro," disse @4, ricordando le condizioni dell'uomo. "Lasciamolo dormire."

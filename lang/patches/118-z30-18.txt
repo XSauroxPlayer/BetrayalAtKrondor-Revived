@@ -1,0 +1,121 @@
+# DIAL_Z30.DDX
+@ 165325
+> \tSuo figlio Moraeulf gli ha fatto sapere che date asilo a dei traditori e intende mandare i suoi aiutanti a {f3:occuparsi} di voi. Sono venuto e non ho trovato nessun traditore, ma trattenetemi e vi garantisco che vi piomberà addosso...
+@ 165557
+> \tE perché dovrei crederti? Ha chiesto la tua {f3:testa.}
+@ 165637
+> \tVoci. Ho anche sentito dire che Murmandamus dorme ancora a Sar-Sargoth, ma fate come volete---se vi piace correre rischi.
+@ 165772
+> \tBah! Andatevene, allora. Non mi servite a niente, né l'uno né l'altro! State lontani da queste grotte.
+@ 165879
+> \tVi lasceremo condurre i vostri affari indisturbato.
+@ 166167
+> \tVe l'ho già detto, non voglio più vederti da queste parti, moredhel.
+@ 166260
+> \tErrore mio, Venutrier. Vi lasceremo condurre i vostri affari indisturbato.
+@ 166433
+> \tChe piacere rivederti, James.
+@ 166499
+> \tIl piacere è più mio, mia signora. Pug è qui?
+@ 166572
+> \tL'hai appena mancato. Lui e Makala sono andati a parlare di magia da qualche parte e, se conosco mio marito, vuol dire che non lo vedrò per qualche giorno. Anche in vacanza, pare che non riesca a staccare la mente dall'arte per molto.
+@ 166811
+> \tPer molti versi, lui e il Principe si somigliano parecchio. E Arutha dov'è?
+@ 166903
+> \tFuori con i gemelli e la Principessa Anita. Pare che oggi la tua famosa fortuna sia agli sgoccioli.
+@ 167014
+> \tTutt'altro, visto che ho ancora la tua compagnia. Se posso avere un momento...
+@ 167111
+> \tTutto il tempo che ti serve. Che cosa posso fare per te?
+@ 167238
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Katala
+@ 167354
+> \tForse le capacità di Pug mi stanno contagiando. Dopo il nostro ultimo incontro ho avuto una---una sensazione, immagino si possa chiamare così, che saresti tornato abbastanza presto. Che cosa posso fare per te?
+@ 167612
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Katala
+@ 167756
+> \tJames!
+@ 167793
+> \tIl Seigneur James al tuo servizio, Signora. Mi dispiace se ti ho interrotta...
+@ 167891
+> \tNo, no. Anzi, sono molto contenta che tu sia qui, James. A palazzo le cose sono diventate molto strane. Il Principe Arutha non tiene udienza da settimane e Pug si chiude dentro con Makala e nostra figlia Gamina a discutere di chissà che cosa.
+@ 168164
+> \tE ti senti esclusa dalla cerchia, è così?
+@ 168233
+> \tImmagino di essere stata privilegiata---perfino viziata---in passato, perché mi confidava tutto ciò che pensava. Mi ha mostrato cose che non avrei mai potuto immaginare, eppure ora mi nasconde qualcosa. In un certo senso sono quasi portata a pensare che qualcosa lo spaventi.
+@ 168550
+> \tSpaventare Pug? Dei, non mi piace per niente! Posso parlargli?
+@ 168645
+> \tVorrei che potessi, ma è andato alla nostra Accademia di Stardock. Non so quando conti di tornare. Come se non bastasse, quando sono andata dal Principe Arutha mi ha fatto sapere che non poteva parlarmi perché era occupato con affari di stato. Non è affatto da lui.
+@ 168934
+> \tNo, non lo è, ma ho qualche sospetto su che cosa possa significare tutto questo. Prima però ci sono alcune cose che devo sapere...
+@ 169074
+> \tSono al tuo servizio.
+@ 169174
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Katala
+@ 169290
+> \tQui non è cambiato niente in meglio, ma per fortuna la situazione non è peggiorata. Che piacere rivederti, Seigneur.
+@ 169469
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Katala
+@ 169574
+> \t...la torre di meditazione era uno dei primi posti dove pensavo di cercare. Ci sono andata appena ho scoperto che quella mattina né lui né mia figlia si erano presentati a colazione. Lì ho trovato il messaggio che aveva bruciato nel muro.
+@ 169837
+> \tIl Libro di Macros...Che cosa pensi che significhi il messaggio?
+@ 169915
+> \tPer un po' ho pensato che volesse che contattassimo il mago chiamato Macros, ma sarebbe un'impresa impossibile perfino per Pug. Macros ha lasciato Midkemia tanto tempo fa, e tutto ciò che si è lasciato dietro sono i suoi scritti.
+@ 170153
+> \tE presumibilmente questo Libro di Macros sarebbe tra i libri che si è lasciato dietro.
+@ 170249
+> \tForse, ma non posso esserne certa. La biblioteca che Macros ha lasciato sull'Isola dello Stregone era immensa, e ci è voluto quasi un anno per trasferirne la maggior parte all'Accademia di Stardock. Da allora alcuni volumi sono stati prestati a vari scrivani perché li catalogassero e li trascrivessero.
+@ 170574
+> \tAllora il libro potrebbe essere ovunque---proviamo in un altro modo. Prima che scomparisse, hai notato qualcosa di insolito che possa aver detto o fatto?
+@ 170728
+> \tCome ho detto prima, da parecchio tempo sembrava agitato, ma sì, c'è stata una cosa. Circa un mese fa passeggiavamo nei giardini fuori dal palazzo, solo noi due a goderci la giornata, quando all'improvviso si è fermato vicino a una grata delle fogne. Quando gli ho chiesto che cosa non andasse, ha detto: "Non tutte le pecore sono nel nostro ovile."
+@ 171076
+> \tPecore? Perdonami, Signora, ma tuo marito sembra avere un'esasperante passione per gli enigmi.
+@ 171193
+> \tDi solito no, solo quando ha qualcosa per la testa. Ma vieni, devo dirigermi verso Stardock a cercare lì tracce di questo Libro di Macros. Voi due dove andrete?
+@ 171382
+> \tScendiamo nelle fogne sotto Krondor, Owyn e io, buona Signora. Credo che noi pastori abbiamo un gregge di pecore smarrite da ritrovare.
+@ 171572
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Katala
+@ 171713
+> \tLa strada davanti a loro era sbarrata.\n\tTra gli uomini che sorvegliavano il ponte, uno si fece avanti per affrontarli...
+@ 171862
+> \tNon vi consiglio di avvicinarvi a Romney. È una città assediata.
+@ 171965
+> \tChe cosa è successo qui?
+@ 172007
+> \tGuerra tra gilde, rivolta, caos, tutta Romney ha perso il senno. Mi sorprende che non ne abbiate sentito parlare, ma d'altra parte qui un bambino che si sbuccia un ginocchio a Romney sembra più importante di un'incoronazione a Rillanon. È cominciato tutto quando la Gilda dei Barcaioli è stata cacciata da Silden da una gilda scissionista, la Gilda di Romney. Quando i Barcaioli hanno cercato di rifarsi delle perdite alzando le tariffe a Romney, la Gilda dei Vetrai e quella dei Tintori si sono rifiutate di sopportarne il peso e abbiamo ingaggiato la gilda scissionista per trasportare le merci. Purtroppo i Barcaioli hanno sostenuto di avere una concessione reale di esclusiva sul fiume e hanno bruciato due zattere della Gilda di Romney. Tre membri della Gilda dei Vetrai sono morti nell'incendio, e così il Gran Prevosto della Gilda dei Tintori. Da allora combattiamo per l'accesso a Romney.
+@ 172834
+> \tChi sembra avere la meglio al momento?
+@ 172902
+> \tNessuna delle due parti. È una situazione di stallo, con le gilde dei lavoratori che occupano la riva nord del Guado dell'Orso e gli artigiani su quella sud. Sono rimasto bloccato da questa parte prima che i Barcaioli ordinassero il blocco. Ah, a proposito, sono Mitchel Waylander, Gran Prevosto locale della Gilda dei Vetrai.
+@ 173207
+> \tPiacere di conoscervi. Che cosa pensate che ci vorrà per mettere fine a questo scontro?
+@ 173313
+> \tCi siamo seduti a trattare con loro, ma il capo dei Barcaioli è un vecchio duro e, francamente, non credo che voglia finirla. Hanno reclamato tutte le merci che non sono state spedite, come penale per violazione dell'accordo. Il procuratore locale gli ha fatto presente che questo andava oltre gli usi del Regno, ma i Barcaioli hanno sostenuto che anche questo faceva parte del loro statuto reale. Non sappiamo nemmeno se un simile documento esista.
+@ 173753
+> \tC'è un altro modo per entrare a Romney?
+@ 173809
+> \tUna volta si poteva pagare qualcuno perché vi portasse dentro in barca, ma sul fiume non c'è anima viva così sciocca da tentare di forzare il blocco. Per questo il fiume è quasi deserto. Gli unici rimasti in giro sono quelli che hanno la lingua lunga.
+@ 174101
+> \tDavvero? E come mai?
+@ 174146
+> \tA meno che non sappiate contrattare come i migliori, qui sul fiume non otterrete nemmeno un prezzo onesto su nessuna merce. Tanto varrebbe cercare di comprare la corona di Re Lyam che un pacco di razioni da queste parti.
+@ 174362
+> \tForse potreste insegnarci qualche finezza del contrattare, visto che siete del mestiere...
+@ 174475
+> \tForse potrei, ma...devo proprio raggiungere alcuni miei soci a Sloop. Più aspetto e più rischio di perdere parecchio denaro.
+@ 174630
+> \tPotremmo essere disposti a ricompensarvi per il tempo perso, se poteste aiutarci.
+@ 174722
+> \tDavvero? Be', immagino che potrei lasciarmi convincere a darvi una mano per, diciamo, cinquanta sovrane. Questa è la mia proposta. Che ne dite?
+@ 174898
+> \tPer il momento credo che rinunceremo. Un affare mi interessa sempre, ma non al prezzo che chiedete.
+@ 175024
+> \tFate come volete, ma state attenti. Quasi tutte le gilde di questa regione la prendono non meno sul serio che se i Soldati Cane del Grande Kesh stessero risalendo il Romney sulle pertiche. Per quasi tutti noi questa è {f3:guerra}.
+@ 175227
+> \tNon hanno tutti i torti. Romney è un villaggio del Regno e in quanto tale è una città libera. Qualunque fazione abbia deciso di chiudere la città contro la sua volontà merita di essere combattuta, con o senza decreto del Regno. Sono sicuro che il vostro Duca abbia qualcosa da dire al riguardo.
+@ 175508
+> \tNon è per niente contento, questo è certo, ma non può fare molto finché non riesce a far sedere al tavolo delle trattative il capo della Gilda dei Ferrai. Ma questo non c'entra. Io ho un ponte da sorvegliare e più tardi degli affari da sbrigare a Sloop. Vi saluto, signori.

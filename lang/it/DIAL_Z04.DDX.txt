@@ -1,0 +1,73 @@
+# DIAL_Z04.DDX
+
+@ 114
+< Prank's Stone
+> Prank's Stone
+
+@ 147
+< Kenting Rush
+> Kenting Rush
+
+@ 179
+< Cavall Keep
+> Cavall Keep
+
+@ 210
+< Leighton Dink\n"No longer can he hate his name."
+> Leighton Dink\n"Ora non potrà più odiare il suo nome."
+
+@ 277
+< Jason Verchew\n"He sung off key."
+> Jason Verchew\n"Cantava stonato."
+
+@ 329
+< Nat Delars\n"May the Goddess of Death be gentle."
+> Nat Delars\n"Che la Dea della Morte sia clemente."
+
+@ 397
+< Marty Hippler\n"Beloved by all."
+> Marty Hippler\n"Amato da tutti."
+
+@ 448
+< Jenny Gray\n"Oh, to feel her sweet kiss."
+> Jenny Gray\n"Oh, sentire ancora il suo dolce bacio."
+
+@ 508
+< Lincoln Albervant\n"He lies here too."
+> Lincoln Albervant\n"Anche lui giace qui."
+
+@ 565
+< Sher Perlance\n"She loved to dance."
+> Sher Perlance\n"Amava ballare."
+
+@ 620
+< Corey Perlance\n"Lost his life fighting a fire."
+> Corey Perlance\n"Perse la vita spegnendo un incendio."
+
+@ 687
+< Damon Boyersmith\n"He didn't want to go."
+> Damon Boyersmith\n"Non voleva andarsene."
+
+@ 747
+< Kyle Bruning\n"Always our loving son."
+> Kyle Bruning\n"Per sempre nostro amato figlio."
+
+@ 833
+< \tIt's gone! Gods, the whole Keep is gone!
+> \tÈ sparito! Dei, l'intero castello è sparito!
+
+@ 894
+< \tWhat's gone?
+> \tChe cosa è sparito?
+
+@ 927
+< \tRemember when I told you that I had an uncle living near here, the count of Cavall Keep? His whole keep is gone! It should be right in front of us!
+> \tTi ricordi quando ti ho detto che avevo uno zio che viveva qui vicino, il conte di Cavall Keep? Tutto il suo castello è sparito! Dovrebbe essere proprio davanti a noi!
+
+@ 1095
+< \tAre you sure you just haven't forgotten the way? Perhaps we've just made a wrong turn somewhere.
+> \tSei sicuro di non aver solo dimenticato la strada? Forse abbiamo sbagliato a svoltare da qualche parte.
+
+@ 1212
+< \tNo, no, no. I'm certain of it. Something very wrong is up around here...Perhaps we should go north, up into Cavall Keep itself. At least we could get some answers there...
+> \tNo, no, no. Ne sono certo. Qui intorno sta succedendo qualcosa di molto strano...Forse dovremmo andare a nord, fino a Cavall Keep. Almeno lì potremmo avere qualche risposta...

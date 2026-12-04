@@ -9,7 +9,12 @@
 **Betrayal at Krondor** (Dynamix, 1993), versione CD 1.02 con la colonna sonora del CD, pronto da giocare su Windows 10
 e 11. È un gioco DOS a 16 bit: gira in un DOSBox Staging portatile incluso, configurato per lui e avviato da un piccolo
 launcher. Una patch alla libreria dei driver audio del gioco corregge il blocco che il driver Sound Blaster provoca su
-qualunque CPU veloce.
+qualunque CPU veloce. In più c'è la **traduzione italiana** completa: libri, dialoghi, interfaccia, nomi di oggetti,
+incantesimi e mostri.
+
+La storia del gioco è stata raccontata da Raymond E. Feist nel romanzo
+[*Krondor: The Betrayal*](https://en.wikipedia.org/wiki/Krondor:_the_Betrayal) (1998), mai uscito in italiano. Per leggere in italiano la saga
+di Midkemia si può partire da [*Il signore della magia*](https://www.libraccio.it/ebook/9788834745069/1.html) (Fanucci).
 
 ## Giocare
 
@@ -35,6 +40,12 @@ subito. Il mouse funziona come il puntatore di Windows; in finestra, Ctrl+F10 lo
 - **Avvio da una cartella.** DOSBox Staging è portatile (il suo `dosbox-staging.conf` sta accanto a `dosbox.exe`), il
   CD è montato dalla sua immagine con la colonna sonora in tracce OGG e il launcher avvia DOSBox senza console.
 - **Schermo.** Schermo intero alla risoluzione del monitor, 4:3, scalatura nitida (oppure uno shader CRT).
+- **Traduzione italiana.** Tutti i 6184 testi dei libri e dei dialoghi, i menu e le etichette, i nomi di oggetti,
+  incantesimi e mostri e le scritte dentro `KRONDOR.EXE`, con le lettere accentate disegnate nei font del gioco.
+  Il gioco legge i file di risorse sciolti prima del suo archivio, quindi la traduzione è un insieme di file: il
+  launcher copia la lingua scelta nella cartella del gioco a ogni avvio. Anche le scritte disegnate nelle immagini
+  sono rifatte nello stile originale: schermate e titoli dei capitoli, l'indice, il titolo delle Opzioni e i pulsanti
+  Exit e Main. Restano in inglese solo `Manual.pdf` e la riga del copyright.
 - **Audio e tastiera.** Il launcher scrive il driver audio del gioco e le impostazioni di DOSBox da un solo file ini,
   e sceglie il layout di tastiera DOS da quello di Windows.
 
@@ -50,6 +61,7 @@ subito. Il mouse funziona come il puntatore di Windows; in finestra, Ctrl+F10 lo
 | `[sound]` | `card` | `sb`, `gm`, `mt32`, `adlib`, `speaker` | Sound Blaster (effetti digitalizzati, musica FM), General MIDI con il soundfont GeneralUser GS, Roland MT-32 (ROM in `dosbox\mt32-roms`, non incluse), AdLib, PC speaker |
 | `[sound]` | `midi_volume` | `100` | volume del soundfont in percentuale |
 | `[game]` | `cycles` | `max`, un numero | velocità della CPU emulata |
+| `[game]` | `language` | `auto`, `en`, `it` | lingua dei testi: `auto` = italiano se Windows è in italiano, altrimenti inglese |
 | `[game]` | `keyboard_layout` | `auto`, un codice DOS (`us`, `uk`, `it`, `gr`, `fr`, `sp`...) | layout della tastiera DOS |
 
 La colonna sonora del CD è un'opzione del gioco (Preferences > CD Music, attiva di default). I suoi brani non si
@@ -60,7 +72,7 @@ DOSBox (per esempio `--set fullscreen=off`).
 
 ## Compilare
 
-Servono Python 3, 7-Zip, Visual Studio 2022 con C++ e l'installatore GOG `setup_betrayal_at_krondor_*.exe` in `gog\`
+Servono Python 3 con Pillow (`pip install pillow`), 7-Zip, Visual Studio 2022 con C++ e l'installatore GOG `setup_betrayal_at_krondor_*.exe` in `gog\`
 (viene spacchettato con innoextract, mai eseguito). Il gioco non è in questo repository.
 
 ```
@@ -69,14 +81,15 @@ powershell -ExecutionPolicy Bypass -File tools/make_dist.ps1 [-Installer percors
 
 Esegue `tools\get_deps.py` (scarica DOSBox Staging 0.83.1, GeneralUser GS 2.0.3 e innoextract 1.9 in `deps\`,
 verificati con SHA-256), `tools\build.py` (la cartella del gioco: file di gioco, `SX.OVL` corretto, immagine del CD e
-colonna sonora, DOSBox, soundfont, manuale, impostazioni) e `build.bat` (il launcher), poi scrive
+colonna sonora, DOSBox, soundfont, manuale, impostazioni, i testi italiani costruiti da `lang\it\`) e `build.bat` (il launcher), poi scrive
 `dist\Betrayal at Krondor\` e `dist\BetrayalAtKrondor-Revived.zip`.
 
 | Percorso | Contenuto |
 | --- | --- |
 | `launcher\` | `Krondor.exe` (C): impostazioni da `krondor.ini`, poi DOSBox |
 | `src\` | `dosbox-staging.conf` (impostazioni base di DOSBox), `krondor.ini` (impostazioni predefinite) |
-| `tools\` | `build.py`, `make_dist.ps1`, `get_deps.py`, `patch_sx.py` (la correzione del driver), `dynlzw.py` (chunk Dynamix e codec LZW), `run_test.ps1` (prove automatiche) |
+| `tools\` | `build.py`, `make_dist.ps1`, `get_deps.py`, `patch_sx.py` (la correzione del driver), `dynlzw.py` (chunk Dynamix e codec LZW), `run_test.ps1` (prove automatiche); traduzione: `bakres.py` (archivio delle risorse), `baktext.py` (estrazione, applicazione, build), `bakui.py` (risorse dell'interfaccia), `bakexe.py` (scritte di `KRONDOR.EXE`), `bakfont.py` (lettere accentate), `bakimg.py` e `bakart.py` (immagini con scritte; font gotici liberi in `tools\fonts\`, SIL Open Font License), `booklayout.py` e `bookfit.py` (pagine dei libri), `wordlocks.py` (serrature a parole) |
+| `lang\` | `it\` (i testi italiani, un file per risorsa del gioco), `patches\` (blocchi di traduzione), `GLOSSARIO.md` (termini) |
 | `NOTES.md` | come funzionano il gioco, i suoi file e la correzione |
 
 ## Prove

@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 126271
+> \tAttesero.\n\tQuando ormai sembrava che il sacerdote non sarebbe mai tornato, comparve che scendeva ondeggiando dalla collina, con una pergamena legata da nastri infilata sotto un braccio. Riscosso da James il denaro che gli spettava, consegnò allegramente il rotolo.
+@ 126598
+> \tVolevo prendere il rotolo, ma pare che abbia meno di quanto pensassi.
+@ 126687
+> \tNon fa niente. Sono sicurissimo che l'Abbazia non lo brucerà, se lo vorrete più tardi.
+@ 126839
+> \tChe fine ha fatto la dedizione dei Fratelli di Ishap a Sarth al dio del Sapere?
+@ 127195
+> \tOra che so qualcosa in più sul lanciare incantesimi, forse c'è un incantesimo semplice che potreste insegnarmi?
+@ 127317
+> \tOwyn...
+@ 127345
+> \tSolo qualcosa di semplice, così possiamo difenderci caso mai incontrassimo qualcuno di ostile per strada.
+@ 127463
+> \tNon so che cosa immagini che ti aspetti là fuori, ma credo di avere proprio quello che fa per te. Dovrò salire alle Cripte a cercarlo, ma è un incantesimino chiamato Getto di Fiamma. Naturalmente ci sarà la questione del compenso, diciamo 30 sovrane. So esattamente dov'è, se vuoi che corra a prenderlo. Devo andare?
+@ 127902
+> \tPotete fare in fretta?
+@ 127949
+> \tCi metto un attimo. Tornerò il più in fretta che i miei piedini mi permettono.
+@ 128046
+> \tAttesero.\n\tQuando ormai sembrava che il sacerdote non sarebbe mai tornato, comparve che scendeva ondeggiando dalla collina, con una pergamena legata da nastri infilata sotto un braccio. Riscosso da @5 il denaro che gli spettava, consegnò allegramente il rotolo.
+@ 128360
+> \tPare che questa volta dovrò rinunciare. Ho meno soldi di quanto pensassi.
+@ 128451
+> \tAh, be'. Addio acquisto impulsivo.
+@ 128554
+> \tRipensandoci, probabilmente oggi ho già speso molto più di quanto possa permettermi.
+@ 128647
+> \tMolto bene. Fatemi sapere se cambiate idea.
+@ 128772
+> \tImmagino che tra tutti quei libri che avete all'Abbazia non ce ne sia uno sugli scacchi, vero? Cerco informazioni su una mossa degli scacchi chiamata Svolta di Abbar.
+@ 128963
+> \tNessuna biblioteca keshiana che si rispetti ne sarebbe priva, e visto che l'Abbazia fu fondata da viandanti keshiani...
+@ 129092
+> \t...è logico che abbiate qualcosa. Magnifico. Se poteste scovarci qualcosa, sarei felicissimo di pagare un compenso per qualunque cosa troviate sulle mosse degli scacchi.
+@ 129290
+> \tÈ una richiesta piuttosto particolare, quindi potrei dover cercare per un bel po', e stasera ho un altro lavoro da sbrigare. Sareste disposto a pagare cento sovrane?
+@ 129585
+> \tMmh, be'. Credo che in questo caso ne valga la spesa.
+@ 129668
+> \tFarò in modo che il vostro denaro sia ben speso. Se aspettate qui, tornerò appena avrò trovato qualcosa di interessante...
+@ 129817
+> \tIl sacerdote tornò diverse ore dopo.\n\t"Allora, che cosa avete scoperto?" chiese @0, di umore migliore al ricomparire di Fratello Marc. "Qualcosa che possiamo usare?"\n\tMarc si accigliò e frugò tra le pieghe della tonaca. "Ho scoperto che per il nostro sistema di catalogazione pare non ci sia nessuna differenza tra {f1}lin-lan, {f1}pashawa, {f1}combattimenti {f1}di {f1}galli, {f1}daerts, {f1}pokiir, {f1}Montagna {f1}del {f1}Re, {f1}dadi, {f1}shomshone, {f1}Quattro {f1}Mani {f1}Giù e {f1}scacchi. Per ora sono ancora considerati semplici giochi."\n\t@0 alzò le spalle. "Pazienza, bel tentativo. Vorrei solo che non avessimo sprecato il nostro tempo."\n\tFratello Marc tirò fuori un rotolo dalla manica sinistra e lo posò in grembo a @0. "Non è stata una perdita di tempo, non avete ancora visto questo rotolo."\n\t"Prego?" @0 sbatté le palpebre guardando la pergamena, poi il sacerdote. "Che cosa intendete?"\n\t"Intendo dire che il rotolo che avete in grembo è noto come il {f1}Saaha {f1}Bela'hi, l'Anima del Vincitore. È forse lo scritto più raro e prezioso sull'argomento degli scacchi mai messo su carta. Purtroppo è anche estremamente raro. Mi vengono i brividi solo a pensare a che cosa abbiamo dovuto fare per averlo. È l'unica traduzione che abbiamo ed era l'unica opera che sono riuscito a trovare che parli della Svolta di Abbar. Leggetelo, e in fretta, prima che Fratello Anthony scopra che l'ho preso."\n\t@0 sorrise e srotolò il rotolo, studiando con attenzione tutti i dettagli della mossa. Assimilato il contenuto, tirò fuori l'oro che doveva a Fratello Marc. "Prometto che non dimenticherò i vostri sforzi, fratello."\n\tIl sacerdote annuì, poi afferrò il rotolo. "Speriamo solo che Fratello Anthony possa dimenticarli."
+@ 131431
+> \tImmagino che Banath non voglia che lo faccia. Sono senza oro.
+@ 131515
+> \tNon mi permetterei di discutere quella saggezza.
+@ 131616
+> \tÈ un po' più di quanto mi aspettassi. Siete sicuro di non poter abbassare un po' il prezzo?
+@ 131736
+> \tCome ho detto prima, è una richiesta particolare e mi distoglierebbe da altri doveri. Mi dispiace se il mio prezzo vi è scomodo.
+@ 131930
+> \tSapete qualcosa di un Libro di Macros?
+@ 131995
+> \tDi Macros, no. Su Macros, so che nelle Cripte ne abbiamo alcuni, quasi tutti sulle leggende della Villa Beata, quando viveva sull'Isola dello Stregone. Potremmo anche avere qualcosa scritto da lui, ma non potrei esserne sicuro senza controllare.
+@ 132318
+> \tÈ permesso agli estranei sfogliare i libri nelle cripte? Mi interesserebbe dargli un'occhiata.
+@ 132447
+> \tPer me va bene, ma è Fratello Anthony che dovrete convincere. Non gli piace che degli sconosciuti girino là sotto senza sorveglianza. Abbiamo parecchi libri rari e preziosi e sarebbe una tragedia della peggior specie perderli per colpa di un visitatore occasionale. Vi avverto però che potreste avere difficoltà a trovare ciò che cercate. Molti libri non sono mai stati catalogati e, a meno che non sappiate con molta precisione che cosa cercate, o per nome dello scrivano o per titolo dell'opera, potreste non trovare niente di utile.
+@ 133077
+> \tConoscete qualche buona locanda da queste parti? Credo che dormirei un po' meglio se stanotte potessi coricarmi su qualcosa che non sia la terra fredda.
+@ 133242
+> \tCe ne sono alcune. Potreste provare l'Ostello di Babon a Questor's View o la vecchia Locanda di Bywater. Se non fosse per i miei doveri qui, quasi quasi verrei con voi. Qualche accolito da qualche parte si sta cimentando con l'invio di sogni e sono settimane che non faccio una buona dormita.
+@ 133536
+> \tInvio di sogni?
+@ 133572
+> \tÈ un modo per mandare messaggi a grandi distanze. Solo certi maghi hanno questo talento. Chiunque sia, non può essere troppo lontano, perché le sue immagini sono piuttosto forti.
+@ 133768
+> \tChe cosa sembrano cercare di dire?
+@ 133827
+> \tNon ne sono sicuro. Le immagini sono troppo sconnesse, anche se, ora che ci penso, mi pareva di aver già visto il viso del vostro amico elfo. Ora so perché. Il suo viso era negli invii.
+@ 134323
+> \tIl Principe Arutha mi ha detto più volte che sei il miglior arciere che conosca.
+@ 134431
+> \tArutha diceva anche a sua sorella Carline che suo padre l'avrebbe legata all'albero maestro della Gloria di Krondor perché i queghiani potessero esercitarsi al tiro passandole davanti nel porto. Non vuol dire che fosse vero.
+@ 134673
+> \tE io non ero Jimmy Manolesta. Sei modesto, Duca.
+@ 134749
+> \tAmmettiamo che me la cavi con l'arco: perché ti interessa?
+@ 134819
+> \tSperavo che potessi dare qualche consiglio a Locky e a me. Tutti e due potremmo imparare qualcosa su come usare la balestra in modo più efficace.
+@ 134981
+> \tBe', visto che i moredhel non sembrano piombarci addosso proprio in questo momento, credo di potervi insegnare qualcosina...
+@ 135139
+> \tMartin prese la mira con la balestra e tirò.\n\tDall'alto scesero piume mentre il passero senza vita precipitava tra i rami fino a terra, con un quadrello di balestra piantato di netto nella testa. Era morto ancora prima di toccare terra.\n\t"Incredibile," disse James. "A quella distanza l'avrei creduto impossibile."\n\t"No," disse Martin, con un'espressione un po' enigmatica mentre si inginocchiava a toccare l'uccello ai suoi piedi. "Li ho colpiti al doppio di quella distanza, quindi era solo difficile."\n\tPassando la balestra prima a James e poi a Locklear, diede istruzioni mentre ciascuno tentava tiri simili.\n\t"Avete fatto tutti e due qualche progresso," disse Martin. "Continuate a fare quello che avete cominciato a fare oggi e diventerete tutti e due ottimi tiratori."
+@ 135961
+> \tRispetto a dove siamo ora, dov'è la macchina della fenditura? È qui vicino?
+@ 136052
+> \tNon ne sono sicuro. Per fuggire dal campo moredhel mi sono infilato sotto una pila di sacchi di tela sul retro di un carro delle provviste che si erano portati dietro. Dopo qualche ora di viaggio si sono fermati per un bisogno e sono riuscito a scappare. Però ricordo di aver sentito dell'acqua mentre ci muovevamo.
+@ 136370
+> \tQuindi eri vicino a una cascata o a un fiume...Almeno ci dà un'idea di dove cominciare a cercare. C'è altro che dovremmo sapere?
+@ 136527
+> \tAscoltando parlare i conducenti dei carri, ho avuto la sensazione di non essere stato l'unico visitatore inatteso passato da quella loro macchina. A quanto pare un capo ribelle moredhel ci è passato e gli ha dato un bel po' di grattacapi, poi si è diretto a sud, dove uno dei loro signori della guerra prepara l'attacco a Sethanon. Non erano per niente contenti che fosse in libertà. Spero di riuscire a trovarlo io, per fargli qualche domanda.
+@ 136983
+> \tHai idea di chi sia questo signore della guerra al sud?
+@ 137046
+> \tCredo che sia Moraeulf, il figlio di Delekhan, anche se non potrei esserne sicuro. Si palleggiavano i nomi così in fretta che facevo un po' fatica a capire tutto. Il mio moredhel non è più quello di una volta.
+@ 137321
+> \tChe cos'hanno i moredhel con Sethanon? È la seconda volta che attaccano lì e non ho mai capito perché colpirono dieci anni fa. A Sethanon non c'è altro che un mucchio di rovine.

@@ -1,0 +1,121 @@
+# DIAL_Z20.DDX
+@ 169279
+> \tIl cannocchiale d'ottone ti guiderà sul tuo cammino. Chiedi di esso e la via verso la tua meta si farà conoscere.
+@ 169458
+> \tDobbiamo trovare un libro. Si chiama il Libro di Macros. Come possiamo trovarlo?
+@ 169564
+> \tInsegui fantasmi, perché il libro che nomini non esiste, anche se il suo spirito arde vivo.
+@ 169682
+> \tNon capisco. Vuoi dire che ciò che cerchiamo è vivo?
+@ 169765
+> \tAndate all'Abbazia di Ishap a Sarth e trovate il sapere custodito nelle cripte. Là sono le vostre risposte.
+@ 169941
+> \tAbbiamo saputo di un'arma che potrebbe aiutarci nelle nostre imprese. Dove si può trovare?
+@ 170062
+> \tLa Guarda Revanche è nascosta in un luogo dove elfi e moredhel temono di mettere piede, un luogo antico che un tempo fu la dimora di coloro che erano noti come Valheru.
+@ 170288
+> \tDov'è andato Pug? Che cosa c'entra il Libro di Macros?
+@ 170380
+> \tPug è stato tradito da uno che credeva un amico. Anche ora vaga per un mondo lontano in cerca di sua figlia, Gamina, ma non la troverà. Nella sua ricerca risveglierà forze addormentate da quando i Valheru combattevano le loro guerre attraverso l'universo. Il Libro di Macros sarà lo strumento con cui potrai salvarlo.
+@ 170737
+> \tMa come posso essere d'aiuto? Se lui non riesce a proteggersi, Gorath e io possiamo fare ben poco.
+@ 170853
+> \tDove lui vacilla, tu diventerai forte. La via è stata preparata per te.
+@ 170995
+> \tCome possiamo dare pace a un fantasma? Una ragazza qui vicino ne è terrorizzata e speravo che potessimo esserle d'aiuto.
+@ 171147
+> \tColui che è stato disturbato deve essere di nuovo deposto a riposare nella tomba di Jared. Cercate la sua mano a Lyton e affidatela alla terra dei morti onorati di Sethanon. Allora i suoi terrori avranno fine.
+@ 171573
+> \tUgyne Corvalis ci ha detto di averti prestato un libro sulla Guarda Revanche. Potrei riaverlo da te?
+@ 171698
+> \tPurtroppo non ce l'ho con me. L'ho lasciato a casa.
+@ 171781
+> \tA casa. Sei sicuro di non averlo messo da qualche parte e dimenticato?
+@ 171859
+> \tVisto che è un prestito, lo tengo in un posto molto sicuro dove non possa rovinarsi.
+@ 171959
+> \tUn posto come la Galleria di Cavall? Mi sono sempre chiesto come potesse essere il capo dei Falchi Notturni, e ora pare che ci incontriamo faccia a faccia.
+@ 172116
+> \tConclusione interessante. Come ci arrivi?
+@ 172185
+> \tAbbiamo trovato il Diario dell'Abate nella Galleria di Cavall...dopo un piccolo scontro con alcuni dei tuoi uomini. Prima hai detto di pensare che il Conte Corvalis potesse aver ucciso suo figlio, ma se ricordo bene il corpo non fu mai trovato, e tu hai mostrato un interesse infallibile per la famiglia Corvalis. Il genere di interesse che un figlio potrebbe mostrare per una famiglia da cui è stato separato? Ti sei ucciso da solo o è stata opera di tuo padre?
+@ 172644
+> \tCredo che siano d'obbligo le congratulazioni. Sei riuscito dove mio padre, i suoi uomini e il distaccamento del Re da Bas-Tyra hanno fallito. Sei un uomo intelligente.
+@ 172835
+> \tPerché i Falchi Notturni, Navon? O devo chiamarti Neville?
+@ 172911
+> \tSupponi per un momento che una donna dia al marito un figlio forte, attraente, intelligente. Crescendo, mostra ogni segno di diventare un uomo come si deve, eppure in qualche modo diverso. Supponi poi che verso gli undici anni il padre di questo ragazzo scopra che in realtà il ragazzo non è suo figlio, ma il figlio di un altro uomo---un bastardo. Tra la gente comune non sarebbe un gran delitto, ma supponi che il padre ingannato fosse un nobile. Questo cambierebbe le cose, no? E se il vero padre avesse generato il figlio con l'indiscreta nobildonna come mezzo per ottenere potere?
+@ 173468
+> \tSei diventato una minaccia per la successione, così il Conte ha scelto di eliminarti. Ti ha chiuso nella cantina, ma tu sei finito nelle mani dei Falchi Notturni.
+@ 173652
+> \tSì. Erano venuti a Cavall per riorganizzarsi dopo la disfatta subita dal Principe Arutha, e all'inizio pensavano di chiedere un riscatto per me. Quando capirono che il Conte non avrebbe pagato per riavermi, decisero di uccidermi, ma io li convinsi di avere poteri mentali...
+@ 173917
+> \tIl cannocchiale?
+@ 173951
+> \tMi è stato utile in più di un'occasione. Mi ha dato il controllo dei Falchi Notturni, e mi ha anche permesso di prevedere le mosse di mio padre. Lui mi credeva morto, naturalmente, ma la comparsa di Navon du Sandau anni dopo lo ha reso nervoso. Credeva che potessi sapere dello scandalo e che avrei raccontato ciò che sapevo. Non sarebbe stato divertente. Molto meglio torturare il proprio assassino che ucciderlo e basta, non trovi? Si è agitato moltissimo quando ho dato fuoco alla rocca di famiglia. È stato un peccato perderla, ma era un sacrificio necessario...
+@ 174506
+> \tCosì potevi avere il controllo delle caverne sotto la rocca. Un nascondiglio perfetto per te e i tuoi uomini e un ottimo punto d'incontro con i moredhel con cui trattavi.
+@ 174706
+> \tLe gallerie erano estese e quasi sconosciute a chiunque fuori dalla famiglia. Inoltre, come marito di Ugyne, prima o poi ne sarei diventato il legittimo padrone. Non che avrei consumato il matrimonio, Ishap {f3:non voglia.} Sarebbe morta di qualche morte sgradevole la prima notte di nozze. Le tragedie sembrano perseguitare la famiglia Corvalis. Tra il patrimonio di famiglia e i depositi di Delekhan presso Isunatus a Cavall Keep, avrei potuto mandare avanti i Falchi Notturni all'infinito.
+@ 175185
+> \tVoglio la {f3:chiave,} Navon. Consegnala.
+@ 175243
+> \tForse preferiresti prendertela da solo. Da quando sei arrivato a Romney a cercare i Falchi Notturni, ti ho tenuto d'occhio, Seigneur James. Per anni ho sentito racconti su Jimmy Manolesta dagli uomini sopravvissuti alle tue epurazioni dei Falchi Notturni a Krondor. Raccontavano storie davvero impressionanti su di te. Ora è il momento di vedere se sai tenere testa a un {f3:vero} Falco Notturno in combattimento...
+@ 175694
+> \tChe motivo avrebbe il Conte Corvalis di non sopportarti, Navon?
+@ 175775
+> \tForse è un padre troppo protettivo, chi può dirlo? Francamente mi sorprende che non abbia ingaggiato una banda di Falchi Notturni per farmi uccidere. Faccio troppe domande per i suoi gusti.
+@ 175970
+> \tPensi che abbia legami con la Gilda degli Assassini?
+@ 176046
+> \tÈ risaputo che è circondato da Falchi Notturni. Sorvegliano la sua casa, le sue terre, Cavall Keep. Quando sua figlia Ugyne e io stiamo insieme, siamo sempre seguiti da assassini, anche se quando lavorano per il Conte non indossano mai gli abiti della loro gilda.
+@ 176328
+> \tPerché nessuno della gente del posto fa qualcosa? Di certo non gradiranno avere i Falchi Notturni a piede libero nella zona.
+@ 176467
+> \tGuardano dall'altra parte. Finché nessuno di loro viene ucciso, non è affar loro. Sono sicuro che sia così anche a Krondor.
+@ 176704
+> \tA nome del Tempio di Kahooli ti informo che ora sei scomunicato. Hanno formalmente rinnegato i loro legami con la Gilda degli Assassini e renderanno note le identità di tutti quelli che ne fanno parte. I Falchi Notturni sono finiti, Navon. Nonostante mi abbiano chiesto di ucciderti, ti lascerò vivere se mi dici dove posso trovare i messaggi moredhel sull'attacco.
+@ 177101
+> \tUna menzogna, Seigneur, e lo sai. Mi strapperai le budella per aver ucciso quegli uomini a Romney, che te lo dica o no. Da quando sei arrivato a cercare i Falchi Notturni, ti ho tenuto d'occhio. Per anni ho sentito racconti su Jimmy Manolesta dagli uomini sopravvissuti alle tue epurazioni dei Falchi Notturni a Krondor. Raccontavano storie davvero impressionanti su di te. Ora è il momento di vedere se sai tenere testa a un vero Falco Notturno in combattimento...
+@ 177586
+> \tNon conosco bene i fedeli di Kahooli. In genere a Krondor la gente preferisce Banath e Astalon.
+@ 177740
+> \tÈ difficile adorare in pubblico un dio dedicato alla vendetta, difficile quasi quanto adorare, immagino, la dea della morte. Se cominci ad andare in pellegrinaggio regolarmente, la gente dà per scontato che tu abbia un conto da regolare, il che, il più delle volte, è vero. Non vogliono vedere che, anche se Kahooli a volte è chiamato l'Inseguitore, è noto anche come il Giudice della Verità. Quando non si riesce ad avere giustizia da nessun'altra parte, la gente si rivolge a Kahooli.
+@ 178226
+> \tE tu chi volevi vendicare?
+@ 178278
+> \tAh, be', me stesso, naturalmente. Però è da un po' che non vado al Tempio. Il mio problema si è risolto più o meno da solo, e poi non avevo più bisogno dell'intervento divino, e così...
+@ 178488
+> \tCosì è più facile starne lontano che pagare la decima. Ti ricordi qualcuno dei loro codici di devozione? Il sacerdote ne ha parlato ed ero curioso di sapere quali fossero.
+@ 178664
+> \tHo cercato di dimenticarli...mmh...ricordo solo il primo, e aveva a che fare con la sottomissione della volontà, se ricordo bene. Quando entri nel Tempio devi rinunciare a ogni legame con il Re e con il Regno. Ecco perché nel Tempio non troverai nobili. Certo, quando puoi comandare un esercito privato, perché disturbarsi?
+@ 179093
+> \tPer caso sei parente del Sandau, l'operaio che costruì la cantina del Conte Corvalis?
+@ 179222
+> \tNo, ma purtroppo il Conte si rifiuta di credermi. Ogni volta che lo incontro gli vedo negli occhi il sospetto di una congiura, ma non so come tranquillizzarlo riguardo all'incidente. Staremmo entrambi molto meglio se non si fissasse su una coincidenza così sfortunata.
+@ 179551
+> \tSai qualcosa dell'incidente che uccise Neville Corvalis?
+@ 179641
+> \tFu un incidente strano, se ho capito bene il taverniere della Testa d'Anatra a Cavall Keep. Pare che questo Sandau fosse un mezzo ubriacone con la fama di costruire strutture scadenti. Mi è difficile credere che il Conte abbia affidato la costruzione a un uomo simile, ma di certo non poteva volere che la cantina crollasse.
+@ 180020
+> \tPensi che il Conte volesse far crollare la cantina? A che scopo?
+@ 180121
+> \tHo sentito dire che il Conte sospettava il figlio di qualcosa di terribile, ma... Tra il Conte e me c'è già abbastanza cattivo sangue. Non voglio dire altro che possa compromettere la mia corte a Ugyne. Visto che ciò che ti ho raccontato sono voci, ti sarei grato se non dicessi al Conte che abbiamo parlato di questo argomento.
+@ 180521
+> \tIvan Skaald a Malac's Cross ci ha detto che sei un gran giocatore di scacchi.
+@ 180609
+> \tUn grande elogio. Nemmeno lui se la cava tanto male.
+@ 180679
+> \tCi ha detto che conosci una mossa chiamata Ritirata di Sandau. Mi piacerebbe molto impararla da te.
+@ 180789
+> \tNon potrei regalare così una mossa del genere. Mi ha mantenuto imbattuto per diversi anni...
+@ 180902
+> \tSarei disposto a pagarti per impararla.
+@ 180962
+> \tCe l'hai con Ivan, vero? Non capirà che cosa l'ha colpito finché non l'avrai in pugno. Se ricordo bene scommette sempre uno smeraldo, quindi lascerò che almeno tu ci guadagni qualcosa dalla vittoria... Diciamo 100 sovrane d'oro. Affare fatto?
+@ 181275
+> \tNe varrà la pena solo per vedere la faccia che farà. Procedi.
+@ 181358
+> \tDammi un momento per trovare qualche sasso adatto. Se disegni una scacchiera per terra, ti mostrerò l'architettura di una grande umiliazione...
+@ 181533
+> \tJames sorrise.\n\tMentre Navon eseguiva le sue mosse usando uno strano assortimento di sassi, fu chiaro che quel gioco sarebbe stato devastante contro un avversario aggressivo.\n\t"Pensi di ricordarti tutto?" chiese Navon, scuotendosi la terra dalle mani.\n\t"Nessun problema," rispose James, rovesciando il compenso di Navon sulla scacchiera improvvisata. "Credo che Ivan avrà una bella sorpresa."

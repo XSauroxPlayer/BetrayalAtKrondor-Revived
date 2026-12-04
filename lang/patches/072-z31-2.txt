@@ -1,0 +1,71 @@
+# DIAL_Z31.DDX
+@ 12739
+> \tUna donna stava uscendo.\n\t"Non posso proprio fermarmi a parlare," disse mentre si legava un grembiule in vita. "Mio marito Ethan è appena partito per un altro dei suoi giri di raccolta per i Tre Montanari e devo badare al posto al suo posto. Torna sempre con bracciate di roba che la gente ha perso o lasciato cadere in giro. Passate qualche volta!"\n\tIn pochi momenti era sparita in fretta.
+@ 13165
+> \t@4 spinse la porta.\n\t"Il posto è abbandonato," disse @4, guardandosi intorno. "Forse gli abitanti si sono lasciati dietro qualcosa che possiamo usare."
+@ 13327
+> \tDecisamente non è una buona idea. Questa è la casa di mia zia. Per quanto mi piacerebbe avere l'occasione di spiegare perché viaggio con un moredhel, credo che dovremmo andarcene.
+@ 13503
+> \t@4 si guardò intorno nervoso mentre @0 bussava.\n\t"Non sembra che ci sia qualcuno," disse. "La fortuna è con noi."
+@ 13668
+> \t@5 indicò la casa.\n\t"Non lo so," rispose @3 alla domanda non fatta. "So che non è la casa di un parente..."\n\t"Può bastare," disse @5. Girando sui tacchi, marciò fino alla porta e bussò piano mentre @3 sorvegliava la strada.\n\tDopo qualche momento un uomo dall'aria scarmigliata aprì la porta. Parlarono per un po' e scoprirono che l'uomo aveva passato buona parte della notte a cercare di entrare in una lavanderia che aveva chiuso da poco.\n\t"Il padrone ha chiuso bottega e non mi ha mai restituito l'armatura che avevo portato a pulire. Se riuscite a entrare, è tutta vostra. Sono molto stanco, se volete scusarmi vorrei andare a dormire."
+@ 14358
+> \t@4 bussò alla porta.\n\t"Andatevene!" gridò una voce dall'interno. "Devo dormire un po'."\n\t@4 stava per bussare di nuovo, ma ripensandoci decise che era meglio andarsene.
+@ 14555
+> \tForzata la serratura, @4 spinse la porta ed entrarono nel piccolo edificio.\n\t"Sembra che fosse una specie di lavanderia, ma a quanto pare ha chiuso," disse. "Diamo un'occhiata in giro."
+@ 14905
+> \t@4 rimase senza fiato.\n\tTeste mozzate giravano nello spazio grigio davanti a lui, mentre braccia e gambe staccate dal corpo si agitavano insieme con un suono molto simile a quello di...stoviglie da cucina? Guardando meglio, si accorse che i pezzi di corpo non erano affatto pezzi di corpo, ma pezzi d'armatura molto anneriti appesi alle travi della bottega.\n\t"Ehi, voi, attenti! Potrebbe crollarci tutto in testa!" Un ometto simile a uno gnomo si avvicinò dal fondo della bottega, con un fiammifero stretto tra le dita. "Avreste dovuto bussare. Per poco non vi sentivo dal piano di sopra---ma capisco perché siete entrati. La vostra armatura è proprio messa male. Un altro colpo e sembrerete quella roba lassù. Ve la sistemo io."\n\t"Se per voi fa lo stesso, preferirei comprare un martello da armaiolo..."\n\t"Non ne dubito, ma io non mi rovino il mestiere. Sono un armaiolo e campo di riparazioni. Se la gente si mette ad aggiustarsele da sé, io chiudo bottega. Giusto?"
+@ 15874
+> \tL'eremita aspettava appena dentro la porta.\n\t"Ah, siete tornati. Be', allora posso dare un'occhiata alla vostra armatura e fare quello che posso."
+@ 15999
+> \tUna voce gridò contro di loro dalla casa.\n\t"Andatevene! Sono molto, molto occupato in questo momento!"\n\t@4 fece un passo avanti, schiarendosi la voce. "Vorremmo parlare..."\n\t"Avete la cera di candela nelle orecchie? Ho detto che sono OCCUPATO! Se dovete far riparare un'armatura potete lasciarla qualche giorno---ma per ora VI PREGO, ANDATEVENE!"\n\t"Visto che le nostre armature sono tutte in buono stato, forse dovremmo andarcene," disse @4, girando sui tacchi.
+@ 16468
+> \tVisto che nessuno rispondeva quando bussavano, sbirciarono nella capanna da un vetro macchiato di cenere.\n\tDentro videro ossa sparse sul pavimento di terra come giocattoli dimenticati, balocchi di un dio della morte impazzito da tempo. Contro la parete in fondo, teschi senza occhi erano ammucchiati uno sull'altro senza alcun ordine o direzione.
+@ 16837
+> \tChe cos'è questo posto?
+@ 16877
+> \tÈ un ossario. Quando i cimiteri si riempiono, bisogna far posto a nuovi corpi, quindi portano qui le ossa vecchie. Entriamo a dare un'occhiata.
+@ 17060
+> \tHo un'idea migliore. Che ne dici se io resto qui fuori e {f1}tu entri a dare un'occhiata...
+@ 17165
+> \t"Oh no," gridò @3. "È proprio necessario tornare in questo posto?"\n\t"Devo dare un'altra occhiata in giro," rispose @5. "Se vuoi puoi restare qui fuori."
+@ 17334
+> \tCi volle un po' per rimettere tutti in piedi.\n\t"Vediamo se hanno lasciato qualcosa in casa," disse @4.
+@ 17503
+> \tUn foglio di carta pendeva dalla maniglia.\n\t"A ogni costo, i viandanti dovrebbero evitare ogni contatto con Orno, noto a tutti come Orno il Pallido," lesse ad alta voce @0. "Un contagio di proporzioni sconosciute ha già fatto ammalare tre persone. Evitate ogni contatto con...,"\n\tLa porta si spalancò.\n\t"...lui." @0 si raddrizzò mentre un uomo dall'aria sfatta sui venticinque anni compariva sulla soglia, con il viso coperto da un fazzoletto insanguinato. "Siete Orno?"\n\t"Sssì," ansimò attraverso il fazzoletto. "E voi siete...sulla...mia soglia. Andate via prima di pigliarvi l'in-fe-zio-ne."\n\t"Che cosa avete?"\n\tL'uomo scosse la testa. "Non lo so, i dottori non lo sanno, i preti non lo sanno. Nessuno lo sa. L'unica che è sopravvissuta è Michele la Guaritrice, ma sta lontano, a Loriel."\n\t"Capisco," disse @4. "Be', ora andiamo. Scusate il disturbo."\n\tDi nuovo l'uomo annuì. "Ci scommetto che andate. Ci scommetto."
+@ 18480
+> \tCentocinquanta chili di pazzo aprirono la porta.\n\t"Mmh," disse tra sé il contadino dall'aria unta, squadrando @4 con un'occhiata sola. "Dovevo immaginare che c'entrava qualche forestiero."\n\t"In che cosa?" lo incalzò @4.\n\t"Non fate lo scemo! Mi tenete sveglio da dieci notti con quei...baccani a ovest!"\n\t@4 scosse la testa. "Temo che ci sia un errore. Davvero. Ora vi lasciamo in pace."
+@ 18968
+> \t\n\t@4 esitò.\n\tNotando l'insegna finemente incisa sopra la porta, la lesse ad alta voce: {e1:"David Tatum - Scrivano"}\n\t"Tra le altre cose," rispose una voce forte. "Storico, filosofo, matematico. Ficco il naso in tutto." Uscendo dal riparo dell'edificio, lo scrivano lanciò a @5 uno sguardo d'intesa mentre proseguiva. "Al momento studio le tattiche di combattimento. Forse vi interesserebbe aiutarmi."\n\t"E che cosa ci guadagneremmo?" chiese piano @3.\n\t\n\t"Informazioni," rispose lo scrivano. "Voi parlate per un'ora e poi io parlo per un'ora. L'argomento lo scegliete voi. Vi incuriosisce?"
+@ 19603
+> \tLo scrivano ascoltò.\n\tQuando finalmente @5 ebbe esaurito tutto ciò che aveva da dire, chiese all'uomo che cosa sapesse degli assassini che operavano nel Regno, e lui raccontò tutto ciò che sapeva sull'argomento.\n\t"È più o meno tutto," disse infine lo scrivano, incrociando le mani in grembo. "Utile?"\n\t"Più di quanto immaginiate," disse @4. "Credo che ora avremo più possibilità di accorgerci delle imboscate. Ma è ora di andare."\n\tLo scrivano annuì. "Anch'io ho da fare. Devo scoprire che cosa è successo a uno dei miei assistenti, quindi potrei stare via per un po'. Buon viaggio."
+@ 20187
+> \t@5 scosse la testa.\n\t"Non abbiamo tempo," disse, dando una pacca sulla spalla di @3. "Abbiamo delle cose da fare."
+@ 20305
+> \tL'edificio scricchiolava in un modo che innervosiva @4.\n\t"Tu resta qui fuori," disse a @0. "C'è qualcosa che non mi convince in questo posto. Entro a dare un'occhiata." Quando tornò un minuto dopo, aveva un'espressione cupa.
+@ 20561
+> \tChe cosa hai trovato?
+@ 20600
+> \tC'era un forziere aperto su un tavolo da lavoro vuoto; sembrava collegato a un sistema di fili d'inciampo e pietre focaie. Il contenuto era senza dubbio esplosivo. Qualcuno sta tramando qualcosa di brutto, e faremmo meglio ad andarcene prima che torni.
+@ 21160
+> \tNessuno rispose ai colpi insistenti di @4.\n\tDopo aver fatto il giro della casa annunciò: "O gli abitanti sono sgattaiolati fuori, o ci ignorano, o dormono come sassi. Comunque sia, probabilmente avremmo più fortuna proseguendo."
+@ 21458
+> \tLa bottega era chiusa.\n\t"Dovremo tornare a fare affari domani," disse @4 rassegnato. "Dovremo solo arrivare prima del tramonto."
+@ 21625
+> \tSuonò un campanello.\n\tAppena @4 fu riuscito ad aprire la porta, si accorse che il bottegaio lo stava già accompagnando dentro...
+@ 21763
+> \t@4 bussò alla porta della taverna.\n\tQuando fu chiaro che nessuno sarebbe venuto ad aprire, @4 alzò le spalle. "Be', pare che la gente comune abbia preso a cuore le leggi del Principe Arutha. Le porte si aprono solo da mezzogiorno a mezzanotte," disse con un sospiro. "Ma immagino che qualcuno dovesse assicurarsi che i contadini non bevessero quando dovevano stare nei campi. A volte toglie proprio tutto il {f3:divertimento} alla vita..."
+@ 22207
+> \t@4 annusò l'aria.\n\tFermandosi appena dentro la soglia della taverna, colse il debole ma familiare odore di liscivia e gli aromi più pungenti che doveva cancellare. Sarebbe stato uno sciocco l'oste che non avesse tenuto un garzone per le pulizie a portata di mano, dove gli uomini bevevano troppo...
+@ 22491
+> \t@4 spinse la porta.\n\tPassando, notò che mancava il chiavistello, segno che la locanda era probabilmente autorizzata dal signore del luogo a garantire la sicurezza dei viaggiatori. Sperava che questo significasse anche che l'arredamento della locanda sarebbe stato adeguato...
+@ 22757
+> \tLe porte del tempio erano sbarrate.\n\tAllontanandosi, @4 alzò le spalle. "Immagino che anche i sacerdoti abbiano bisogno di dormire ogni tanto," disse. "Forse dovremo aspettare il mattino prima di poter avere udienza da qualcuno."
+@ 22996
+> \tL'incenso turbinava.\n\tAvanzando tra le colonne del tempio, @4 si diresse verso le pesanti porte di legno che erano state chiuse alla luce del giorno e proteggevano l'intimità delle cerimonie in corso. Tirando una corda con la nappa appesa accanto alla porta, attese la risposta del custode della porta...
+@ 23308
+> \tLe porte non si muovevano.\n\t"Hanno chiuso per stasera," disse @4. "Rimettiamoci in cammino."
+@ 23424
+> \tFurono accolti calorosamente.\n\tDopo una chiacchierata cordiale e un sorso di birra, rifiutarono ogni altra ospitalità del padrone di casa. "Siete stato più che generoso," disse @4, prendendo lo zaino. "Credo che sia ora di rimetterci in strada."
+@ 23666
+> \tUna donna li fece entrare.\n\tDopo una chiacchierata cordiale e una teiera fumante, rifiutarono ogni altra ospitalità della padrona di casa. "Vorremmo poter passare ancora un po' di tempo con voi," disse @4, "ma il dovere ci chiama. Abbiamo una...carovana di mercanti che ci aspetta."

@@ -1,0 +1,161 @@
+# DIAL_Z01.DDX
+
+@ 258
+< \tMist floated in the pass.\n\t"This road branches a little further on," @4 said. "To the south it leads towards Eggley and eventually Krondor. To the east, it leads through the Dimwood forest. Which way do you think we should take?"
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada si biforca poco più avanti," disse @4. "A sud porta verso Eggley e infine Krondor. A est attraversa la foresta del Dimwood. Che strada pensi che dovremmo prendere?"
+
+@ 528
+< \tThe trip was {f3:dull.}\n\tWith only the occasional cold draft to chill their bones as they moved through the pass, it was a relief to finally feel the more temperate winds typical to the southern reaches of the Kingdom...
+> \tIl viaggio fu {f3:noioso.}\n\tCon solo qualche raro spiffero freddo a gelare loro le ossa mentre attraversavano il passo, fu un sollievo sentire finalmente i venti più miti tipici delle regioni meridionali del Regno...
+
+@ 785
+< \tThey moved east.\n\tFor days they moved in mist, the moisture soaking into their clothes by day and chilling them by night. When at last the mountains sloped downward, the fog lifted and they found themselves standing at the edge of a great wood...
+> \tAndarono verso est.\n\tPer giorni camminarono nella nebbia, con l'umidità che di giorno inzuppava gli abiti e di notte li gelava. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+
+@ 1072
+< \tThey turned about.\n\tIn just a few moments they were back on the main road.
+> \tTornarono sui loro passi.\n\tIn pochi istanti furono di nuovo sulla strada principale.
+
+@ 1167
+< Yabon
+> Yabon
+
+@ 1192
+< LaMut
+> LaMut
+
+@ 1217
+< Zun
+> Zun
+
+@ 1240
+< Hawk's Hollow
+> Hawk's Hollow
+
+@ 1273
+< Loriel
+> Loriel
+
+@ 1299
+< Tyr-Sog
+> Tyr-Sog
+
+@ 1326
+< Inclindel Pass
+> Passo di Inclindel
+
+@ 1360
+< Zun Pass
+> Passo di Zun
+
+@ 1388
+< Mac Mordain Cadal
+> Mac Mordain Cadal
+
+@ 1425
+< Michel Ambazac\n"As you are, I once was. As I am, you will be."
+> Michel Ambazac\n"Ciò che tu sei, io fui. Ciò che io sono, tu sarai."
+
+@ 1507
+< Rosel LaMutian\n"Her face was sweet and her hands could heal."
+> Rosel LaMutian\n"Il suo volto era dolce e le sue mani sapevano guarire."
+
+@ 1588
+< Pargus Attacarper\n"His fish didn't get away."
+> Pargus Attacarper\n"Il suo pesce non gli sfuggì."
+
+@ 1653
+< Stranger\n"His chest was opened by a moredhel."
+> Straniero\n"Un moredhel gli aprì il petto."
+
+@ 1719
+< A. R.Cramond\n"He told a lie and paid the price."
+> A. R.Cramond\n"Disse una bugia e ne pagò il prezzo."
+
+@ 1787
+< Klamontala Pechta\n"Touched by flames for honor's sake."
+> Klamontala Pechta\n"Toccata dalle fiamme per amore dell'onore."
+
+@ 1862
+< Goldie Crowe\n"In death her face was that of a sovereign."
+> Goldie Crowe\n"Da morta il suo volto era quello di una sovrana."
+
+@ 1939
+< Hyden Miller\n"A bone did him in."
+> Hyden Miller\n"Lo uccise un osso."
+
+@ 1992
+< Mirriam Haselcalph\n"To the Drawer of Nets she took her key."
+> Mirriam Haselcalph\n"Portò la sua chiave a Colei che Tira le Reti."
+
+@ 2072
+< Jad Peebles\n"He engaged in his last undertaking."
+> Jad Peebles\n"Becchino fino all'ultima impresa."
+
+@ 2141
+< Victor Marmallion\n"A cad. A cur. We loved him still."
+> Victor Marmallion\n"Un mascalzone. Un furfante. Lo amavamo lo stesso."
+
+@ 2214
+< Iruna\n"In the wilds was the Hadati woman."
+> Iruna\n"Nelle terre selvagge visse la donna hadati."
+
+@ 2276
+< Aglus Soggin\n"Another helping put him six feet under."
+> Aglus Soggin\n"Un'altra porzione lo mise sottoterra."
+
+@ 2350
+< David Bouli\n"Buried without a word."
+> David Bouli\n"Sepolto senza una parola."
+
+@ 2406
+< Pul Dudding\n"No one knew when he came or when he went."
+> Pul Dudding\n"Nessuno seppe quando venne né quando se ne andò."
+
+@ 2481
+< Ceilia deBuellen\n"Water took her to the deeps."
+> Ceilia deBuellen\n"L'acqua la portò negli abissi."
+
+@ 2548
+< Baby Irisa\n"A week she cried before she slept."
+> Piccola Irisa\n"Pianse una settimana prima di addormentarsi."
+
+@ 2615
+< A Mother\n"Down to night she went, a day before her daughter."
+> Una madre\n"Scese nella notte un giorno prima di sua figlia."
+
+@ 2696
+< Ben Snared\n"Many were captured by his wit."
+> Ben Snared\n"Molti furono catturati dal suo spirito."
+
+@ 2759
+< Jake Careoaq\n"His drinking days are done."
+> Jake Careoaq\n"I suoi giorni di bevute sono finiti."
+
+@ 2821
+< Hubert\n"We didn't want to hang you."
+> Hubert\n"Non volevamo impiccarti."
+
+@ 2906
+< \t{f3:This} took some time for them to assemble. I thought perhaps the assassins that had attacked us thus far had followed us through the Inclindel, but there are too many of them, even to chase a renegade like Gorath. Delekhan has to be calling on spies already placed within the Kingdom.
+> \tPer radunarli {f3:tutti} ci è voluto del tempo. Pensavo che gli assassini che ci hanno attaccati finora ci avessero seguiti attraverso l'Inclindel, ma sono troppi, anche per inseguire un rinnegato come Gorath. Delekhan deve aver chiamato spie già infiltrate nel Regno.
+
+@ 3211
+< \tBut Delekhan sits in Sar-Sargoth. Word of my escape could only have travelled as we have come...
+> \tMa Delekhan siede a Sar-Sargoth. La notizia della mia fuga potrebbe aver viaggiato solo alla nostra velocità...
+
+@ 3328
+< \tThe fact that we have been attacked this far south suggests otherwise...
+> \tIl fatto che siamo stati attaccati così a sud fa pensare il contrario...
+
+@ 3421
+< \tI have never been a witness to it, but I have heard of a talent called {f3:mind speech.} Very few magicians have it, but the ability allows men to communicate over very long distances. Perhaps Delekhan might have hired such help.
+> \tNon l'ho mai visto con i miei occhi, ma ho sentito parlare di un talento chiamato {f3:linguaggio mentale.} Pochissimi maghi lo possiedono, ma permette agli uomini di comunicare a distanze grandissime. Forse Delekhan ha assoldato un aiuto del genere.
+
+@ 3668
+< \tIt is entirely possible. Even before I escaped from his fortress, it was rumored that the magicians with whom he has been keeping company had such talents. I know that his assistant Nago claimed to have such powers, though I never saw evidence of such...
+> \tÈ del tutto possibile. Già prima che fuggissi dalla sua fortezza, si diceva che i maghi che frequenta avessero talenti simili. So che il suo aiutante Nago sosteneva di avere tali poteri, anche se non ne ho mai visto la prova...
+
+@ 3943
+< \tAnd if Delekhan has the capacity, then undoubtedly he shall use his assistants. So we will have to be cautious and watch out for any who seem like magicians as we head for Krondor. Both of you, keep your eyes open...
+> \tE se Delekhan ne ha la possibilità, di certo userà i suoi aiutanti. Quindi dovremo essere prudenti e guardarci da chiunque sembri un mago mentre andiamo verso Krondor. Tutti e due, tenete gli occhi aperti...

@@ -1,0 +1,107 @@
+# DIAL_Z30.DDX
+@ 285606
+> \tÈ vero che i maghi studiano più a lungo con risultati meno visibili, ma nessun corso di studi è una perdita di tempo. E anche se la magia non è una materia principale dei nostri studi qui, il mago Pug è così gentile da mandarci di tanto in tanto docenti da Stardock per tenere lezioni su questioni che riguardano i maghi. Se vi interessasse iscrivervi...
+@ 285989
+> \tMi dispiace, ma non abbiamo tempo per una deviazione del genere. Lui ha affari cruciali che lo portano altrove.
+@ 286119
+> \tE voi, Seigneur? C'è qualcosa nei nostri programmi che vi interessa?
+@ 286220
+> \tLibri e pergamene? Ormai sono un po' troppo vecchio per queste cose.
+@ 286305
+> \tDavvero? Che peccato per voi. E io che mi preparavo a offrirvi la possibilità di assistere a una lezione di tattica tenuta da uno dei nostri docenti ospiti...Ora che ci penso, probabilmente non vi interesserebbe. La tiene questo, be', tipo strano, un signore con un occhio solo che si fa chiamare Bas-Tyra...
+@ 286646
+> \tBas-Tyra? Intendete Guy du Bas-Tyra? Il Primo Consigliere di Re Lyam?
+@ 286729
+> \tSì, credo che sia quello il suo titolo...Fa parte dell'accordo dell'Abbaye Ishap con Re Lyam. In cambio della messa a disposizione di parte delle nostre strutture per l'istruzione, il Re di tanto in tanto ci presta alcune delle menti migliori del Regno. È un vantaggio reciproco. Posso ancora farvi entrare, se vi interessa, per una piccola offerta di venti sovrane. Che ne dite, Seigneur?
+@ 287373
+> \tSiete fortunato. Pare che ci siano ancora alcuni posti liberi per il discorso di Guy du Bas Tyra sulla valutazione in combattimento di stasera. Volete comprare un biglietto?
+@ 287633
+> \tCredo che possiamo trovare il tempo. Dove dobbiamo andare?
+@ 287703
+> \tIn paese, vicino al Viale della Regina, c'è una piccola sala che abbiamo riservato per il discorso di Guy. Presentate questo biglietto alla porta e vi faranno entrare tutti. Credo che passerete una serata stimolante.
+@ 287935
+> \tGrazie. Non vediamo l'ora.
+@ 288025
+> \tFINE DEL PERCORSO DI DIALOGO : C2_Abbot_Graves_YES_TICKETS_ENOUGH_GOLD
+@ 288157
+> \tLo spirito è pronto, ma la borsa è debole. Sono a corto di fondi.
+@ 288255
+> \tTemo di non potervi far entrare senza. È uno dei piccoli vincoli che abbiamo. Visto che la nostra abbaye non è abituata a grandi imprese, paghiamo le spese di viaggio dei nostri ospiti con i fondi che raccogliamo alla porta. Probabilmente perderete la lezione di stasera, ma potremmo avere una richiesta di replica, a seconda dell'affluenza degli studenti, quindi forse, se riuscite a trovare i fondi, potrete ancora ascoltarlo.
+@ 288685
+> \tCercheremo di riempirci le borse da qui ad allora. Buona giornata.
+@ 288795
+> \tFINE DEL PERCORSO DI DIALOGO : C2_Abbot_Graves_YES_TICKETS_NOT_ENOUGH_GOLD
+@ 288931
+> \tDavvero, non abbiamo tempo. Apprezziamo comunque la vostra offerta.
+@ 289018
+> \tSe cambiate idea, dovrei avere ancora dei biglietti. Buon viaggio.
+@ 289113
+> \tSappiamo dove trovarvi. Grazie.
+@ 289197
+> \tFINE DEL PERCORSO DI DIALOGO : C2_Abbot_Graves_NO_TICKETS
+@ 289487
+> \tSalve, Abate. Speravamo di poter parlare un po' con voi.
+@ 289568
+> \tPer quanto mi piacerebbe chiacchierare, ho degli affari da sbrigare. Alcuni dei miei studenti richiedono le mie attenzioni particolari. Forse vi rivedrò un'altra volta.
+@ 289749
+> \tForse sì. Vi lasciamo ai vostri studenti. Arrivederci.
+@ 289870
+> \tFINE DEL PERCORSO DI DIALOGO : C2_Abbot_Graves_HAS_TICKET
+@ 290218
+> \tBenvenuti all'Abbaye Ishap. Sono l'Abate Graves. Come possiamo aiutarvi?
+@ 290321
+> \tDi recente a Romney sono stati uccisi diversi uomini e i miei compagni e io indaghiamo sul loro omicidio. Speravamo che poteste darci qualche informazione.
+@ 290502
+> \tSiamo sempre a disposizione dei desideri del Re. Come possiamo aiutarvi?
+@ 290591
+> \tSui corpi dei morti sono stati trovati due oggetti. Uno era un cannocchiale d'ottone dall'aria piuttosto comune e l'altro una piccola statuetta d'argento a forma di ragno. Sapreste qualcosa dell'uno o dell'altro?
+@ 290824
+> \tI cannocchiali sono oggetti comuni, ma i ragni d'argento, quelli sì che sarebbero piuttosto rari. Li ho visti catalogati nei libri come congegni magici per avvelenare, ma sarebbero troppo costosi per un assassino qualunque. Chiunque abbia usato il vostro ragno doveva essere un uomo con moltissimo denaro e con contatti nel Kesh. È lì che li fabbricano.
+@ 291205
+> \tGrazie, ci siete stato di enorme aiuto.
+@ 291268
+> \tLieto di essere stato utile. A proposito, signori, vi interesserebbe assistere stasera a una lezione di tattica? La tiene il Barone Troville nella nostra sala speciale e promette di essere molto illuminante. I biglietti costano solo venti sovrane. Volete andarci?
+@ 291775
+> \tSignori, bentornati all'Abbaye Ishap. Come posso aiutarvi?
+@ 292051
+> \tSiamo sempre a disposizione dei desideri del Re...Prego, fate le vostre domande.
+@ 292829
+> \tLieto di essere stato utile. Se ricordo bene, avete comprato i biglietti per il discorso del Primo Consigliere sulla valutazione del nemico, vero? Spero che sia stato istruttivo.
+@ 293000
+> \tA dire il vero non ci siamo andati. Quando siamo stati a Malac's Cross l'ultima volta eravamo a corto di tempo.
+@ 293114
+> \tPeccato. Mi risulta che una delle nostre stelle più brillanti---un certo Kyle Fischer, se ricordo bene--- abbia deciso di alzarsi a contestare la tattica del Primo Consigliere in una battaglia per Deep Taunton. Non credo di aver mai visto quel ragazzo così mortificato per così tanti giorni. Però siete fortunati, perché un altro dei nostri docenti ospiti terrà lezioni per un po', e visto che non avete usato il vostro biglietto, è ancora valido.
+@ 293553
+> \tQual è l'argomento?
+@ 293591
+> \tUn argomento che credo vi interessi già. Ancora tattica, insegnata dal Barone Troville di Highcastle. Credo che parlerà delle sue battaglie contro i moredhel.
+@ 293794
+> \tPerché non sta radunando le sue forze al Nord?
+@ 293860
+> \tAspetta un gruppo di soldati da Darkmoor. Finché non arrivano, è stato così gentile da prestarci i suoi servigi. Mi piacerebbe assistere alla lezione io stesso, ma i miei doveri mi chiamano altrove. Divertitevi.
+@ 294093
+> \tLo faremo. Grazie.
+@ 294163
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Abbot_Graves_HAS_TICKET
+@ 294486
+> \tSiete fortunati. Pare che ci siano ancora alcuni posti liberi per il discorso del Barone Troville di stasera. Volete comprare un biglietto?
+@ 295027
+> \tForse sì. Fino ad allora, buona giornata.
+@ 295117
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Abbot_Graves_HAS_TICKET
+@ 295288
+> \tCredo che possiamo trovare il tempo. Dov'è la lezione?
+@ 295358
+> \tIn paese, accanto al Viale della Regina, c'è una piccola sala che abbiamo riservato per il discorso di Troville. Presentate questo biglietto alla porta e il portiere vi farà entrare tutti. Credo che passerete una serata stimolante.
+@ 295605
+> \tLo spero. Grazie.
+@ 295682
+> \tFINE DEL PERCORSO DI DIALOGO : C3_Abbot_Graves_YES_TICKETS_ENOUGH_GOLD
+@ 295814
+> \tLo spirito è pronto, ma la borsa è debole. Sono a corto di fondi.
+@ 295912
+> \tTemo di non potervi far entrare senza. È uno dei piccoli vincoli che abbiamo qui. Visto che la nostra abbaye non è abituata a grandi imprese, paghiamo le spese di viaggio dei nostri ospiti con i fondi che raccogliamo alla porta. Probabilmente perderete la lezione di stasera, ma potremmo avere una richiesta di replica, a seconda dell'affluenza degli studenti, quindi forse, se riuscite a trovare i fondi, potrete ancora ascoltarlo.
+@ 296341
+> \tGrazie. Ci proveremo.
+@ 296414
+> \tFINE DEL PERCORSO DI DIALOGO : C3_Abbot_Graves_YES_TICKETS_NOT_ENOUGH_GOLD

@@ -1,0 +1,133 @@
+# FMAP_TWN.DAT
+
+@ 6
+< LaMut
+> LaMut
+
+@ 18
+< Zun
+> Zun
+
+@ 28
+< Hawk's Hollow
+> Hawk's Hollow
+
+@ 48
+< Loriel
+> Loriel
+
+@ 61
+< Tyr-Sog
+> Tyr-Sog
+
+@ 75
+< Yabon
+> Yabon
+
+@ 87
+< Questor's View
+> Questor's View
+
+@ 108
+< Sarth
+> Sarth
+
+@ 120
+< Krondor
+> Krondor
+
+@ 134
+< Tanneurs
+> Tanneurs
+
+@ 149
+< Eggley
+> Eggley
+
+@ 162
+< Darkmoor
+> Darkmoor
+
+@ 177
+< Malac's Cross
+> Malac's Cross
+
+@ 197
+< Sethanon
+> Sethanon
+
+@ 212
+< Lyton
+> Lyton
+
+@ 224
+< Silden
+> Silden
+
+@ 237
+< Sloop
+> Sloop
+
+@ 249
+< Romney
+> Romney
+
+@ 262
+< Prank's Stone
+> Prank's Stone
+
+@ 282
+< Cavall Keep
+> Cavall Keep
+
+@ 300
+< Kenting Rush
+> Kenting Rush
+
+@ 319
+< Eldpoint
+> Eldpoint
+
+@ 334
+< Highcastle
+> Highcastle
+
+@ 351
+< Wolfram
+> Wolfram
+
+@ 365
+< Dencamp-On-The-Teeth
+> Dencamp-On-The-Teeth
+
+@ 392
+< Northwarden
+> Northwarden
+
+@ 410
+< Raglam
+> Raglam
+
+@ 423
+< Wyke
+> Wyke
+
+@ 434
+< Caern
+> Caern
+
+@ 446
+< Sar-Sargoth
+> Sar-Sargoth
+
+@ 464
+< Harlech
+> Harlech
+
+@ 478
+< Armengar
+> Armengar
+
+@ 493
+< Caldara
+> Caldara

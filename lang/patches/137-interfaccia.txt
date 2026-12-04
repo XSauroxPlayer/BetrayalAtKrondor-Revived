@@ -1,0 +1,1546 @@
+# AROREQ.DAT
+@ 4
+> Fatto
+# FMAP_TWN.DAT
+@ 6
+> LaMut
+@ 18
+> Zun
+@ 28
+> Hawk's Hollow
+@ 48
+> Loriel
+@ 61
+> Tyr-Sog
+@ 75
+> Yabon
+@ 87
+> Questor's View
+@ 108
+> Sarth
+@ 120
+> Krondor
+@ 134
+> Tanneurs
+@ 149
+> Eggley
+@ 162
+> Darkmoor
+@ 177
+> Malac's Cross
+@ 197
+> Sethanon
+@ 212
+> Lyton
+@ 224
+> Silden
+@ 237
+> Sloop
+@ 249
+> Romney
+@ 262
+> Prank's Stone
+@ 282
+> Cavall Keep
+@ 300
+> Kenting Rush
+@ 319
+> Eldpoint
+@ 334
+> Highcastle
+@ 351
+> Wolfram
+@ 365
+> Dencamp-On-The-Teeth
+@ 392
+> Northwarden
+@ 410
+> Raglam
+@ 423
+> Wyke
+@ 434
+> Caern
+@ 446
+> Sar-Sargoth
+@ 464
+> Harlech
+@ 478
+> Armengar
+@ 493
+> Caldara
+# INFOREQ.DAT
+@ 4
+> Fatto
+# INVSPELL.DAT
+@ 4
+> Flagello Sicari Neri
+@ 30
+> Cerca il Male
+@ 56
+> Ceppi della Brina
+@ 82
+> Getto di Fiamma
+@ 108
+> Prosciuga Vita
+@ 134
+> Fuoco del Cielo
+@ 164
+> Dispera dei Tuoi Occhi
+@ 190
+> Dolore di 1000 Notti
+@ 216
+> Furia del Dio Folle
+@ 242
+> Fondimente
+@ 268
+> Pensieri come Nuvole
+@ 294
+> Tocco di Lims-Kragma
+@ 320
+> Flusso Sfortunato
+@ 346
+> Ira di Killian
+@ 376
+> Ultimo Riposo
+@ 402
+> Tempesta di Fuoco
+@ 428
+> Gambetto degli Otto
+@ 454
+> Invito
+@ 480
+> Ditanotte
+@ 506
+> Canto del Fiume
+@ 532
+> Acciaiofuoco
+@ 558
+> Volere del Tuo Padrone
+@ 588
+> Nembo Nero
+@ 614
+> Illusioni di Dannon
+@ 640
+> Dono di Sung
+@ 666
+> Rifugio di Hocho
+@ 692
+> Muro Specchio
+@ 718
+> Pelle del Drago
+@ 744
+> Venti di Eortis
+@ 774
+> E la Luce Mentirà
+@ 800
+> Luce di Candela
+@ 826
+> Soffio del Drago
+@ 852
+> Crepuscolo Stellato
+@ 878
+> Unione
+@ 908
+> Occhi di Ishap
+@ 934
+> Cicatrice di Madreperla
+@ 960
+> Odore di Sarig
+@ 986
+> L'Invisibile
+# KEYWORD.DAT
+@ 1
+> Sì
+@ 5
+> No
+@ 8
+> Entra
+@ 14
+> Esci
+@ 20
+> Accetta
+@ 27
+> Rifiuta
+@ 35
+> Tratta
+@ 42
+> Compra
+@ 46
+> Vendi
+@ 51
+> OK
+@ 54
+> Annulla
+@ 61
+> Usa ancora
+@ 71
+> Fatto
+@ 76
+> Parla
+@ 81
+> Supplica
+@ 90
+> Benedici
+@ 96
+> Cura
+@ 101
+> 1
+@ 103
+> 2
+@ 105
+> 3
+@ 107
+> 4
+@ 109
+> 5
+@ 111
+> 10
+@ 114
+> 15
+@ 117
+> 20
+@ 120
+> 25
+@ 123
+> 30
+@ 126
+> 40
+@ 129
+> 50
+@ 132
+> 75
+@ 135
+> 100
+@ 139
+> 200
+@ 143
+> Cucchiaio
+@ 149
+> Sconcia
+@ 155
+> Nave
+@ 160
+> Sumani
+@ 167
+> Nord
+@ 173
+> Sud
+@ 179
+> Est
+@ 184
+> Ovest
+@ 189
+> Paga
+@ 193
+> Combatti
+@ 199
+> Ritirati
+@ 207
+> Bluffa
+@ 213
+> Respingi
+@ 220
+> Usa
+@ 224
+> Mentisci
+@ 228
+> Futuro
+@ 235
+> Voci
+@ 242
+> I morti
+@ 251
+> Resta
+@ 256
+> Navon du Sandau
+@ 272
+> Ugyne Corvalis
+@ 287
+> Conte Corvalis
+@ 302
+> Anap-Banis
+@ 313
+> Peter il Grigio
+@ 328
+> Cullich
+@ 336
+> Moraeulf
+@ 345
+> Fratello Marc
+@ 358
+> Naddur Ban Dok
+@ 373
+> Limm
+@ 378
+> Devon
+@ 384
+> Barone Gabot
+@ 396
+> Ivan Skaald
+@ 408
+> Oracolo di Aal
+@ 422
+> Duca Martin
+@ 434
+> Calin
+@ 440
+> Liallan
+@ 448
+> Scudiero Phillip
+@ 463
+> Sumani
+@ 470
+> McCannur Ban Dok
+@ 487
+> Nivek
+@ 493
+> Lysle Rigger
+@ 506
+> Venutrier di Lan
+@ 523
+> Katala
+@ 530
+> Mitchel Waylander
+@ 548
+> Jason
+@ 554
+> Abuk
+@ 559
+> Beyla
+@ 565
+> Kat
+@ 569
+> Obkhar
+@ 576
+> Finn
+@ 581
+> Max Feeber
+@ 592
+> Petrumh
+@ 600
+> Dubal An Loch
+@ 614
+> Abate Graves
+@ 627
+> Isaac
+@ 633
+> Rowe
+@ 638
+> Irmelyn
+@ 646
+> Tamney il menestrello
+@ 666
+> Joftaz
+@ 673
+> Nia
+@ 677
+> Arutha
+@ 684
+> Narab
+@ 690
+> Delekhan
+@ 699
+> Makala
+@ 706
+> Tomas
+@ 712
+> Moredhel
+@ 721
+> Città vicina
+@ 734
+> Locande
+@ 739
+> Case vuote
+@ 752
+> Mani
+@ 758
+> Oggetti persi
+@ 769
+> Provviste
+@ 778
+> Il Piffero
+@ 787
+> Craig
+@ 793
+> Waani
+@ 799
+> Dimwood
+@ 807
+> Grano
+@ 813
+> Highcastle
+@ 824
+> Portali
+@ 835
+> Sumani
+@ 842
+> Battaglia
+@ 849
+> Cibo
+@ 854
+> Riparare armature
+@ 867
+> Makala
+@ 874
+> Alloggio
+@ 882
+> Barzelletta
+@ 887
+> Furti
+@ 894
+> Guerrieri Grigi
+@ 908
+> Strade
+@ 914
+> Contrattare
+@ 923
+> Il biglietto
+@ 932
+> Brak Nurr
+@ 942
+> Templi
+@ 950
+> Serrature
+@ 960
+> Biglietto di Dubal
+@ 973
+> Stanza di Rhuargh
+@ 988
+> Spade
+@ 995
+> Sarth
+@ 1001
+> Armature
+@ 1007
+> Campi di battaglia
+@ 1020
+> Fosse
+@ 1025
+> Elvandar
+@ 1034
+> Hawk's Hollow
+@ 1048
+> Trappole
+@ 1054
+> Lettori del pensiero
+@ 1067
+> Passaggio sicuro
+@ 1080
+> Il suo spionaggio
+@ 1091
+> Gemme rubate
+@ 1103
+> Forzieri
+@ 1110
+> Nago
+@ 1115
+> Riparare armi
+@ 1129
+> Ultimi ordini
+@ 1141
+> La festa
+@ 1154
+> Pokiir
+@ 1161
+> Una partita
+@ 1168
+> Autodifesa
+@ 1181
+> Mercenari
+@ 1193
+> Moredhel
+@ 1202
+> Stellan
+@ 1210
+> Notizie
+@ 1215
+> La febbre
+@ 1225
+> Edifici
+@ 1235
+> Spitzer
+@ 1243
+> Furtività
+@ 1251
+> Porta chiusa
+@ 1263
+> Idolo di Lassur
+@ 1278
+> Grimaldelli
+@ 1288
+> Silden
+@ 1295
+> Chiavi
+@ 1300
+> Uomo Retto
+@ 1312
+> Oggetti
+@ 1318
+> Divinazione
+@ 1326
+> I Sei
+@ 1334
+> Illusione
+@ 1343
+> Moraeulf
+@ 1352
+> Altro incantesimo
+@ 1366
+> Fuga
+@ 1373
+> Macchina del varco
+@ 1386
+> Parole d'ordine
+@ 1396
+> Delekhan
+@ 1405
+> Costola di Nalar
+@ 1417
+> Libertà
+@ 1425
+> La battaglia
+@ 1436
+> Sosia
+@ 1443
+> Abbaye Ishap
+@ 1456
+> Statua
+@ 1463
+> Oggetti smarriti
+@ 1476
+> Scacchi
+@ 1482
+> Sfida
+@ 1492
+> En Passah
+@ 1502
+> Gambetto di Abbar
+@ 1517
+> Consiglio
+@ 1524
+> Petrumh
+@ 1532
+> Falchi Notturni
+@ 1543
+> Conte Corvalis
+@ 1558
+> Neville Corvalis
+@ 1575
+> Navon
+@ 1581
+> Kenting Rush
+@ 1594
+> Principe Calin
+@ 1607
+> Strade libere
+@ 1619
+> Caldara
+@ 1627
+> Sopravvivenza
+@ 1636
+> Antica rovina
+@ 1649
+> Viverne
+@ 1657
+> Radure dormienti
+@ 1673
+> Attività nemica
+@ 1688
+> Duca Martin
+@ 1700
+> Dare una mano
+@ 1712
+> Locklear
+@ 1721
+> Lanciare magie
+@ 1729
+> Strada a sud
+@ 1740
+> Maltempo
+@ 1752
+> Miniera
+@ 1757
+> Magia
+@ 1763
+> Incantesimi
+@ 1770
+> Svolta di Abbar
+@ 1783
+> Macros
+@ 1790
+> Cripte
+@ 1797
+> Balestre
+@ 1807
+> Sethanon
+@ 1816
+> Goblin
+@ 1824
+> Avvelenamento
+@ 1834
+> Barone Gabot
+@ 1846
+> Piani
+@ 1852
+> Northwarden
+@ 1864
+> Animali
+@ 1872
+> Draghi
+@ 1880
+> Suo padre
+@ 1891
+> Neville
+@ 1899
+> Passato spiacevole
+@ 1915
+> L'omicidio
+@ 1926
+> Leggende di famiglia
+@ 1941
+> Spada
+@ 1947
+> Alcol
+@ 1955
+> Messaggio
+@ 1963
+> Omicidio
+@ 1970
+> Gamina
+@ 1977
+> Forniture magiche
+@ 1992
+> La Rocca
+@ 2001
+> Finanze
+@ 2010
+> Sacerdoti di Kahooli
+@ 2026
+> Valutazione
+@ 2037
+> Gorath
+@ 2044
+> Libro di Macros
+@ 2057
+> Pug
+@ 2061
+> Fantasmi
+@ 2068
+> Scomunica
+@ 2082
+> Lurough
+@ 2090
+> Kahooli
+@ 2098
+> Uovo di viverna
+@ 2111
+> Il suo nome
+@ 2120
+> L'incidente
+@ 2133
+> Scacchi
+# LBL_LOAD.DAT
+@ 0
+> Carica partita
+@ 13
+> Cartelle
+@ 25
+> Partite
+# LBL_OPT.DAT
+@ 0
+> Opzioni
+# LBL_PREF.DAT
+@ 0
+> Preferenze
+@ 12
+> Passo:
+@ 23
+> Rotazione:
+@ 34
+> Dettaglio:
+@ 42
+> Velocità testo:
+@ 54
+> Suoni
+@ 60
+> Musica
+@ 66
+> Musica battaglia
+@ 79
+> Introduzione
+@ 92
+> Piccolo
+@ 98
+> Medio
+@ 105
+> Grande
+@ 111
+> Minimo
+@ 119
+> Basso
+@ 123
+> Alto
+@ 128
+> Massimo
+@ 136
+> Attendi
+@ 141
+> Veloce
+@ 146
+> Musica CD
+# LBL_SAVE.DAT
+@ 0
+> Salva partita
+# MNAMES.DAT
+@ 0
+> INVALID MONSTER
+@ 16
+> guerriero moredhel
+@ 33
+> Gorath
+@ 40
+> Owyn
+@ 45
+> Locklear
+@ 54
+> Brak Nurr
+@ 64
+> mago moredhel
+@ 85
+> Sicario Nero
+@ 98
+> Falco Notturno
+@ 108
+> brigante
+@ 114
+> Pantathiano
+@ 125
+> Panth Tiandn
+@ 138
+> Tessitore di incantesimi
+@ 150
+> Servitore di Lims-Kragma
+@ 174
+> Gigante delle colline
+@ 184
+> Mago rinnegato
+@ 195
+> Gigante degli abissi
+@ 206
+> Gigante delle caverne
+@ 217
+> Gigante della brina
+@ 228
+> Orco sentinella
+@ 242
+> INVALID MONSTER
+@ 258
+> INVALID MONSTER
+@ 274
+> Orco degli altipiani
+@ 288
+> scorpione
+@ 297
+> Dragotoro
+@ 314
+> Patriarca delle viverne
+@ 331
+> Cucciolo di viverna
+@ 348
+> ragno
+@ 355
+> Pug
+@ 359
+> segugio bestiale
+@ 370
+> Patrus
+@ 377
+> troll
+@ 383
+> Terrore
+@ 389
+> James
+@ 395
+> Demone strega
+@ 405
+> goblin
+@ 412
+> Elementale del vento
+@ 427
+> pirata queghiano
+@ 442
+> Rusalki
+@ 450
+> Fantasma
+@ 456
+> Nethermander
+@ 469
+> Grande
+@ 479
+> INVALID MONSTER
+@ 495
+> mago moredhel
+# OBJINFO.DAT
+@ 80
+> Bastone di cristallo
+@ 160
+> Bastone del Fulmine
+@ 240
+> Bastone di legno
+@ 320
+> Bastone di Macros
+@ 400
+> Amuleto dell'Uomo Retto
+@ 480
+> Anello di Prandur
+@ 560
+> Cannocchiale d'ottone
+@ 640
+> Coppa di Rlnn Skrr
+@ 720
+> Cuore di Eliaem
+@ 800
+> Mano della gloria
+@ 880
+> Corno di Algon Kokoon
+@ 960
+> Idolo di Lassur
+@ 1040
+> Pozza dell'infinito
+@ 1120
+> Mana grezzo
+@ 1200
+> Sigillo di Roric
+@ 1280
+> Conchiglia
+@ 1360
+> Uovo di viverna
+@ 1440
+> Spada larga
+@ 1520
+> Galon 'Griefmaker'
+@ 1600
+> Spiedo goblin
+@ 1680
+> Spadone
+@ 1760
+> Guarda Revanche
+@ 1840
+> Spada esotica
+@ 1920
+> Tapiro keshiano
+@ 2000
+> Lampreda Moredhel
+@ 2080
+> Stocco
+@ 2160
+> Spada di Kinnur
+@ 2240
+> Spada di Lims-Kragma
+@ 2320
+> Spada larga a due mani
+@ 2400
+> Balestra leggera
+@ 2480
+> Balestra media
+@ 2560
+> Bessy Mauler
+@ 2640
+> Balestra leggera tsurani
+@ 2720
+> Balestra pesante tsurani
+@ 2800
+> Balestra elfica
+@ 2880
+> Quadrelli
+@ 2960
+> Quadrelli elfici
+@ 3040
+> Quadrelli tsurani
+@ 3120
+> Quadrelli avvelenati
+@ 3200
+> Quadrelli elfici avvelenati
+@ 3280
+> Quadrelli tsurani avvelenati
+@ 3360
+> Quadrelli infuocati
+@ 3440
+> Quadrelli incantati
+@ 3520
+> Corazza del drago
+@ 3600
+> Armatura Euliliko
+@ 3680
+> Armatura elfica
+@ 3760
+> Piastre delle Grey Towers
+@ 3840
+> Armatura del Regno
+@ 3920
+> Armatura Valheru
+@ 4000
+> Potio Noxum
+@ 4080
+> Sacchetto di polvere
+@ 4160
+> Diapason
+@ 4240
+> Sovrane d'oro
+@ 4320
+> Reali d'argento
+@ 4400
+> Diamanti
+@ 4480
+> Smeraldi
+@ 4560
+> Rubini
+@ 4640
+> Conchiglia
+@ 4720
+> Spilla moredhel
+@ 4800
+> Sacco di grano
+@ 4880
+> Chiave del contadino
+@ 4960
+> Chiave della virtù
+@ 5040
+> Chiave delle stirpi
+@ 5120
+> Chiave della cantina
+@ 5200
+> Chiave di Nivek
+@ 5280
+> Chiave dell'interdittore
+@ 5360
+> Passe-partout del nobile
+@ 5440
+> Passe-partout della gilda
+@ 5520
+> Spina di Guildis
+@ 5600
+> Protezione di Ralen-Sheb
+@ 5680
+> Chiave reale di Krondor
+@ 5760
+> Razioni
+@ 5840
+> Razioni (avvelenate)
+@ 5920
+> Razioni (avariate)
+@ 6000
+> Martello da armaiolo
+@ 6080
+> Corda d'arco pesante
+@ 6160
+> Corda d'arco leggera
+@ 6240
+> Impacco di erbe
+@ 6320
+> Botte di birra
+@ 6400
+> Grimaldelli
+@ 6480
+> Liuto da esercizio
+@ 6560
+> Corda
+@ 6640
+> Pala
+@ 6720
+> Torcia
+@ 6800
+> Cote
+@ 6880
+> Avventurina
+@ 6960
+> Sudario
+@ 7040
+> Anello della Via Dorata
+@ 7120
+> Maschera antivapori
+@ 7200
+> Passi d'erba
+@ 7280
+> Ingranaggio da catapulta
+@ 7360
+> Pietre della geomanzia
+@ 7440
+> Sigillo Gilda dei Vetrai
+@ 7520
+> Trappola infernale
+@ 7600
+> Tagliola
+@ 7680
+> Trappola da fiume
+@ 7760
+> Pezzo del Cavaliere
+@ 7840
+> Biglietto conferenza
+@ 7920
+> Gambali di cuoio
+@ 8000
+> Mano scheletrica
+@ 8080
+> Waani
+@ 8160
+> Forziere di legno
+@ 8240
+> Gelo di Althafain
+@ 8320
+> Tela cerata clericale
+@ 8400
+> Veleno Coltari
+@ 8480
+> Pietra del drago
+@ 8560
+> Olio di radice di fiamma
+@ 8640
+> Olio di radice di Killian
+@ 8720
+> Nafta
+@ 8800
+> Flagello di Sarig
+@ 8880
+> Ragno d'argento
+@ 8960
+> Silverthorn
+@ 9040
+> Antidoto alla Silverthorn
+@ 9120
+> Latte di Dala
+@ 9200
+> Formula di Fadamor
+@ 9280
+> Concentrato di Lewton
+@ 9360
+> Infuso di erba rossa
+@ 9440
+> Tè della Vista Vera
+@ 9520
+> Ricostituenti
+@ 9600
+> Biglietto
+@ 9680
+> Biglietto del Grande
+@ 9760
+> Biglietto di M. Waylander
+@ 9840
+> Biglietto di Navon
+@ 9920
+> Diario dell'Abate
+@ 10000
+> Diario di Lorgan
+@ 10080
+> Conti presidio di Shamata
+@ 10160
+> Diceriie e armme di Chapel
+@ 10240
+> Trattato di Dorcas
+@ 10320
+> Dialettica di Kalem
+@ 10400
+> Salmi di Dala
+@ 10480
+> Strategie di commercio
+@ 10560
+> Migrazioni uccelli di Thiful
+@ 10640
+> Rotolo magico
+@ 10720
+> Razioni giornaliere
+@ 10800
+> Acquavite queghiana
+@ 10880
+> Birra
+@ 10960
+> Birra keshiana
+# POWEREQ.DAT
+@ 0
+> OK
+@ 3
+> Predefinito
+# REQ_GI.DAT
+@ 0
+> Esci
+# REQ_HEAL.DAT
+@ 0
+> Cura personaggio
+@ 12
+> Prossimo
+@ 24
+> Fatto
+# REQ_INFO.DAT
+@ 0
+> Esci
+@ 5
+> Magie
+# REQ_INV.DAT
+@ 0
+> Dettagli
+# REQ_INV2.DAT
+@ 51
+> Dividi col gruppo
+@ 68
+> Scegli quantità:
+# REQ_LOAD.DAT
+@ 0
+> Carica
+@ 8
+> Annulla
+# REQ_OPT0.DAT
+@ 0
+> Nuova partita
+@ 15
+> Carica partita
+@ 28
+> Preferenze
+@ 40
+> Indice
+@ 49
+> Esci al DOS
+# REQ_OPT1.DAT
+@ 0
+> Nuova partita
+@ 15
+> Carica partita
+@ 28
+> Salva partita
+@ 38
+> Preferenze
+@ 50
+> Indice
+@ 59
+> Esci al DOS
+@ 71
+> Annulla
+# REQ_PREF.DAT
+@ 0
+> OK
+@ 3
+> Annulla
+@ 10
+> Predefiniti
+# REQ_SAVE.DAT
+@ 0
+> Elimina cartella
+@ 17
+> Elimina partita
+@ 29
+> Salva
+@ 34
+> Annulla
+# REQ_TELE.DAT
+@ 0
+> Annulla
+@ 7
+> Tempio di Kilian
+@ 24
+> Est di Zun
+@ 36
+> Tempio di Ishap
+@ 52
+> Nord di Loriel
+@ 68
+> Tempio di Silban
+@ 85
+> Nord di Eggley
+@ 101
+> Tempio di Sung
+@ 116
+> Nord di Krondor
+@ 133
+> Tempio di Lims-Kragma
+@ 155
+> NE di Malacs Cross
+@ 174
+> Tempio di Ruthia
+@ 192
+> Tempio di Banath
+@ 209
+> Ovest di Prank's Stone
+@ 231
+> Tempio di Kahooli
+@ 249
+> Nord di Cavall Keep
+@ 270
+> Tempio di Dala
+@ 285
+> Ovest di Eldpoint
+@ 302
+> Tempio di Tith
+@ 317
+> Est di Wolfram
+@ 333
+> Santuario di Astalon
+@ 351
+> A Krondor
+@ 362
+> Cappella di Ishap
+@ 378
+> A Malacs Cross
+# SPELLDOC.DAT
+@ 0
+> Soffio del Drago
+@ 16
+> Durata: 10 minuti x Costoo
+@ 44
+> Crea una fitta nebbia
+@ 62
+> Illusioni di Dannon
+@ 81
+> Costo: 5-10 Salute/Vigore
+@ 107
+> Crea un personaggio illusorio
+@ 137
+> Luce di Candela
+@ 149
+> Costo: 1-15 Salute
+@ 167
+> Fa luce sottoterra
+@ 194
+> Dispera dei Tuoi Occhi
+@ 211
+> Costo: 2 Salute/Vigore
+@ 234
+> Acceca il bersaglio per poco
+@ 263
+> Getto di Fiamma
+@ 273
+> Danno: 3 x Costo
+@ 290
+> Danni da fuoco ad area
+@ 307
+> Fuoco del Cielo
+@ 315
+> Costo: 12 Salute/Vigore
+@ 339
+> Danno: 40
+@ 350
+> Il nemico deve portare metallo
+@ 382
+> Rifugio di Hocho
+@ 396
+> Costo: 7-14 Salute/Vigore
+@ 422
+> Protegge il bersaglio dai danni
+@ 449
+> Dono di Sung
+@ 462
+> Trasferisce Salute/Vigore
+@ 486
+> Odore di Sarig
+@ 501
+> Durata: 12 ore
+@ 520
+> Rivela i forzieri con trappole
+@ 552
+> Flagello dei Sicari Neri
+@ 578
+> Costo: 10-15 Salute/Vigore
+@ 605
+> Danno: 5 x Costo
+@ 622
+> Da usare sui Sicari Neri
+@ 643
+> Occhi di Ishap
+@ 657
+> Rivela i recipienti
+@ 682
+> Ditanotte
+@ 696
+> Costo: 14 Salute/Vigore
+@ 720
+> Permette di rubare oggetti.
+@ 750
+> Serve la Mano della gloria
+@ 770
+> Dolore di 1000 Notti
+@ 791
+> Costo: 4-16 Salute/Vigore
+@ 817
+> Nemico immobilizzato
+@ 831
+> Muro Specchio
+@ 843
+> Costo: 20 Salute/Vigore
+@ 867
+> Riflette le magie a proiettile
+@ 894
+> Tocco di Lims-Kragma
+@ 915
+> Costo: 50 Salute/Vigore
+@ 939
+> Uccide un nemico
+@ 955
+> Canto del Fiume
+@ 966
+> Costo: 20 Salute/Vigore
+@ 990
+> Evoca le Rusalki
+@ 1006
+> L'Invisibile
+@ 1017
+> Rivela il cibo
+@ 1039
+> Cicatrice di Madreperla
+@ 1054
+> Costo: 5-14 Salute/Vigore
+@ 1080
+> Rivela gli oggetti magici
+@ 1109
+> Ira di Killian
+@ 1126
+> Costo: 20 Salute/Vigore
+@ 1150
+> Danno: 10-20
+@ 1164
+> Trappola sismica
+@ 1180
+> Flusso Sfortunato
+@ 1197
+> Evoca folletti contro il nemico.
+@ 1230
+> Furia del Dio Folle
+@ 1245
+> Costo: 3 / colpo
+@ 1262
+> Danno: 15 - 25 / colpo
+@ 1287
+> Colpisce tutti fino alla morte.
+@ 1321
+> Può uccidere chi lo lancia.
+@ 1340
+> Fondimente
+@ 1350
+> Danno: 3 x Costo
+@ 1367
+> Danneggia la psiche del nemico
+@ 1393
+> Pelle del Drago
+@ 1412
+> Costo: 4-20 Salute/Vigore
+@ 1438
+> Durata: 
+@ 1449
+> Armatura invisibile
+@ 1465
+> Acciaiofuoco
+@ 1475
+> Costo: 10 Salute/Vigore
+@ 1499
+> Danno: speciale
+@ 1515
+> Dà alla lama danni extra
+@ 1540
+> da fuoco.
+@ 1553
+> Venti di Eortis
+@ 1569
+> Costo: 1-14 Salute/Vigore
+@ 1595
+> Respinge lontano il bersaglio.
+@ 1627
+> Tempesta di Fuoco
+@ 1637
+> Costo: 1-30 Salute/Vigore
+@ 1663
+> Danno: 4 x Costo
+@ 1680
+> Colpisce tutti quelli in vista.
+@ 1712
+> Gambetto degli Otto
+@ 1732
+> Costo: 2-18 Salute/Vigore
+@ 1758
+> Crea una 'mina' magica
+@ 1781
+> Invito
+@ 1792
+> Attira a sé il bersaglio
+@ 1813
+> Pensieri come Nuvole
+@ 1834
+> Costo: 10-20 Salute/Vigore
+@ 1861
+> Confonde i maghi nemici
+@ 1889
+> Ultimo Riposo
+@ 1900
+> Su Sicari Neri e Falchi Notturni
+@ 1935
+> Crepuscolo Stellato
+@ 1944
+> Fa luce in superficie
+@ 1971
+> Unione
+@ 1977
+> Costo: 15 Salute/Vigore
+@ 2001
+> Durata: 20 minuti
+@ 2022
+> Permette di leggere il moredhel
+@ 2053
+> E la Luce Mentirà
+@ 2077
+> Costo: 15 Salute/Vigore
+@ 2101
+> Durata: 2 ore
+@ 2119
+> Fa sembrare un moredhel
+@ 2149
+> Ceppi della Brina
+@ 2165
+> Danno: 2 x Costo
+@ 2182
+> Congela i nemici
+@ 2200
+> Nembo Nero
+@ 2213
+> Disattiva i cristalli trappola
+@ 2239
+> Volere del Tuo Padrone
+@ 2256
+> Fa ritirare le viverne.
+@ 2283
+> Serve un uovo di viverna.
+@ 2306
+> Prosciuga Forza
+@ 2321
+> Costo: 10-20 Salute/Vigore
+@ 2348
+> Sottrae forza alla vittima e
+@ 2380
+> la dà a chi lancia.
+@ 2397
+> Cerca il Male
+@ 2407
+> Costo: 20-30 Salute/Vigore
+@ 2434
+> Colpisce più bersagli
+@ 2464
+> Linea di vista: Sì
+@ 2483
+> Linea di vista: No
+@ 2501
+> Danno: nessuno
+@ 2514
+> Durata: variabile
+@ 2533
+> Costo: variabile
+@ 2548
+> Danno: variabile
+@ 2565
+> Durata: indefinita
+@ 2586
+> Costo: 5-15 Salute/Vigore
+@ 2612
+> Costo: 1-20 Salute/Vigore
+@ 2638
+> Costo: 5 Salute/Vigore
+@ 2661
+> Costo: 1-10 Salute/Vigore
+@ 2687
+> Costo: 20 Salute/Vigore
+@ 2711
+> Durata: 48 minuti x Costoo
+# SPELLREQ.DAT
+@ 0
+> Marziali
+@ 8
+> Comuni
+@ 21
+> Scegli
+@ 28
+> Annulla
+# SPELLS.DAT
+@ 0
+> Soffio del Drago
+@ 16
+> Illusioni di Dannon
+@ 35
+> Luce di Candela
+@ 47
+> Dispera dei Tuoi Occhi
+@ 64
+> Getto di Fiamma
+@ 74
+> Fuoco del Cielo
+@ 82
+> Rifugio di Hocho
+@ 96
+> Dono di Sung
+@ 109
+> Odore di Sarig
+@ 124
+> Flagello dei Sicari Neri
+@ 146
+> Ala d'Aquila
+@ 157
+> Occhi di Ishap
+@ 171
+> Ditanotte
+@ 184
+> Dolore di 1000 Notti
+@ 205
+> Muro Specchio
+@ 216
+> Tocco di Lims-Kragma
+@ 237
+> Canto del Fiume
+@ 248
+> L'Invisibile
+@ 259
+> Cicatrice di Madreperla
+@ 274
+> Ira di Killian
+@ 291
+> Flusso Sfortunato
+@ 308
+> Furia del Dio Folle
+@ 323
+> Fondimente
+@ 333
+> Pelle del Drago
+@ 352
+> Ponte d'Etere
+@ 366
+> Acciaiofuoco
+@ 376
+> Crepuscolo Stellato
+@ 385
+> Venti di Eortis
+@ 401
+> Tempesta di Fuoco
+@ 411
+> Gambetto degli Otto
+@ 431
+> Invito
+@ 442
+> Pensieri come Nuvole
+@ 463
+> Ultimo Riposo
+@ 474
+> Alba della Verità
+@ 488
+> Unione
+@ 494
+> E la Luce Mentirà
+@ 518
+> I Ceppi della Brina
+@ 538
+> Nembo Nero
+@ 551
+> Arachnos
+@ 560
+> Inquietudine della Tomba
+@ 577
+> Asfissia
+@ 590
+> Volere del Tuo Padrone
+@ 608
+> Prosciuga Forza
+@ 623
+> Evoca Incubo del Varco
+@ 639
+> Cerca il Male

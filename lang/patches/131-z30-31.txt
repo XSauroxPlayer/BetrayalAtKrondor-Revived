@@ -1,0 +1,117 @@
+# DIAL_Z30.DDX
+@ 307981
+> \tJames scorse Isaac.\n\tCon un fischio, il Seigneur gli fece cenno di unirsi a loro...
+@ 308107
+> \tPer essere uno che non si fida di me, sembrate proprio interessato a parlarmi. Perché siete tornato, Jimmy? Non vi siete tolto la voglia di maltrattarmi l'ultima volta che abbiamo parlato?
+@ 308300
+> \tSmettila di frignare. Mi servono delle risposte e forse sei l'unico che può darmele.
+@ 308416
+> \tBene. Che cosa volete sapere?
+@ 308921
+> \tFINE DEL PERCORSO DI DIALOGO : HM_CX_Isaac
+@ 309054
+> \tOwyn scrutò l'uomo che si avvicinava.\n\tC'era qualcosa di insolito in quel tipo, oltre al fatto che camminava con una strana zoppia. Alla cintura gli pendevano diverse borse, ciascuna senza dubbio piena d'oro o d'argento o di qualunque mezzo di scambio l'uomo d'affari preferisse usare...
+@ 309366
+> \tCapitate al momento giusto. Stavo giusto pensando che sarebbe bello avere un po' di compagnia. Le cose vanno così male che pensavo di mettermi a parlare con gli alberi. Posso esservi utile in qualche modo?
+@ 309635
+> \tÈ ora di andare. Abbiamo da fare. È stata una chiacchierata interessante.
+@ 309761
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Isaac
+@ 309915
+> \tDavanti a loro c'era un contadino.\n\tDopo essersi chiesto per un attimo se fosse più prudente nascondersi prima di essere visti o comportarsi normalmente, @4 decise che probabilmente l'uomo non era una minaccia immediata...
+@ 310153
+> \tSpero per la vostra salute che abbiate trovato riparo dalla tempesta in arrivo, buoni signori.
+@ 310278
+> \tTempesta?
+@ 310307
+> \tAvrete sentito di certo. I dotti monaci di Sarth hanno predetto che una terribile tempesta sta venendo da questa parte, e mi dispiacerebbe pensare che qualcuno ci si trovasse in mezzo. Ci si potrebbe prendere una febbre mortale. Se volete, potete aspettare che passi nel mio fienile.
+@ 310580
+> \tE che guadagno ne ricavereste da questa impresa?
+@ 310651
+> \tCinque sovrane d'oro, una somma ragionevole, e la guardia alle mie mucche. Potete dormire nel fienile, ma io e mia moglie non accogliamo elfi...
+@ 310823
+> \tSette monete d'oro, l'elfo resta con noi e a colazione ci date un panino a testa.
+@ 310927
+> \tDieci d'oro e domattina mungete le mucche tutti quanti. Questa è l'offerta. Prendere o lasciare.
+@ 311377
+> \tOh, salve di nuovo. Avete riconsiderato la mia offerta di alloggio?
+@ 311468
+> \tRiconsiderata sì, ma non ho ancora deciso. Il prezzo è un po' alto.
+@ 311566
+> \tOtto d'oro, allora, e non dovrete badare alle mie mucche. Che ve ne pare? In coscienza non posso scendere molto più di così.
+@ 311825
+> \tAffare fatto. Dov'è questo vostro fienile?
+@ 311880
+> \tContinuate verso sud---dovreste passare l'Abbazia di Ishap a Sarth. Saprete di esserci vicini quando avrete superato il Tempio di Sung. Da lì è appena dietro il monte del Mulo Giallo. Quando trovate il fienile, bussate alla porta e mia moglie vi sistemerà.
+@ 312175
+> \tGrazie, contadino. La vostra ospitalità sarà ricordata.
+@ 312280
+> \tFINE DEL PERCORSO DI DIALOGO : Cx_Rowe_TAKE_IT_ENOUGH_GOLD
+@ 312400
+> \tDovrete perdonarmi, ma temo di aver parlato a sproposito. Non ho i soldi per pagarvi.
+@ 312520
+> \tPensate di averne presto?
+@ 312585
+> \tNon posso esserne certo. Comunque dovremmo andare. Buona giornata a voi.
+@ 312698
+> \tFINE DEL PERCORSO DI DIALOGO : Cx_Rowe_TAKE_IT_NOT_ENOUGH_GOLD
+@ 312822
+> \tCredo che tenteremo la sorte a piedi. Buona giornata a voi, contadino.
+@ 312935
+> \tFINE DEL PERCORSO DI DIALOGO : Cx_Rowe_LEAVE_IT
+@ 313244
+> \tBevete finché potete, perché quando tutto questo sarà finito Delekhan farà scorrere piscio nei fiumi e farà fare polvere alle galline. Non c'è niente da guadagnare in questa campagna, ma le scintille nei suoi occhi l'hanno accecato. Maledetti i Sei! Maledetti quei maghi che ci conducono alla morte e ci imprigionano tutti...
+@ 313569
+> \tVedo che non ci tieni molto a tenere la testa attaccata alle spalle, Irmelyn.\n\tLa tua lingua si agita e sbavi il tuo cervello sul tavolo davanti a tutti. Il bere ti rende uno sciocco.
+@ 313780
+> \tCiò che il bere fa di me riguarda solo me e l'oste. Lasciami in pace, codagialla...
+@ 313898
+> \tTi consiglio di ascoltare il consiglio di uno che ha subito l'ira di Delekhan ed è vissuto per raccontarlo. Mi pare di capire che alcuni tuoi conoscenti siano stati trattenuti dai maghi di Delekhan?
+@ 314106
+> \tE con ciò? Non c'è niente da fare. I Sei hanno gettato Obkhar a Venutrier e ai suoi cani, e domani verranno a spingerci tutti quanti verso la morte...
+@ 314286
+> \tPropongo di aiutarci a vicenda invece di ostacolarci. Che cosa potresti offrire in cambio della liberazione di Obkhar dalle miniere di nafta?
+@ 314440
+> \tSe ci riuscite, posso procurarvi metà del peso del ragazzo in oro, o l'equivalente. La sola tribù di Obkhar pagherebbe volentieri un riscatto simile.
+@ 314609
+> \tAllora va' a raccogliere quei compensi e vedremo che cosa si può architettare. Ci rivedremo in questa taverna quando avremo ottenuto la liberazione di Obkhar.
+@ 314817
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C4_Irmelyn
+@ 315124
+> \tChe notizie di Obkhar?
+@ 315175
+> \tNon siamo ancora penetrati nelle difese dei Sei, ma lo faremo presto. Non preoccuparti per il tuo amico, Irmelyn. Sarà libero.
+@ 315340
+> \tAllora pensa ai fatti tuoi, codagialla, e io penserò ai miei.
+@ 315426
+> \tTornerò.
+@ 315490
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C4_Irmelyn_HAVENOTGIVEN_VAPOR_MASK
+@ 315840
+> \tObkhar è arrivato qui poco prima di voi e ha descritto una coppia... un ragazzo umano e Gorath degli Ardanien. Volevo tenermi la ricompensa, ma lui ha insistito che ve la meritavate.
+@ 316058
+> \tÈ rispettabile come ne ho sentito parlare. Potrebbe anche darsi che volesse salvarti la vita...
+@ 316178
+> \tRiserva la tua lama per qualcuno che la meriti di più. Pagherò il vostro compenso. Duecento d'oro e non un reale di più...
+@ 316339
+> \tCibo nella pancia e letti in cui riposare, uno scambio accettabile per la vita di un uomo. Ti chiederei un'altra cosa, e poi ce ne andremo da questo posto. Sapresti dove possiamo trovare una certa strega conosciuta come Cullich?
+@ 316600
+> \tHo sentito parlare di lei, sì. È fuggita a sud di Caern e a ovest del bivio che porta a Wyke. Probabilmente è laggiù a curare i cani di Delekhan...
+@ 316763
+> \tNon saprei. I nostri affari sono conclusi, Irmelyn. Buona fortuna e salute a te...
+@ 316899
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C4_Irmelyn_HAVEGIVEN_VAPOR_MASK
+@ 317007
+> \tCibo nella pancia e letti in cui riposare, uno scambio accettabile per la vita di un uomo. I nostri affari sono conclusi, Irmelyn. Buona fortuna e salute a te...
+@ 317374
+> \tLa musica arrivava col vento.\n\tCredendo dapprima di perdere il senno per la fatica del viaggio, Locklear si fermò, poi distinse le note melodiose de {f3:Le rive di Carse} che venivano da un gruppo di alberi lì vicino. All'improvviso la musica cessò e un giovane dall'aria infelice saltò giù da un albero, con il liuto a tracolla sulla schiena...
+@ 317738
+> \tSono appena {f3:arrivato} da Northwarden e oggi non ho più voglia di suonare per lui. Ho le dita intorpidite, la mente vuota e lo stomaco che brontola...
+@ 317918
+> \tCalmati. {f3:Non} veniamo dal castello. Siamo solo viaggiatori di passaggio che hanno sentito la tua musica e volevano vedere chi fosse. Allora, che cosa {f3:ci fa} un uccellino canoro tra i falchi?
+@ 318143
+> \tMuore, temo. Sapete che so cantare il tema d'amore di {f3:Aelia e Tryphus,} so suonare quasi tutto il ciclo de {f3:L'ascesa del Regno} e conosco a memoria tutte {f3:Le lacrime di Valerinsis?} Ma questi uomini, questi mostri vogliono sentire una canzone sola e la chiedono ancora e ancora --- {f3:Il vento del vecchio!} Una canzone che parla di, di... mangiare fagioli!
+@ 318530
+> \tAllora perché resti qui?
+@ 318577
+> \tNon ho scelta! Mentre dividevo un barilotto di birra con un amico, lui mi parlò di un piccolo villaggio dove il vino era eccezionalmente forte e le donne eccezionalmente snelle. Tornato sobrio, decisi di recarmi in quel posto meraviglioso e di godermi i suoi piaceri. Con mio orrore, scoprii che il mio amico aveva confuso le metafore e fui assalito da una donna capace di strappare i denti a un toro a mani nude. Prima che potessi districarmi da una situazione tanto umiliante, suo padre, un Baronetto di un certo rilievo, mi esiliò qui a intrattenere il Barone Gabot, pena la testa.

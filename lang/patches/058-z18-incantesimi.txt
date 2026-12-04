@@ -1,0 +1,81 @@
+# DIAL_Z18.DDX
+@ 92236
+> \t"Non saprei che farmene di un oggetto simile," disse il @0.
+@ 92801
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Soffio {f1}del {f1}Drago{f0}.
+@ 92951
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Illusioni {f1}di {f1}Dannon{f0}.
+@ 93104
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Luce {f1}di {f1}Candela{f0}.
+@ 93250
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Dispera {f1}dei {f1}Tuoi {f1}Occhi{f0}.
+@ 93402
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Getto {f1}di {f1}Fiamma{f0}.
+@ 93545
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Fuoco {f1}del {f1}Cielo{f0}.
+@ 93686
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Rifugio {f1}di {f1}Hocho{f0}.
+@ 93834
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Dono {f1}di {f1}Sung{f0}.
+@ 93982
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Odore {f1}di {f1}Sarig{f0}.
+@ 94132
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Flagello {f1}dei {f1}Sicari {f1}Neri{f0}.
+@ 94295
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Ala {f1}d'Aquila{f0}.
+@ 94440
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Occhi {f1}di {f1}Ishap{f0}.
+@ 94589
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Ditanotte{f0}.
+@ 94735
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Dolore {f1}di {f1}1000 {f1}Notti{f0}.
+@ 94892
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Muro {f1}Specchio{f0}.
+@ 95036
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Tocco {f1}di {f1}Lims-Kragma{f0}.
+@ 95192
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Canto {f1}del {f1}Fiume{f0}.
+@ 95337
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}L'Invisibile{f0}.
+@ 95482
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Cicatrice {f1}di {f1}Madreperla{f0}.
+@ 95631
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Ira {f1}di {f1}Killian{f0}.
+@ 95783
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Flusso {f1}Sfortunato{f0}.
+@ 95934
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Furia {f1}del {f1}Dio {f1}Folle{f0}.
+@ 96084
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Fondimente{f0}.
+@ 96228
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Pelle {f1}del {f1}Drago{f0}.
+@ 96383
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Ponte {f1}d'Etere{f0}.
+@ 96531
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Acciaiofuoco{f0}.
+@ 96674
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Crepuscolo {f1}Stellato{f0}.
+@ 96816
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Venti {f1}di {f1}Eortis{f0}.
+@ 96967
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Tempesta {f1}di {f1}Fuoco{f0}.
+@ 97110
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Gambetto {f1}degli {f1}Otto{f0}.
+@ 97266
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Invito{f0}.
+@ 97410
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Pensieri {f1}come {f1}Nuvole{f0}.
+@ 97566
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Ultimo {f1}Riposo{f0}.
+@ 97711
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Alba {f1}della {f1}Verità{f0}.
+@ 97860
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Unione{f0}.
+@ 97999
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}E {f1}la {f1}Luce {f1}Mentirà{f0}.
+@ 98160
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}I {f1}Ceppi {f1}della {f1}Brina{f0}.
+@ 98316
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Nembo {f1}Nero{f0}.
+@ 98463
+> \tSul rotolo era tracciato, con una chiarezza minuziosa, un incantesimo intitolato {f1}Arachnos{f0}.

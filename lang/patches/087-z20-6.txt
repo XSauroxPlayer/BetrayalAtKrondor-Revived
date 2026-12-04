@@ -1,0 +1,91 @@
+# DIAL_Z20.DDX
+@ 49868
+> \tNon ho niente a che fare con la Delfina di Queg o con quel bastardo di suo suocero da più di tre anni. Ho bruciato i miei Salvacondotti il giorno in cui Spitzer e io siamo saliti sulla galea da guerra della Delfina, la {f1}Signora {f1}della {f1}Tempesta, e abbiamo affondato l'ammiraglia di Re Lebeus con tutto l'equipaggio a bordo. Da quel giorno ho lavorato solo per me. Per me.
+@ 50209
+> \tAllora non avete idea del perché ci siano tanti mercenari che girano liberi nel Regno?
+@ 50321
+> \tNon trovi più di tre mercenari queghiani insieme nello stesso posto, a meno che qualcuno non li paghi per stare insieme. Su un'isoletta così, quasi tutti hanno ammazzato qualcuno della famiglia di un altro mercenario. Pagali bene, e metteranno da parte le loro faide personali quanto basta per fare quello che gli si chiede prima di cominciare a scannarsi tra loro. Chiunque li finanzi deve avere da qualche parte una fortuna incredibile in rubini.
+@ 50757
+> \tRubini?
+@ 50785
+> \tCon le sovrane delle Isole a Queg non ti compri niente, tranne un mese sottoterra nelle celle di tortura di Re Lebeus. Rubini. È l'unica cosa che accettano.
+@ 50986
+> \tUno che abbiamo incontrato lungo la strada ci ha detto di aver visto un moredhel qui vicino. Immagino che non l'abbiate visto, vero?
+@ 51124
+> \tUno? Ho visto abbastanza moredhel da metterci su un campionato cittadino di palla a botte. Un bel gruppo è passato di qui qualche settimana fa, diretto a sud a gruppetti di due o tre lungo la strada verso Tanneurs.
+@ 51334
+> \tErano armati?
+@ 51371
+> \tCome le legioni di Tith, il dio della guerra. Sembrava che volessero arruolarsi come guardie delle carovane, ma chi li assumerebbe?
+@ 51513
+> \tNe avete visto qualcuno da vicino?
+@ 51568
+> \tNessuno di loro si è avvicinato abbastanza allo Straniero perché potessi vederli bene. Ora che ci penso, è un po' strano. Quelle rare volte che dei moredhel piombano in un paese, di solito attaccano briga con la gente del posto per dimostrare chi è il più duro del quartiere. Questi hanno attraversato il paese marciando come in una parata, come se si aspettassero che qualcuno li guardasse passare.
+@ 52063
+> \tCerchiamo un esattore delle tasse che si faceva chiamare Stellan. Avete idea di dove sia andato dopo la festa?
+@ 52201
+> \tTerza lapide a destra e due metri sottoterra, è lì che troverete Stellan. È il signore che è stato ucciso dal Collezionista. Perché lo cercate?
+@ 52391
+> \tAveva un vecchio documento che volevo vedere.
+@ 52455
+> \tPotrebbe essere ancora chiuso nel suo ufficio, qui in paese. Si tratta di trovare la sua chiave, naturalmente.
+@ 52621
+> \tSuccede qualcosa di interessante da queste parti?
+@ 52685
+> \tPare che gli {f1}affari qui stiano riprendendo. Abbiamo già il nostro primo nuovo residente fisso ed è matto come il vecchio Re Rodric.
+@ 52832
+> \tDavvero? Perché dite così?
+@ 52881
+> \tL'ho trovato nel cimitero che scavava una tomba con le unghie. Aveva già forzato una delle bare, ma immagino che il corpo si fosse già decomposto, perché nella cassa non c'era niente. Dopo averlo ripulito l'ho portato in una delle case e l'ho messo a letto. Più tardi dovrò passare a vedere come sta. Se volete fargli visita, è nell'ultima casa a destra prima di uscire dal paese andando a nord.
+@ 53367
+> \tI fratelli di Sarth ci hanno detto che la Febbre Queghiana sta colpendo duramente le zone costiere del principato. Voi siete di Queg. Possiamo fare qualcosa contro la febbre?
+@ 53553
+> \tPer loro, niente. Per voi, state lontani dalle strade principali. Quando molta gente si prende la febbre, scappa da dovunque si trovi in preda al panico e vede in chiunque le stia intorno una minaccia. State lontani dalle strade e dovreste riuscire a evitarli.
+@ 53907
+> \tCon un intero paese tutto per voi, mi sorprende che non abbiate aperto nessuna delle altre botteghe o case.
+@ 54028
+> \tLe lascio stare finché non so che cosa succederà qui alla fine. Non si sa mai quando qualcuno si farà vivo a riprendersi la sua roba. Non voglio essere l'idiota che resta col cerino in mano. Se la gente era furba, probabilmente ha chiuso le case a chiave, e io non sono un granché a scassinare serrature.
+@ 54340
+> \tConoscete qualcuno che lo sia?
+@ 54380
+> \tUn tipo strano di nome Abuk. L'ho incontrato quando lavoravo per la Delfina Cassandra di Queg. L'abbiamo scoperto una volta abbordando una nave keshiana. Dopo che ci ha aiutato ad aprire qualche bel forziere di mercanzie, l'abbiamo incatenato nella stiva della nave per farne un regalo a Cassandra. Ma quando abbiamo attraccato a Palanque, nella stiva abbiamo trovato solo un biglietto che diceva che poteva essere trovato a Silden, se mai avessimo avuto bisogno dei suoi servigi. Da allora non ho mai assunto nessun altro per scassinare una serratura.
+@ 54960
+> \tAvete nominato un certo Spitzer che è salito con voi sulla {f1}Signora {f1}della {f1}Tempesta. Era vostro amico? È ancora in giro?
+@ 55105
+> \tSapete, per essere uno di passaggio fate un sacco di domande...
+@ 55187
+> \tSolo curiosità. Mi chiedevo se magari sapesse qualcosa dei queghiani.
+@ 55289
+> \tLui ha più motivi di me per temere Re Lebeus. Eviterebbe i queghiani come la peste. Ma se volete giocare a dadi con lui, sono sicuro che sarà felicissimo di parlarvi. L'ultima volta che ho sentito, era a Tanneurs.
+@ 55687
+> \tDici di essere il ladro più silenzioso di Krondor. Dimostralo.
+@ 55763
+> \tE perché dovrei?
+@ 55797
+> \tAbbiamo delle faccende che potrebbero richiederci grande furtività, e ad alcuni di noi servirebbe qualche lezione. Saresti disposto a insegnarci quello che sai?
+@ 55963
+> \tAl prezzo giusto, ruberei la corona dalla testa del Principe e ci vorrebbe mezza giornata prima che si accorga che non c'è più. Sembra interessante. Che ne dite di centoventi sovrane? Vi sembra ragionevole?
+@ 56292
+> \tIl ladro annuì.\n\tAccucciandosi, indicò il tunnel in tutta la sua lunghezza e disse a @3 di allontanarsi e poi tornare.\n\t"Problema comune. Pesti troppo sui talloni," disse Limm, guardando l'allievo che riemergeva dal buio. Afferrando il piede di @3, lo girò in modo che dondolasse da un lato all'altro invece che da dietro in avanti. "Immagina che i piedi siano come onde. Devi lasciarli rotolare. Giù sul bordo esterno, poi rotola verso il centro. Ora vai e torna. Continuiamo finché non ti viene."\n\tDopo qualche altra prova, @3 cominciò a prendere la mano con la tecnica. "Incredibile quanta differenza faccia. Riuscivo a malapena a sentirmi."\n\t"Ecco fatto, allora," disse Limm con un sorriso, prendendo il suo compenso. "Devo tornare al mio turno di guardia. Se vuoi possiamo ancora chiacchierare un po'."
+@ 57148
+> \tSembra ragionevole, ma al momento è anche fuori dalla mia portata. Forse posso tornare a prendere la lezione più tardi?
+@ 57286
+> \tSe riesci a trovarmi, prendila quando vuoi.
+@ 57398
+> \tNon è una somma irragionevole, ma credo che per ora rinuncerò.
+@ 57491
+> \tPeccato, davvero. La lezione ti servirebbe. Ti ho sentito arrivare da parecchio lontano.
+@ 57658
+> \tHo sentito che quaggiù c'è una saracinesca che nessuno dei Beffardi riesce ad aprire. Non si può scassinare, non si può rompere la serratura. È vero?
+@ 57804
+> \tPuò darsi. Può darsi pure che i maiali volino, chi lo sa? Perché ti interessa? Tu non sei un figlio delle fogne. E poi, come l'hai saputo?
+@ 57957
+> \tDiciamo che sono un amico di famiglia. Mi chiedevo solo se qualcuno avesse mai trovato una chiave.
+@ 58076
+> \tNon c'è nessuna chiave che io sappia, almeno nessuna di cui qualcuno abbia fatto la spia. Se vuoi il mio parere, non c'è nessuno che possa aprire il cancello dell'eternità. Impossibile.
+@ 58296
+> \tChe cosa sai di un oggetto chiamato Idolo di Lassur?
+@ 58376
+> \tUna specie di favola per bambini, no? Su un aggeggio o roba simile che ti dà potere sulla Dea della Morte, o qualche sciocchezza del genere.
+@ 58529
+> \tPerché qualcuno dovrebbe cercarlo a Krondor?

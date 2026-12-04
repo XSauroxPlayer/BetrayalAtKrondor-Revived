@@ -1,0 +1,65 @@
+# DIAL_Z30.DDX
+@ 383
+> \tLA FUNZIONE PAGE_THRU È STATA DISATTIVATA
+@ 466
+> \tLA FUNZIONE PAGE_THRU È STATA CHIAMATA..\n\t.. ORA I DIALOGHI DOVREBBERO SCORRERE DI SEGUITO\n\tE,
+@ 583
+> \tI PERCORSI DI PROVA NEI DIALOGHI SARANNO ORA ATTIVATI\n\tVuoi ascoltare le battute dei personaggi e vederle visualizzate?
+@ 4651
+> \tLocklear era in ansia.\n\tA miglia di distanza dall'obiettivo che sapeva avrebbero dovuto perseguire, riuscì a placare le sue insistenti preoccupazioni notando che, da quando avevano preso la via diversiva lontano da Krondor, sulla loro strada {f3:c'erano} stati molti meno assassini. Prima o poi, naturalmente, si sarebbero diretti dal Principe, ma sentiva che nessuno degli assassini avrebbe sospettato che si dirigessero verso le colline a sud di Highcastle...
+@ 5109
+> \tProbabilmente siamo andati abbastanza a est da far perdere le nostre tracce agli altri assassini. Tu hai un'idea migliore di che cosa ci lancerebbe contro Delekhan, Gorath. Che ne pensi?
+@ 5301
+> \tPenso che, se fossi in lui, ci darei la caccia come si bracca una volpe. La si insegue mordendole i calcagni, spingendola per tutto il tempo, con la paura, verso la sua tana...
+@ 5495
+> \tE in questo caso la tana è Krondor. Se non sospetta già la nostra destinazione, non può ignorarla ancora a lungo. Ma non potrebbe tenderci la trappola {f3:dentro} Krondor stessa. Anche solo un grosso contingente di elfi lì basterebbe a sollevare un putiferio.
+@ 5769
+> \tSospetto una trappola appena a nord del nostro obiettivo. {f3:Quella} sarebbe la scelta più prudente.
+@ 5878
+> \tCredo di dover essere d'accordo. Infilarsi di notte da sud-est sarebbe probabilmente il modo migliore per entrare...Almeno lo terrò a mente mentre viaggiamo.
+@ 6093
+> \tLocklear era stanco.\n\tQuando era partito da Krondor per studiare per un po' sotto il Capitano Moyiet, aveva pensato che sarebbe stata una semplice questione di fare il soldato per qualche mese e poi tornare a casa a Land's End o alla corte di Arutha. Invece da più mesi di quanti gli sembrasse di poter contare vagava per il Regno e le Terre del Nord, concludendo poco che gli sembrasse di valore per il Principe Arutha. E per di più ora si portava dietro Gorath e lo scudiero di Tiburn, con la responsabilità di portarli tutti vivi a Krondor.\n\tSentendosi tirare per la manica, si riscosse dalle sue fantasticherie. Accanto a lui, Owyn indicava una figura che si avvicinava...
+@ 6780
+> \tCosì lontano dalla corte del Principe, mi sorprende che dalle vostre parti qualcuno sapesse dell'esistenza di Kenting Rush. Siete venuti per affari o per piacere?
+@ 6960
+> \tIl caso ha avuto più parte di qualunque altra cosa nel portarci qui. A dire il vero siamo solo di passaggio, di ritorno da LaMut. Abbiamo un appuntamento d'affari a Romney...
+@ 7151
+> \t{f3:Ah}{f0}, la città delle gilde. Ho sentito che ci sono delle difficoltà laggiù. Qualcosa a che fare con una disputa tra i Barcaioli e la Gilda dei Vetrai. Ho perfino sentito voci che la Gilda degli Assassini vi sia coinvolta, ma non riesco proprio a crederci. Speriamo che la faccenda si risolva presto in modo pacifico.\n\tScusate se vi fisso, ma è da un po' che non vedo un {f3:elfo} da queste parti. È ancora più insolito che ne incontri uno così pesantemente corazzato.
+@ 7674
+> \tGo...Thorgath lavora con noi per negoziare un nuovo accordo commerciale di merci elfiche nel Regno Orientale. Commercia in armature, quindi è più facile trasportarle così che portarle in una sacca.
+@ 7897
+> \tIngegnoso, senza dubbio. Thorgath, dite. Il nome suona...{f3:familiare}, in un certo senso. Forse ci siamo già incontrati...
+@ 8025
+> \tNon ci siamo mai incontrati. Vi sbagliate.
+@ 8082
+> \tCerto, accetto la vostra parola in merito. Devo aver incontrato soltanto qualcuno che vi {f3:somigliava}...\n\tPassiamo ad altro. Visto che siete tutti visitatori a Kenting Rush, e i visitatori sono anche buoni {f3:affari}{f0}, c'è qualcosa in cui posso esservi d'aiuto?
+@ 8381
+> \tVisto che abbiamo appuntamenti altrove, probabilmente dovremmo rimetterci in cammino.
+@ 8470
+> \tBuon viaggio, allora. E se mai aveste bisogno di qualcosa e foste a Kenting Rush, venite pure a trovarmi.
+@ 8643
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Navon_Du_Sandau
+@ 8768
+> \tQualcuno li chiamò.\n\tAnche se aveva il sole negli occhi, @4 era abbastanza sicuro che l'uomo che si avvicinava fosse Navon Du Sandau, un mercante che avevano già incontrato a Kenting Rush...
+@ 8979
+> \tNon mi aspettavo di rivedervi tutti e tre così presto. In che cosa può esservi d'aiuto Navon Du Sandau?
+@ 9412
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Navon_Du_Sandau
+@ 9575
+> \tJames annusò l'aria.\n\tPer gran parte dell'ultima ora aveva cercato di ricostruire i dettagli dell'omicidio alla Taverna della Pecora Nera, ma qualcos'altro aveva cominciato a tormentarlo, sfuggente come i nomi di tutti i Beffardi che aveva conosciuto un tempo. Solo dopo qualche minuto di riflessione aveva capito che cosa lo distraeva.\n\t"Senti uno strano odore?" chiese a Gorath. Colpito dalla stranezza di sentire profumo di gelsomino all'aperto, non riusciva a scorgere nessuna pianta che potesse spiegarlo. Ma mentre cercava, gli parve di vedere qualcuno che scendeva per la strada verso di loro...
+@ 10225
+> \tC'è poco qui che giustifichi visitatori dal Mare Amaro, e come se non bastasse pare che abbiamo ospiti anche da {f3:Elvandar}{f0}. Benvenuti a Kenting Rush.
+@ 10440
+> \tPotrà sembrare una domanda strana, ma un momento fa mi è sembrato di sentire odore di spezie...di gelsomino, per la precisione. Cresce qui vicino?
+@ 10585
+> \tAvete un buon naso. Purtroppo non è del posto. Commercio in spezie e in parecchie altre merci d'importazione. Sono appena tornato da un lungo viaggio nel Kesh e temo che il profumo resti un po' attaccato ai vestiti.
+@ 10823
+> \tMa voi siete appena arrivato dalla strada. È da un bel po' che lo sento...
+@ 10922
+> \tMi dicono che il profumo si sente da lontano. Oggi {f3:c'è} un po' di vento. Allora...visto che siete viaggiatori in zona e trattare con la gente del posto a volte può essere difficile, c'è un modo in cui posso esservi d'aiuto?
+@ 11444
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Navon_Du_Sandau
+@ 11790
+> \tQualcuno li chiamò.\n\tAnche se la luce era fioca, @4 era abbastanza sicuro che l'uomo che si avvicinava fosse Navon Du Sandau, un mercante che avevano già incontrato a Kenting Rush...
+@ 12430
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Navon_Du_Sandau

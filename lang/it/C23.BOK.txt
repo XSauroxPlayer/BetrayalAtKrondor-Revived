@@ -1,0 +1,37 @@
+# C23.BOK
+
+@ p0.0
+< {s1}he scroll smelled of dust.
+> {s1}utta la pergamena sapeva di polvere.
+
+@ p0.1
+< {s1}Scrawled in chicken scratches and spider tracks, tiny lines staggered across the moth-eaten paper, indicating the paths that were the major roads within the Kingdom.
+> {s1}Tracciate con una grafia da gallina e da ragno, minuscole linee barcollavano sulla carta rosicchiata dalle tarme, indicando i percorsi delle strade principali del Regno.
+
+@ p0.2
+< {s1}Pointer in hand, Arutha bent over the map and pointed to a large black dot. "We are here in Krondor. At dawn tomorrow you will leave through the main gate and rendezvous with your escort, Seigneur James. I know you might have preferred Locklear's company, but he has business elsewhere.
+> {s1}Bacchetta in mano, Arutha si chinò sulla mappa e indicò un grosso punto nero. "Noi siamo qui, a Krondor. Domani all'alba uscirai dalla porta principale e ti riunirai alla tua scorta, il Seigneur James. So che forse avresti preferito la compagnia di Locklear, ma lui ha da fare altrove.
+
+@ p0.3
+< {s1}"You will head to Romney. Providing one of Delekhan's assassins doesn't slit your throat first, you should reach the Ursine Ford within the month. In Romney you will join a special detachment of King Lyam's soldiers staying at the Black Sheep Tavern. They may be of service to you."
+> {s1}"Ti dirigerai a Romney. Sempre che uno degli assassini di Delekhan non ti tagli prima la gola, dovresti raggiungere Ursine Ford entro un mese. A Romney ti unirai a uno speciale distaccamento di soldati di Re Lyam che alloggia alla Taverna della Pecora Nera. Potranno esserti utili."
+
+@ p0.4
+< {s1}Nodding, Gorath took in Arutha's advice, listening studiously as the Prince reviewed the details. "If you find the evidence, I will act only when James has conveyed the information to me. Is that clear? Only when I receive James' word. Until then, I wait."
+> {s1}Annuendo, Gorath accolse il consiglio di Arutha, ascoltando con attenzione mentre il Principe riesaminava i dettagli. "Se troverai le prove, agirò solo quando James me le avrà riferite. È chiaro? Solo quando riceverò la parola di James. Fino ad allora, aspetto."
+
+@ p0.5
+< {s1}"Understood," Gorath replied.
+> {s1}"Inteso," rispose Gorath.
+
+@ p0.6
+< {s1}"Good," Arutha replied, slapping the surface of the table with his palm. Looking around the council chamber, he noted the wearied expressions of all who sat around the map. "Why don't you let Gamina and Makala show you around Krondor? I have a few things I need to consider alone."
+> {s1}"Bene," rispose Arutha, battendo il palmo sul tavolo. Guardandosi intorno nella sala del consiglio, notò le espressioni stanche di tutti quelli seduti attorno alla mappa. "Perché non lasciate che Gamina e Makala vi mostrino Krondor? Ho alcune cose su cui devo riflettere da solo."
+
+@ p0.7
+< {s1}Reading the offer as a polite dismissal, the worn council members began to file out the door, most glad to be on their feet again following the grueling session. As Pug passed by, however, Arutha snagged his sleeve and drew him back to the table. "If you don't mind, I would have your council cousin Pug."
+> {s1}Prendendo l'offerta per un cortese congedo, gli stanchi membri del consiglio cominciarono a uscire in fila dalla porta, quasi tutti lieti di rimettersi in piedi dopo l'estenuante seduta. Quando Pug gli passò accanto, però, Arutha lo trattenne per la manica e lo riportò al tavolo. "Se non ti dispiace, vorrei un tuo consiglio, cugino Pug."
+
+@ p0.8
+< {s1}"Certainly,"  Pug replied, resuming his seat. "I am all attention."
+> {s1}"Certamente," rispose Pug, tornando a sedersi. "Sono tutto orecchi."

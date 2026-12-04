@@ -1,0 +1,53 @@
+# DIAL_Z31.DDX
+@ 154552
+> \t@4 spinse la porta.\n\t"Sembra che fosse una specie di taverna," disse. "Ma pare che questo posto sia stato abbandonato da un pezzo."
+@ 154714
+> \tLi accolse un chiocciare di galline.\n\t@4 aprì la porta della stalla e diede un'occhiata dentro. "Sembrerebbe normale, ma merita comunque un'indagine..."
+@ 154912
+> \tAlla porta li accolse una coppia cordiale.\n\t@4 si presentò e ci furono saluti per tutti. Si sedette a scambiare racconti per parecchi minuti, poi si alzò. "Dobbiamo proprio andare. Siete stati molto gentili."
+@ 155142
+> \t@4 si avvicinò alla strana porta.\n\tSpingendola appena, sbirciò nell'edificio e, assicuratosi infine che fossero soli, entrò. "Diamo un'occhiata in giro," disse. "Forse qui dentro troveremo qualcosa che possiamo usare."
+@ 155470
+> \tLa casetta, si scoprì, era l'abitazione di uno storico minuto e stempiato di nome Kellyn, che parlò degli antichi Valheru e del cataclisma relativamente recente vicino a Sethanon mentre prendeva loro un po' d'acqua fresca per gli zaini.\n\t"La gente che ho interrogato, quelli che abitano vicino a Sethanon, dicono di aver pensato che fosse la fine del mondo---come se il tessuto del cielo si rivoltasse su se stesso, rivelando un altro universo nei cieli. E parlavano tutti dell'esplosione...e di terribili bestie volanti che giravano in cielo..." La sua voce si spense. "Credo che possa avere qualcosa a che fare con i Signori dei Draghi che un tempo vagavano liberi su questo mondo. Un giorno o l'altro capirò tutto."\n\t@4 rise. "Ne sono certo, Kellyn---un giorno---e quando ci riuscirete vorrei proprio leggere quel libro! Nel frattempo, grazie per l'acqua. Arrivederci."
+@ 156414
+> \tGrato che la sua chiave avesse funzionato, @4 spinse la porta.\n\tDentro trovarono vari oggetti, tra cui un assortimento di carte e registri, uno scrittoio e un lettino. Chinandosi a esaminare meglio le carte, @4 vide che erano una specie di registri delle tasse. Trovò anche diversi biglietti firmati: {f1}Stellan{f0}.\n\t"Perquisite questa stanza con cura," ordinò @4. "Potremmo trovare qualcosa che possiamo usare."
+@ 157029
+> \tLa porta della stalla era chiusa a chiave.\n\tSgattaiolando dall'altra parte, James scorse un masso di pietra piatta appoggiato all'esterno della parete posteriore. Con l'aiuto di Gorath spinse la pietra di lato, scoprendo alcune assi rotte e un buco appena abbastanza grande da farlo passare.\n\tInfilandosi nel buio torbido avanzò alla cieca, un passo alla volta, finché il suo piede non urtò qualcosa di duro. Accucciandosi con un sorriso riuscì a distinguere la sagoma di un forziere di legno e fu sollevato di trovarlo aperto...
+@ 157776
+> \tLa lastra metteva @3 a disagio.\n\tEppure si avvicinò alla strana roccia per esaminarla meglio...
+@ 157904
+> \tÈ una pietra molto insolita. Sembra emettere un'energia molto strana, ma non riesco a capirne la natura. Dovremmo {f1}toccarla?
+@ 158064
+> \tNo. Non pretendo di avere le tue intuizioni magiche, ma ho una brutta sensazione su questo posto. Dovremmo andarcene finché possiamo.
+@ 158209
+> \t@3 si fece avanti e toccò la strana pietra.\n\tAnche se non ci fu una vera esplosione, sentirono tutti un forte colpo quando le sue dita toccarono la superficie rocciosa.\n\tIl rumore fece sobbalzare tutti, ma l'effetto più forte lo ebbe su @3, che per un momento fu convinto che fosse la dea della morte che bussava alla sua porta.\n\tCi vollero parecchi minuti perché cogliessero il lato comico della situazione, ma presto ridevano tutti mentre raccoglievano gli zaini e si preparavano a partire.\n\tA quanto pare la pietra era stata innocua, eppure preoccupava @5 e gli faceva chiedere se avessero perso qualcos'altro oltre al senno.
+@ 159035
+> \tUna lama di spada sbarrò loro la strada.\n\tSorpreso dall'ampio gesto, @4 fece un passo indietro, squadrando la guardia dall'aria torva che si era messa in mezzo con gran disprezzo. "La Dama Boswich non può essere disturbata in questo momento," disse la guardia. "Ho l'ordine di lasciarla in pace. Nessuno può entrare, se non il Principe di Krondor in persona."
+@ 159391
+> \tLe guardie li scortarono dentro.\n\tVicino al cancello del pascolo, oltre alcuni dei box dei cavalli più puzzolenti, una donna anziana sedeva su una grossa panca di quercia, con lo sguardo severo e fermo mentre guardava in faccia i numerosi capitani dell'esercito seduti sul pavimento intorno a lei. Alzando lo sguardo, non sembrò divertita che il suo consiglio fosse stato interrotto.\n\t"Sì, che cosa c'è?" chiese a @4. "Portate notizie?"\n\t"Più o meno," disse @4 impacciato. In fretta riassunse ciò che gli era stato detto sui problemi che si preparavano con i soldati e sul bisogno di provviste per le taverne.\n\tFurioso, il Conte Corvalis si voltò verso @4 e scosse la testa. "Non {f1}posso credere che abbiate interrotto questa riunione per una questione così banale."\n\t"Non avete il permesso di parlare, {f1}Conte{f0}," rispose la Dama Boswich, con una durezza di ferro nella voce. "Semmai, la loro richiesta è la cosa più ragionevole che ho sentito oggi da chiunque in questa stanza. Quasi tutti voi vi siete pavoneggiati e avete chiacchierato come galli in un pollaio, ma ora basta. È ora di affrontare i nostri problemi qui!"\n\tA disagio nell'assistere all'umiliazione di suo zio, Owyn non disse niente mentre la Dama tornava a rivolgergli l'attenzione. Con un debole sorriso che le disegnava rughe sul viso, fece cenno di riaprire le porte per loro. "Scoprirete che ho delle riserve di alcolici nascoste in forzieri segreti qui vicino. Sono nascosti dietro l'illusione di una montagna creata per un altro scopo."\n\t@4 vacillò. L'idea dell'illusione di una montagna lo sbalordiva, tanto era enorme la quantità di potere necessaria. "Ma chi..."\n\t"Non è importante," rispose lei. "Andate via da qui e piegate verso est in un piccolo canyon. Quella che sembra la fine del canyon è un'illusione e si può attraversare. Al di là troverete i forzieri di cui parlo."\n\tAnnuendo, @4 si inchinò rispettosamente alla Dama e si lasciò riaccompagnare fuori con Gorath.
+@ 161515
+> \tEra un pozzo insolito.\n\t@4 passò le mani sulla manovella di legno, provò a girarla ma scoprì che era bloccata. Allungando la mano per afferrarla meglio, le sue dita strisciarono contro qualcosa di duro e liscio. Era un piccolo lucchetto rotondo.
+@ 161776
+> \tCredo di conoscere questo genere di lucchetto.\n\tUn tempo alcuni uomini pretendevano che le loro dame portassero {f1}biancheria chiusa a chiave come garanzia di castità mentre loro erano via.
+@ 161968
+> \tSecondo i racconti, gli uomini davano le chiavi di questa biancheria solo agli amici più stretti e più fidati. Naturalmente le dame facevano tutto ciò che era in loro potere per convincere gli amici a usare la chiave per togliere quegli aggeggi scomodi, e si dice che siano nate molte storie d'amore illecite. Il lucchetto veniva sempre rimesso prima che il marito tornasse a casa, ma dopo aver aperto l'aggeggio la chiave restava spesso all'amico per la volta successiva in cui il marito partiva. Intanto, gli amanti segreti a volte trovavano un pozzo abbandonato, ci mettevano uno di questi lucchetti e usavano la chiave per nascondere biglietti d'amore.
+@ 162599
+> \tProviamo ad aprirlo?
+@ 162654
+> \t@4 annuì.\n\t"Forse hai ragione," disse. "Non dovremmo occuparcene adesso."\n\tSenza aggiungere altro, presero gli zaini e si prepararono a partire.
+@ 162875
+> \t@4 controllò le loro chiavi.\n\tTrovata una chiave della virtù, andò al pozzo, trovò il lucchetto e infilò la chiavetta, girandola con delicatezza. Il lucchetto era un po' arrugginito, ma dopo qualche secondo riuscì a girare la chiave, ottenendo un soddisfacente "clic".\n\tSbloccata la manovella, la girò in senso orario e dopo una dozzina di giri il secchio asciutto emerse dal pozzo. Frugandoci dentro trovarono qualcosa di piccolo, coperto di terra e foglie. Era un Pezzo del Cavaliere!
+@ 163390
+> \t@4 frugò tra le loro chiavi.\n\t"Non abbiamo una chiave della virtù. Dovremo tornare più tardi, se ne troviamo o ne procuriamo una."
+@ 163986
+> \t@4 aprì la porta.\n\tDentro la costruzione aliena trovarono vari oggetti dalle forme strane, alcuni di legno, altri di roccia o di cristallo.\n\t"Sento strane vibrazioni nell'aria, qui," disse @0. "Questo posto non è come gli altri che abbiamo visto, forse dovremmo dare un'occhiata in giro..."
+@ 164398
+> \t@4 si fermò davanti alla grande stalla di legno.\n\tCon i ricordi del combattimento ancora freschi nella mente, spinse piano la porta e scivolò nel buio silenzioso. Convinto infine che fosse davvero vuota, uscì scuotendo la testa, poi fece cenno di andarsene.
+@ 164684
+> \tAnche se le circostanze potrebbero far pensare il contrario, non sembrava un incontro casuale.
+@ 164796
+> \tQuesta è la stalla di Rowe, credi che c'entri qualcosa con questo attacco?
+@ 164891
+> \tCredo che quel bastardo di un contadino ci abbia teso una trappola. Spero per lui che l'abbiano pagato bene per il suo tradimento. Se mai incrocerò di nuovo la sua strada, mi rifarò sulla sua pelle.
+@ 165112
+> \t@3 allungò la mano per toccare la colonna.\n\tPassando la mano sul marmo fresco, sentì un'energia crepitante che gli mordicchiava le dita come mille punture di spillo. Non era una sensazione dolorosa, ma lo rendeva nervoso e ritirò in fretta la mano.\n\t"Questa colonna sembra possedere una specie di energia magica," disse. "Ma non so nemmeno cominciare a dirvi di che natura sia... Forse dovremmo dare un'occhiata anche alle altre."

@@ -1,0 +1,73 @@
+# DIAL_Z30.DDX
+@ 45513
+> \tAncora voi. Immagino che il vostro ritorno significhi che è successo qualcos'altro che merita di interrompermi?
+@ 45943
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C7_Moraeulf
+@ 46089
+> \tC'era un orto lì vicino.\n\tArricciando il naso per l'odore di concime fresco, Owyn indicò una nuvoletta di polvere che si alzava dal ciglio della strada. Dentro la nuvola un uomo a forma di fungo lavorava sodo, con la zappa che si alzava e si abbassava su un filare di germogli rosa di patate. Con il suo sorriso irrefrenabile, Locklear si avvicinò di soppiatto al monaco...
+@ 46467
+> \tPer poco non saltavo fuori dalla tonaca! Salve, forestieri.
+@ 46557
+> \tSpero di non disturbarvi.
+@ 46610
+> \tNo, no. Stavo per lasciare l'orto comunque. Le mani occupate mettono la mente al lavoro, sapete. Andate a Sarth?
+@ 46742
+> \tForse, fratello...?
+@ 46783
+> \tFratello Marc di Sarth. Lieto di conoscervi. Qui non vediamo molti {f1}illetterati. Pare che ai popolani i libri interessino meno dell'oro o delle donnine. Ma di studiosi ne abbiamo abbastanza, tutti che diventano ciechi a leggere libri rosicchiati dai tarli, e una dozzina di ragazzi che passano la giovinezza a scribacchiare nelle nostre cripte. È un posto insolito.
+@ 47109
+> \tUn mio amico è venuto qui una volta. Mi ha detto che adorate il dio del Sapere.
+@ 47216
+> \tSì, così si dice, e immagino che in un certo senso sia vero. Se c'è una domanda a cui non si può rispondere in nessun altro posto, la vostra migliore speranza è cercare nelle nostre cripte.
+@ 47434
+> \tPare che almeno abbiamo qualcosa su cui riflettere. Grazie, Fratello Marc.
+@ 47531
+> \tÈ sempre un piacere aiutare. Tornate a trovarmi.
+@ 47608
+> \tMagari lo faremo. Arrivederci!
+@ 47683
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Brother_Marc
+@ 47805
+> \tFratello Marc comparve. Con la zappa ancora stretta nei pugni grassocci, la agitò verso Locklear.
+@ 47948
+> \tVedo che l'ultima volta non ne avete avuto abbastanza! Che cosa vi riporta dai Fratelli di Sarth?
+@ 48339
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Brother_Marc
+@ 48489
+> \tFratello Marc comparve. Con la zappa ancora stretta nei pugni grassocci, la agitò verso James.
+@ 48629
+> \tScoperto! Temo che mi crederete un contadino che si traveste da monaco piuttosto che il contrario. Come state?
+@ 48790
+> \tUna volta che il mio giovane scudiero Owyn si dimenticherà di avere i piedi, credo che staremo abbastanza bene...
+@ 48904
+> \tSe ha dolori alla sua età, immaginate di che cosa si lamenterà alla mia! Dovrà farsi portare in braccio ovunque vada!
+@ 49051
+> \tSi esercita a fare l'Imperatore del Kesh, senza dubbio.
+@ 49121
+> \tAllora, che domanda porrete ora a Sarth, amici viaggiatori?
+@ 49484
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Brother_Marc
+@ 49746
+> \tChe cosa posso scoprire per voi adesso? Storia del Regno? Legge keshiana? Tradizioni elfiche? Chiedete e farò del mio meglio per trovare qualunque cosa vi serva.
+@ 50192
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Brother_Marc
+@ 50342
+> \tFratello Marc comparve. Con la zappa stretta nei pugni grassocci, la agitò verso James.
+@ 50476
+> \tLieto di vedervi, ma per il momento vi consiglio di tenervi un po' a distanza. A Sarth è scoppiata la Febbre Queghiana e non so se ce l'ho anch'io o no.
+@ 50670
+> \tCome fate a non saperlo? Ogni bambino di cinque anni a Tiburn ne riconoscerebbe i segni.
+@ 50783
+> \tForse a Tiburn sì, ma, se posso farlo notare, qui non è Tiburn.
+@ 50879
+> \tPensavo che i Fratelli di Ishap a Sarth dovessero sapere tutto.
+@ 50974
+> \tForse un giorno sapremo tutto, se Ishap vorrà, ma lasciate che vi dica una cosa. Quando avevo più o meno la vostra età, scoprii una cosa miracolosa sulla semina. Per anni avevo tenuto un diario sulle cose che imparavo raspando la terra. Un giorno--- poco dopo essere stato accolto nella Confraternita di Ishap--- stavo rileggendo alcuni appunti e feci una scoperta miracolosa. Avrebbe cambiato per sempre il modo in cui i contadini coltivavano! Ero così emozionato che decisi di condividere quel grande segreto con il mondo e trotterellai fino al paese più vicino con il diario fieramente infilato sotto il braccio.
+@ 51597
+> \tE i contadini usarono la vostra tecnica?
+@ 51653
+> \tOh, sì...e la usavano già da più di trecento anni! I miei umili trucchetti erano speculazioni infantili rispetto a ciò che i contadini sapevano già. Quello che voglio dire è questo: se i nostri confratelli a Malac's Cross hanno qualcosa che considerano un sapere comune, potrebbe restare un sapere non comune per il resto di noi per anni, perché danno per scontato che dovremmo già saperlo. Come ogni altro bene trasportabile, il Sapere va raccolto e distribuito. Questa, amici miei, è la ragione principale per cui esiste Sarth.
+@ 52445
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Brother_Marc
+@ 52707
+> \tNon avvicinatevi troppo. Come ho detto prima, potrei avere la febbre e non voglio far ammalare nessuno di voi. Volete forse che vi cerchi qualcosa nella biblioteca di Sarth?

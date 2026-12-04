@@ -1,0 +1,81 @@
+# DIAL_Z13.DDX
+@ 602
+> #Pegni dei Tre Montanari#\tLa bottega era piena di scarti, ninnoli dimenticati, oggetti smarriti che pochi avrebbero voluto o avuto bisogno di reclamare. Qui sembrava che a essere apprezzate fossero l'ossidazione e la ruggine, mentre gli oggetti fatiscenti a cui si attaccavano avevano solo un valore secondario.
+@ 882
+> #Merci di Nia#\tLa porta protestò con un forte cigolio mentre @4 entrava nella bottega in disuso. Si coprì la bocca per non respirare la polvere. I tipi di articoli in vendita sembravano poco vari, ma quelli presenti erano stati scelti con spietato senso pratico.
+@ 1503
+> #Ninnoli Fantasiosi di Dabeh#\tMuovendosi con disinvoltura nella bottega del mago, @3 trattenne un sorriso complice guardando di sottecchi Gorath. Da quando erano entrati, il moredhel sembrava affascinato in modo innaturale dall'assortimento di pergamene, oggetti del tutto inutili a chiunque non fosse un mago addestrato. L'incantesimo di fascinazione del proprietario era poco scrupoloso, ma {f1}era ingegnoso.
+@ 1881
+> #Il Mago Brontolone#\t@3 esaminò la bottega. Anche se non vedeva alcuna prova che il proprietario avesse posto protezioni speciali intorno alla merce, {f1}avvertiva vagamente qualcosa di innaturale nella porta da cui erano passati. In fondo allo stomaco sapeva che i ladri sarebbero caduti vittima di qualche spiacevolezza magica.
+@ 2264
+> #Guds#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 2464
+> #Oeirdu e Soci#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 2678
+> #Il Crocevia#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 2874
+> #Pegni di Hamil#\tLa bottega era piena di scarti, ninnoli dimenticati, oggetti smarriti che pochi avrebbero voluto o avuto bisogno di reclamare. Qui sembrava che a essere apprezzate fossero l'ossidazione e la ruggine, mentre gli oggetti a cui si attaccavano avevano solo un valore secondario.
+@ 3143
+> #Lo Chalet di Corby#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 3353
+> #Radici ed Erbe#\t@4 tirò su col naso. Strofinandosi il naso irritato, lottò contro la voglia di starnutire, ma l'interno fumoso della bottega rendeva difficile mantenere un contegno. Peggio ancora, il fumo gli impediva di vedere le fiale e i vasetti che stipavano gli scaffali, quasi tutti pieni, a quanto pareva, di erbe o incenso.
+@ 3695
+> #Gioielli, Chiavi, Anelli#\tLa bottega era piena di scarti, ninnoli dimenticati e oggetti smarriti che pochi avrebbero voluto o avuto bisogno di reclamare. Qui sembrava che a essere apprezzate fossero l'ossidazione e la ruggine, mentre gli oggetti a cui si attaccavano avevano solo un valore secondario.
+@ 3974
+> #La Freccia Lunga#\tA @4 non ci volle molto per scoprire che il locale serviva soprattutto gli {f1}arcieri{f0}. Aprendo un cassone col chiavistello, scoprì una pila di quadrelli ammucchiati come cataste di legna da ardere, ciascuno etichettato con cura con la provenienza e il nome di chi l'aveva impennato.
+@ 4290
+> #Figli del Cuorverde#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 4513
+> #Erbe di Kege#\t@4 tirò su col naso. Strofinandosi il naso irritato, lottò contro la voglia di starnutire, ma l'interno fumoso della bottega rendeva difficile mantenere un contegno. Peggio ancora, il fumo gli impediva di vedere le fiale e i vasetti che stipavano gli scaffali, quasi tutti pieni, a quanto pareva, di erbe o incenso.
+@ 4852
+> #Merci del Regno#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 5253
+> #L'Emporio#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 5463
+> #Il Ritrovo dello Sciacallo#\tLa bottega era piena di scarti, ninnoli dimenticati e oggetti smarriti che pochi avrebbero voluto o avuto bisogno di reclamare. Qui sembrava che a essere apprezzate fossero l'ossidazione e la ruggine, mentre gli oggetti a cui si attaccavano avevano solo un valore secondario.
+@ 5739
+> #Merci Eccetera#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+@ 5950
+> #Armi di Dala#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+@ 6148
+> #Armature di Wyke#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armature.
+@ 6329
+> #Taverna dei Sei Diti#\tDentro, l'alloggio era modesto. Diversi tavoli scheggiati erano stati stipati nella sala comune e disposti per accogliere forse venticinque uomini, trenta se la fame li spingeva. Macchie unte coprivano panche e pareti, prova di passate giornate selvagge.
+@ 6622
+> #Taverna Pugnale e Stella#\tAnche se la luce era fioca e si raccoglieva solo negli angoli, l'atmosfera all'interno sembrava allegra mentre il taverniere raccontava animato storie di birbonate, strappando scrosci di risate a persone che probabilmente le avevano sentite decine di volte.
+@ 6922
+> #La Pastoia di Raglam#\tLa conversazione nella stanza si interruppe per un attimo mentre @4 si faceva strada all'interno, ricambiando il cenno di una coppia di mercenari dall'aria rude che per il resto sembravano impegnati in una disputa su una scommessa persa.
+@ 7157
+> #Locanda del Nano Impolverato#\tA parte una sottile striscia di pavimento tra la porta, il banco e le scale, un grigio manto di polvere ricopriva gli arredi della locanda. Anche gli avventori sembravano altrettanto stagnanti, alzando pigri lo sguardo dai boccali di birra e acquavite.
+@ 7443
+> #Prati Lambiti#\tA parte una sottile striscia di pavimento tra la porta, il banco e le scale, un grigio manto di polvere ricopriva gli arredi della locanda. Anche gli avventori sembravano altrettanto stagnanti, alzando pigri lo sguardo dai boccali di birra e acquavite.
+@ 7725
+> #Follia del Pilota Fluviale#\tDentro, l'alloggio era modesto. Diversi tavoli scheggiati erano stati stipati nella sala comune e disposti per accogliere forse venticinque uomini, trenta se la fame li spingeva. Macchie unte coprivano panche e pareti, prova di passate giornate selvagge.
+@ 8023
+> #Denti di Lupo#\tDentro, l'alloggio era modesto. Diversi tavoli scheggiati erano stati stipati nella sala comune e disposti per accogliere forse venticinque uomini, trenta se la fame li spingeva. Macchie unte coprivano panche e pareti, prova di passate giornate selvagge.
+@ 8314
+> #Ostello di Babon#\tLa conversazione nella stanza si interruppe per un attimo mentre @4 si faceva strada all'interno, ricambiando il cenno di una coppia di mercenari dall'aria rude che per il resto sembravano impegnati in una disputa su una scommessa persa.
+@ 8548
+> #Il Letto Reale#\tSolo entrando nella stanza @4 si accorse di essere infreddolito, e fu contento di chiudersi alle spalle la solida porta di quercia. Anche gli altri all'interno sembravano soddisfatti mentre chiacchieravano sottovoce tra loro, badando poco ai nuovi arrivati.
+@ 8844
+> #Al Ciglio della Strada#\tLa conversazione nella stanza si interruppe per un attimo mentre @4 si faceva strada all'interno, ricambiando il cenno di una coppia di mercenari dall'aria rude che per il resto sembravano impegnati in una disputa su una scommessa persa.
+@ 9075
+> #Locanda dei Corvi Veloci#\t@5 diede una gomitata nelle costole a Owyn, notando il rossore che saliva alle guance del giovane compagno mentre osservavano le tre giovani donne che abbellivano la sala comune. Con altri pensieri per la testa, le attenzioni di una donna dalla voce gentile potevano essere una distrazione fatale se fosse scoppiata una rissa in quello spazio chiuso.
+@ 9424
+> #Taverna di Tom#\tAnche se la luce era fioca e si raccoglieva solo negli angoli, l'atmosfera all'interno sembrava allegra mentre il taverniere raccontava animato storie di birbonate, strappando scrosci di risate a persone che probabilmente le avevano sentite decine di volte.
+@ 9711
+> #Il Rifugio Senza Nome#\tA parte una sottile striscia di pavimento tra la porta, il banco e le scale, un grigio manto di polvere ricopriva gli arredi della locanda. Anche gli avventori sembravano altrettanto stagnanti, alzando pigri lo sguardo dai boccali di birra e acquavite.
+@ 9999
+> #Lo Straniero#\tA parte un mercenario segnato dalle battaglie che alzò lo sguardo su di loro, la sala comune della taverna era del tutto vuota. Solo lo scalpiccio irrequieto di piedi sulle assi sopra le loro teste indicava che nell'edificio ci fosse qualcun altro.
+@ 10255
+> #La Scrofa Volante#\tSolo entrando nella stanza @4 si accorse di essere infreddolito, e fu contento di chiudersi alle spalle la solida porta di quercia. Anche gli altri all'interno sembravano soddisfatti mentre chiacchieravano sottovoce tra loro, badando poco ai nuovi arrivati.
+@ 10552
+> #Il Ghigno del Candelaio#\tDentro, l'alloggio era modesto. Diversi tavoli scheggiati erano stati stipati nella sala comune e disposti per accogliere forse venticinque uomini, trenta se la fame li spingeva. Macchie unte coprivano panche e pareti, prova di passate giornate selvagge.
+@ 10849
+> #La Punta#\tA parte una sottile striscia di pavimento tra la porta, il banco e le scale, un grigio manto di polvere ricopriva gli arredi della locanda. Anche gli avventori sembravano altrettanto stagnanti, alzando pigri lo sguardo dai boccali di birra e acquavite.
+@ 11125
+> #Riposo di Darkmoor#\tDentro, l'alloggio era modesto. Diversi tavoli scheggiati erano stati stipati nella sala comune e disposti per accogliere forse venticinque uomini, trenta se la fame li spingeva. Macchie unte coprivano panche e pareti, prova di passate giornate selvagge.
+@ 11419
+> #Dencamp sui Denti#\tDentro, l'alloggio era modesto. Diversi tavoli scheggiati erano stati stipati nella sala comune e disposti per accogliere forse venticinque uomini, trenta se la fame li spingeva. Macchie unte coprivano panche e pareti, prova di passate giornate selvagge.
+@ 11767
+> \tIl guardiano notturno aveva l'aria stanca.\n\t"@0 per la notte," brontolò. "Però, se mi riempite i letti di pidocchi, vi faccio pagare il {f1}doppio{f0}. Vi buttiamo fuori all'alba -- ah, e c'è un vaso da notte nell'angolo, se vi serve. Vi segno per la notte?"

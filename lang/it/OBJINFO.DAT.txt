@@ -1,0 +1,549 @@
+# OBJINFO.DAT
+
+@ 80
+< Crystal Staff
+> Bastone di cristallo
+
+@ 160
+< Lightning Staff
+> Bastone del Fulmine
+
+@ 240
+< Wooden Staff
+> Bastone di legno
+
+@ 320
+< Staff of Macros
+> Bastone di Macros
+
+@ 400
+< Amulet of the Upright Man
+> Amuleto dell'Uomo Retto
+
+@ 480
+< Ring of Prandur
+> Anello di Prandur
+
+@ 560
+< Brass Spyglass
+> Cannocchiale d'ottone
+
+@ 640
+< Cup of Rlnn Skr
+> Coppa di Rlnn Skrr
+
+@ 720
+< Eliaem's Heart
+> Cuore di Eliaem
+
+@ 800
+< Glory Hand
+> Mano della gloria
+
+@ 880
+< Horn of Algon Kokoon
+> Corno di Algon Kokoon
+
+@ 960
+< Idol of Lassur
+> Idolo di Lassur
+
+@ 1040
+< Infinity Pool
+> Pozza dell'infinito
+
+@ 1120
+< Raw Manna
+> Mana grezzo
+
+@ 1200
+< Roric's Seal
+> Sigillo di Roric
+
+@ 1280
+< Shell
+> Conchiglia
+
+@ 1360
+< Wyvern's Egg
+> Uovo di viverna
+
+@ 1440
+< Broadsword
+> Spada larga
+
+@ 1520
+< Galon 'Griefmaker'
+> Galon 'Griefmaker'
+
+@ 1600
+< Goblin Sticker
+> Spiedo goblin
+
+@ 1680
+< Greatsword
+> Spadone
+
+@ 1760
+< Guarda Revanche
+> Guarda Revanche
+
+@ 1840
+< Exotic sword
+> Spada esotica
+
+@ 1920
+< Keshian Tapir
+> Tapiro keshiano
+
+@ 2000
+< Moredhel Lamprey
+> Lampreda Moredhel
+
+@ 2080
+< Rapier
+> Stocco
+
+@ 2160
+< Sword of Kinnur
+> Spada di Kinnur
+
+@ 2240
+< Sword of Lims-Kragma
+> Spada di Lims-Kragma
+
+@ 2320
+< Two-Handed Broadsword
+> Spada larga a due mani
+
+@ 2400
+< Light Crossbow
+> Balestra leggera
+
+@ 2480
+< Medium Crossbow
+> Balestra media
+
+@ 2560
+< Bessy Mauler
+> Bessy Mauler
+
+@ 2640
+< Tsurani Light Crossbow
+> Balestra leggera tsurani
+
+@ 2720
+< Tsurani Heavy Crossbow
+> Balestra pesante tsurani
+
+@ 2800
+< Elven Crossbow
+> Balestra elfica
+
+@ 2880
+< Quarrels
+> Quadrelli
+
+@ 2960
+< Elven Quarrels
+> Quadrelli elfici
+
+@ 3040
+< Tsurani Quarrels
+> Quadrelli tsurani
+
+@ 3120
+< Poisoned Quarrels
+> Quadrelli avvelenati
+
+@ 3200
+< Poisoned Elven Quarrels
+> Quadrelli elfici avvelenati
+
+@ 3280
+< Poisoned Tsurani Quarrels
+> Quadrelli tsurani avvelenati
+
+@ 3360
+< Flaming Quarrels
+> Quadrelli infuocati
+
+@ 3440
+< Enchanted Quarrels
+> Quadrelli incantati
+
+@ 3520
+< Dragon Plate Armor
+> Corazza del drago
+
+@ 3600
+< Euliliko Armor
+> Armatura Euliliko
+
+@ 3680
+< Elven Armor
+> Armatura elfica
+
+@ 3760
+< Grey Tower Plate
+> Piastre delle Grey Towers
+
+@ 3840
+< Standard Kingdom Armor
+> Armatura del Regno
+
+@ 3920
+< Valheru Armor
+> Armatura Valheru
+
+@ 4000
+< Potio Noxum
+> Potio Noxum
+
+@ 4080
+< Powder Bag
+> Sacchetto di polvere
+
+@ 4160
+< Tuning Fork
+> Diapason
+
+@ 4240
+< Gold Sovereigns
+> Sovrane d'oro
+
+@ 4320
+< Silver Royals
+> Reali d'argento
+
+@ 4400
+< Diamonds
+> Diamanti
+
+@ 4480
+< Emeralds
+> Smeraldi
+
+@ 4560
+< Rubies
+> Rubini
+
+@ 4640
+< Shell
+> Conchiglia
+
+@ 4720
+< Moredhel Brooch
+> Spilla moredhel
+
+@ 4800
+< Bag of Grain
+> Sacco di grano
+
+@ 4880
+< Peasant's Key
+> Chiave del contadino
+
+@ 4960
+< Virtue Key
+> Chiave della virtù
+
+@ 5040
+< Key of Lineages
+> Chiave delle stirpi
+
+@ 5120
+< Cellar Key
+> Chiave della cantina
+
+@ 5200
+< Nivek's Key
+> Chiave di Nivek
+
+@ 5280
+< Interdictor Key
+> Chiave dell'interdittore
+
+@ 5360
+< Noble's Passkey
+> Passe-partout del nobile
+
+@ 5440
+< Guilder's Passkey
+> Passe-partout della gilda
+
+@ 5520
+< Guildis Thorn
+> Spina di Guildis
+
+@ 5600
+< Ward of Ralen-Sheb
+> Protezione di Ralen-Sheb
+
+@ 5680
+< Royal Key of Krondor
+> Chiave reale di Krondor
+
+@ 5760
+< Rations
+> Razioni
+
+@ 5840
+< Rations (Poisoned)
+> Razioni (avvelenate)
+
+@ 5920
+< Rations (Spoiled)
+> Razioni (avariate)
+
+@ 6000
+< Armorer's Hammer
+> Martello da armaiolo
+
+@ 6080
+< Heavy Bowstring
+> Corda d'arco pesante
+
+@ 6160
+< Light Bowstring
+> Corda d'arco leggera
+
+@ 6240
+< Herbal Pack
+> Impacco di erbe
+
+@ 6320
+< Ale Cask
+> Botte di birra
+
+@ 6400
+< Picklocks
+> Grimaldelli
+
+@ 6480
+< Practice Lute
+> Liuto da esercizio
+
+@ 6560
+< Rope
+> Corda
+
+@ 6640
+< Shovel
+> Pala
+
+@ 6720
+< Torch
+> Torcia
+
+@ 6800
+< Whetstone
+> Cote
+
+@ 6880
+< Aventurine
+> Avventurina
+
+@ 6960
+< Burial Cloth
+> Sudario
+
+@ 7040
+< Ring of the Golden Way
+> Anello della Via Dorata
+
+@ 7120
+< Vapor Mask
+> Maschera antivapori
+
+@ 7200
+< Weedwalkers
+> Passi d'erba
+
+@ 7280
+< Catapult gear
+> Ingranaggio da catapulta
+
+@ 7360
+< Geomancy Stones
+> Pietre della geomanzia
+
+@ 7440
+< Glazer's Guild Seal
+> Sigillo Gilda dei Vetrai
+
+@ 7520
+< Hellfire Trap
+> Trappola infernale
+
+@ 7600
+< IronJaw Trap
+> Tagliola
+
+@ 7680
+< River Trap
+> Trappola da fiume
+
+@ 7760
+< Knights Piece
+> Pezzo del Cavaliere
+
+@ 7840
+< Lecture Ticket
+> Biglietto conferenza
+
+@ 7920
+< Leather Leggings
+> Gambali di cuoio
+
+@ 8000
+< Skeletal Hand
+> Mano scheletrica
+
+@ 8080
+< Waani
+> Waani
+
+@ 8160
+< Wooden Chest
+> Forziere di legno
+
+@ 8240
+< Althafain's Icer
+> Gelo di Althafain
+
+@ 8320
+< Clerical Oilcloth
+> Tela cerata clericale
+
+@ 8400
+< Coltari Poison
+> Veleno Coltari
+
+@ 8480
+< Dragon Stone
+> Pietra del drago
+
+@ 8560
+< Flame Root Oil
+> Olio di radice di fiamma
+
+@ 8640
+< Killian's Root Oil
+> Olio di radice di Killian
+
+@ 8720
+< Naphtha
+> Nafta
+
+@ 8800
+< Sarigsbane
+> Flagello di Sarig
+
+@ 8880
+< Silver Spider
+> Ragno d'argento
+
+@ 8960
+< Silverthorn
+> Silverthorn
+
+@ 9040
+< Silverthorn Anti-Venom
+> Antidoto alla Silverthorn
+
+@ 9120
+< Dalatail Milk
+> Latte di Dala
+
+@ 9200
+< Fadamor's Formula
+> Formula di Fadamor
+
+@ 9280
+< Lewton's Concentrate
+> Concentrato di Lewton
+
+@ 9360
+< Redweed Brew
+> Infuso di erba rossa
+
+@ 9440
+< Truesight Tea
+> Tè della Vista Vera
+
+@ 9520
+< Restoratives
+> Ricostituenti
+
+@ 9600
+< Note
+> Biglietto
+
+@ 9680
+< Great One's Note
+> Biglietto del Grande
+
+@ 9760
+< Mitchel Waylander's Note
+> Biglietto di M. Waylander
+
+@ 9840
+< Navon's Note
+> Biglietto di Navon
+
+@ 9920
+< Abbot's Journal
+> Diario dell'Abate
+
+@ 10000
+< Lorgan's Journal
+> Diario di Lorgan
+
+@ 10080
+< Accts of Shamata Garrison
+> Conti presidio di Shamata
+
+@ 10160
+< Chapel's Rmur n Whepuns
+> Diceriie e armme di Chapel
+
+@ 10240
+< Dorcas' Treatise
+> Trattato di Dorcas
+
+@ 10320
+< Kalem's Dialectic
+> Dialettica di Kalem
+
+@ 10400
+< Psalms of Dala
+> Salmi di Dala
+
+@ 10480
+< Strategies of Trading
+> Strategie di commercio
+
+@ 10560
+< Thiful's Bird Migrations
+> Migrazioni uccelli di Thiful
+
+@ 10640
+< Magical Scroll
+> Rotolo magico
+
+@ 10720
+< Days Rations
+> Razioni giornaliere
+
+@ 10800
+< Quegian Brandy
+> Acquavite queghiana
+
+@ 10880
+< Ale
+> Birra
+
+@ 10960
+< Keshian Ale
+> Birra keshiana

@@ -1,0 +1,169 @@
+# DIAL_Z21.DDX
+
+@ 82
+< The party's @1 ability has increased.
+> La capacità di @1 del gruppo è aumentata.
+
+@ 159
+< The party's abilities have increased.
+> Le capacità del gruppo sono aumentate.
+
+@ 226
+< @'s @1 ability has increased.
+> La capacità di @1 di @ è aumentata.
+
+@ 295
+< @'s abilities have increased.
+> Le capacità di @ sono aumentate.
+
+@ 354
+< \tIt's best if we move through town as quickly as possible. I left a wedding party here not too long ago and it might raise unpleasant questions if I were seen here again.
+> \tMeglio attraversare il paese il più in fretta possibile. Non molto tempo fa ho piantato in asso un corteo nuziale qui, e se mi vedessero di nuovo potrebbero fare domande spiacevoli.
+
+@ 554
+< \tWe may need supplies...
+> \tPotrebbero servirci provviste...
+
+@ 598
+< \tThere's a shop here called the Crossroads where we might be able to pick up a few things. Otherwise, we should be cautious.
+> \tQui c'è una bottega chiamata il Crocevia dove potremmo procurarci qualcosa. A parte questo, dovremmo essere prudenti.
+
+@ 1084
+< \tThe gambler looked up.\n\tMaking a fist, he shook it under @4's nose, then smiled wickedly as he opened his palm to reveal a pair of dice. "The game is dice, my friend," the gambler said, sitting back down. "Winner wins half as much as he bets. How much gold will you wager?"
+> \tIl giocatore alzò lo sguardo.\n\tStringendo il pugno, lo agitò sotto il naso di @4, poi sorrise malizioso aprendo il palmo per mostrare un paio di dadi. "Si gioca a dadi, amico mio," disse il giocatore, tornando a sedersi. "Chi vince prende metà di quanto scommette. Quanto oro vuoi puntare?"
+
+@ 1526
+< \t@4 shook his head.\n\t"You've had quite a good run of luck by the look of you," he said. "We, alas, have not been so fortunate. Perhaps someone else will play with you."
+> \t@4 scosse la testa.\n\t"A quanto vedo hai avuto una bella serie fortunata," disse. "Noi, ahimè, non siamo stati altrettanto fortunati. Forse qualcun altro giocherà con te."
+
+@ 1714
+< \tThe gambler shook his head.\n\t"I'm afraid I have come to the end of my funds," he said. "Perhaps when I have recouped my losses we can play again."\n\t@4 nodded. "I would like that very much. Good day to you."
+> \tIl giocatore scosse la testa.\n\t"Temo di aver finito i soldi," disse. "Forse quando avrò recuperato le perdite potremo giocare di nuovo."\n\t@4 annuì. "Mi piacerebbe molto. Buona giornata."
+
+@ 1941
+< \t@4 examined their funds.\n\tBefore their opponent could roll the dice, @4 slapped down his hand. "I have just checked what we have, and we have less than I thought," he explained, hoping the gambler would not react badly. "We bid you good day."
+> \t@4 controllò i loro fondi.\n\tPrima che l'avversario potesse tirare i dadi, @4 posò la mano sul tavolo. "Ho appena controllato quanto abbiamo, ed è meno di quanto pensassi," spiegò, sperando che il giocatore non la prendesse male. "Ti auguriamo buona giornata."
+
+@ 2204
+< \tRuthia smiled on them.\n\tScooping up his shining winnings as graciously as possible, @4 deposited their won sovereigns with as much discretion as possible. "I hope you have better luck in the future," @4 said with a nod.
+> \tRuthia sorrise loro.\n\tRaccogliendo con tutta la grazia possibile la sua vincita scintillante, @4 ripose le sovrane vinte con la massima discrezione. "Spero che in futuro tu abbia più fortuna," disse @4 con un cenno del capo.
+
+@ 2454
+< \t@4 rolled poorly.\n\tFrowning at the unfortunate turn of events, he reluctantly handed over the sovereigns he had bet. "The game is yours, sir," he said.
+> \t@4 fece un brutto tiro.\n\tAccigliandosi per la sfortunata piega degli eventi, consegnò a malincuore le sovrane che aveva scommesso. "La partita è vostra, signore," disse.
+
+@ 2636
+< \tThe throws were even.\n\t"A draw. It seems the goddess Ruthia favors us equally," @4 said, recollecting his investment. "Perhaps we can play again."
+> \tI tiri si equivalevano.\n\t"Pari. Sembra che la dea Ruthia ci favorisca allo stesso modo," disse @4, riprendendosi la posta. "Forse potremo giocare ancora."
+
+@ 2890
+< \tThe gambler tapped a deck of cards.\n\t"For a small wager, I'll play you Lin-Lan," he said. "Winner takes as much as he bets. What's your wager?"
+> \tIl giocatore picchiettò su un mazzo di carte.\n\t"Per una piccola posta, giocherò con te a Lin-Lan," disse. "Chi vince prende quanto ha scommesso. Quanto punti?"
+
+@ 3202
+< \t@4 shook his head.\n\t"You've had quite a good run of luck by the look of you," he said. "We, alas, have not been so fortunate. Perhaps someone else will play with you."
+> 
+
+@ 3390
+< \tThe gambler shook his head.\n\t"I'm afraid I have come to the end of my funds," he said. "Perhaps when I have recouped my losses we can play again."\n\t@4 nodded. "I would like that very much. Good day to you."
+> 
+
+@ 3617
+< \t@4 examined their funds.\n\tBefore their opponent could deal out the cards, @4 slapped down his hand. "I have just checked what we have, and we have less than I thought," he explained, hoping the gambler would not react badly. "We bid you good day."
+> \t@4 controllò i loro fondi.\n\tPrima che l'avversario potesse distribuire le carte, @4 posò la mano sul tavolo. "Ho appena controllato quanto abbiamo, ed è meno di quanto pensassi," spiegò, sperando che il giocatore non la prendesse male. "Ti auguriamo buona giornata."
+
+@ 3885
+< \tRuthia smiled on them.\n\tScooping up his shining winnings as graciously as possible, @4 deposited their won sovereigns with as much discretion as possible. "I hope you have better luck in the future," @4 said with a nod.
+> 
+
+@ 4135
+< \t@4 stared at his cards.\n\tBy far one of the worst hands he had ever been dealt in Lin-Lan, he frowned as he reluctantly handed over the sovereigns he had bet. "The game is yours, sir," he said.
+> \t@4 fissò le sue carte.\n\tDi gran lunga una delle mani peggiori che gli fossero mai capitate a Lin-Lan; si accigliò mentre consegnava a malincuore le sovrane che aveva scommesso. "La partita è vostra, signore," disse.
+
+@ 4358
+< \tThe cards were on the table.\n\t"A draw. It seems the goddess Ruthia favors us equally," @4 said, recollecting his investment. "Perhaps we can play again."
+> \tLe carte erano sul tavolo.\n\t"Pari. Sembra che la dea Ruthia ci favorisca allo stesso modo," disse @4, riprendendosi la posta. "Forse potremo giocare ancora."
+
+@ 4619
+< \tThe gambler tapped a deck of cards.\n\t"Pashawa," he said, pushing the brightly colored deck towards @4. Seeing that his offer didn't seem attractive enough, he sweetened the bet. "If you win, I'll pay half again what you wager. What do you wish to bet?"
+> \tIl giocatore picchiettò su un mazzo di carte.\n\t"Pashawa," disse, spingendo il mazzo dai colori vivaci verso @4. Vedendo che l'offerta non sembrava abbastanza allettante, rese la scommessa più dolce. "Se vinci, ti pagherò una volta e mezza quello che punti. Quanto vuoi scommettere?"
+
+@ 5040
+< \t@4 shook his head.\n\t"You've had quite a good run of luck by the look of you," he said. "We, alas, have not been so fortunate. Perhaps someone else will play with you."
+> 
+
+@ 5228
+< \tThe gambler shook his head.\n\t"I'm afraid I have come to the end of my funds," he said. "Perhaps when I have recouped my losses we can play again."\n\t@4 nodded. "I would like that very much. Good day to you."
+> 
+
+@ 5455
+< \t@4 examined their funds.\n\tBefore their opponent could deal out the cards, @4 slapped down his hand. "I have just checked what we have, and we have less than I thought," he explained, hoping the gambler would not react badly. "We bid you good day."
+> 
+
+@ 5723
+< \tRuthia smiled on them.\n\tScooping up his shining winnings as graciously as possible, @4 deposited their won sovereigns with as much discretion as possible. "I hope you have better luck in the future," @4 said with a nod.
+> 
+
+@ 5973
+< \t@4 stared at his cards.\n\tBy far one of the worst hands he had ever been dealt in Pashawa, he frowned as he reluctantly handed over the sovereigns he had bet. "The game is yours, sir," he said.
+> \t@4 fissò le sue carte.\n\tDi gran lunga una delle mani peggiori che gli fossero mai capitate a Pashawa; si accigliò mentre consegnava a malincuore le sovrane che aveva scommesso. "La partita è vostra, signore," disse.
+
+@ 6196
+< \tThe cards were on the table.\n\t"A draw. It seems the goddess Ruthia favors us equally," @4 said, recollecting his investment. "Perhaps we can play again."
+> 
+
+@ 6457
+< \tThe man was a gambler.\n\tWithdrawing a deck of cards thicker than those used for Lin-Lan or Pashawa, he slapped it down on the table, withdrew a strange looking card and flipped it over. A woman was drawn on the face of the card.\n\t"Called a Blue Lady," the man said with a drawl. "The game is {f3:Pokiir,} the latest thing played by the Keshian dog soldiers. Have you heard of it?"\n\t@4 nodded. "I've even had occasion to play it with mercenaries passing through the local tavern."\n\tAlthough the gambler seemed disappointed, he continued. "Uneven bet. I'll pay you half of what you bet since you already know how to play. What will you put up?"
+> \tL'uomo era un giocatore d'azzardo.\n\tTirando fuori un mazzo più spesso di quelli usati per il Lin-Lan o il Pashawa, lo sbatté sul tavolo, ne estrasse una carta dall'aspetto strano e la girò. Sulla faccia della carta era disegnata una donna.\n\t"Si chiama Dama Azzurra," disse l'uomo strascicando le parole. "Il gioco è il {f3:Pokiir,} l'ultima moda tra i soldati-cane keshiani. Ne hai sentito parlare?"\n\t@4 annuì. "Mi è anche capitato di giocarci con dei mercenari di passaggio alla taverna del posto."\n\tAnche se il giocatore sembrava deluso, continuò. "Scommessa squilibrata. Visto che sai già giocare, ti pagherò metà di quanto punti. Che cosa metti in palio?"
+
+@ 7264
+< \t@4 shook his head.\n\t"You've had quite a good run of luck by the look of you," he said. "We, alas, have not been so fortunate. Perhaps someone else will play with you."
+> 
+
+@ 7452
+< \tThe gambler shook his head.\n\t"I'm afraid I have come to the end of my funds," he said. "Perhaps when I have recouped my losses we can play again."\n\t@4 nodded. "I would like that very much. Good day to you."
+> 
+
+@ 7679
+< \t@4 examined their funds.\n\tBefore their opponent could deal out the cards, @4 slapped down his hand. "I have just checked what we have, and we have less than I thought," he explained, hoping the gambler would not react badly. "We bid you good day."
+> 
+
+@ 7947
+< \tRuthia smiled on them.\n\tScooping up his shining winnings as graciously as possible, @4 deposited their won sovereigns with as much discretion as possible. "I hope you have better luck in the future," @4 said with a nod.
+> 
+
+@ 8197
+< \t@4 stared at his cards.\n\tBy far one of the worst hands he had ever been dealt in {f3:Pokiir,} he frowned as he reluctantly handed over the sovereigns he had bet. "The game is yours, sir," he said.
+> \t@4 fissò le sue carte.\n\tDi gran lunga una delle mani peggiori che gli fossero mai capitate a {f3:Pokiir,} si accigliò mentre consegnava a malincuore le sovrane che aveva scommesso. "La partita è vostra, signore," disse.
+
+@ 8420
+< \tThe cards were on the table.\n\t"A draw. It seems the goddess Ruthia favors us equally," @4 said, recollecting his investment. "Perhaps we can play again."
+> 
+
+@ 8681
+< \tThe man frowned.\n\tOn the table before him was a small chessboard with carved wooden pieces, arranged in such a way that whoever was playing white seemed to be in quite a bad situation. Without looking up, he moved a piece. "Do you play?"\n\t@4 shrugged and took a seat. "I'm not bad."\n\t"Excellent. Then you won't mind placing a small wager on our game," the man said with a smile, moving a piece from the opposite side this time. "Even bet. You win what you bet. How much shall you wager?"
+> \tL'uomo era accigliato.\n\tSul tavolo davanti a lui c'era una piccola scacchiera con pezzi di legno intagliato, disposti in modo che chiunque giocasse con il bianco sembrava in una brutta situazione. Senza alzare lo sguardo, mosse un pezzo. "Giochi?"\n\t@4 alzò le spalle e si sedette. "Non me la cavo male."\n\t"Eccellente. Allora non ti dispiacerà fare una piccola scommessa sulla nostra partita," disse l'uomo con un sorriso, muovendo stavolta un pezzo dell'altro schieramento. "Scommessa alla pari. Vinci quanto punti. Quanto vuoi scommettere?"
+
+@ 9482
+< \t@4 shook his head.\n\t"You've had quite a good run of luck by the look of you," he said. "We, alas, have not been so fortunate. Perhaps someone else will play with you."
+> 
+
+@ 9670
+< \tThe gambler shook his head.\n\t"I'm afraid I have come to the end of my funds," he said. "Perhaps when I have recouped my losses we can play again."\n\t@4 nodded. "I would like that very much. Good day to you."
+> 
+
+@ 9897
+< \t@4 examined their funds.\n\tBefore their opponent could finish rearranging the pieces, @4 halted him. "I have just checked what we have, and we have less than I thought," he explained, hoping the gambler would not react badly. "We bid you good day."
+> \t@4 controllò i loro fondi.\n\tPrima che l'avversario finisse di risistemare i pezzi, @4 lo fermò. "Ho appena controllato quanto abbiamo, ed è meno di quanto pensassi," spiegò, sperando che il giocatore non la prendesse male. "Ti auguriamo buona giornata."
+
+@ 10165
+< \tHis gambit worked.\n\tSmiling at the way he had successfully sacked the gambler's defensive moves, he gathered his winnings gracefully. "I hope you have better luck in the future," @4 said with a nod.
+> \tIl suo gambetto funzionò.\n\tSorridendo per come aveva demolito le difese del giocatore, raccolse con grazia la vincita. "Spero che in futuro tu abbia più fortuna," disse @4 con un cenno del capo.
+
+@ 10394
+< \tCheckmate.\n\tScowling at how easily the gambler had slipped in an destroyed him, @4 tried to remember the moves of the game as he handed over his bet to the gambler. "Good game," he muttered.\n\t"Aye," the gambler replied. "Though I think I will have enjoyed it more than you."
+> \tScacco matto.\n\tIrritato dalla facilità con cui il giocatore si era infilato e lo aveva distrutto, @4 cercò di ricordare le mosse della partita mentre gli consegnava la posta. "Bella partita," borbottò.\n\t"Già," rispose il giocatore. "Anche se credo di essermela goduta più di te."
+
+@ 10699
+< \tStalemate.\n\tAlthough the result was far from what he had desired when he had begun the match, he was certainly happy enough that his bet wouldn't be going into the money pouch of his opponent.\n\t"A draw. It seems the goddess Ruthia favors us equally," @4 said, recollecting his investment. "Perhaps we can play again."
+> \tStallo.\n\tAnche se il risultato era ben lontano da ciò che sperava all'inizio della partita, era comunque contento che la sua posta non finisse nella borsa dell'avversario.\n\t"Pari. Sembra che la dea Ruthia ci favorisca allo stesso modo," disse @4, riprendendosi la posta. "Forse potremo giocare ancora."

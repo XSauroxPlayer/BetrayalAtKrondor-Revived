@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 92855
+> \tSuccede qualcosa di insolito che dovrebbe sapere chi fa un lungo viaggio? Un ponte crollato da qualche parte? Briganti che attaccano?
+@ 92987
+> \tL'unica cosa strana che ho sentito di recente è che Lord Lyton ha messo un branco di esattori a fermare la gente che cerca di entrare e uscire da Lyton. Una somma d'oro ridicolmente alta. Se la gente non ce l'ha, gli esattori la rimandano indietro o finiscono per spaccarle la milza. Certo, i mercanti di qui non guadagnerebbero un soldo se lo sopportassero. A quanto pare hanno trovato un modo per aggirare le guardie di nascosto.
+@ 93505
+> \tConoscete una vecchia che si fa chiamare Petrumh?
+@ 93580
+> \tOgni tanto viene a bere. La cercate?
+@ 93658
+> \tA dire il vero, no. L'abbiamo incontrata e ha detto di aver lasciato qualcosa qui l'ultima volta che c'è stata. Ci ha chiesto di passare a prenderlo per lei.
+@ 93814
+> \tEccome se ha lasciato qualcosa. Un barilotto di birra keshiana. Meno male che non me lo sono scolato io. Ve lo prendo prima che ve ne andiate.
+@ 94111
+> \tAvete mai visto dei Falchi Notturni da queste parti?
+@ 94178
+> \tIshap non voglia! La Gilda della Morte? Non li lascerei entrare nel mio locale. Quando uno dei miei clienti entra nella Locanda, entra respirando, e mi piace che esca nelle stesse condizioni---vivo. Vi prego, ditemi che non state cercando di ingaggiarne uno.
+@ 94444
+> \tIngaggiarne uno? Io...potrei. C'è una persona con cui ho dei problemi.
+@ 94536
+> \tNon una parola di più, non una parola di più! Qualunque torto abbiate con quest'uomo, non voglio saperlo. Se cercate un contatto, qui non lo troverete. Se cercate un criminale, provate la taverna di Prank's Stone.
+@ 94837
+> \tStando proprio dall'altra parte della strada rispetto al Conte, dovete vederlo spesso.
+@ 94933
+> \tA dire il vero, no. Il Conte è tranquillo, gli piace starsene per conto suo, per lo più. Non è uno che beve molto con la gente comune. Tutta la sua famiglia è stata più o meno così, a parte sua figlia.
+@ 95157
+> \tRiceve visite insolite a casa sua?
+@ 95224
+> \tNon sono molti quelli che vanno a trovarlo. Non fraintendetemi, non è una cattiva persona, ma a volte sa essere sgradevole. Le uniche persone che entrano ed escono di lì sono i corteggiatori di Ugyne e gli uomini che lavorano per il Conte.
+@ 95504
+> \tUgyne vi ha mai raccontato come è morto Neville? Io avevo solo sette estati quando è successo.
+@ 95624
+> \tFu un giorno terribile, terribile. Pensavo che Ugyne sarebbe andata in pezzi, ma ha molto di sua madre, è di ferro. Scavarono per quattro giorni, poveri uomini. Non riuscirono mai a recuperare il corpo del piccolo da tutte quelle macerie. Ancora non riesco a immaginare che cosa avesse in testa il Conte.
+@ 95943
+> \tLo zio? Che cosa ha fatto?
+@ 95986
+> \tVoglio dire, perché ha ingaggiato quel Sandau a costruirgli la cantina, tanto per cominciare? Aveva già una certa fama di ubriacone, e tre volte mentre la costruiva il Conte l'ha trovato così sbronzo che non riusciva nemmeno a stare dritto per prendersi la sua dose di botte. Il Conte avrebbe dovuto sapere che la cantina sarebbe stata instabile... \n\tScusate, non sono giusto. Certo, nessuno di noi poteva saperlo. Non avrebbe mai fatto costruire la cantina male apposta. Perché sprecare i suoi soldi?
+@ 96547
+> \tHo sentito che il Conte non è molto entusiasta di uno dei corteggiatori di Ugyne, un tale di nome Navon Du Sandau. Ne sapete qualcosa?
+@ 96701
+> \tPeccato che non gli piaccia. È assolutamente affascinante, bello, educato se non lo contrariate, ma zelante se pensa che stiate facendo un torto a qualcuno. Sarebbe proprio il massimo per Ugyne.
+@ 96939
+> \tAvete idea di dove potremmo trovarlo?
+@ 96993
+> \tÈ un uomo d'affari, quindi potrebbe essere difficile rintracciarlo. Credo che abiti a Kenting Rush. Potreste provare a chiedere nelle taverne di lì.
+@ 97199
+> \tAllora, oste, che cosa offrite da mangiare alla Testa d'Anatra?
+@ 97282
+> \tSolo il meglio di tutto il Regno! Che cosa può offrirvi Peter oggi? Un po' di pollo arrosto con un pezzo di formaggio? Arrosto allo spiedo con patate al vapore? Oppure, udite udite, la specialità della casa, un'anatra cotta nei limoni e farcita con briciole di buccia di rosa! Che ve ne pare?
+@ 97577
+> \tImmagino che nessuno di questi piatti si possa avere in porzioni da viaggio?
+@ 97657
+> \tOh, santo cielo, no. Possiamo prepararvi delle razioni al prezzo ragionevolissimo di quattordici monete d'oro a pacco. Ve le faccio preparare?
+@ 97846
+> \tSe volete, grazie. Ci vorrà molto?
+@ 97912
+> \tSolo qualche momento.
+@ 97981
+> \tVorrei poter dire di sì, ma a un esame più attento dei miei fondi, pare che al momento non possa.
+@ 98099
+> \tNon mi piace molto l'idea che lasciate la Testa d'Anatra morti di fame, ma al momento sono al minimo con le provviste. Forse potete racimolare qualche moneta dagli usurai del paese.
+@ 98335
+> \tPer quanto suoni bene in questo momento, credo che dovrò rinunciare. Mi sono appena accorto di avere prima qualche altra spesa da fare.
+@ 98489
+> \tVi lascio andare, purché poi vi ricordiate della Testa d'Anatra per bere e mangiare qualcosa.
+@ 98672
+> \tAvete una stanza libera dove potremmo sdraiarci? Mi farebbe bene un pisolino.
+@ 98761
+> \tAvete bisogno di un po' di riposo, eh? Vorrei poter fare qualcosa per voi, ma l'unica stanza libera alla Testa d'Anatra è il retrocucina.
+@ 98912
+> \tNon ci dispiacerebbe dividere con qualcuno.
+@ 98971
+> \tDavvero, vorrei aiutarvi, ma le stanze che ho da affittare sono tutte piene e non credo che il mio sguattero vorrebbe dividere la sua. La stanza è appena grande abbastanza perché ci si infili lui, e già così è stretta. Con voi tre lì dentro, dovremmo impilarvi come cataste di legna. Mi dispiace.
+@ 99404
+> \tIl Principe Calin è al comando? E il Signore della Guerra Tomas?
+@ 99469
+> \tBrutte notizie davvero. Tre giorni fa Tomas ha guidato una banda d'elfi a fermare dei predoni venuti da oltre il fiume vicino a Moraelin. Hanno ricacciato indietro i predoni come si deve, ma nella mischia il Signore della Guerra s'è preso un affondo nel fianco con una lama avvelenata. Hanno dovuto riportarlo a Elvandar, anche se ho capito che nun è stato senza lottare. Tomas voleva restare, ma la notizia delle sue condizioni è arrivata ad Aglaranna e lì è finita la faccenda. \n\tA quel punto il Principe Calin ha preso il comando delle pattuglie e mi sa che è ancora su vicino al margine nord-orientale della foresta a fare a pezzi moredhel.
+@ 100074
+> \tIl Signore della Guerra è ancora vivo?
+@ 100123
+> \tQuel ragazzo è sempre stato un combattente, e uno tenace. Si farebbe tagliare una gamba piuttosto che cedere a 'sto veleno. Io nun mi preoccuperei. Credo però che alla vostra gente abbia fatto un brutto effetto, vedere Tomas cadere. Nun ho mai sentito che sia successo nei quindici anni che è stato con la vostra gente.
+@ 100486
+> \tDobbiamo raggiungere Elvandar in fretta. Avete parlato di incendi?
+@ 100564
+> \tSpenti, ora, ma nun senza un bel po' di calpestare e di secchi portati! Per un po' ho pensato che tutta la foresta diventasse un unico rogo feroce, ma Tathar e gli altri Tessitori di incantesimi della Regina Aglaranna sono riusciti a mettere fine a quella faccenda.
+@ 100849
+> \tAllora non dovremmo avere difficoltà a tornare a Elvandar.
+@ 100926
+> \tNun direi proprio così. Ci sono ancora parecchie di quelle viverne che svolazzano per la foresta, anche se Tathar lavora notte e giorno per abbattere quelle disgraziate. Ha perfino insegnato al Principe Calin un po' di magia che può piegare la volontà di quelle lucertole bisbetiche, ma ho capito che ancora nun ha fermato gli attacchi.
+@ 101294
+> \tE i nani?
+@ 101335
+> \tOh, ci siamo offerti con qualche uomo, ma visto che a voi elfi nun piacciono molto gli estranei nel vostro regno, abbiamo rispettato i vostri confini. Re Dolgan ha mandato qualche volontario ad aiutare la Regina degli Elfi, ma appena entrati nella foresta si sono presi tutti una stanchezza terribile e nun sono riusciti ad andare avanti. Devono essere incappati in una delle vostre famose radure del sonno.
+@ 101748
+> \tSe dovremo affrontare delle viverne, sarebbe saggio far riparare le armature. Ci sono dei fabbricanti di armature a Caldara?
+@ 101879
+> \tCi sono le foglie a Elvandar? Sei ammattito! Certo che ci sono fabbricanti di armature a Caldara! Però nun c'è bisogno di andare fin là. Te la posso riparare io per un po' d'oro, e se guardi bene, potresti perfino imparare qualcosa sull'arte di riparare le armature. Ti vanno bene cento sovrane?
+@ 102321
+> \tMi vanno benissimo. Che cosa dobbiamo fare?
+@ 102384
+> \tBe', ragazzo, ti sarei molto grato se ti togliessi l'armatura che hai sotto quella tunica, e se il tuo amico elfo fa lo stesso, ci mettiamo al lavoro. Ora guarda bene quello che faccio...

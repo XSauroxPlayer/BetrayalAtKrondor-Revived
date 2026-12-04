@@ -1,0 +1,71 @@
+# DIAL_Z31.DDX
+@ 144863
+> \tQuesto è il pozzo Coda di Drago. Perché credi che gli elfi l'abbiano chiamato così?
+@ 144957
+> \tSi dice che il pozzo aumenti la forza quando l'acqua viene mescolata con la Formula di Fadamor. Che noi, naturalmente, non abbiamo.
+@ 145101
+> \tMa che cosa c'entra tutto questo con il nome?
+@ 145170
+> \tHo visto un piccolo esercito schiacciato a morte da un colpo di coda di un drago.\n\tQui non possiamo fare altro. Dovremmo riprendere il viaggio.
+@ 145315
+> \t"Questo è il pozzo Coda di Drago," disse Owyn. "Non abbiamo un po' di Formula di Fadamor?"\n\t"Sì, credo di sì. Vuoi davvero versarla nel pozzo, mio giovane amico?"
+@ 145511
+> \t"Ehm, no. Forse è meglio non provare. Tanto abbiamo cose più importanti da fare," disse Owyn, guardando nervoso il pozzo. "Torneremo a provare un'altra volta...non credi?"\n\tSenza rispondere, Gorath prese lo zaino e se ne andò. Owyn gli corse dietro.
+@ 145798
+> \tOwyn prese la fiala di Formula di Fadamor e ne svuotò lentamente il contenuto nel pozzo.\n\t"Non sembra che succeda niente," disse. "Forse era un altro trucco dei moredhel."\n\t"Forse. Ma non tutta la magia di questo mondo dev'essere accompagnata da luci scintillanti e fuoco vorticante." Gorath immerse una tazza nel pozzo e la portò alle labbra. Lanciando un'occhiata a Owyn, i cui occhi sembravano grandi il doppio del normale, piegò indietro la testa e lasciò che il liquido fresco gli scorresse in bocca e giù per la gola.\n\tUn'ondata di calore gli percorse il corpo, poi un'ondata di freddo. Chiuse gli occhi mentre minuscole dita invisibili gli afferravano il petto e poi, irradiandosi verso l'esterno, si allargavano alle braccia e alle gambe, poi alle mani e ai piedi.\n\tCon la stessa rapidità con cui erano arrivate, le sensazioni svanirono.\n\t"Stai bene? Ha funzionato?" chiese Owyn molto preoccupato.\n\tSenza rispondere Gorath attinse altra acqua dal pozzo e gliela porse.\n\tPresto erano di nuovo in cammino, sentendosi tutti e due meglio e più forti che mai.
+@ 146854
+> \tOwyn usò la corda per arrampicarsi su un ramo robusto vicino alla cima dell'albero.\n\tGorath lo seguì in fretta, issandosi proprio mentre Owyn bussava alla porta della casetta sull'albero.\n\tI rumori di passi che venivano da dentro cessarono di colpo. Owyn bussò di nuovo, tenendosi a un ramo basso per sostenersi.\n\t"Vi prego, andatevene," chiamò un giovane elfo da dentro la casa.\n\tOwyn si avvicinò alla porta. "Non vi faremo del male. Siamo amici di Tomas, e dobbiamo trovarlo."\n\tLa porta si aprì lentamente e ne uscì un giovane elfo. Nella stanza dietro di lui Owyn vide una scatola e diverse fiale posate su un tavolino di legno.\n\tIl giovane elfo, anche se evidentemente intimidito dalla presenza di Gorath, raccontò a Owyn degli attacchi dei moredhel e delle viverne contro Elvandar. Parlò poi dell'esercito elfico e della sua missione di portargli diverse fiale d'acqua di un pozzo vicino, un pozzo la cui acqua magica, si diceva, poteva aumentare permanentemente la forza.\n\tSembrava ansioso di andare, quindi gli augurarono buona fortuna mentre riponeva le fiale rimaste nella scatola. Quasi senza un rumore, con la scatola sotto un braccio, scivolò a terra e sparì tra gli alberi.
+@ 148065
+> \tAncora ansimante per la salita, @4 studiò la casetta sull'albero.\n\t"Credo che abbiamo appena sprecato energie ad arrampicarci quassù. Non sembra esserci nessuno."
+@ 148274
+> \tAvvicinandosi alla tenda Owyn aveva sentito almeno due voci sconosciute provenire dall'interno. Ora Gorath aveva sguainato il pugnale e stava acquattato, come un gatto, accanto all'ingresso. Fece cenno a Owyn di stare indietro.\n\tCon l'abilità di un assassino esperto spalancò il lembo della tenda e si precipitò dentro. Owyn lo seguì, pronto ad aiutarlo. Ma quando entrò uno dei due soldati moredhel giaceva già a terra, stringendosi debolmente la gola mentre il sangue schizzava sul pavimento di terra.\n\tL'altro soldato, anche se colto di sorpresa, era riuscito ad afferrare il suo pugnale e stava in guardia davanti a Gorath. Finse un paio di affondi, poi si lanciò in avanti tagliando il braccio di Gorath---lo stesso braccio che lo afferrò per la giubba vicino al gomito, tirandolo in avanti, contro il pugnale di Gorath.\n\tCadde a terra e Gorath finì il lavoro con un taglio netto sulla gola.\n\t"Perquisisci la tenda, presto," ordinò in direzione di Owyn. "Potrebbero essercene altri nei dintorni."
+@ 149295
+> \tLa tenda puzzava di morte.\n\t"Se dobbiamo tornare in questa tenda, suggerisco di farlo in fretta. I soldati che ho ucciso potrebbero avere dei compagni nella zona."
+@ 149480
+> \tOwyn spinse appena la strana porta.\n\tStrinse i denti, aspettandosi un attacco a sorpresa. Visto che non arrivava, spinse la porta ancora un po' ed entrò.\n\tRestò sbalordito nel trovare ogni parete completamente coperta di simboli e segni indecifrabili. La sua attenzione fu attirata anche da una scatola di colore scuro nell'angolo in fondo alla stanza. Avvicinandosi sentì uno strano formicolio alle dita, una sensazione non diversa da quella che provava subito prima di lanciare un incantesimo particolarmente potente. La sensazione lo attirava, e senza nemmeno rendersi conto dei possibili pericoli afferrò la scatola e spalancò il coperchio. Dentro trovò un bastone di cristallo scuro!\n\tTenendo il bastone nella mano sinistra, alzò il palmo destro e sussurrò un semplice incantesimo. Dalla mano balzarono delle fiamme.\n\t"Non so spiegarlo," disse Owyn. "Ma questo bastone ha rinvigorito la mia magia. È come se il bastone fosse fatto di...non so...{f1}mana {f1}cristallizzato{f0}."
+@ 150457
+> \t@4 esitò.\n\t"Siamo già stati qui," disse. "Non vedo a che cosa servirebbe tornare in questo posto."
+@ 150603
+> \t@4 esitò.\n\t"Viste le circostanze, non credo che sarebbe una buona idea tornare in questo posto. Dovremmo andarcene."
+@ 150744
+> \tFurono accolti calorosamente.\n\tDopo una chiacchierata cordiale e una teiera fumante, rifiutarono ogni altra ospitalità dei padroni di casa. "Siete stati più che generosi," disse @4, prendendo lo zaino. "Credo che sia ora di rimetterci in strada."
+@ 150995
+> \tLa stalla aveva un'aria familiare.\n\t"Siamo già stati qui," disse @4. Esplorarono l'interno per un paio di minuti, ma non trovando niente di interessante se ne andarono.
+@ 151167
+> \t@4 si avvicinò alla piccola tenda.\n\t"A giudicare da come è chiusa questa tenda," sussurrò, "direi che se dentro c'è qualcuno, in questo momento non vuole essere disturbato."
+@ 151357
+> \t@5 esitò.\n\tVoltandosi verso @3 disse: "Non vedo a che cosa servirebbe tornare in questo posto. Dovremmo andarcene."
+@ 151483
+> \t@4 esitò davanti alla tenda.\n\t"Siamo già stati qui. Non vedo a che cosa servirebbe tornare in questo posto."
+@ 151609
+> \tAncora ansimante per la salita, @4 studiò la casetta sull'albero.\n\t"Credo che abbiamo appena sprecato energie ad arrampicarci quassù. Non sembra esserci nessuno."
+@ 151779
+> \tL'edificio era vuoto.\n\tSu insistenza di @4 fecero una rapida perquisizione, ma non trovando niente di interessante se ne andarono presto a riprendere la ricerca.
+@ 151930
+> \tAncora ansimante per la salita, @4 studiò la casetta sull'albero.\n\t"Credo che abbiamo appena sprecato energie ad arrampicarci quassù. Non sembra esserci nessuno."
+@ 152090
+> \tLa piccola abitazione era abbandonata.\n\t"Più che altro era un riparo dal vento," disse @4. Guardandosi intorno commentò: "A giudicare dallo stato in cui è, direi che qui non ci {f1}abita più nessuno da un pezzo."
+@ 152322
+> \tSi avvicinarono alla piccola tenda.\n\tScostando il lembo, @4 si prese un momento per osservare l'interno. "Questa tenda non è abitata da un pezzo," disse.
+@ 152485
+> \t@4 spinse la porta.\n\t"Sembra che fosse una specie di bottega," disse. "Ma ora qui dentro non fa affari nessuno."
+@ 152629
+> \t@4 spinse la porta.\n\t"Sembra che fosse una specie di tempio," disse. "Ma pare che questo posto sia stato abbandonato da un pezzo."
+@ 152788
+> \t@4 spinse la porta.\n\t"Sembra che fosse una specie di locanda," disse. "Ma pare che questo posto sia stato abbandonato da un pezzo."
+@ 152945
+> \t@4 spinse la porta di legno.\n\t"Qui non ci abita nessuno da un pezzo," disse, guardandosi intorno nella stanza vuota.
+@ 153066
+> \tOra l'abitazione era vuota.\n\t@4 entrò e si guardò intorno. Non trovando niente di interessante fece cenno a @0 e lasciarono insieme il piccolo edificio.
+@ 153230
+> \tOra la casa era vuota.\n\t@4 entrò e si guardò intorno. Non trovando niente di interessante si voltò per andarsene. "Qui non c'è niente che ci serva. Dovremmo andarcene prima che torni qualcun altro."
+@ 153430
+> \t@4 scostò il lembo di una tenda.\n\t"Il posto è abbandonato," disse @5, guardandosi intorno. "Ma forse gli abitanti si sono lasciati dietro qualcosa che possiamo usare. Diamo un'occhiata."
+@ 153599
+> \t@4 spinse la porta.\n\t"Il posto è abbandonato," disse @5, guardandosi intorno nella stanza. "Forse gli abitanti si sono lasciati dietro qualcosa che possiamo usare. Diamo un'occhiata."
+@ 153770
+> \t@4 si guardò intorno nella piccola stalla.\n\tDalla varietà del bestiame immaginò che fosse una proprietà comune, forse degli abitanti del paese.\n\tFrugò in giro per qualche minuto, poi disse: "Niente di molto interessante qui. Andiamo avanti."
+@ 154026
+> \t@4 spinse la porta della stalla di legno.\n\tDentro trovò dei box con il solito miscuglio di animali. Il pavimento della stalla era coperto da un miscuglio pungente di fieno, polvere e sterco che gli faceva lacrimare gli occhi. Fu contento quando se ne andarono qualche minuto dopo.
+@ 154306
+> \t@4 si avvicinò alla piccola tenda e sbirciò dentro.\n\t"Qui non ci abita nessuno da un pezzo," disse. "Dovremmo andarcene."

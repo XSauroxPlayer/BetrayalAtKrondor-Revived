@@ -1,0 +1,21 @@
+# REQ_OPT0.DAT
+
+@ 0
+< Start New Game
+> Nuova partita
+
+@ 15
+< Restore Game
+> Carica partita
+
+@ 28
+< Preferences
+> Preferenze
+
+@ 40
+< Contents
+> Indice
+
+@ 49
+< Quit To DOS
+> Esci al DOS

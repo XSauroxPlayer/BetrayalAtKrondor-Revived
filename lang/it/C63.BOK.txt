@@ -1,0 +1,73 @@
+# C63.BOK
+
+@ p0.0
+< {s1}wyn gaped.
+> {s1}wyn rimase a bocca aperta.
+
+@ p0.1
+< {s1}Awash in light Elvandar glistened, its circuitous faerie walkways decked in glowing lanterns of brushed gold and crystal. Above, a canopy of silver white leaves arched over the whole of the tree-top city, masking from view whether sun or moon reigned in the skies beyond.
+> {s1}Inondata di luce, Elvandar scintillava, i suoi tortuosi camminamenti fatati ornati di lanterne luminose d'oro spazzolato e cristallo. In alto, una volta di foglie bianco argento si inarcava su tutta la città tra le cime degli alberi, nascondendo alla vista se nei cieli al di là regnasse il sole o la luna.
+
+@ p0.2
+< {s1}"Gorath, isn't this the most perfect place you've ever seen?" Owyn exclaimed. "I've never dreamt of anything like this!"
+> {s1}"Gorath, non è il posto più perfetto che tu abbia mai visto?" esclamò Owyn. "Non ho mai sognato niente di simile!"
+
+@ p0.3
+< {s1}"Squire, if you can hold your tongue for a moment," Gorath said, "it might behoove you to bow to their Queen."
+> {s1}"Scudiero, se riesci a tenere a freno la lingua per un momento," disse Gorath, "forse ti converrebbe inchinarti alla loro Regina."
+
+@ p0.4
+< {s1}Flushed with embarrassment Owyn turned heel, shriveling as he noticed the cloaked figures who waited patiently upon their thrones. Quickly he folded in obeisance, hoping sincerely that human manners would be appropriate in the elven court.
+> {s1}Rosso d'imbarazzo, Owyn si voltò e si sentì rimpicciolire quando notò le figure ammantate che attendevano pazienti sui loro troni. Si piegò subito in un profondo inchino, sperando sinceramente che le buone maniere umane fossero adatte alla corte elfica.
+
+@ p0.5
+< {s1}"We have come from Krondor with news about Pug of Stardock," Owyn said. "We were in hopes..."
+> {s1}"Veniamo da Krondor con notizie su Pug di Stardock," disse Owyn. "Speravamo..."
+
+@ p0.6
+< {s1}"Silence child." Queen Aglaranna spoke gently, her pale blue eyes glowing in the shadows. "Though we would hear of our dear friend, Pug, we first must attend to the unraveling of eons." Inclining her head towards Gorath, her voice and composure took on a grave edge. "You have come before us as a moredhel, but never may you leave Elvandar as such. Are you willing to return to us, your ancient kin, cousin?"
+> {s1}"Silenzio, bambino." La Regina Aglaranna parlò con dolcezza, gli occhi azzurro pallido che brillavano nell'ombra. "Benché desideriamo avere notizie del nostro caro amico Pug, prima dobbiamo sciogliere un nodo vecchio di ere." Chinando il capo verso Gorath, la sua voce e il suo contegno si fecero gravi. "Sei venuto davanti a noi come moredhel, ma come tale non potrai mai lasciare Elvandar. Sei disposto a tornare a noi, tua antica stirpe, cugino?"
+
+@ p0.7
+< {s1}Rage flashed in his eyes. Trembling with emotion Gorath advanced on the Queen, his hand darting to the hilt of his sword.
+> {s1}La collera balenò nei suoi occhi. Tremando per l'emozione, Gorath avanzò verso la Regina, la mano che scattava all'elsa della spada.
+
+@ p0.8
+< {s1}"No, Gorath!" Owyn gasped, knowing his voice was too small to stay his friend's wrath. "You can't!"
+> {s1}"No, Gorath!" esclamò Owyn senza fiato, sapendo che la sua voce era troppo debole per trattenere l'ira dell'amico. "Non puoi!"
+
+@ p0.9
+< {s1}"I was Gorath of the Clan Ardanien," he spat, his voice thick with an ageless contempt. Color drained from his face as he gripped ever more tightly the sword at his side. "I am Gorath and I formally return to the Eledehel and swear fealty to Aglaranna, Queen of Elves and to Tomas, Prince Consort and Warleader." Falling to one knee, he knelt low before Aglaranna's feet. "I am yours to command, lady."
+> {s1}"Ero Gorath del Clan Ardanien," sputò, la voce densa di un disprezzo senza età. Il colore gli svanì dal volto mentre stringeva sempre più forte la spada al fianco. "Sono Gorath e torno formalmente agli Eledehel e giuro fedeltà ad Aglaranna, Regina degli Elfi, e a Tomas, Principe Consorte e Signore della Guerra." Piegandosi su un ginocchio, si prostrò ai piedi di Aglaranna. "Sono ai tuoi ordini, mia signora."
+
+@ p0.10
+< {s1}His heart hammering an unsteady tattoo in his chest, Owyn stared in frank appraisal of the elves before him. Except for a glazed expression lingering on Prince Consort Tomas' face, he saw no evidence that any of them had witnessed anything unusual.
+> {s1}Con il cuore che gli martellava nel petto un ritmo irregolare, Owyn studiò apertamente gli elfi davanti a lui. A parte un'espressione assente che indugiava sul volto del Principe Consorte Tomas, non vide alcun segno che qualcuno di loro avesse assistito a qualcosa di insolito.
+
+@ p0.11
+< {s1}"Rise. From this day forward, you are no longer moredhel, Gorath," Aglaranna said. "You are a member of the family of Elvandar and of the Eledehel. When your quest is done, you will return here to be one with us. That is our desire."
+> {s1}"Alzati. Da questo giorno in poi non sei più un moredhel, Gorath," disse Aglaranna. "Sei un membro della famiglia di Elvandar e degli Eledehel. Quando la tua missione sarà compiuta, tornerai qui per essere uno di noi. Questo è il nostro desiderio."
+
+@ p0.12
+< {s1}"What is this news of...Pug?" As if wakening from a dream, the elven Warleader spoke the magician's name with great concern, his dark eyebrows rising in interest as Owyn began to elaborate the details. At times he would request that certain details be repeated, but always his glassy eyes became sharply focused when Owyn spoke the names of Pug and members of Arutha's court.
+> {s1}"Che cosa sono queste notizie su...Pug?" Come destandosi da un sogno, il Signore della Guerra elfico pronunciò il nome del mago con grande preoccupazione, le sopracciglia scure che si alzavano incuriosite mentre Owyn cominciava a esporre i dettagli. A volte chiedeva che certi particolari fossero ripetuti, ma i suoi occhi vitrei tornavano sempre ben vigili quando Owyn pronunciava il nome di Pug e quelli dei membri della corte di Arutha.
+
+@ p0.13
+< {s1}"By the moons that means...trouble," Tomas coughed as the boy finished his tale. "The Book of Macros is not a book but instead a gift that Pug gave to me long ago. I was to use it to come to him if ever he left that message for me. I must go..."
+> {s1}"Per le lune, questo significa...guai," tossì Tomas quando il ragazzo ebbe finito il racconto. "Il Libro di Macros non è un libro, ma un dono che Pug mi fece molto tempo fa. Dovevo usarlo per raggiungerlo se mai mi avesse lasciato quel messaggio. Devo andare..."
+
+@ p0.14
+< {s1}"You cannot, love. Even now I can sense the effects of the painkilling herbs beginning to wear off," Aglaranna said, laying a pale hand on Tomas' shoulder. As if broaching a delicate subject, she continued quietly. "Three days ago the Warleader was struck with a poisoned blade. Only last evening did his fever abate but he demanded to be brought here when he heard that a moredhel was returning. He hasn't the strength for the trip. You must go in his stead.
+> {s1}"Non puoi, amore. Sento già che l'effetto delle erbe contro il dolore comincia a svanire," disse Aglaranna, posando una mano pallida sulla spalla di Tomas. Come se toccasse un argomento delicato, proseguì sottovoce. "Tre giorni fa il Signore della Guerra è stato colpito da una lama avvelenata. Solo ieri sera la febbre è calata, ma ha preteso di essere portato qui quando ha saputo che un moredhel stava tornando. Non ha la forza per il viaggio. Dovrete andare voi al suo posto.
+
+@ p0.15
+< {s1}"Don't try my patience, Aglaranna. Pug needs my help and I shall go!" Struggling to gain his feet, he blanched with the effort, standing straight only by groping the back of his throne.
+> {s1}"Non mettere alla prova la mia pazienza, Aglaranna. Pug ha bisogno del mio aiuto e io andrò!" Sforzandosi di alzarsi, impallidì per la fatica, e riuscì a stare dritto solo aggrappandosi allo schienale del trono.
+
+@ p0.16
+< {s1}"How many of our kin carried you here, my Warlord?" the Queen asked, her voice laced with concern. "Was it five or six? You are no longer possessed by the soul of Ashen-Shugar and you are not gifted with immortality! None doubt your strength or loyalty Tomas, but you owe it to Pug to send able help."
+> {s1}"Quanti dei nostri ti hanno portato fin qui, mio Signore della Guerra?" chiese la Regina, la voce venata di preoccupazione. "Cinque o sei? Non sei più posseduto dall'anima di Ashen-Shugar e non hai il dono dell'immortalità! Nessuno dubita della tua forza o della tua lealtà, Tomas, ma a Pug devi l'aiuto di qualcuno in grado di darlo."
+
+@ p0.17
+< {s1}"As always my love, you are wise," Tomas whispered, his strength beginning to fail him. Reaching beneath the seat of his throne, he brought forth a leather tome covered with dust...
+> {s1}"Come sempre, amore mio, sei saggia," sussurrò Tomas, mentre le forze cominciavano ad abbandonarlo. Infilando una mano sotto il sedile del trono, ne estrasse un tomo di cuoio coperto di polvere...

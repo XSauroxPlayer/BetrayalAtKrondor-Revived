@@ -4,6 +4,7 @@ Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Betrayal at Krondor (Dynamix, 1993), CD version 1.02 with the CD soundtrack, for Windows 10 and 11.
 No installation and no CD needed: run Krondor.exe.
+Texts in English or Italian (language in krondor.ini).
 
 The game runs in the included DOSBox Staging, in full screen at the size of your monitor, with the original
 4:3 shape and sharp pixels. Nothing is written outside this folder and nothing goes to the Windows registry.
@@ -23,6 +24,7 @@ Settings: krondor.ini (open it with Notepad)
   card = mt32          Roland MT-32 (put the MT-32 ROM files in dosbox\mt32-roms)
   cycles = 30000       a fixed CPU speed instead of the fastest one
   keyboard_layout = us DOS keyboard layout (auto = the Windows one)
+  language = en        English texts (it = Italian; auto = Italian when Windows is in Italian)
 
 Fixed: the Sound Blaster driver froze the game at "Loading Betrayal at Krondor..." on any CPU faster than a
 mid-range 486. Its sound card check now waits for the card instead of counting CPU loops (SX.OVL patch).
@@ -35,6 +37,8 @@ by S. Christian Collins (dosbox\soundfonts) keep their own licenses.
 
 Betrayal at Krondor (Dynamix, 1993), versione CD 1.02 con la colonna sonora del CD, per Windows 10 e 11.
 Nessuna installazione e nessun CD: avvia Krondor.exe.
+Il gioco e' tradotto in italiano: libri, dialoghi, interfaccia, nomi di oggetti e incantesimi, anche le
+scritte disegnate (titoli dei capitoli, indice, pulsanti). Il manuale resta in inglese.
 
 Il gioco gira nel DOSBox Staging incluso, a schermo intero alla grandezza del monitor, con le proporzioni
 4:3 originali e i pixel nitidi. Non scrive nulla fuori da questa cartella e nulla nel registro di Windows.
@@ -54,6 +58,7 @@ Impostazioni: krondor.ini (aprilo con il Blocco note)
   card = mt32          Roland MT-32 (metti i file ROM dell'MT-32 in dosbox\mt32-roms)
   cycles = 30000       una velocita' fissa della CPU invece della massima
   keyboard_layout = us layout della tastiera DOS (auto = quello di Windows)
+  language = it        testi in italiano (en = inglese; auto = italiano se Windows e' in italiano)
 
 Corretto: il driver Sound Blaster bloccava il gioco su "Loading Betrayal at Krondor..." con qualunque CPU
 piu' veloce di un 486 medio. Il controllo della scheda audio ora aspetta la scheda invece di contare i cicli

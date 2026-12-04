@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 159077
+> \tSo che parecchi artefici di Stardock hanno cominciato a esportare i loro prodotti dall'Accademia. Ci sono buoni posti dove comprare oggetti magici qui vicino?
+@ 159258
+> \tIl più noto qui vicino è un posticino chiamato Succursale di Stardock, presso l'Abbazia di Ishap a Sarth. Ufficialmente non hanno legami con l'Accademia, ma non possiamo fare molto per impedirgli di usare il nome. C'è anche un tale di nome Dabeh che compra da noi, ma abita molto lontano da qui, a nord di Romney, se ricordo bene.
+@ 159776
+> \tNon che la tua nuova casa qui non mi piaccia, ma che cosa è successo alla Rocca?
+@ 159867
+> \tLa casa in città è un alloggio temporaneo, nipote. Non abbiamo intenzione di restare a Cavall come la gente comune. Quanto alla Rocca, una notte di tre anni fa una cameriera incapace lasciò una lampada incustodita vicino agli arazzi appesi alla parete ovest. Te li ricordi, vero, Owyn? Vecchi di secoli, tessuti dai migliori tessitori di tutto il Regno. In pochi secondi andarono in fiamme e si portarono dietro il resto della Rocca.
+@ 160303
+> \tRicordo di aver sentito parlare di un incendio, ma non sapevo che la Rocca fosse bruciata fino alle fondamenta. È un miracolo che siate sopravvissuti tutti. Siete riusciti a salvare qualcosa?
+@ 160495
+> \tAbbiamo salvato noi stessi, Owyn, le uniche cose di vero valore che c'erano nel castello. È deplorevole che la ragazza responsabile dell'incendio sia morta, ma Ugyne e io ne siamo usciti entrambi sani e salvi. Ho dato ordine di lasciare solo le pietre delle fondamenta e di murare l'imbocco della galleria. Andiamo avanti con le nostre vite.
+@ 160848
+> \tPerché darsi tanto disturbo...
+@ 160898
+> \tPreferirei davvero non parlarne più. Mi dà un gran dolore e preferirei parlare d'altro.
+@ 161087
+> \tC'è un usuraio che abita qui in paese...
+@ 161157
+> \tIsunatus, sì, lo conosco bene. Uno strano queghiano.
+@ 161233
+> \tAllora hai fatto affari con lui di recente?
+@ 161300
+> \tChe cosa te ne importa? Ho pagato le mie tasse al re.
+@ 161381
+> \tVogliamo prendere del denaro in prestito e vogliamo essere sicuri di trattare con una ditta rispettabile. Ho pensato che se avevi fatto affari con lui, fatto dei depositi, forse avresti saputo se è un uomo onesto.
+@ 161615
+> \tAh. Il sospetto negli affari è una tattica salutare. Per risponderti, ultimamente non ho avuto bisogno di prendere in prestito fondi e anzi di recente ho fatto diversi depositi consistenti. Alcuni dei miei investimenti più azzeccati mi hanno fruttato comodi profitti, Banath sia lodato. Isunatus ti tratterà bene.
+@ 161981
+> \tVoglio una risposta diretta da te, Conte. Hai qualche legame con la Gilda della Morte, sì o no?
+@ 162104
+> \tChe sciocchezza è questa?! Perché dovresti anche solo crederlo possibile?
+@ 162189
+> \tNavon Du Sandau ci ha detto che hai ingaggiato degli assassini in molte occasioni...
+@ 162279
+> \tCome guardie del corpo! Chi meglio da ingaggiare per proteggermi di quelli che hanno fatto un mestiere del pedinare gli altri? Ma non ho mai impiegato un membro della Gilda degli Assassini per nessun altro scopo. Chi è al mio servizio sorveglia le mie tenute e la persona mia e di mia figlia. Nient'altro.
+@ 162578
+> \tCome sei riuscito a contattare quegli uomini?
+@ 162639
+> \tChiedevo ai sacerdoti di Kahooli di mandarmi gli uomini, quindi non ho mai saputo come contattarli direttamente. Dopo che la Rocca bruciò chiesi altro aiuto, ma i sacerdoti mi dissero che i Falchi Notturni erano caduti in disgrazia presso il Tempio e che non potevano più chiamarli al servizio.
+@ 163000
+> \tHai fama di non sopportare Navon du Sandau. Vuoi dirci qualcosa al riguardo?
+@ 163115
+> \tE che cosa ti fa credere che io nutra ostilità verso il pretendente di Ugyne?
+@ 163199
+> \tLa tua supplica a Kahooli. Hai chiesto che Navon fosse---come l'hai messa---fatto impazzire finché non diventi grigio dalla vecchiaia?
+@ 163332
+> \tChi hai pagato per avere quel biglietto? Hai delle spie nel Tempio?
+@ 163419
+> \tNiente di così subdolo, Conte. Pare che quest'anno gli esattori delle suppliche del Tempio di Kahooli siano stati lenti a fare il loro dovere. Abbiamo trovato il tuo biglietto e la tua decima. Se ci dici perché vuoi che impazzisca, dimenticherò questa piccola faccenda. Altrimenti, credo di poterne parlare con du Sandau.
+@ 163762
+> \tFa' come vuoi, Seigneur. Sa già che cosa provo per lui. Voglio solo che sparisca dalla mia famiglia e che smetta di immischiarsi nei nostri affari. \n\tGiorno e notte sta addosso a Ugyne, facendole domande sulla Rocca e sulla Galleria di Cavall. Quanto erano estese le gallerie che correvano sotto il salone? Sono mai state mappate in dettaglio? Quanto denaro c'è nei miei forzieri? Quali sono i miei orari? Chi incontro? Le sue domande non finiscono mai. \n\tIn quella Rocca infernale ho perso una moglie e voglio che la faccenda sia chiusa. Non voglio mai più sentire un'altra domanda al riguardo! Riesci a capirlo, Seigneur? Riporta a galla ricordi e sentimenti che voglio lasciare sepolti.
+@ 164486
+> \tSai qualcosa del Tempio di Kahooli? Ci abbiamo parlato prima e sembra che chiedano ai loro seguaci di rispettare un codice di comportamento rigido.
+@ 164678
+> \tHai detto di essere un membro del Tempio di Kahooli. Il Tempio non è così rigido come sembra da fuori, purché riscuota le decime dai suoi fedeli. Spero che quest'anno i loro esattori siano un po' più svegli di quelli che hanno mandato negli anni passati. L'anno scorso per poco non trovavano la decima che avevo nascosto per loro.
+@ 165089
+> \tDa giovane non eri un osservatore degli Esploratori Natalesi? Mi pare di ricordare che raccontavi storie quando venivo in visita alla Rocca.
+@ 165250
+> \tÈ stato davvero molto tempo fa. Prima che nascessi tu, o Ugyne, o perfino Neville. Ma ho ancora l'occhio. Posso dirti con precisione quanto porta un uomo da come cammina, o quanto è bravo con la spada da come la sfila dal fodero.
+@ 165534
+> \tSembra un'abilità utile. C'è modo che tu ce ne insegni qualcosa?
+@ 165632
+> \tNon essere assurdo. Ho passato cinque anni ad addestrarmi come osservatore. Ti aspetti che ti insegni tutto in un pomeriggio?
+@ 165773
+> \tImmagino che tu abbia ragione. Io stesso sono già un discreto osservatore. Però ti propongo una scommessa. Se ci insegni qualcosa che non so già, ti pago in sovrane d'oro.
+@ 165964
+> \tAccetto la scommessa, ma non sono uno che spreca il suo tempo. Duecento sovrane o niente. Accetti la scommessa?
+@ 166194
+> \tSono pronto quando lo sei tu.
+@ 166238
+> \tAllora andiamo fuori, dove avremo più spazio...
+@ 166313
+> \tIl Conte tese le braccia.\n\t"Con quale mano combatto?" chiese il Conte.\n\t@0 strizzò gli occhi; la distanza rendeva difficile una valutazione precisa. Per diverse ore il Conte l'aveva rimproverato senza ritegno per la sua incapacità di valutare la forza dei nemici.\n\t"Direi la destra."\n\t"Bene," disse il Conte. "Perché?"\n\t"La spada ti pende sul fianco sinistro," rispose @0 seccamente. Anche se era la risposta ovvia, il Conte non fu impressionato dal suo senso pratico. Notando che stava per subire una predica sul fatto di ignorare gli indizi sottili, aggiunse in fretta: "E il callo sul polpastrello del pollice destro e alla base delle dita."\n\tIl Conte annuì e lasciò ricadere le mani lungo i fianchi. "Ho perso abbastanza tempo. Hai perso la scommessa, ragazzo. Torniamo dentro."
+@ 167146
+> \tÈ una scommessa che accetterei, ma non ho i fondi per sostenerla.
+@ 167233
+> \tAllora non darti la pena di propormi scommesse a meno che tu non sia in grado di onorarle.
+@ 167375
+> \tA volte sono un giocatore audace, ma non credo di sentirmi così audace.
+@ 167474
+> \tTanto meglio, perché è una scommessa che avresti perso.
+@ 167711
+> \tCon noi viaggia un moredhel di nome Gorath. È quello che dice di essere? Possiamo fidarci di lui?
+@ 167816
+> \tNon è ciò che dice di essere, anche se forse nemmeno lui conosce la menzogna del suo cuore. Sarà per voi un alleato forte, e credo che potrebbe perfino diventare un campione per la sua gente che ora ne maledice il nome. Un grande destino lo attende, se avrà il coraggio di rinunciare al suo dolore.
+@ 168157
+> \tGorath ci ha parlato di un capo moredhel, Delekhan. Attraverserà i Denti del Mondo per attaccare il Regno?
+@ 168289
+> \tDelekhan non attraverserà mai il confine tra il Regno e le Terre del Nord, ma con il tradimento sferrerà un colpo sia contro il Regno sia contro le sue stesse Nazioni del Nord.
+@ 168491
+> \tNon puoi essere più precisa? Dove colpirà? Di che natura è questo tradimento?
+@ 168606
+> \tNon vedo il futuro come lo immagini tu, ma i futuri come forse possono essere. So solo che Delekhan ordisce un inganno con sei maghi e che riguarda il destino del Regno.
+@ 168856
+> \tA Romney è stato commesso un omicidio e stiamo cercando l'assassino. Ci serve il suo nome.
+@ 168957
+> \tAnche se credi di cercare un nome, non è ciò che vuoi davvero sapere. Come hai intuito, i due oggetti che hai scoperto sono indizi di omicidi, anche se uno indica un omicidio che forse non ti sei accorto che è avvenuto.
+@ 169206
+> \tQuale oggetto ci porterà a ciò che cerchiamo?

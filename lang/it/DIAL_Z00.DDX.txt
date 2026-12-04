@@ -1,0 +1,1673 @@
+# DIAL_Z00.DDX
+
+@ 2274
+< Left click to save Bookmark file.\n\nRight click to cancel.
+> Clic sinistro per salvare il segnalibro.\n\nClic destro per annullare.
+
+@ 2351
+< Bookmark cancelled.
+> Segnalibro annullato.
+
+@ 2390
+< Saving Bookmark...
+> Salvataggio del segnalibro...
+
+@ 2467
+< \tThe mercenary had been unprepared.\n\tStumbling across the stony ground, half drunk on wine, he fumbled for his weapon. "You'll be sorry the day you crossed Crenard," he spat as @4 advanced on him.
+> \tIl mercenario era stato colto impreparato.\n\tInciampando sul terreno sassoso, mezzo ubriaco di vino, cercò goffamente l'arma. "Ve ne pentirete, del giorno in cui avete sfidato Crenard," sputò mentre @4 avanzava verso di lui.
+
+@ 2673
+< \tThe mercenary laughed.\n\tHaving heard their clumsy advance, he took a last swill from a bottle of alcohol before throwing it aside. "We've got us a nice arrangement here," he said. "Me and the innkeeper at the River Pilot's Folly. Too bad you've decided to muck about with me. You'll be sorry you crossed swords with Crenard!"
+> \tIl mercenario rise.\n\tAvendo sentito il loro goffo avvicinarsi, bevve un ultimo sorso da una bottiglia di liquore prima di gettarla via. "Qui abbiamo un bell'accordo," disse. "Io e il locandiere della Follia del Pilota Fluviale. Peccato che abbiate deciso di impicciarvi con me. Vi pentirete di aver incrociato le spade con Crenard!"
+
+@ 3009
+< \t@4 heard a belch.\n\tAhead of them, a mercenary took a last swill from a bottle of alcohol before throwing it aside. "We've got us a nice arrangement here," he said. "Me and the innkeeper at the River Pilot's Folly. Too bad you've decided to muck about with me. You'll be sorry you crossed swords with Crenard!"
+> \t@4 sentì un rutto.\n\tDavanti a loro, un mercenario bevve un ultimo sorso da una bottiglia di liquore prima di gettarla via. "Qui abbiamo un bell'accordo," disse. "Io e il locandiere della Follia del Pilota Fluviale. Peccato che abbiate deciso di impicciarvi con me. Vi pentirete di aver incrociato le spade con Crenard!"
+
+@ 3329
+< \tThe men charged them.\n\tAlthough he was uncertain what he had expected the collectors to do once they attempted to walk through their picket, @4 hadn't expected them to retaliate quite so vigorously...
+> \tGli uomini li caricarono.\n\tAnche se non sapeva bene che cosa si aspettasse dagli esattori quando avessero cercato di passare il loro posto di blocco, @4 non si aspettava che reagissero con tanta violenza...
+
+@ 3540
+< \tThe men charged them.\n\tWithdrawing strange packs from their tunics, they pelted @5 and @3 with globs of material that smelled terribly. Confused at first, @5 examined the material, then realized what was happening.\n\t"It's a Quegian battle tactic!" @4 shouted. "They're throwing disease infected mulch! We've got to take them down!"
+> \tGli uomini li caricarono.\n\tTirando fuori dalle tuniche strani involti, bersagliarono @5 e @3 con grumi di roba che puzzava in modo terribile. Confuso all'inizio, @5 esaminò quella roba, poi capì che cosa stava succedendo.\n\t"È una tattica di battaglia queghiana!" gridò @4. "Ci lanciano letame infetto! Dobbiamo abbatterli!"
+
+@ 3892
+< \tThe air rippled.\n\tAs if the world about them were nothing more than a curtain to be yanked aside, four figures warped into existence before their very eyes, all moredhel and all armed. One of the assassins, dressed in finer wear than the three who flanked him, bared his teeth as he spoke.  "{f3:Gorath, lwychan choi nekkad sedu Delekhan!} Baka'al eledhel!"\n\t"Gorath?" @4 glanced questioningly at his companion, watching as the moredhel withdrew his own weapon, his black gaze fixed on the others of his kind arrayed before them.\n\t"Defend yourself," Gorath rasped coldly. "No moss trooper this, but a {f3:sorcerer.} Nago. Of those that are said to have served Delekhan before the coming of the Six, he is known as the most powerful magician of my kin. Only we three or he and his will see the next morn..."
+> \tL'aria si increspò.\n\tCome se il mondo intorno a loro fosse solo una tenda da scostare, quattro figure presero forma davanti ai loro occhi, tutti moredhel e tutti armati. Uno degli assassini, vestito più riccamente dei tre che lo fiancheggiavano, scoprì i denti mentre parlava. "{f3:Gorath, lwychan choi nekkad sedu Delekhan!} Baka'al eledhel!"\n\t"Gorath?" @4 guardò il compagno con aria interrogativa, osservando il moredhel sguainare l'arma, lo sguardo nero fisso sugli altri della sua razza schierati davanti a loro.\n\t"Difenditi," gracchiò Gorath gelido. "Questo non è un predone, ma uno {f3:stregone.} Nago. Di quelli che si dice abbiano servito Delekhan prima dell'avvento dei Sei, è noto come il mago più potente della mia gente. Solo noi tre, o lui e i suoi, vedranno il prossimo mattino..."
+
+@ 4706
+< \tNavon ripped off his tunic.\n\tBeneath, he wore the familiar uniform of the Guild of Death, a golden hawk emblazoned on a black gambeson. "Ordinarily I do not dress so heavily," he said with a grin, withdrawing his weapon. "But you interrupted some business I was planning to take care of..."
+> \tNavon si strappò di dosso la tunica.\n\tSotto indossava la ben nota uniforme della Gilda della Morte, un falco d'oro su una giubba imbottita nera. "Di solito non mi vesto così pesante," disse con un ghigno, sguainando l'arma. "Ma avete interrotto un affare di cui intendevo occuparmi..."
+
+@ 5046
+< \t@4 shouted to the trio.\n\tTaking advantage of their upper hand he continued calmly, "We don't want any trouble. "Surely we can come to some kind of peaceful agreement, don't you think..."\n\tUnfortunately, the mob seemed quite {f3:insane...}
+> \t@4 gridò al terzetto.\n\tApprofittando del vantaggio, continuò con calma: "Non vogliamo guai. Di sicuro possiamo arrivare a un accordo pacifico, non credete..."\n\tPurtroppo la folla sembrava del tutto {f3:impazzita...}
+
+@ 5291
+< \tIt was an ugly mob.\n\tStanding in a semi-circle, they waved angry fists as @4 tried to smooth over the situation. "Look, I don't think I know what the problem is, but I'm sure we can work this out," he said calmly. "Surely we can come to some kind of peaceful agreement, don't you think..."\n\tUnfortunately, the mob seemed quite {f3:insane...}
+> \tEra una folla minacciosa.\n\tDisposti a semicerchio, agitavano i pugni furiosi mentre @4 cercava di calmare le acque. "Sentite, non credo di capire quale sia il problema, ma sono sicuro che possiamo risolverlo," disse con calma. "Di sicuro possiamo arrivare a un accordo pacifico, non credete..."\n\tPurtroppo la folla sembrava del tutto {f3:impazzita...}
+
+@ 5639
+< \tIt was an ugly mob.\n\tStanding in a semi-circle, they waved angry fists as @4 tried to smooth over the situation. "Look, I don't think I know what the problem is, but I'm sure we can work this out," he said calmly. "Surely we can come to some kind of peaceful agreement, don't you think..."\n\tUnfortunately, the mob seemed quite {f3:insane...}
+> 
+
+@ 5987
+< \t@0 shouted in alarm.\n\t"Gods! They just came from nowhere," he said, pointing to the still forming figures before them. "Grab your weapons! We're under attack!"
+> \t@0 gridò allarmato.\n\t"Per gli dei! Sono sbucati dal nulla," disse, indicando le figure che ancora prendevano forma davanti a loro. "Prendete le armi! Ci attaccano!"
+
+@ 6157
+< \tThere was trouble ahead.\n\tGorath shouted to Owyn as the Moredhel warriors took notice of them and moved to attack, "Unless we can find some way to change our appearance, this town will be the death of us."\n\tGrimly Owyn nodded and made ready to fight or flee...
+> \tC'erano guai più avanti.\n\tGorath gridò a Owyn mentre i guerrieri moredhel li notavano e si muovevano all'attacco: "Se non troviamo il modo di cambiare aspetto, questa città sarà la nostra morte."\n\tCupo, Owyn annuì e si preparò a combattere o fuggire...
+
+@ 6428
+< \t@4 swallowed hard.\n\tWith his heart pounding in his chest, he watched the enemy creep closer. Fighting the urge to turn around and run like hell, he forced himself to remain calm, forced himself to show no fear---despite the feelings of near panic that threatened to overwhelm him.
+> \t@4 deglutì a fatica.\n\tCon il cuore che gli martellava nel petto, guardò il nemico avvicinarsi strisciando. Combattendo l'impulso di voltarsi e scappare a gambe levate, si costrinse a restare calmo, si costrinse a non mostrare paura---nonostante il panico che minacciava di sopraffarlo.
+
+@ 6787
+< \tThe @1 shouted in surprise.\n\tCharging in, @4 tried to estimate what his opponent might try to do and how best to react to each possibility. Though they had gained an advantage by catching him off guard the outcome of the battle was far from decided.
+> \tIl @1 gridò sorpreso.\n\tCaricando, @4 cercò di prevedere che cosa avrebbe potuto tentare l'avversario e come reagire al meglio a ogni possibilità. Anche se avevano guadagnato un vantaggio cogliendolo alla sprovvista, l'esito della battaglia era tutt'altro che deciso.
+
+@ 7057
+< \tThe @1 turned in surprise.\n\tBy all appearances they had caught him completely unaware. If he {f1}had anticipated their attack, he certainly had not expected them to be so heavily armed or so formidably skilled; still, he kept up his guard and @4 knew he would give them quite a fight.
+> \tIl @1 si voltò sorpreso.\n\tA quanto pareva lo avevano colto del tutto alla sprovvista. Se {f1}aveva previsto il loro attacco, di certo non si aspettava che fossero così ben armati o così abili; eppure restò in guardia, e @4 sapeva che avrebbe dato loro del filo da torcere.
+
+@ 7359
+< \tThe @1 grinned.\n\tSide stepping their surprise attack to try to gain the higher ground, he waggled a mocking forefinger at @4, his eyes alight with bloody eagerness.\n\t"Fine," @4 said, preparing for battle, "Then we shall do this the hard way."
+> \tIl @1 sorrise.\n\tSchivando di lato il loro attacco a sorpresa per guadagnare una posizione più alta, agitò un indice beffardo verso @4, con gli occhi accesi da una brama sanguinaria.\n\t"Bene," disse @4, preparandosi alla battaglia. "Allora lo faremo nel modo difficile."
+
+@ 7622
+< \tThe assassin was a mercenary.\n\t@4 could tell by the hardened set of the @1's face that he hadn't hunted them down to avenge a wrong done him, hadn't chased them to collect a debt. He had come because the coin had been of the right color and in the right amount.\n\tAnd for that price, win or lose, he would fight them to the death...
+> \tL'assassino era un mercenario.\n\t@4 capì dall'espressione dura del @1 che non li aveva braccati per vendicare un torto subito, né inseguiti per riscuotere un debito. Era venuto perché la moneta era del colore giusto e nella giusta quantità.\n\tE per quel prezzo, vincendo o perdendo, li avrebbe combattuti fino alla morte...
+
+@ 8042
+< \t@4 charged forward.\n\tCaught off guard, their opponents scrambled around helplessly before finally squaring off in a defensive position. Exploiting their momentary advantage @4 barked several quick commands and prepared to join the battle.
+> \t@4 si lanciò in avanti.\n\tColti alla sprovvista, gli avversari si agitarono impotenti prima di mettersi infine in posizione difensiva. Sfruttando il vantaggio momentaneo, @4 abbaiò alcuni ordini rapidi e si preparò a unirsi alla battaglia.
+
+@ 8301
+< \tTheir attack was unexpected.\n\tEyes wide with surprise, the enemy scrambled around helplessly. Not wanting to waste their momentary advantage, @4 barked several quick orders and the battle was joined.
+> \tIl loro attacco era inatteso.\n\tCon gli occhi spalancati dalla sorpresa, i nemici si agitarono impotenti. Non volendo sprecare il vantaggio momentaneo, @4 abbaiò alcuni ordini rapidi e la battaglia ebbe inizio.
+
+@ 8550
+< \tThe enemy was not surprised.\n\tIn fact, they seemed eager to accept the challenge and moved forward to meet the failed charge.\n\t"Weapons at ready!" shouted @4. "Looks like we're going to fight this one on {f1}their terms."
+> \tIl nemico non era sorpreso.\n\tAnzi, sembrava ansioso di accettare la sfida e avanzò per affrontare la carica fallita.\n\t"Armi in pugno!" gridò @4. "Sembra che questa la combatteremo alle {f1}loro condizioni."
+
+@ 8789
+< \tThe enemy was waiting for them.\n\t"They've seen us," @4 shouted. He shifted his concentration to two places: his legs, making certain of his stance and balance; and his opponents, wondering how it was that they had not been surprised.\n\tImmediately, all such thoughts were pushed aside as the enemy swept into their ranks.
+> \tIl nemico li aspettava.\n\t"Ci hanno visti," gridò @4. Concentrò l'attenzione su due cose: le gambe, assicurandosi di posizione ed equilibrio, e gli avversari, chiedendosi come mai non fossero stati sorpresi.\n\tSubito ogni pensiero fu spazzato via mentre il nemico si abbatteva sulle loro file.
+
+@ 9159
+< \t@4 struggled to make sense of it all.\n\tAs the enemy advanced, his concentration was in two places; in his legs, making certain of his stance and balance; and on his opponents, wondering how they had been able to track them down so quickly.\n\tAll such thoughts were quickly forgotten as the enemy charged into their ranks.
+> \t@4 faticava a capire che cosa stesse succedendo.\n\tMentre il nemico avanzava, la sua attenzione era divisa in due: le gambe, assicurandosi di posizione ed equilibrio, e gli avversari, chiedendosi come fossero riusciti a rintracciarli così in fretta.\n\tOgni pensiero fu presto dimenticato mentre il nemico caricava le loro file.
+
+@ 9500
+< \t@4 swallowed hard.\n\tWith his heart pounding in his chest, he watched the enemy creep closer. Fighting the urge to turn around and run like hell, he forced himself to remain calm, forced himself to show no fear---despite the feelings of near panic that threatened to overwhelm him.
+> 
+
+@ 9869
+< \t@4 charged forward.\n\tHe was more than a little relieved to see their surprise advance was totally unexpected. He hoped the momentary advantage would be enough to shift the odds in their favor.
+> \t@4 si lanciò in avanti.\n\tFu più che sollevato di vedere che la loro avanzata a sorpresa era del tutto inattesa. Sperava che il vantaggio momentaneo bastasse a far pendere la bilancia a loro favore.
+
+@ 10072
+< \tTheir attack was unexpected.\n\tEyes wide with surprise, the enemy scrambled to defend. Not wanting to waste their momentary advantage, @4 barked several quick orders and the battle was joined.
+> \tIl loro attacco era inatteso.\n\tCon gli occhi spalancati dalla sorpresa, i nemici si affrettarono a difendersi. Non volendo sprecare il vantaggio momentaneo, @4 abbaiò alcuni ordini rapidi e la battaglia ebbe inizio.
+
+@ 10274
+< \tTheir opponents were not surprised.\n\t@3 tried to swallow the lump that suddenly seemed to be caught in his throat. Heart pounding furiously, he forced himself to take a breath, remain calm and think rationally. Trying to sound brave, he muttered under his breath, "This would've been a lot easier if our little visit hadn't been {f1}expected{f0}."
+> \tGli avversari non erano sorpresi.\n\t@3 cercò di mandare giù il groppo che d'un tratto sembrava bloccato in gola. Con il cuore che batteva furioso, si costrinse a respirare, a restare calmo e a ragionare. Cercando di sembrare coraggioso, borbottò sottovoce: "Sarebbe stato molto più facile se la nostra visitina non fosse stata {f1}prevista{f0}."
+
+@ 10655
+< \t@4 struggled to make sense of it all.\n\tAs the enemy advanced, he fought to control the slow moving pain that was warming his stomach and numbing his limbs. But with the reactions of an experienced soldier, his fears were pushed from his mind as the enemy swept into their ranks.
+> \t@4 faticava a capire che cosa stesse succedendo.\n\tMentre il nemico avanzava, lottava per dominare il dolore lento che gli scaldava lo stomaco e gli intorpidiva le membra. Ma con i riflessi di un soldato esperto scacciò le paure dalla mente mentre il nemico si abbatteva sulle loro file.
+
+@ 10944
+< \t@0 heard a loud sound.\n\tGrasping for his only means of defense, he planted his feet firmly and waited while his stomach tied itself in knots. As many times as he had found himself in a fight, he never could shake the strange feeling he was about to die...
+> \t@0 sentì un forte rumore.\n\tAfferrando l'unico mezzo di difesa che aveva, piantò saldamente i piedi e attese mentre lo stomaco gli si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+
+@ 11249
+< \tThe startled @1 turned to confront them.\n\tSeeing the evil gleam in the creature's eyes, @4 grimaced, but not wanting to waste their momentary advantage he charged forward, prepared for battle.
+> \tIl @1, sorpreso, si voltò ad affrontarli.\n\tVedendo il bagliore malvagio negli occhi della creatura, @4 fece una smorfia, ma non volendo sprecare il vantaggio momentaneo si lanciò in avanti, pronto alla battaglia.
+
+@ 11462
+< \tThe @1 turned to face them.\n\tIt was clear that their attack had been expected, and @4 cursed loudly as he debated the advantages of continuing their charge versus falling back and taking a moment to regroup. Either way he knew they had a fight on their hands.
+> \tIl @1 si voltò ad affrontarli.\n\tEra chiaro che il loro attacco era previsto, e @4 imprecò ad alta voce chiedendosi se convenisse continuare la carica o ripiegare un momento per riorganizzarsi. In ogni caso sapeva che li aspettava un combattimento.
+
+@ 11742
+< \tSpittle dripped from the @1's mouth.\n\t"I had a dog that used to drool like that," quipped @4. Then with a more solemn tone said, "'Course that usually meant he was hungry and smelling something to {f1}eat{f0}..."
+> \tLa bava colava dalla bocca del @1.\n\t"Avevo un cane che sbavava così," scherzò @4. Poi, con tono più serio, disse: "Di solito voleva dire che aveva fame e sentiva odore di qualcosa da {f1}mangiare{f0}..."
+
+@ 12008
+< \tThe creatures howled.\n\tStartled by the sudden assault they thrashed about angrily as @4's stomach tied itself in knots. As many times as he had found himself in a fight, he could never shake the strange feeling he was about to die...
+> \tLe creature ulularono.\n\tSorprese dall'assalto improvviso, si agitarono furiose mentre lo stomaco di @4 si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+
+@ 12262
+< \tTheir advantage was lost.\n\tHolding up a hand to halt the advance, @4 contemplated a new course of action while his stomach tied itself in knots. As many times as he had found himself in a fight, he never could shake the strange feeling he was about to die...
+> \tAvevano perso il vantaggio.\n\tAlzando una mano per fermare l'avanzata, @4 valutò un nuovo piano d'azione mentre lo stomaco gli si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+
+@ 12541
+< \t@4 heard a sound.\n\tKnowing they were about to be attacked he planted his feet firmly and waited while his stomach tied itself in knots. As many times as he had found himself in a fight, he never could shake the strange feeling he was about to die...
+> \t@4 sentì un rumore.\n\tSapendo che stavano per essere attaccati, piantò saldamente i piedi e attese mentre lo stomaco gli si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+
+@ 12850
+< \tTheir presence was not expected.\n\tPleased there only seemed to be a single opponent and that he had been caught off guard by their advance, @4 called, "May we pass?"\n\tThe @1 responded by fumbling for his weapon.
+> \tLa loro presenza era inattesa.\n\tContento che sembrasse esserci un solo avversario e che fosse stato colto alla sprovvista dalla loro avanzata, @4 gridò: "Possiamo passare?"\n\tPer tutta risposta il @1 cercò goffamente l'arma.
+
+@ 13082
+< \tThe @1 was waiting.\n\t"No one sneaks up on me," he shouted as he danced forward. "Defend yourselves or die!"
+> \tIl @1 li aspettava.\n\t"Nessuno mi prende alle spalle," gridò, avanzando a passo di danza. "Difendetevi o morite!"
+
+@ 13210
+< \tThe @1 before them would not be reasoned with.\n\t"Defend yourself!" he shouted as he danced forward. "Defend yourself or die!"
+> \tIl @1 davanti a loro non voleva sentire ragioni.\n\t"Difenditi!" gridò, avanzando a passo di danza. "Difenditi o muori!"
+
+@ 13395
+< \t@4 shouted to the mob.\n\tTaking advantage of the upper hand he continued calmly, "We don't want any trouble. Surely we can come to some kind of peaceful agreement, don't you think..."\n\tUnfortunately, the mob did not {f1}think{f0}...
+> \t@4 gridò alla folla.\n\tApprofittando del vantaggio, continuò con calma: "Non vogliamo guai. Di sicuro possiamo arrivare a un accordo pacifico, non credete..."\n\tPurtroppo la folla non {f1}credeva{f0}...
+
+@ 13631
+< \tIt was an ugly mob.\n\tStanding in a semi-circle, they waved angry fists as @4 tried to smooth over the situation. "Look, I don't think I know what the problem is, but I'm sure we can work this out," he said calmly. "Surely we can come to some kind of peaceful agreement, don't you think..."\n\tThe mob did not {f1}think{f0}...
+> \tEra una folla minacciosa.\n\tDisposti a semicerchio, agitavano i pugni furiosi mentre @4 cercava di calmare le acque. "Sentite, non credo di capire quale sia il problema, ma sono sicuro che possiamo risolverlo," disse con calma. "Di sicuro possiamo arrivare a un accordo pacifico, non credete..."\n\tLa folla non {f1}credeva{f0}...
+
+@ 13959
+< \tIt was an ugly mob.\n\tStanding in a semi-circle, they waved angry fists as @4 tried to smooth over the situation. "Look, I don't think I know what the problem is, but I'm sure we can work this out," he said calmly. "Surely we can come to some kind of peaceful agreement, don't you think..."\n\tThe mob did not {f1}think{f0}...
+> 
+
+@ 14326
+< \t@5 woke.\n\tAnnoyed that his peaceful sleep had been disturbed, he sat up on his sleeping palette and reached for his satchel...\n\t...just as another hand was withdrawing from it!\n\t"Brigand!" @5 shouted, bringing his companion awake. "He's slipping out of the window. Grab your weapons! After him!"
+> \t@5 si svegliò.\n\tSeccato che il suo sonno tranquillo fosse stato disturbato, si mise a sedere sul pagliericcio e allungò la mano verso la bisaccia...\n\t...proprio mentre un'altra mano ne usciva!\n\t"Brigante!" gridò @5, svegliando il compagno. "Sta scappando dalla finestra. Prendete le armi! Dietro di lui!"
+
+@ 14632
+< \t@5 woke.\n\tAnnoyed that his peaceful sleep had been disturbed, he sat up on his sleeping palette and reached for his satchel...\n\t...just as another hand was withdrawing from it!\n\t"Brigand!" @5 shouted, bringing his companion awake. "He's slipping out of the window. Grab your weapons! After him!"
+> 
+
+@ 14938
+< \t@5 woke.\n\tAnnoyed that his peaceful sleep had been disturbed, he sat up on his sleeping palette and reached for his satchel...\n\t...just as another hand was withdrawing from it!\n\t"Brigand!" @5 shouted, bringing his companion awake. "He's slipping out of the window. Grab your weapons! After him!"
+> 
+
+@ 15283
+< \tThey caught the @1 by surprise.\n\tAs they rushed forward, @3 desperately tried to recall what little he knew of temple magic. He regretted not having spent more time studying the texts on the Midkemian goddess of death, Lims-Kragma.\n\tWithin seconds they were upon the ashen-faced creature.
+> \tColsero il @1 di sorpresa.\n\tMentre si lanciavano in avanti, @3 cercò disperatamente di ricordare quel poco che sapeva della magia dei templi. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi furono addosso alla creatura dal volto cinereo.
+
+@ 15592
+< \tIce ran the length of @3's spine.\n\tThe @1 had not been surprised by their attack, and now he was desperately trying to recall what little he knew of temple magic. He regretted not having spent more time studying the texts on the Midkemian goddess of death, Lims-Kragma.\n\tWithin seconds the ashen-faced creature was in their midst, leering at them with eyes long devoid of life...
+> \tUn brivido gelido percorse la schiena di @3.\n\tIl @1 non era stato sorpreso dal loro attacco, e ora lui cercava disperatamente di ricordare quel poco che sapeva della magia dei templi. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi la creatura dal volto cinereo fu in mezzo a loro, a fissarli con occhi da tempo privi di vita...
+
+@ 15992
+< \tIce ran the length of @3's spine.\n\tDesperately, he tried to recall what little he knew of temple magic as a @1 advanced towards them. He regretted not having spent more time studying the texts on the Midkemian goddess of death, Lims-Kragma.\n\tWithin seconds the ashen-faced creature was in their midst, studying them with eyes long devoid of life...
+> \tUn brivido gelido percorse la schiena di @3.\n\tCercò disperatamente di ricordare quel poco che sapeva della magia dei templi mentre un @1 avanzava verso di loro. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi la creatura dal volto cinereo fu in mezzo a loro, a studiarli con occhi da tempo privi di vita...
+
+@ 16400
+< \tThey caught their opponents by surprise.\n\tRushing forward, @3 desperately tried to recall what little he knew of temple magic. He regretted not having spent more time studying the texts on the Midkemian goddess of death, Lims-Kragma.\n\tWithin seconds they were upon the ashen-faced creatures.
+> \tColsero gli avversari di sorpresa.\n\tLanciandosi in avanti, @3 cercò disperatamente di ricordare quel poco che sapeva della magia dei templi. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi furono addosso alle creature dal volto cinereo.
+
+@ 16712
+< \tIce ran the length of @3's spine.\n\tThe enemy had been waiting for their attack, and now he was desperately trying to recall what little he knew of temple magic, and wishing he'd spent more time studying the texts on the Midkemian goddess of death, Lims-Kragma.\n\tWithin seconds there were ashen-faced creatures in their midst, leering at them with eyes long devoid of life...
+> \tUn brivido gelido percorse la schiena di @3.\n\tIl nemico aspettava il loro attacco, e ora lui cercava disperatamente di ricordare quel poco che sapeva della magia dei templi, rimpiangendo di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi ebbero in mezzo a loro creature dal volto cinereo, che li fissavano con occhi da tempo privi di vita...
+
+@ 17107
+< \tIce ran the length of @3's spine.\n\tDesperately, he tried to recall what little he knew of temple magic as the enemy advanced towards them. He regretted not having spent more time studying the texts on the Midkemian goddess of death, Lims-Kragma.\n\tWithin seconds there were ashen-faced creatures in their midst, studying them with eyes long devoid of life...
+> \tUn brivido gelido percorse la schiena di @3.\n\tCercò disperatamente di ricordare quel poco che sapeva della magia dei templi mentre il nemico avanzava verso di loro. Si rammaricò di non aver passato più tempo a studiare i testi sulla dea della morte di Midkemia, Lims-Kragma.\n\tIn pochi secondi ebbero in mezzo a loro creature dal volto cinereo, che li studiavano con occhi da tempo privi di vita...
+
+@ 17553
+< \tThey moved silently forward.\n\tDrawing closer, @4 realized that the figure before him was unmistakably feminine, alluring in a way that he found slightly disturbing.\n\t"You startled me," she called, her full lips quirking into a smile. "Perhaps if I don't kill you, Ruthia will amuse herself with you."\n\t@4 suddenly realized they faced a cultist of Ruthia, a goddess who could sometimes be kind, but was often capriciously cruel...
+> \tAvanzarono in silenzio.\n\tAvvicinandosi, @4 si rese conto che la figura davanti a lui era senza dubbio femminile, seducente in un modo che trovava un po' inquietante.\n\t"Mi avete spaventata," disse lei, con le labbra piene che si incurvavano in un sorriso. "Forse, se non vi uccido, Ruthia si divertirà con voi."\n\t@4 capì d'un tratto che avevano davanti una seguace del culto di Ruthia, una dea che a volte sapeva essere gentile, ma che spesso era crudele per capriccio...
+
+@ 18003
+< \tThe @1 was not ready.\n\tPleased they had been unobserved, @4 pressed their advantage as they moved in, keeping his senses alert for signs of other attackers. Satisfied that this enemy was alone they moved into combat positions.
+> \tIl @1 non era pronto.\n\tContento che non li avessero notati, @4 sfruttò il vantaggio mentre si avvicinavano, con i sensi all'erta per eventuali altri aggressori. Sicuro che quel nemico fosse solo, presero posizione per il combattimento.
+
+@ 18279
+< \tThe man lunged for them.\n\tObviously, their surprise advance had failed. Waving a sword over his head like a raving lunatic the man shouted, "Defend yourselves! Defend yourselves or die!"
+> \tL'uomo si lanciò contro di loro.\n\tEvidentemente la loro avanzata a sorpresa era fallita. Agitando una spada sopra la testa come un pazzo furioso, l'uomo gridò: "Difendetevi! Difendetevi o morite!"
+
+@ 18486
+< \tThe man saw them approaching.\n\tIncredibly light on his feet, he slashed his weapon repeatedly at an invisible opponent then called, "Practicing up, there's been quite a bit of looting along the road. Want to make sure I'm ready."\n\t@4 nodded. "Sounds like a wise move. Who's causing all the trouble?"\n\tReversing his weapon, the man whipped it in @4's direction. "Me!"
+> \tL'uomo li vide avvicinarsi.\n\tIncredibilmente agile, menava fendenti a ripetizione contro un avversario invisibile, poi gridò: "Mi alleno, lungo la strada ci sono stati parecchi saccheggi. Voglio essere sicuro di essere pronto."\n\t@4 annuì. "Mi sembra una mossa saggia. Chi è che crea tutti questi guai?"\n\tRigirando l'arma, l'uomo la fece guizzare verso @4. "Io!"
+
+@ 18912
+< \tThe man smiled at them.\n\tIncredibly light on his feet, he slashed his weapon repeatedly at an invisible opponent then called, "Practicing up, there's been quite a bit of looting along the road...Want to make sure I'm in practice."\n\t@4 nodded. "Sounds like a wise move. Who's causing all the trouble?"\n\tReversing his weapon, the man whipped it in @4's direction. "Me!"
+> \tL'uomo sorrise loro.\n\tIncredibilmente agile, menava fendenti a ripetizione contro un avversario invisibile, poi gridò: "Mi alleno, lungo la strada ci sono stati parecchi saccheggi...Voglio essere sicuro di essere in esercizio."\n\t@4 annuì. "Mi sembra una mossa saggia. Chi è che crea tutti questi guai?"\n\tRigirando l'arma, l'uomo la fece guizzare verso @4. "Io!"
+
+@ 19300
+< \t@4 sensed trouble.\n\tA witless looking fellow stumbled towards them, the swagger of his steps a good sign he had overly enjoyed a cask of Keshian Ale or Quegian Brandy. Glancing up with half-lidded eyes, the drunk stared intently at @4, then reached for his sword. "You! It's {f1}you{f0}! Just left me to die in that Keshian hellhole didn't you?! Well now I'll pay you back, you sow's ass!"
+> \t@4 fiutò guai.\n\tUn tizio dall'aria stolida avanzava barcollando verso di loro, e l'andatura spavalda era un buon segno che si era goduto troppo una botte di birra keshiana o di acquavite queghiana. Alzando lo sguardo con gli occhi socchiusi, l'ubriaco fissò intensamente @4, poi portò la mano alla spada. "Tu! Sei {f1}tu{f0}! Mi hai lasciato a morire in quell'inferno keshiano, eh?! Be', ora te la faccio pagare, culo di scrofa!"
+
+@ 19704
+< \tA man approached.\n\t"I've come to speak with you," he began. "There are men paying to find out where you are. I might be persuaded to {f1}forget I've seen you if you can outbid them."\n\t"Rumormonger!" Angered, @4 advanced on the man. "What have you told them?"\n\t"I haven't told them much...I mean {f1}yet{f0}," the man yelped, realizing too late his greed had overbalanced his wits. In desperation he pulled his sword...
+> \tSi avvicinò un uomo.\n\t"Sono venuto a parlarvi," cominciò. "C'è gente che paga per sapere dove siete. Potrei lasciarmi convincere a {f1}dimenticare di avervi visti, se offrite più di loro."\n\t"Spione!" Furioso, @4 avanzò verso l'uomo. "Che cosa gli hai detto?"\n\t"Non gli ho detto molto...cioè, non {f1}ancora{f0}," guaì l'uomo, capendo troppo tardi che l'avidità aveva avuto la meglio sul buon senso. Disperato, sguainò la spada...
+
+@ 20202
+< \tTheir opponents were surprised.\n\tThe leader of the small mob screamed orders at his companions, a mix of fear and anger apparent in his voice. Seizing the first strike opportunity, @4 barked several quick orders and the battle was joined.
+> \tGli avversari erano sorpresi.\n\tIl capo della piccola banda urlava ordini ai compagni, con un misto di paura e rabbia evidente nella voce. Cogliendo l'occasione di colpire per primo, @4 abbaiò alcuni ordini rapidi e la battaglia ebbe inizio.
+
+@ 20461
+< \tSomeone or something screamed a warning.\n\tBy the time it reached the ears of his companions, @4 had already sized up the situation and stood poised for the first strike.  Within seconds the battle was joined.
+> \tQualcuno o qualcosa gridò un avvertimento.\n\tQuando arrivò alle orecchie dei compagni, @4 aveva già valutato la situazione ed era pronto a colpire per primo. In pochi secondi la battaglia ebbe inizio.
+
+@ 20719
+< \tThe enemy was not surprised.\n\t"I don't recall having given you permission to be here." A large, bull necked man stalked towards them, his fists curled before him. "Turn round."\n\t"We don't want any trouble. We're simply passing through," @4 replied.\n\tImmediately, the man turned and snapped his fingers, and moments later the battle was joined.
+> \tIl nemico non era sorpreso.\n\t"Non ricordo di avervi dato il permesso di stare qui." Un uomo grosso dal collo taurino avanzò verso di loro, con i pugni stretti. "Girate al largo."\n\t"Non vogliamo guai. Siamo solo di passaggio," rispose @4.\n\tSubito l'uomo si voltò e schioccò le dita, e pochi istanti dopo la battaglia ebbe inizio.
+
+@ 21083
+< \tA group shambled towards them.\n\tWorshippers of {f1}Guiswa{f0}, the red-jawed hunter, the group moved in a disorderly clump, the hollows underneath their vacant eyes adorned with blood-colored whorls of pigment.\n\tSplaying a three-fingered hand, a ritual mutilation of the priestly caste, a large figure rasped, "Today, Guiswa ordains that you shall be his prey..."
+> \tUn gruppo avanzava strascicando i piedi verso di loro.\n\tAdoratori di {f1}Guiswa{f0}, il cacciatore dalle fauci rosse, si muovevano in un mucchio disordinato, le occhiaie sotto gli sguardi vacui adorne di spirali di pigmento color sangue.\n\tAprendo una mano a tre dita, mutilazione rituale della casta sacerdotale, una figura grossa gracchiò: "Oggi Guiswa ordina che siate la sua preda..."
+
+@ 21500
+< \tThe enemy watched as they approached.\n\t"Hold there," a hawkish looking man said, holding up a palm tattooed with a yellow spiral pattern. "Strip off your clothing and possessions and we shall make no further business between us."\n\t@4 scratched his chin. "Must we come to blows over this? There must be another option."\n\t"No," the leader grunted. "I am afraid there is not..."
+> \tIl nemico li osservava avvicinarsi.\n\t"Fermi là," disse un uomo dall'aria di rapace, alzando un palmo tatuato con una spirale gialla. "Toglietevi vestiti e averi e non avremo altro da spartire."\n\t@4 si grattò il mento. "Dobbiamo proprio venire alle mani per questo? Ci dev'essere un'altra possibilità."\n\t"No," grugnì il capo. "Temo proprio di no..."
+
+@ 21896
+< \t@4 smiled.\n\tWeapons in hand, two men stood face to face, their stubble blued faces flushed as they exchanged loud insults.\n\t"You may quit now, fellows. I've seen it before," @4 said, "I'll not be jumping in to save either of your necks and consequently I'll not be giving either of you my pouch."\n\t"Very well then," smiled one man. "We do this the hard way!"
+> \t@4 sorrise.\n\tArmi in pugno, due uomini stavano faccia a faccia, i volti bluastri di barba ispida accesi mentre si scambiavano insulti a gran voce.\n\t"Potete smettere, amici. L'ho già visto fare," disse @4. "Non salterò in mezzo per salvare il collo a nessuno dei due, e di conseguenza non darò la mia borsa a nessuno dei due."\n\t"Molto bene, allora," sorrise uno degli uomini. "Lo faremo nel modo difficile!"
+
+@ 22275
+< \tA group shambled towards them.\n\tWorshippers of {f1}Guiswa{f0}, the red-jawed hunter, the group moved in a disorderly clump, the hollows underneath their vacant eyes adorned with blood-colored whorls of pigment.\n\tSplaying a three-fingered hand, a ritual mutilation of the priestly caste, a large figure rasped, "Today, Guiswa ordains that you shall be his prey..."
+> 
+
+@ 22692
+< \tThe surprise charge had worked!\n\tCompletely unprepared for their attack the @1 searched frantically for a weapon while @4 gritted his teeth and steeled himself for a fight.
+> \tLa carica a sorpresa aveva funzionato!\n\tDel tutto impreparato al loro attacco, il @1 cercò freneticamente un'arma mentre @4 stringeva i denti e si preparava al combattimento.
+
+@ 22885
+< \t@0 stumbled.\n\tAs @4 shot a disapproving glance at him, the @1 drew a weapon and prepared to meet their foiled surprise attack.
+> \t@0 inciampò.\n\tMentre @4 gli lanciava un'occhiata di disapprovazione, il @1 sguainò un'arma e si preparò ad affrontare il loro attacco a sorpresa fallito.
+
+@ 23032
+< \tA lone @1 stood before them.\n\tHands on hips their opponent seemed completely prepared for the attack, making @0 wonder if there were reinforcements close-at-hand. In any event, he guessed that the @1 was well-trained and even alone would give them quite a fight.
+> \tDavanti a loro c'era un @1 solitario.\n\tCon le mani sui fianchi, l'avversario sembrava del tutto pronto all'attacco, tanto che @0 si chiese se ci fossero rinforzi a portata di mano. In ogni caso immaginò che il @1 fosse ben addestrato e che, anche da solo, avrebbe dato loro del filo da torcere.
+
+@ 23354
+< \tThe enemy jumped back.\n\t@4 felt a surge of confidence as the enemy struggled in desperation to meet their attack. Judging by the speed with which they had regained their composure, he guessed they were well-trained and could provide quite a fight.
+> \tIl nemico balzò indietro.\n\t@4 sentì un'ondata di fiducia mentre il nemico lottava disperato per far fronte al loro attacco. A giudicare dalla rapidità con cui avevano ritrovato la calma, immaginò che fossero ben addestrati e che potessero dare del filo da torcere.
+
+@ 23622
+< \t@0 stumbled.\n\tAs @4 shot a disapproving glance his direction, the enemy assumed a defensive posture, ready to meet the foiled surprise attack.
+> \t@0 inciampò.\n\tMentre @4 gli lanciava un'occhiata di disapprovazione, il nemico assunse una posizione difensiva, pronto ad affrontare l'attacco a sorpresa fallito.
+
+@ 23785
+< \tThey were not alone.\n\tTheir opponents seemed completely prepared for an attack, making @0 wonder if there were reinforcements nearby. In any event, judging by their posturing he guessed they were well-trained.
+> \tNon erano soli.\n\tGli avversari sembravano del tutto pronti a un attacco, tanto che @0 si chiese se ci fossero rinforzi nelle vicinanze. In ogni caso, a giudicare dal loro atteggiamento, immaginò che fossero ben addestrati.
+
+@ 24054
+< \tThe @1 chuffed its displeasure.\n\tCraning its olive scaled neck, it greeted the charging attackers with serpentine eyes. Though not the terror of its larger dragonly cousins, a single bulldrake was capable of slaying creatures twice its size. @4 was glad they had a momentary advantage.
+> \tIl @1 sbuffò contrariato.\n\tAllungando il collo dalle scaglie olivastre, accolse gli assalitori in carica con occhi da serpente. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio. @4 era contento di avere un vantaggio momentaneo.
+
+@ 24360
+< \tThe @1 sensed their approach.\n\tCraning its olive scaled neck, it greeted the charging attackers with serpentine eyes. Though not the terror of its larger dragonly cousins, a single bulldrake was capable of slaying creatures twice its size. @4 was sorry they had not caught it by surprise.
+> \tIl @1 avvertì il loro avvicinarsi.\n\tAllungando il collo dalle scaglie olivastre, accolse gli assalitori in carica con occhi da serpente. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio. @4 si rammaricò di non averlo colto di sorpresa.
+
+@ 24669
+< \tAn oily stench filled the air.\n\tA @1 stood puffing before them. Craning its olive scaled neck, it regarded @4 with serpentine eyes, then turned its penetrating stare on @0. Though not the terror of its larger dragonly cousins, a single bulldrake was capable of slaying creatures twice its size.
+> \tUn fetore oleoso riempì l'aria.\n\tUn @1 stava sbuffando davanti a loro. Allungando il collo dalle scaglie olivastre, guardò @4 con occhi da serpente, poi rivolse il suo sguardo penetrante su @0. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio.
+
+@ 25023
+< \tTheir presence was not expected.\n\tThankful the element of surprise was on their side, helping balance the lopsided contest, @0 moved into attack position.\n\t"We're going to have to kill them, or at least chase them off," @4 whispered. "We turn back now and they'll simply pounce on us as if we were mice."\n\t@0 laughed bitterly. "I think mice would have a better chance..."
+> \tLa loro presenza era inattesa.\n\tGrato di avere dalla loro l'elemento sorpresa, che aiutava a bilanciare quello scontro impari, @0 si mise in posizione d'attacco.\n\t"Dovremo ucciderli, o almeno metterli in fuga," sussurrò @4. "Se torniamo indietro adesso, ci salteranno addosso come se fossimo topi."\n\t@0 rise amaro. "Credo che i topi avrebbero più possibilità..."
+
+@ 25415
+< \tThe enemy had caught their scent.\n\tTheir advantage lost, @4 shouted, "We're going to have to fight, we turn around now and they'll simply pounce on us as if we were mice."\n\t@0 laughed bitterly. "I think mice would have a better chance..."
+> \tIl nemico aveva fiutato il loro odore.\n\tPerso il vantaggio, @4 gridò: "Dovremo combattere, se ci voltiamo adesso ci salteranno addosso come se fossimo topi."\n\t@0 rise amaro. "Credo che i topi avrebbero più possibilità..."
+
+@ 25674
+< \tThe enemy crept toward them.\n\t"We're going to have to fight," @4 said. "We turn around and they'll simply pounce on us as if we were mice."\n\t@0 laughed bitterly. "I think mice would have a better chance..."
+> \tIl nemico strisciava verso di loro.\n\t"Dovremo combattere," disse @4. "Se ci voltiamo, ci salteranno addosso come se fossimo topi."\n\t@0 rise amaro. "Credo che i topi avrebbero più possibilità..."
+
+@ 25940
+< \tThey hadn't been seen.\n\tCharging forward into the murky darkness @4 finally caught sight of the creature and gasped at the size of it.\n\tGlancing over his shoulder at @0, he sighed. "This is going to be harder than I thought..."
+> \tNon erano stati visti.\n\tLanciandosi in avanti nell'oscurità torbida, @4 scorse infine la creatura e rimase senza fiato per le sue dimensioni.\n\tGuardando @0 da sopra la spalla, sospirò. "Sarà più difficile di quanto pensassi..."
+
+@ 26178
+< \tThe ground shook.\n\tSomehow, the Brak Nurr had sensed their approach and was lumbering towards them. Startled, @4 braced himself, his wide eyes fixed on the titanic creature.\n\tGlancing over his shoulder he gulped. "This is going to be harder than I thought..."
+> \tLa terra tremò.\n\tIn qualche modo il Brak Nurr aveva avvertito il loro avvicinarsi e avanzava pesante verso di loro. Sorpreso, @4 si preparò, con gli occhi sgranati fissi sulla creatura titanica.\n\tGuardando da sopra la spalla, deglutì. "Sarà più difficile di quanto pensassi..."
+
+@ 26448
+< \tThe ground shook.\n\tStartled, @4 braced himself against the earthen wall of the mine, his wide eyes fixed on the titanic creature that lumbered towards them.\n\t"The Brak Nurr." Glancing over his shoulder at @0, @4 sighed. "This is going to be harder than I thought..."
+> \tLa terra tremò.\n\tSorpreso, @4 si appoggiò alla parete di terra della miniera, con gli occhi sgranati fissi sulla creatura titanica che avanzava pesante verso di loro.\n\t"Il Brak Nurr." Guardando @0 da sopra la spalla, @4 sospirò. "Sarà più difficile di quanto pensassi..."
+
+@ 26764
+< \tThe enemy was surprised.\n\t"These creatures resemble the serpent men," @5 hissed as they rushed forward. "When we had dealings with the Pantathians during the Great Rising, even Delekhan despised them. If these are any kin, I would have every last one of them dead."\n\t"You may get your wish," @3 replied. "Assuming they don't kill us first..."
+> \tIl nemico era sorpreso.\n\t"Queste creature somigliano agli uomini serpente," sibilò @5 mentre si lanciavano in avanti. "Quando avemmo a che fare con i Pantathiani durante la Grande Insurrezione, persino Delekhan li disprezzava. Se questi sono della stessa razza, li vorrei morti fino all'ultimo."\n\t"Potresti essere accontentato," rispose @3. "Sempre che non ci uccidano prima loro..."
+
+@ 27117
+< \tThe enemy was not surprised.\n\tUnsure how best to deal with the situation, @3 shot a glance at @5, but was startled by the look of malignant hate in the warrior's eyes.\n\t"These creatures resemble serpent men. Even Delekhan despised them. If these are any kin, I would have every last one of them dead."\n\t"You may get your wish," @3 replied. "Assuming they don't kill us first..."
+> \tIl nemico non era sorpreso.\n\tNon sapendo come affrontare al meglio la situazione, @3 lanciò un'occhiata a @5, ma rimase colpito dallo sguardo di odio maligno negli occhi del guerriero.\n\t"Queste creature somigliano agli uomini serpente. Persino Delekhan li disprezzava. Se questi sono della stessa razza, li vorrei morti fino all'ultimo."\n\t"Potresti essere accontentato," rispose @3. "Sempre che non ci uccidano prima loro..."
+
+@ 27506
+< \tThe enemy approached.\n\tUnsure how best to deal with the situation, @3 shot a glance at @5.\n\t"These creatures resemble the serpent men," @5 observed coldly. "When we had dealings with the Pantathians during the Great Rising, even Delekhan despised them. If these are any kin, I would have every last one of them dead."\n\t"You may get your wish," @3 replied. "Assuming they don't kill us first..."
+> \tIl nemico si avvicinò.\n\tNon sapendo come affrontare al meglio la situazione, @3 lanciò un'occhiata a @5.\n\t"Queste creature somigliano agli uomini serpente," osservò @5 gelido. "Quando avemmo a che fare con i Pantathiani durante la Grande Insurrezione, persino Delekhan li disprezzava. Se questi sono della stessa razza, li vorrei morti fino all'ultimo."\n\t"Potresti essere accontentato," rispose @3. "Sempre che non ci uccidano prima loro..."
+
+@ 27950
+< \tThe enemy was surprised.\n\t"Serpent men!" @4 shouted as they rushed forward. "I have a feeling this isn't going to be pleasant."
+> \tIl nemico era sorpreso.\n\t"Uomini serpente!" gridò @4 mentre si lanciavano in avanti. "Ho la sensazione che non sarà piacevole."
+
+@ 28088
+< \tThe enemy was not surprised.\n\tUnsure how best to deal with the situation, @4 shot a glance at @0, but was startled by the look of malignant hate in his eyes.\n\t"These creatures resemble serpent men. I would have every last one of them dead."\n\t"You may get your wish," @4 replied. "Assuming they don't kill us first..."
+> \tIl nemico non era sorpreso.\n\tNon sapendo come affrontare al meglio la situazione, @4 lanciò un'occhiata a @0, ma rimase colpito dallo sguardo di odio maligno nei suoi occhi.\n\t"Queste creature somigliano agli uomini serpente. Li vorrei morti fino all'ultimo."\n\t"Potresti essere accontentato," rispose @4. "Sempre che non ci uccidano prima loro..."
+
+@ 28416
+< \tThe enemy approached.\n\tUnsure how best to deal with the situation, @0 shot a glance at @4.\n\t"Serpent men," he observed coldly. "I would have all of them dead."\n\t"You may get your wish," @4 replied. "Assuming they don't kill us first..."
+> \tIl nemico si avvicinò.\n\tNon sapendo come affrontare al meglio la situazione, @0 lanciò un'occhiata a @4.\n\t"Uomini serpente," osservò gelido. "Li vorrei tutti morti."\n\t"Potresti essere accontentato," rispose @4. "Sempre che non ci uccidano prima loro..."
+
+@ 28702
+< \tTheir approach was undetected.\n\tCharging forward, @4 finally caught a good glimpse of his opponent and wished he hadn't. The strangeness took his breath away, and glancing over his shoulder at @0, he gasped, "We may be in trouble..."
+> \tIl loro avvicinarsi non fu notato.\n\tLanciandosi in avanti, @4 vide infine bene l'avversario e avrebbe preferito di no. La sua stranezza gli tolse il fiato, e guardando @0 da sopra la spalla, ansimò: "Potremmo essere nei guai..."
+
+@ 28946
+< \tA foul smell filled the air.\n\tSomehow, the creature had sensed their approach, and now it was turning to fight.\n\t@4 gasped at the strangeness of it, and glancing over his shoulder at @0, he shouted, "We may be in trouble..."
+> \tUn odore ripugnante riempì l'aria.\n\tIn qualche modo la creatura aveva avvertito il loro avvicinarsi, e ora si voltava per combattere.\n\t@4 rimase senza fiato per la sua stranezza, e guardando @0 da sopra la spalla, gridò: "Potremmo essere nei guai..."
+
+@ 29181
+< \tA foul smell filled the air.\n\tSomehow, the creature before them had sensed their presence, and now was turning to attack.\n\t@4 gasped at the strangeness of it, and glancing over his shoulder at @0, he shouted, "We may be in trouble..."
+> \tUn odore ripugnante riempì l'aria.\n\tIn qualche modo la creatura davanti a loro aveva avvertito la loro presenza, e ora si voltava per attaccare.\n\t@4 rimase senza fiato per la sua stranezza, e guardando @0 da sopra la spalla, gridò: "Potremmo essere nei guai..."
+
+@ 29465
+< \tPug snapped his fingers.\n\tShouting something in Tsurani to the startled spellweaver, he watched hard for a response from the magician and apparently saw what he had expected to see.\n\t"What did you say to him?" Owyn asked.\n\t"I offered peace," Pug said, nodding to the Great One, noting that the magician hadn't recovered from the surprise. "Apparently he isn't interested..."
+> \tPug schioccò le dita.\n\tGridando qualcosa in tsurani al tessitore di incantesimi sorpreso, osservò attento la reazione del mago e a quanto pare vide ciò che si aspettava.\n\t"Che cosa gli avete detto?" chiese Owyn.\n\t"Gli ho offerto la pace," disse Pug, facendo un cenno verso il Grande e notando che il mago non si era ripreso dalla sorpresa. "A quanto pare non gli interessa..."
+
+@ 29850
+< \tThe spellweaver foiled their ambush.\n\t"We were told to expect you, Milamber," the spellweaver said, raising his staff. "And we were instructed you were not to pass into the Lifestone Chamber."\n\t"You cannot win," Pug bluffed, not entirely certain he could match the Great One's power in his present state. \n\tFrom somewhere, the Tsurani magician found the resolve to continue. "We shall discover the truth of it..."
+> \tIl tessitore di incantesimi sventò la loro imboscata.\n\t"Ci avevano detto di aspettarti, Milamber," disse il tessitore di incantesimi, alzando il bastone. "E ci avevano ordinato di non lasciarti passare nella Sala della Pietra della Vita."\n\t"Non puoi vincere," bluffò Pug, non del tutto sicuro di poter eguagliare il potere del Grande nelle sue condizioni attuali. \n\tChissà da dove, il mago tsurani trovò la determinazione per continuare. "Scopriremo se è vero..."
+
+@ 30274
+< \tA spellweaver awaited them.\n\t"We were told to expect you Milamber," the spellweaver said, raising his staff. "And we were instructed you were not to pass into the Lifestone Chamber."\n\t"You cannot win," Pug bluffed, not entirely certain he could match the Great One's power in his present state. \n\tFrom somewhere, the Tsurani magician found the resolve to continue. "We shall discover the truth of it..."
+> \tUn tessitore di incantesimi li aspettava.\n\t"Ci avevano detto di aspettarti, Milamber," disse il tessitore di incantesimi, alzando il bastone. "E ci avevano ordinato di non lasciarti passare nella Sala della Pietra della Vita."\n\t"Non puoi vincere," bluffò Pug, non del tutto sicuro di poter eguagliare il potere del Grande nelle sue condizioni attuali. \n\tChissà da dove, il mago tsurani trovò la determinazione per continuare. "Scopriremo se è vero..."
+
+@ 30727
+< \tThe enemy shouted.\n\tCharging in, Owyn tried to estimate what the enemy might try to do and how best to react in each instance. Though they had gained an advantage the outcome of the battle was far from decided.
+> \tIl nemico gridò.\n\tCaricando, Owyn cercò di prevedere che cosa avrebbe potuto tentare il nemico e come reagire al meglio in ogni caso. Anche se avevano guadagnato un vantaggio, l'esito della battaglia era tutt'altro che deciso.
+
+@ 30958
+< \tThe enemy was waiting.\n\tRealizing they had lost their advantage, Owyn shifted his concentration to two places: his legs, making certain of his stance and balance; and his opponents, wondering how it was that they had not been surprised.\n\tWith firm resolve, he steeled himself for battle.
+> \tIl nemico li aspettava.\n\tCapendo di aver perso il vantaggio, Owyn concentrò l'attenzione su due cose: le gambe, assicurandosi di posizione ed equilibrio, e gli avversari, chiedendosi come mai non fossero stati sorpresi.\n\tCon ferma determinazione, si preparò alla battaglia.
+
+@ 31266
+< \tThe enemy stood before them.\n\tGrasping for his only means of defense, Owyn planted his feet firmly and waited while his stomach tied itself in knots. As many times as he had found himself in a fight, he never could shake the strange feeling he was about to die...
+> \tIl nemico stava davanti a loro.\n\tAfferrando l'unico mezzo di difesa che aveva, Owyn piantò saldamente i piedi e attese mentre lo stomaco gli si annodava. Per quante volte si fosse trovato in un combattimento, non riusciva mai a scrollarsi di dosso la strana sensazione di essere sul punto di morire...
+
+@ 31589
+< \tThe @1 shouted.\n\tCharging in, Owyn tried to estimate what she might try to do and how best to react to each possibility. Though he had gained an advantage by catching her off guard the outcome of this magical battle was far from decided.
+> \tLa @1 gridò.\n\tCaricando, Owyn cercò di prevedere che cosa avrebbe potuto tentare lei e come reagire al meglio a ogni possibilità. Anche se aveva guadagnato un vantaggio cogliendola alla sprovvista, l'esito di quella battaglia magica era tutt'altro che deciso.
+
+@ 31847
+< \tTheir charge had been expected.\n\tPoised as if awaiting guests for tea, she appraised them as if they were nothing more than pigs she wished to buy, then raised a hand over her head.\n\t"I don't approve of uninvited guests," she said coldly. "We shall have to teach you some manners..."
+> \tLa loro carica era prevista.\n\tComposta come se aspettasse ospiti per il tè, lei li valutò come se fossero solo maiali che voleva comprare, poi alzò una mano sopra la testa.\n\t"Non gradisco gli ospiti non invitati," disse gelida. "Dovremo insegnarvi un po' di buone maniere..."
+
+@ 32151
+< \tA witch stood before them.\n\tGrasping for his only means of defense, Owyn planted his feet firmly and waited while his stomach tied itself in knots. He prayed that her magic would be no match for his own, but even this thought didn't comfort him as he gripped his staff and prepared for battle.
+> \tDavanti a loro c'era una strega.\n\tAfferrando l'unico mezzo di difesa che aveva, Owyn piantò saldamente i piedi e attese mentre lo stomaco gli si annodava. Pregò che la magia di lei non fosse all'altezza della sua, ma nemmeno questo pensiero lo confortò mentre stringeva il bastone e si preparava alla battaglia.
+
+@ 32504
+< \tThe @1 chuffed its displeasure.\n\tCraning its olive scaled neck, it greeted them with serpentine eyes. Though not the terror of its larger dragonly cousins, a single bulldrake was capable of slaying creatures twice its size. Owyn was glad they had a momentary advantage.
+> \tIl @1 sbuffò contrariato.\n\tAllungando il collo dalle scaglie olivastre, li accolse con occhi da serpente. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio. Owyn era contento di avere un vantaggio momentaneo.
+
+@ 32794
+< \tThe @1 sensed his approach.\n\tCraning its olive scaled neck, it greeted them with serpentine eyes. Though not the terror of its larger dragonly cousins, a single bulldrake was capable of slaying creatures twice its size. Owyn was sorry they had not caught it by surprise.
+> \tIl @1 avvertì il suo avvicinarsi.\n\tAllungando il collo dalle scaglie olivastre, li accolse con occhi da serpente. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio. Owyn si rammaricò di non averlo colto di sorpresa.
+
+@ 33085
+< \tAn oily stench filled the air.\n\tA @1 stood puffing before him. Craning its olive scaled neck, it turned its penetrating stare on them. Though not the terror of its larger dragonly cousins, a single bulldrake was capable of slaying creatures twice its size.
+> \tUn fetore oleoso riempì l'aria.\n\tUn @1 stava sbuffando davanti a lui. Allungando il collo dalle scaglie olivastre, rivolse su di loro il suo sguardo penetrante. Anche se non era terribile come i suoi più grandi cugini draghi, un solo dragotoro era capace di uccidere creature grandi il doppio.
+
+@ 33401
+< \tThe @1s shouted.\n\tCharging in, @4 tried to estimate what their opponents might try to do and how best to react in each instance. Though they had gained an advantage by catching their enemy off guard the outcome of the battle was far from decided.
+> \tGli avversari (@1) gridarono.\n\tCaricando, @4 cercò di prevedere che cosa avrebbero potuto tentare gli avversari e come reagire al meglio in ogni caso. Anche se avevano guadagnato un vantaggio cogliendo il nemico alla sprovvista, l'esito della battaglia era tutt'altro che deciso.
+
+@ 33668
+< \tThe @1s were waiting.\n\tRealizing he had lost his advantage, @4 shifted his concentration to two places: his legs, making certain of his stance and balance; and his opponents, wondering how it was they had not been surprised.\n\tImmediately, all such thoughts were pushed aside as the @1s drew their weapons and assumed defensive positions.
+> \tGli avversari (@1) li aspettavano.\n\tCapendo di aver perso il vantaggio, @4 concentrò l'attenzione su due cose: le gambe, assicurandosi di posizione ed equilibrio, e gli avversari, chiedendosi come mai non fossero stati sorpresi.\n\tSubito ogni pensiero fu spazzato via mentre i nemici sguainavano le armi e assumevano posizioni difensive.
+
+@ 34026
+< \tThey had been recognized.\n\tCursing that they had come so close to slipping past the guard, Gorath warned Owyn to prepare for the worst. "I've been recognized," he shouted. "They'll have orders to kill us both!"
+> \tLi avevano riconosciuti.\n\tMaledicendo di essere arrivati così vicini a sgusciare oltre la guardia, Gorath avvertì Owyn di prepararsi al peggio. "Mi hanno riconosciuto," gridò. "Avranno l'ordine di ucciderci tutti e due!"
+
+@ 34296
+< \tThe guards were in disarray.\n\tUnprepared for the ambush, they searched frantically for their weapons, keeping an eye on the attackers charging towards them while simultaneously forming up to prevent entry into the house.\n\t"Tell the Prelate to stay {f1}down inside," one of them shouted to an unknown companion. "They look like they mean to kill!"
+> \tLe guardie erano allo sbando.\n\tImpreparate all'imboscata, cercarono freneticamente le armi, tenendo d'occhio gli assalitori che caricavano verso di loro e allo stesso tempo schierandosi per impedire l'accesso alla casa.\n\t"Di' al Prelato di restare {f1}giù dentro," gridò una di loro a un compagno invisibile. "Sembra che vogliano uccidere!"
+
+@ 34650
+< \t@0 stumbled.\n\tAs @4 shot a disapproving glance at him, the guards drew their weapons and prepared to meet the foiled surprise attack.
+> \t@0 inciampò.\n\tMentre @4 gli lanciava un'occhiata di disapprovazione, le guardie sguainarono le armi e si prepararono ad affrontare l'attacco a sorpresa fallito.
+
+@ 34794
+< \tThe guards advanced.\n\tResponding to an unheard call, they brandished their weapons, keeping an eye on @4 while simultaneously forming up to prevent entry into the house.\n\t"Tell the Prelate to stay {f1}down inside," one of them shouted to an unknown companion. "We may have an ambush on our hands!"
+> \tLe guardie avanzarono.\n\tRispondendo a un richiamo inudibile, brandirono le armi, tenendo d'occhio @4 e allo stesso tempo schierandosi per impedire l'accesso alla casa.\n\t"Di' al Prelato di restare {f1}giù dentro," gridò una di loro a un compagno invisibile. "Potremmo avere un'imboscata tra le mani!"
+
+@ 35099
+< \t@3 struggled to make sense of it all.\n\tTrying to swallow the lump that suddenly seemed to be caught in his throat, and heart pounding furiously, he forced himself to take a breath, forced himself to remain calm. As the enemy advanced, he fought to control the pain that was warming his stomach and numbing his limbs. But with the reactions of an experienced soldier, he pushed his fears aside and prepared for combat.
+> \t@3 faticava a capire che cosa stesse succedendo.\n\tCercando di mandare giù il groppo che d'un tratto sembrava bloccato in gola, con il cuore che batteva furioso, si costrinse a respirare, si costrinse a restare calmo. Mentre il nemico avanzava, lottava per dominare il dolore che gli scaldava lo stomaco e gli intorpidiva le membra. Ma con i riflessi di un soldato esperto scacciò le paure e si preparò al combattimento.
+
+@ 35527
+< \tA pebble tumbled down the cliff face.\n\tPuzzled by the seemingly random event, @0 glanced upwards, then back down at the ground. On closer examination, he realized the pebble was in fact a very dull brass button!\n\tBefore he could cry out, ambushers fell from above...
+> \tUn sassolino rotolò giù dalla parete della rupe.\n\tPerplesso da quel fatto apparentemente casuale, @0 guardò in alto, poi di nuovo a terra. Guardando meglio, si accorse che il sassolino era in realtà un bottone d'ottone molto opaco!\n\tPrima che potesse gridare, gli assalitori piombarono dall'alto...
+
+@ 35804
+< \tThey were being watched.\n\tUnsure where their observers were located, @4 wheeled about just as a figure emerged from behind the trees!
+> \tQualcuno li osservava.\n\tNon sapendo dove fossero gli osservatori, @4 si girò di scatto proprio mentre una figura sbucava da dietro gli alberi!
+
+@ 35948
+< \tThe water near the shore lapped peacefully.\n\tAs a faint breeze sprung up, ripples fanned out across the surface, casting dancing glimmers of light into the depths to illuminate frogs, fish and... something large. {f1}Too {f1}large{f0}.\n\tStumbling back from the water's edge, @0 shouted as the water exploded with motion. "We're ambushed!"
+> \tL'acqua vicino alla riva lambiva placida.\n\tMentre si alzava una brezza leggera, le increspature si allargavano sulla superficie, gettando nelle profondità bagliori danzanti di luce che illuminavano rane, pesci e... qualcosa di grosso. {f1}Troppo {f1}grosso{f0}.\n\tIndietreggiando barcollante dalla riva, @0 gridò mentre l'acqua esplodeva in un turbinio. "Un'imboscata!"
+
+@ 36288
+< \t@4 gasped.\n\tHe fought back the terror rising within him as an icy wave passed through his body, hitting him in the chest with a sledgehammer blow that forced the air from his lungs. As he fought to catch his breath he suddenly found himself under attack!
+> \t@4 rimase senza fiato.\n\tRicacciò indietro il terrore che gli saliva dentro mentre un'ondata gelida gli attraversava il corpo, colpendolo al petto come una mazzata che gli tolse l'aria dai polmoni. Mentre lottava per riprendere fiato, si ritrovò d'un tratto sotto attacco!
+
+@ 36563
+< \tIt was quiet.\n\tIn fact it was {f1}too quiet, a notion that, once conceived, caused an icy chill to sweep the length of @4's body. He was about to call out a warning, but before any words could escape his lips a large @1 charged them.\n\t"We're being attacked!" he screamed.
+> \tC'era silenzio.\n\tAnzi, c'era {f1}troppo silenzio, un pensiero che, una volta concepito, fece correre un brivido gelido per tutto il corpo di @4. Stava per gridare un avvertimento, ma prima che le parole gli uscissero dalle labbra un grosso @1 li caricò.\n\t"Ci attaccano!" urlò.
+
+@ 36852
+< \tHe didn't see it coming.\n\t@4 growled in anger and frustration as a @1 charged into their ranks.\n\t"We're ambushed!" he shouted.
+> \tNon lo vide arrivare.\n\t@4 ringhiò di rabbia e frustrazione mentre un @1 si lanciava contro le loro file.\n\t"Un'imboscata!" gridò.
+
+@ 36999
+< \t@4 never had a chance to knock.\n\tWithout warning a @1 charged at them from the other side of the small house, prepared to kill or be killed.\n\t"Look out!" screamed @4, readying himself for combat. "Ambush!"
+> \t@4 non fece in tempo a bussare.\n\tSenza preavviso un @1 li caricò dall'altro lato della casetta, pronto a uccidere o a essere ucciso.\n\t"Attenti!" urlò @4, preparandosi al combattimento. "Un'imboscata!"
+
+@ 37225
+< \tIt sounded like distant war drums.\n\t@4 stopped and cocked one ear, a puzzled expression on his face. He was about to comment on the strange sound when a cool wind suddenly kicked up swirls of dust around him.\n\tLooking up he was terrified to see the sound was not caused by the beating of drums, it was the beating of a very large pair of wings!  The creature landed, prepared for combat...
+> \tSembravano lontani tamburi di guerra.\n\t@4 si fermò e tese un orecchio, con un'espressione perplessa. Stava per commentare lo strano suono quando un vento fresco sollevò d'un tratto mulinelli di polvere intorno a lui.\n\tAlzando lo sguardo, vide terrorizzato che il suono non era causato dal battere dei tamburi, ma dal battito di un paio d'ali molto grandi! La creatura atterrò, pronta al combattimento...
+
+@ 37635
+< \tSomething slithered.\n\tIt was a strange sound, a sound that @4 wasn't much accustomed to, but he had definitely heard it. He turned his head in an attempt to pinpoint the sound but had no luck.\n\tTurning to leave he suddenly found himself facing off against a @1. "Ambush!" he cried.
+> \tQualcosa strisciava.\n\tEra un suono strano, un suono a cui @4 non era molto abituato, ma l'aveva sentito di sicuro. Girò la testa cercando di individuarne la provenienza, ma senza fortuna.\n\tVoltandosi per andarsene, si ritrovò d'un tratto faccia a faccia con un @1. "Un'imboscata!" gridò.
+
+@ 37937
+< \tSomething inside the dwelling slithered.\n\t"I didn't much care for the sound of {f1}that{f0}," said @4. "Perhaps we should --" His sentence hung in the air, unfinished, as the door slammed open. He suddenly found himself facing off against a snake-like creature that seemed very intent on making sure that it would never again be bothered by them.
+> \tQualcosa strisciava dentro l'abitazione.\n\t"{f1}Questo{f0} non mi è piaciuto per niente," disse @4. "Forse dovremmo --" La frase restò sospesa nell'aria, incompiuta, mentre la porta si spalancava di colpo. Si ritrovò d'un tratto faccia a faccia con una creatura simile a un serpente che sembrava decisissima a fare in modo di non essere mai più disturbata da loro.
+
+@ 38288
+< \tSmoke seeped from the earth.\n\tBacking away from the defiled grave, @0 watched in horror as the smoke began to whorl into a sparking maelstrom...
+> \tDalla terra filtrava del fumo.\n\tIndietreggiando dalla tomba profanata, @0 guardò con orrore il fumo che cominciava a vorticare in un turbine di scintille...
+
+@ 38482
+< \tThere was trouble ahead.\n\tUnable to pinpoint the source of his anxiety immediately, @4 motioned for a halt. "Be wary. We may have wandered into a trap."
+> \tC'erano guai più avanti.\n\tNon riuscendo subito a individuare la fonte della sua ansia, @4 fece segno di fermarsi. "Attenti. Potremmo essere finiti in una trappola."
+
+@ 38645
+< \t@4 noticed a circle of holes.\n\tInstinct taking over where common sense had failed him, he shouted for stillness. "Don't move. In our daydreaming, we allowed ourselves to wander straight into a trap."
+> \t@4 notò un cerchio di buchi.\n\tCon l'istinto che subentrava dove il buon senso lo aveva tradito, gridò a tutti di restare immobili. "Non muovetevi. Mentre sognavamo a occhi aperti, siamo finiti dritti in una trappola."
+
+@ 38855
+< \tPreoccupation had dulled his senses.\n\tAware, as if someone had thrown water over him during pleasant dream, @4 grabbed @0's shoulder. "Don't move. There is something very not right about the ground before us."
+> \tLe preoccupazioni gli avevano ottuso i sensi.\n\tAllarmato, come se qualcuno gli avesse gettato dell'acqua addosso durante un bel sogno, @4 afferrò la spalla di @0. "Non muoverti. Il terreno davanti a noi ha qualcosa che non va per niente."
+
+@ 39075
+< \tThey sighed in collective relief.\n\t"We're through it, I think," @4 said. "But be on your guard. There may be other traps."
+> \tTirarono tutti un sospiro di sollievo.\n\t"Credo che ce l'abbiamo fatta," disse @4. "Ma state in guardia. Potrebbero esserci altre trappole."
+
+@ 39208
+< \tBlood welled through @4's lips.\n\t"Bested," he spit, clawing the ground uselessly as his life drained away. "Beaten by a bunch...of stupid...things. So stupid...so...damn... stupid...".\n\tIt would be days before their bodies were found.
+> \tIl sangue sgorgò dalle labbra di @4.\n\t"Sconfitto," sputò, artigliando inutilmente il terreno mentre la vita lo abbandonava. "Battuto da un branco...di stupide...cose. Così stupido...così...dannatamente... stupido...".\n\tSarebbero passati giorni prima che qualcuno trovasse i loro corpi.
+
+@ 39463
+< \tThe battle was won.\n\t"I don't know about you, but there was a point there when I wasn't certain which way this was going to go," @4 said to @5, wiping perspiration from his brow. "Let's get moving."
+> \tLa battaglia era vinta.\n\t"Non so voi, ma a un certo punto non ero sicuro di come sarebbe andata a finire," disse @4 a @5, asciugandosi il sudore dalla fronte. "Rimettiamoci in cammino."
+
+@ 39721
+< \tThe battle was won.\n\t"Search the bodies. They may have valuable supplies," @4 suggested, then amended, "and make it quick. If there are more of them waiting out there, let's not be here when they return."
+> \tLa battaglia era vinta.\n\t"Perquisite i corpi. Potrebbero avere provviste preziose," suggerì @4, poi si corresse: "e fate in fretta. Se là fuori ce ne sono altri che aspettano, non facciamoci trovare qui quando tornano."
+
+@ 39936
+< \tHe was {f1}alive{f0}.\n\tUnsure whether it was skill or luck that had won them the fight, @4 set aside his weapon, though he allowed his dead opponent a wide berth while he checked on @5's welfare. He needed no further excitement for the day.
+> \tEra {f1}vivo{f0}.\n\tNon sapendo se fosse stata l'abilità o la fortuna a fargli vincere lo scontro, @4 mise da parte l'arma, pur tenendosi ben lontano dall'avversario morto mentre controllava come stava @5. Per quel giorno non gli servivano altre emozioni.
+
+@ 40181
+< \t@4 blinked.\n\tFor a long moment he stared at his dead opponent, pulse pounding in his veins as he waited for yet another to come on, teeth bared or blade flashing, but instinctively he knew they had won this fight. They were safe for the moment.
+> \t@4 sbatté le palpebre.\n\tPer un lungo momento fissò l'avversario morto, con il polso che gli martellava nelle vene mentre aspettava che ne arrivasse un altro, a denti scoperti o con la lama che balenava, ma d'istinto sapeva che avevano vinto quello scontro. Per il momento erano al sicuro.
+
+@ 40436
+< \tThe battle was won.\n\t"Search the bodies. They may have valuable supplies," @4 suggested, then amended, "and make it quick. If there are more of them waiting out there, let's not be here when they return."
+> 
+
+@ 40651
+< \tThe creatures had {f1}vanished{f0}.\n\tFearful the creatures might appear from behind, @1 spun, but found the menacing apparitions had indeed disappeared back to wherever they had come from.\n\t"They're gone," he said, his voice still raw from exertion. "Let's get moving again."
+> \tLe creature erano {f1}svanite{f0}.\n\tTemendo che le creature potessero comparire alle sue spalle, @1 si girò di scatto, ma scoprì che le minacciose apparizioni erano davvero tornate da dove erano venute.\n\t"Se ne sono andate," disse, con la voce ancora roca per lo sforzo. "Rimettiamoci in cammino."
+
+@ 40941
+< \tThe battle was won.\n\t"Search the body for supplies," @4 suggested, then amended, "but make it quick. If there are more waiting out there, let's not be here when they return."
+> \tLa battaglia era vinta.\n\t"Perquisite il corpo in cerca di provviste," suggerì @4, poi si corresse: "ma fate in fretta. Se là fuori ce ne sono altri che aspettano, non facciamoci trovare qui quando tornano."
+
+@ 41126
+< \t@4 blinked.\n\tDespite the fact the creature had disappeared he was wary to drop his guard, but a quick survey of the area revealed that it was nowhere in sight. "I think it's gone," he said. "Let's get moving again."
+> \t@4 sbatté le palpebre.\n\tAnche se la creatura era scomparsa, esitava ad abbassare la guardia, ma una rapida occhiata alla zona rivelò che non era da nessuna parte. "Credo che se ne sia andata," disse. "Rimettiamoci in cammino."
+
+@ 41352
+< \tThe enemy had fled.\n\t"I don't like the way this feels," @4 said. "It's possible there are more lying in wait for us. Let's make sure we aren't here should they decide to come for us."
+> \tIl nemico era fuggito.\n\t"Non mi piace questa sensazione," disse @4. "È possibile che ce ne siano altri in agguato. Facciamo in modo di non essere qui, se decidessero di venirci a prendere."
+
+@ 41546
+< \tA gasp escaped @'s lips as he levered himself into an upright position and looked over his wounds.\n\t"I think I'll amend the plan," @ said. "My wounds are mortal. You go on without me..."\n\t"No one gets left behind," @1 shot back angrily. "No one! Get your things and we move. We'll find a healer for you along the way who can help."
+> \tUn gemito sfuggì dalle labbra di @ mentre si tirava su a sedere e si esaminava le ferite.\n\t"Credo che cambierò piano," disse @. "Le mie ferite sono mortali. Andate avanti senza di me..."\n\t"Nessuno resta indietro," ribatté @1 arrabbiato. "Nessuno! Prendi le tue cose e ci muoviamo. Lungo la strada troveremo un guaritore che possa aiutarti."
+
+@ 41898
+< \t@ gasped.\n\tPain sapping his strength, he was unable to rise from the ground, but dimly he perceived his attacker moving closer, perhaps to finish him off, perhaps for some other less savory purpose.\n\t"Bastard..," @4 whispered, his vision beginning to dim. "Lims-Kragma...curse...{f1}you{f0}..."\n\tDeath came swiftly...
+> \t@ rimase senza fiato.\n\tCon il dolore che gli toglieva le forze, non riuscì ad alzarsi da terra, ma intravide confusamente il suo aggressore avvicinarsi, forse per finirlo, forse per qualche altro scopo meno nobile.\n\t"Bastardo...," sussurrò @4, con la vista che cominciava a offuscarsi. "Lims-Kragma...ti...{f1}maledica{f0}..."\n\tLa morte arrivò in fretta...
+
+@ 42230
+< \tThey ran.\n\t@3 cursed the tendency his feet had to find bumps and sinkholes, but he stumbled on, terrified at the notion he would never find safety, never have another moment in his life when someone didn't wish to carve him up alive. It was a numbing thought, but he moved on until he reached his companions and safety.
+> \tFuggirono.\n\t@3 maledisse la tendenza dei suoi piedi a trovare ogni gobba e ogni buca, ma continuò a correre inciampando, terrorizzato all'idea di non trovare mai la salvezza, di non avere mai più un momento della sua vita in cui qualcuno non volesse farlo a pezzi vivo. Era un pensiero paralizzante, ma andò avanti finché non raggiunse i compagni e la salvezza.
+
+@ 42560
+< \tIt felt shameful.\n\tFor a moment he had entertained the thought of running, of turning about and never placing his life in harm's way again for people or things he cared about. He wished only to be away from the horrid spectacle, but the motionless form of his companion lay bleeding on the ground. He could not abandon his friend to certain death.
+> \tProvò vergogna.\n\tPer un momento aveva accarezzato l'idea di fuggire, di voltarsi e non mettere mai più a rischio la vita per persone o cose a cui teneva. Desiderava solo allontanarsi da quello spettacolo orribile, ma il corpo immobile del compagno giaceva sanguinante a terra. Non poteva abbandonare l'amico a morte certa.
+
+@ 42918
+< \tThey were trapped.\n\tWith the sound of his heart pounding in his ears, @4 forced himself to pause... forced himself to think clearly for a moment; an action that lasted mere seconds but felt like lifetimes. Taking stock of their situation he quickly realized escape would be futile.\n\tRetreat, for the moment at least, was out of the question.
+> \tErano in trappola.\n\tCon il battito del cuore che gli rimbombava nelle orecchie, @4 si costrinse a fermarsi... si costrinse a pensare con lucidità per un momento; un gesto che durò pochi secondi ma sembrò una vita intera. Valutando la situazione, capì subito che la fuga sarebbe stata inutile.\n\tLa ritirata, almeno per il momento, era fuori discussione.
+
+@ 43280
+< \tRetreat was out of the question.\n\tIt would be all too easy for others to be lying in wait on their flank. Caught between the two ranks, they would be harried from both sides until their defenses collapsed.\n\t"Forward {f1}through them is the only way," @4 said decisively. "Even if there isn't another group waiting, there may be something they're trying to keep us from reaching."
+> \tLa ritirata era fuori discussione.\n\tSarebbe stato fin troppo facile che altri fossero in agguato sul fianco. Presi tra due file, sarebbero stati incalzati da entrambi i lati finché le loro difese non fossero crollate.\n\t"L'unico modo è {f1}passarci attraverso," disse @4 deciso. "Anche se non c'è un altro gruppo che aspetta, forse stanno cercando di impedirci di raggiungere qualcosa."
+
+@ 43667
+< \t@ studied his opponent.\n\tWhile it was possible he could be grossly misjudging some of the @1's abilities, he was absolutely convinced about certain facts:\n\t \n\t \n\t 
+> \t@ studiò l'avversario.\n\tAnche se era possibile che stesse sbagliando di grosso nel giudicare alcune capacità del @1, era assolutamente convinto di certi fatti:\n\t \n\t \n\t
+
+@ 43880
+< \t@0 stopped and stared off into the distance. After several seconds of contemplation he turned and began to speak...
+> \t@0 si fermò e fissò lo sguardo in lontananza. Dopo alcuni secondi di riflessione si voltò e cominciò a parlare...
+
+@ 44026
+< \tLook at that tree over there. The lower limbs have all been hacked off. That either means we're near someones property line or someone was ensuring they had an unobstructed view of the area. If we continue in this direction we should proceed with great caution.
+> \tGuardate quell'albero laggiù. I rami bassi sono stati tutti tagliati. Vuol dire che siamo vicini al confine di una proprietà, oppure che qualcuno voleva assicurarsi una vista libera sulla zona. Se continuiamo in questa direzione dovremmo procedere con grande cautela.
+
+@ 44298
+< \t@0 stopped and stared off into the distance. After several seconds of contemplation he turned and began to speak...
+> 
+
+@ 44444
+< \tDoesn't that formation of rocks seem just a little too natural for you? It also seems conveniently close to the route we're taking. If someone wished to ambush us, that would be an ideal spot from which to launch an attack. If we continue in this direction we may find ourselves caught in a tussle.
+> \tQuella formazione di rocce non vi sembra un po' troppo naturale? E sembra anche comodamente vicina alla strada che stiamo facendo. Se qualcuno volesse tenderci un'imboscata, sarebbe il punto ideale da cui lanciare un attacco. Se continuiamo in questa direzione potremmo ritrovarci in una zuffa.
+
+@ 44753
+< \t@0 stopped and stared off into the distance. After several seconds of contemplation he turned and began to speak...
+> \t@0 si fermò e fissò lo sguardo in lontananza. Dopo alcuni secondi di riflessione si voltò e cominciò a parlare...
+
+@ 44899
+< \tEither the rockclaws around here are getting significantly larger, or someone just dove beneath the waves. For safety's sake, we should stay clear of the water's edge. And I suggest, should we decide to proceed, that we do so with great caution.
+> \tO le chele di roccia da queste parti stanno diventando molto più grosse, o qualcuno si è appena tuffato sotto le onde. Per sicurezza dovremmo stare lontani dalla riva. E se decidiamo di proseguire, propongo di farlo con grande cautela.
+
+@ 45155
+< \t@0 stopped and bent down to examine something on the ground. After several seconds he stood and began to speak...
+> \t@0 si fermò e si chinò a esaminare qualcosa per terra. Dopo alcuni secondi si alzò e cominciò a parlare...
+
+@ 45299
+< \tThere are wagon tracks on the ground here, but something's not right. They look fairly old, but the marks are too thin. Ordinary wagon wheels are about, say six inches. These couldn't be wider than three. There could be an ambush ahead. If we proceed in the direction we are currently heading we should do so with great caution.
+> \tQui per terra ci sono tracce di carro, ma c'è qualcosa che non va. Sembrano piuttosto vecchie, ma i solchi sono troppo sottili. Le ruote dei carri normali sono larghe circa, diciamo, sei pollici. Queste non possono essere più larghe di tre. Più avanti potrebbe esserci un'imboscata. Se proseguiamo nella direzione in cui stiamo andando dovremmo farlo con grande cautela.
+
+@ 45638
+< \tThe house was dark.\n\t"I don't like the looks of this," @0 said, assessing the situation. "My gut tells me that as soon as we knock on that door someone or something is going to be all over us like stink on a troll."
+> \tLa casa era buia.\n\t"Non mi piace per niente," disse @0, valutando la situazione. "L'istinto mi dice che appena bussiamo a quella porta qualcuno o qualcosa ci salterà addosso come la puzza su un troll."
+
+@ 45874
+< \t@0 stopped and stared off into the distance. After several seconds of contemplation he turned and began to speak...
+> 
+
+@ 46020
+< \tThere's a patch of very unnatural looking color in those bushes over there. My guess is there's an ambush ready for us ahead. We should either turn back or else proceed with great caution.
+> \tIn quei cespugli laggiù c'è una macchia di colore molto innaturale. Secondo me più avanti ci aspetta un'imboscata. Dovremmo tornare indietro oppure procedere con grande cautela.
+
+@ 46219
+< \t@0 stopped and stared off into the distance. After several seconds of contemplation he turned and began to speak.
+> \t@0 si fermò e fissò lo sguardo in lontananza. Dopo alcuni secondi di riflessione si voltò e cominciò a parlare.
+
+@ 46363
+< \tThe hair on the back of my neck is telling me that something is out there. Something {f1}evil{f0}. If we don't turn back now I would suggest that we at least proceed with great caution.
+> \tI peli sulla nuca mi dicono che là fuori c'è qualcosa. Qualcosa di {f1}malvagio{f0}. Se non torniamo indietro adesso, suggerirei almeno di procedere con grande cautela.
+
+@ 46553
+< \tThe house was dark.\n\t"I don't like the looks of this," @0 said, assessing the situation. "My gut tells me that as soon as we knock on that door someone or something is going to be all over us like stink on a troll."
+> 
+
+@ 46789
+< \t@0 stopped and stared off into the distance. After several seconds of contemplation he turned and began to speak...
+> 
+
+@ 46935
+< \tMother of Ishap! Unless my nose deceives me we may be having some company. I just caught the scent of a wyvern. If we turn back now we may be able to avoid a fight.
+> \tMadre di Ishap! Se il naso non m'inganna, potremmo avere compagnia. Ho appena sentito l'odore di una viverna. Se torniamo indietro adesso, forse potremo evitare uno scontro.
+
+@ 47110
+< \t@0 stopped and stared off into the distance. After several seconds of contemplation he turned and began to speak...
+> 
+
+@ 47256
+< \tThough my hearing is not as keen as it was during my youth, I am now better able to interpret the sounds I hear. If we proceed in the direction we are currently heading I suggest we do so with great caution, for I fear we are not alone.
+> \tAnche se il mio udito non è più fine come in gioventù, ora so interpretare meglio i suoni che sento. Se proseguiamo nella direzione in cui stiamo andando, suggerisco di farlo con grande cautela, perché temo che non siamo soli.
+
+@ 47503
+< \t@0 approached the strange dwelling.\n\tHead tilted slightly to one side he stared intently at the ground, listening, his eyes darting back and forth like fish in a bowl.\n\tAt last he raised his head, "I cannot be certain, but I have a strong feeling we will be very unwelcome visitors here."
+> \t@0 si avvicinò alla strana abitazione.\n\tCon la testa leggermente inclinata da un lato fissava intensamente il terreno, in ascolto, con gli occhi che guizzavano avanti e indietro come pesci in una boccia.\n\tInfine alzò la testa: "Non posso esserne certo, ma ho la netta sensazione che qui saremo visitatori molto sgraditi."
+
+@ 47812
+< \tThe shovel gleamed.\n\tThey were about to begin digging when @0 held up his hand. He bent down near the base of the tombstone and retrieved a small red ball, which he rolled between his forefinger and thumb.\n\t"Wax," he said after a few seconds. "Someone has been burning candles over this grave...perhaps wanting to drive away an evil spirit. If we continue to dig here, I suggest we be prepared for the consequences."
+> \tLa pala luccicava.\n\tStavano per cominciare a scavare quando @0 alzò la mano. Si chinò vicino alla base della lapide e raccolse una pallina rossa, che fece rotolare tra pollice e indice.\n\t"Cera," disse dopo qualche secondo. "Qualcuno ha bruciato candele su questa tomba...forse per scacciare uno spirito maligno. Se continuiamo a scavare qui, suggerisco di essere pronti alle conseguenze."
+
+@ 48249
+< \tA bird shot into the sky.\n\tSearching the landscape for the source of the animal's discomfort, @0 whispered...
+> \tUn uccello schizzò in cielo.\n\tScrutando il paesaggio in cerca di ciò che aveva spaventato l'animale, @0 sussurrò...
+
+@ 48409
+< \tI think we might do well to pay attention to that little creature. Whatever startled it may be close at hand. If we continue in the direction we are currently headed I suggest we do so with great caution.
+> \tCredo che faremmo bene a dare retta a quella bestiola. Qualunque cosa l'abbia spaventata potrebbe essere vicina. Se continuiamo nella direzione in cui stiamo andando, suggerisco di farlo con grande cautela.
+
+@ 48624
+< \tOnce, its metallic surface had probably reflected the light as if by a mirror but now the lock was merely a tarnished and rusty barrier, keeping them out.
+> \tUn tempo la sua superficie metallica aveva probabilmente riflesso la luce come uno specchio, ma ora la serratura era solo una barriera opaca e arrugginita che li teneva fuori.
+
+@ 48848
+< \t@0 tried the door.\n\t"It's locked tight," he said. "Think we should take a shot at opening it up?"
+> \t@0 provò la porta.\n\t"È chiusa bene," disse. "Pensate che dovremmo provare ad aprirla?"
+
+@ 48976
+< \t@0 tried the door.\n\t"The building appears to have been abandoned. They locked up after themselves," he said. "Think we should take a shot at opening it up?"
+> \t@0 provò la porta.\n\t"L'edificio sembra abbandonato. Hanno chiuso a chiave dietro di sé," disse. "Pensate che dovremmo provare ad aprirla?"
+
+@ 49163
+< \tThe ladder disappeared into a small dark hole in the ceiling. Climbing several rungs @0 turned to the others and called down, "There's a locked grate up here. Shall we try to open it?"
+> \tLa scala spariva in un piccolo buco buio nel soffitto. Salendo qualche piolo, @0 si voltò verso gli altri e gridò giù: "Quassù c'è una grata chiusa a chiave. Proviamo ad aprirla?"
+
+@ 49407
+< \t@3 stared at the chest.\n\tWith great concentration he closed his eyes and pictured the chest in his mind, studied the wooden grain and metallic bands until the image seemed to come closer and closer, until he was not only seeing the chest he was seeing {f1}inside the chest.\n\t"I believe it is safe," he said at last. "Shall we attempt to open it?"
+> \t@3 fissò il forziere.\n\tCon grande concentrazione chiuse gli occhi e si figurò il forziere nella mente, ne studiò le venature del legno e le fasce di metallo finché l'immagine non sembrò avvicinarsi sempre più, finché non vide non solo il forziere ma {f1}l'interno del forziere.\n\t"Credo che sia sicuro," disse infine. "Proviamo ad aprirlo?"
+
+@ 49781
+< \tThe box's lid refused to budge.\n\t"It appears to be locked," @0 said. "Shall we try to open it?"
+> \tIl coperchio della cassetta non si muoveva.\n\t"Sembra chiusa a chiave," disse @0. "Proviamo ad aprirla?"
+
+@ 49976
+< \tA debate ensued.\n\tFor several minutes @ insisted he knew more about locks and should therefore make the attempt to open the chest. "We're wasting time. I need keys or picklocks. Give me any that you have."\n\t@1 blinked. "I thought you already had something to work with."\n\t"Oh, {f1}that was useful," @ observed with a chuckle. "We'll still have to find a key or a set of picklocks before we can get this open."
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di aprire il forziere. "Stiamo perdendo tempo. Mi servono chiavi o grimaldelli. Datemi tutti quelli che avete."\n\t@1 sbatté le palpebre. "Pensavo che avessi già qualcosa con cui lavorare."\n\t"Oh, {f1}questo sì che è stato utile," osservò @ ridacchiando. "Dovremo comunque trovare una chiave o un set di grimaldelli prima di poterlo aprire."
+
+@ 50393
+< \tA debate ensued.\n\tFor several minutes @ insisted he knew more about locks and should therefore make the attempt to open the door. "We're wasting time. I need keys or picklocks. Give me any that you have."\n\t@1 blinked. "I thought you already had something to work with."\n\t"Oh, {f1}that was useful," @ observed with a chuckle. "We'll still have to find a key or a set of picklocks before we can get through this door."
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di aprire la porta. "Stiamo perdendo tempo. Mi servono chiavi o grimaldelli. Datemi tutti quelli che avete."\n\t@1 sbatté le palpebre. "Pensavo che avessi già qualcosa con cui lavorare."\n\t"Oh, {f1}questo sì che è stato utile," osservò @ ridacchiando. "Dovremo comunque trovare una chiave o un set di grimaldelli prima di poter passare da questa porta."
+
+@ 50817
+< \tA debate ensued.\n\tFor several minutes @ insisted that he knew more about locks and should therefore make the attempt to open the door. "We're wasting time. I need keys or picklocks. Give me any that you have."\n\t@1 blinked. "I thought you already had something to work with."\n\t"Oh, that was useful," @ observed with a chuckle. "We'll still have to find a key or a set of picklocks before we can get inside."
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di aprire la porta. "Stiamo perdendo tempo. Mi servono chiavi o grimaldelli. Datemi tutti quelli che avete."\n\t@1 sbatté le palpebre. "Pensavo che avessi già qualcosa con cui lavorare."\n\t"Oh, questo sì che è stato utile," osservò @ ridacchiando. "Dovremo comunque trovare una chiave o un set di grimaldelli prima di poter entrare."
+
+@ 51234
+< \tA debate ensued.\n\tFor several minutes @ insisted that he knew more about locks and should therefore make the attempt to open the door. "We're wasting time. I need keys or picklocks. Give me any that you have."\n\t@1 blinked. "I thought you already had something to work with."\n\t"Oh, that was useful," @ observed with a chuckle. "We'll still have to find a key or a set of picklocks before we can get inside."
+> 
+
+@ 51720
+< \tA debate ensued.\n\tFor several minutes @ insisted he knew more about locks and should therefore make the attempt to get inside. "We're wasting time. Now give me whatever you have that might work on a lock and we'll get this over with!"\n\tWordlessly the argument came to a close and @ looked over the implements available to him.
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di entrare. "Stiamo perdendo tempo. Ora datemi tutto quello che avete che possa funzionare su una serratura e facciamola finita!"\n\tSenza una parola la discussione si chiuse e @ esaminò gli attrezzi a sua disposizione.
+
+@ 52057
+< \tA debate ensued.\n\tFor several minutes @ insisted he knew more about locks and should therefore make the attempt to open the door. "We're wasting time. Now give me whatever you have that might work on a lock and we'll get this over with!"\n\tWordlessly the argument came to a close and @ looked over the implements available to him.
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di aprire la porta. "Stiamo perdendo tempo. Ora datemi tutto quello che avete che possa funzionare su una serratura e facciamola finita!"\n\tSenza una parola la discussione si chiuse e @ esaminò gli attrezzi a sua disposizione.
+
+@ 52397
+< \tA debate ensued.\n\tFor several minutes @ insisted that he knew more about locks and should therefore make the attempt to get inside. "We're wasting time. Now give me whatever you have that might work on a lock and we'll get this over with!"\n\tWordlessly the argument came to a close and @ looked over the implements in his right hand.
+> \tNe nacque una discussione.\n\tPer diversi minuti @ insistette di saperne di più sulle serrature e di dover quindi tentare lui di entrare. "Stiamo perdendo tempo. Ora datemi tutto quello che avete che possa funzionare su una serratura e facciamola finita!"\n\tSenza una parola la discussione si chiuse e @ esaminò gli attrezzi che teneva nella mano destra.
+
+@ 52740
+< \tA debate ensued.\n\tFor several minutes @ insisted that he knew more about locks and should therefore make the attempt to get inside. "We're wasting time. Now give me whatever you have that might work on a lock and we'll get this over with!"\n\tWordlessly the argument came to a close and @ looked over the implements in his right hand.
+> 
+
+@ 53152
+< \tWith a pleasant {f1}click the key turned in the metal lock.\n\t"Let's take a look at what's inside," @ said.
+> \tCon un piacevole {f1}clic la chiave girò nella serratura di metallo.\n\t"Diamo un'occhiata a che cosa c'è dentro," disse @.
+
+@ 53276
+< \tWith a pleasant {f1}click the key turned in the metal lock.\n\t"Now let's take a look at what's beyond this door," @ said.
+> \tCon un piacevole {f1}clic la chiave girò nella serratura di metallo.\n\t"Ora diamo un'occhiata a che cosa c'è oltre questa porta," disse @.
+
+@ 53414
+< \tWith a pleasant {f1}click the key turned in the metal lock.\n\t"Let's take a look at what's inside," @ said.
+> 
+
+@ 53538
+< \tWith a pleasant {f1}click the key turned in the metal lock.\n\t@ turned to his companions and motioned for them to follow him up the ladder.
+> \tCon un piacevole {f1}clic la chiave girò nella serratura di metallo.\n\t@ si voltò verso i compagni e fece loro cenno di seguirlo su per la scala.
+
+@ 53763
+< \t@ tried the key.\n\t"No good. It doesn't fit," he said. "We'll have to try another key or else try to pick it."
+> \t@ provò la chiave.\n\t"Niente da fare. Non entra," disse. "Dovremo provare un'altra chiave oppure scassinarla."
+
+@ 53893
+< \t@ tried the key.\n\t"No good. It doesn't fit," he said. "We'll have to try another key or else try to pick it."
+> 
+
+@ 54023
+< \t@ tried the key.\n\t"No good. It doesn't fit," he said. "We'll have to try another key or else try to pick it."
+> 
+
+@ 54153
+< \t@ tried the key.\n\t"No good. It doesn't fit," he said. "We'll have to try another key or else try to pick it."
+> 
+
+@ 54352
+< \t@ turned the key slowly. Feeling some resistance he applied a bit more pressure, praying he had the right key and that the mechanism inside wasn't hopelessly jam -- "Damn!" @ spat. "It broke. We'll have to try another key or try to pick it."
+> \t@ girò lentamente la chiave. Sentendo una certa resistenza, spinse un po' di più, pregando di avere la chiave giusta e che il meccanismo interno non fosse irrimediabilmente bloc-- "Dannazione!" sputò @. "Si è rotta. Dovremo provare un'altra chiave o scassinarla."
+
+@ 54614
+< \t@ turned the key slowly. Feeling some resistance he applied a bit more pressure, praying he had the right key and that the mechanism inside wasn't hopelessly jam -- "Damn!" @ spat. "It broke," he said. "We'll have to try another key or try to pick it."
+> \t@ girò lentamente la chiave. Sentendo una certa resistenza, spinse un po' di più, pregando di avere la chiave giusta e che il meccanismo interno non fosse irrimediabilmente bloc-- "Dannazione!" sputò @. "Si è rotta," disse. "Dovremo provare un'altra chiave o scassinarla."
+
+@ 54887
+< \t@ turned the key slowly. Feeling some resistance he applied a bit more pressure, praying he had the right key and that the mechanism inside wasn't hopelessly jam -- "Damn!" @ spat."It broke. We'll have to try another key or try to pick it."
+> \t@ girò lentamente la chiave. Sentendo una certa resistenza, spinse un po' di più, pregando di avere la chiave giusta e che il meccanismo interno non fosse irrimediabilmente bloc-- "Dannazione!" sputò @. "Si è rotta. Dovremo provare un'altra chiave o scassinarla."
+
+@ 55148
+< \t@ turned the key slowly. Feeling some resistance he applied a bit more pressure, praying he had the right key and that the mechanism inside wasn't hopelessly jam -- "Damn!" @ spat. "It broke. We'll have to try another key or try to pick it."
+> 
+
+@ 55479
+< \tThe lock was simple.\n\t"As the old saying goes, locks are for children and fools," @ said. After a few seconds he flipped the picklocks into the air and caught them again. "{f1}I am no fool."
+> \tLa serratura era semplice.\n\t"Come dice il vecchio proverbio, le serrature sono per i bambini e gli sciocchi," disse @. Dopo qualche secondo lanciò in aria i grimaldelli e li riprese al volo. "{f1}Io non sono uno sciocco."
+
+@ 55687
+< \tThe lock was simple.\n\t"As the old saying goes, locks are for children and fools," @ said. After a few seconds he flipped his picklocks and caught them again. "{f1}I am no fool."
+> \tLa serratura era semplice.\n\t"Come dice il vecchio proverbio, le serrature sono per i bambini e gli sciocchi," disse @. Dopo qualche secondo fece volteggiare i grimaldelli e li riprese al volo. "{f1}Io non sono uno sciocco."
+
+@ 55882
+< \tThe lock was simple.\n\t"As the old saying goes, locks are for children and fools," @ said. After a few seconds he flipped the picklocks into the air and caught them again. "{f1}I am no fool."
+> 
+
+@ 56090
+< \tIt was strange.\n\t@0 examined the lock carefully. "This lock should never have been picked," he said at last.
+> \tEra strano.\n\t@0 esaminò con cura la serratura. "Questa serratura non avrebbe mai dovuto essere scassinata," disse infine.
+
+@ 56268
+< \t@ shook his head.\n\t"The lock maker knew what he was doing," he said. "It's beyond my ability. I can't open it."
+> \t@ scosse la testa.\n\t"Il fabbro sapeva il fatto suo," disse. "È oltre le mie capacità. Non riesco ad aprirla."
+
+@ 56400
+< \t@ shook his head.\n\t"The lock maker knew what he was doing," he said. "It's beyond my ability. I can't open it."
+> 
+
+@ 56532
+< \t@ shook his head.\n\t"The lock maker knew what he was doing," he said. "It's beyond my ability. I can't open it."
+> 
+
+@ 56664
+< \t@ shook his head.\n\t"The lock maker knew what he was doing," he said. "It's beyond my ability. I can't open it."
+> 
+
+@ 56845
+< \tThe picklocks snapped.\n\tCursing, @ withdrew all evidence of his fouled attempt to pick the lock and threw away the broken thieving tools. "So much for that pair of picklocks!"
+> \tI grimaldelli si spezzarono.\n\tImprecando, @ fece sparire ogni traccia del suo tentativo fallito di scassinare la serratura e gettò via gli arnesi da scasso rotti. "Addio a quel paio di grimaldelli!"
+
+@ 57041
+< \tThe picklocks snapped.\n\tCursing, @ withdrew all evidence of his fouled attempt to pick the lock and threw away the broken thieving tools. "So much for that pair of picklocks!"
+> 
+
+@ 57237
+< \tThe picklocks snapped.\n\tCursing, @ withdrew all evidence of his fouled attempt to pick the lock and threw away the broken thieving tools. "So much for that pair of picklocks!"
+> 
+
+@ 57433
+< \tThe picklocks snapped.\n\tCursing, @ withdrew all evidence of his fouled attempt to pick the lock and threw away the broken thieving tools. "So much for that pair of picklocks!"
+> 
+
+@ 57658
+< \t@ felt weak.\n\tRummaging in his rucksack for a packet of rations, he frowned as it was apparent he'd already eaten through his supply. "If I don't get something to eat soon I'm going to drop."
+> \t@ si sentiva debole.\n\tFrugando nello zaino in cerca di un pacchetto di razioni, si accigliò rendendosi conto di aver già finito la sua scorta. "Se non mangio qualcosa presto, crollerò."
+
+@ 57860
+< \t@'s stomach rumbled.\n\tChecking his bag for a packet of rations, he was dismayed as he learned he wasn't the only one that had run low on supplies. "We need to get food as soon as possible. We can't get anywhere if we're too weak to walk."
+> \tLo stomaco di @ brontolò.\n\tControllando la borsa in cerca di un pacchetto di razioni, fu sgomento di scoprire che non era l'unico ad avere le provviste agli sgoccioli. "Dobbiamo procurarci del cibo al più presto. Non arriveremo da nessuna parte se siamo troppo deboli per camminare."
+
+@ 58109
+< \t@ yawned.\n\t"We need rest," he said, looking for a good place to camp. "If we go much further without sleep, we might not be able to handle any unexpected surprises on the road."
+> \t@ sbadigliò.\n\t"Ci serve riposo," disse, cercando un buon posto per accamparsi. "Se andiamo avanti ancora molto senza dormire, potremmo non riuscire ad affrontare sorprese inattese lungo la strada."
+
+@ 58297
+< \t@0 fell to his knees.\n\tOverwhelmed by his condition, he was unable to rise from the ground, helpless to aid as someone else fell near him. A friend? Enemy? Could he tell by the sound?\n\t"We should..," @4 whispered, breathing in dust as his vision beginning to dim. "We should have been...more...care..."\n\tDeath came quietly...
+> \t@0 cadde in ginocchio.\n\tSopraffatto dalle sue condizioni, non riuscì ad alzarsi da terra, incapace di aiutare mentre qualcun altro cadeva vicino a lui. Un amico? Un nemico? Riusciva a capirlo dal rumore?\n\t"Avremmo dovuto...," sussurrò @4, respirando polvere mentre la vista cominciava a offuscarsi. "Avremmo dovuto essere...più...cauti..."\n\tLa morte arrivò in silenzio...
+
+@ 58662
+< \t@'s head swam.\n\t"I don't feel well," he gasped, clasping a hand over his blood drenched side. "My wounds may...be mortal. I'll need attention from a temple...soon."
+> \tA @ girava la testa.\n\t"Non mi sento bene," ansimò, premendosi una mano sul fianco intriso di sangue. "Le mie ferite potrebbero...essere mortali. Mi servono le cure di un tempio...presto."
+
+@ 58837
+< \t@0's head swam.\n\t"I don't feel well," he gasped, clasping a hand over his blood drenched side. "My wounds may...be mortal. Turning, he saw that @1 was in a likewise circumstance, his face as pale as corpse. "Perhaps you should leave us. We're only slowing everything down."\n\t@2 shook his head. "We will find a healer or a temple or {f1}something{f0}. This {f3:won't} be the end of the road."
+> \tA @0 girava la testa.\n\t"Non mi sento bene," ansimò, premendosi una mano sul fianco intriso di sangue. "Le mie ferite potrebbero...essere mortali." Voltandosi, vide che @1 era nelle stesse condizioni, con il viso pallido come un cadavere. "Forse dovreste lasciarci. Non facciamo che rallentare tutto."\n\t@2 scosse la testa. "Troveremo un guaritore o un tempio o {f1}qualcosa{f0}. Questa {f3:non} sarà la fine della strada."
+
+@ 59288
+< \t@'s stomach hurt.\n\tHe tipped back his head and gritted his teeth, trying to fight back the nausea that he felt welling up inside him. All color drained from his face, he drank in the air in big gulps, only to expel it again in short bursts through his pursed lips.
+> \t@ aveva mal di stomaco.\n\tGettò indietro la testa e strinse i denti, cercando di ricacciare la nausea che sentiva salirgli dentro. Con il viso privo di colore, inghiottiva l'aria a grandi boccate, solo per espellerla di nuovo a brevi sbuffi tra le labbra serrate.
+
+@ 59563
+< \t@'s stomach hurt.\n\tHe tipped back his head and gritted his teeth, trying to fight back the nausea that he felt welling up inside him. All color drained from his face, he drank in the air in big gulps, only to expel it again in short bursts through his pursed lips. Nearby, he heard the sound of retching, but didn't care to turn and look. It was enough to know that he was not the only one who had been afflicted with the sickness.
+> \t@ aveva mal di stomaco.\n\tGettò indietro la testa e strinse i denti, cercando di ricacciare la nausea che sentiva salirgli dentro. Con il viso privo di colore, inghiottiva l'aria a grandi boccate, solo per espellerla di nuovo a brevi sbuffi tra le labbra serrate. Lì vicino sentì qualcuno vomitare, ma non ebbe voglia di voltarsi a guardare. Gli bastava sapere di non essere l'unico colpito dalla malattia.
+
+@ 60005
+< \tNo one wished to speak about it.\n\tSeeing the glazed looks in each other's eyes and sickly pallor each had begun to exhibit, it was more than obvious they had fallen prey to a virulent plague. Silently, @4 hoped they would reach a temple soon before they all died of it.
+> \tNessuno voleva parlarne.\n\tVedendo gli sguardi vitrei negli occhi degli altri e il pallore malsano che ognuno cominciava a mostrare, era più che evidente che erano caduti preda di una peste virulenta. In silenzio, @4 sperò che raggiungessero presto un tempio, prima di morirne tutti.
+
+@ 60314
+< \t@ was on fire.\n\tHis insides burned like hot coals in a farrier's pot, this in sharp contrast to the numbness he felt in his mouth and lips. The poison that had spread through his system was slowly sapping his strength, draining him of everything but his will to survive.
+> \t@ bruciava.\n\tLe viscere gli ardevano come carboni accesi nel braciere di un maniscalco, in netto contrasto con l'intorpidimento che sentiva alla bocca e alle labbra. Il veleno diffuso nel suo corpo gli toglieva lentamente le forze, prosciugandolo di tutto tranne della volontà di sopravvivere.
+
+@ 60595
+< \t@ was on fire.\n\tHis insides burned like hot coals in a farrier's pot, this in sharp contrast to the numbness he felt in his mouth and lips. The poison that had spread through his system was slowly sapping his strength, draining him of everything but his will to survive. Seeing the looks in his companion's eyes, he could tell that he had not suffered the poisoning effects {f3:alone...}
+> \t@ bruciava.\n\tLe viscere gli ardevano come carboni accesi nel braciere di un maniscalco, in netto contrasto con l'intorpidimento che sentiva alla bocca e alle labbra. Il veleno diffuso nel suo corpo gli toglieva lentamente le forze, prosciugandolo di tutto tranne della volontà di sopravvivere. Vedendo gli sguardi negli occhi dei compagni, capì di non aver subito gli effetti del veleno {f3:da solo...}
+
+@ 60989
+< \t@ strummed the lute.\n\t"Before you get started, I think you should know we've tapped out our entertainment fund," the tavern keeper said quietly. "If you play here, it'll only be for your own amusement."
+> \t@ pizzicò le corde del liuto.\n\t"Prima che cominciate, credo che dobbiate sapere che abbiamo esaurito i fondi per gli spettacoli," disse piano il taverniere. "Se suonate qui, sarà solo per vostro divertimento."
+
+@ 61202
+< \t@ struggled with the lute.\n\tAs soon as he had begun to play, he felt he was not so much playing a song as he was wrestling a beast a hundred times his size. Numerous times the song eluded him, slipped out of his reach only to fall into an obscure pit of noise.\n\t"{f1}Out, {f1}out, {f1}out{f0}," the tavern keeper urged, yanking the lute from @'s hands. "Be glad this crowd isn't in a worse mood. Give them time to calm down and then you can come back, but only if you're coming back for {f1}food{f0}."
+> \t@ lottava con il liuto.\n\tAppena cominciò a suonare, sentì che più che suonare una canzone stava lottando con una bestia cento volte più grande di lui. Più volte la canzone gli sfuggì, gli scivolò dalle mani solo per cadere in un oscuro abisso di rumore.\n\t"{f1}Fuori, {f1}fuori, {f1}fuori{f0}," lo incalzò il taverniere, strappando il liuto dalle mani di @. "Ringraziate che questa gente non sia di umore peggiore. Lasciate che si calmino e poi potrete tornare, ma solo se tornate per {f1}mangiare{f0}."
+
+@ 61696
+< \tFortune smiled.\n\tDespite the fact he was stumbling through the chords of {f1}This {f1}Kingdom {f1}Mine{f0}, @'s lack of musical mastery was masked by the raucous noise of the tavern's drunken patrons thumping their mugs to the rhythm of the music.\n\t"That was...{f3:interesting}{f0}," the tavern keeper said. "I don't think I've heard that song tortured so much in one evening. You're lucky the patrons are drunk tonight. Against my better judgement they're {f3:demanding} I pay you. Here." Withdrawing @1 pieces from a pouch, the tavernkeeper passed them over to @.
+> \tLa fortuna sorrise.\n\tAnche se incespicava negli accordi di {f1}Questo {f1}Regno {f1}Mio{f0}, la scarsa maestria musicale di @ fu coperta dal baccano degli avventori ubriachi della taverna, che battevano i boccali a tempo di musica.\n\t"È stato...{f3:interessante}{f0}," disse il taverniere. "Non credo di aver mai sentito torturare tanto quella canzone in una sola sera. Siete fortunato che stasera i clienti siano ubriachi. Contro il mio buon senso {f3:pretendono} che vi paghi. Ecco." Tirando fuori @1 monete da una borsa, il taverniere le porse a @.
+
+@ 62259
+< \t@ played.\n\tLosing himself in the flow of the music, he occasionally mangled a note or two, but on the whole did justice to {f1}This {f1}Kingdom {f1}Mine{f0}, the only tune he knew by heart.\n\t"That was nice," the tavern keeper said with a smile, handing @ @1. "You'll have to play for us again sometime."
+> \t@ suonò.\n\tPerdendosi nel fluire della musica, ogni tanto storpiava una nota o due, ma nel complesso rese giustizia a {f1}Questo {f1}Regno {f1}Mio{f0}, l'unica melodia che conoscesse a memoria.\n\t"Molto bello," disse il taverniere con un sorriso, porgendo @1 a @. "Dovrete suonare di nuovo per noi qualche volta."
+
+@ 62571
+< \t@ played.\n\tHis fingers slid easily over the lute's finger board as he moved between chords of {f1}This {f1}Kingdom {f1}Mine{f0}, the notes filling him up as well as guiding him forward. Quietly, he began to sing the refrain...
+> \t@ suonò.\n\tLe sue dita scivolavano agili sulla tastiera del liuto passando tra gli accordi di {f1}Questo {f1}Regno {f1}Mio{f0}, e le note lo riempivano e insieme lo guidavano. Piano, cominciò a cantare il ritornello...
+
+@ 62806
+< {f3:This kingdom mine,}\n{f3:with my blood I've paid,}\n{f3:to guard against all who oppose her...}
+> {f3:Questo regno mio,}\n{f3:col mio sangue l'ho pagato,}\n{f3:per difenderlo da chi gli si oppone...}
+
+@ 62923
+< \tWhen at last he had finished with the tune, he found his audience was sitting in stunned silence, their gazes all fixed on him.\n\t"That was beautiful," the tavernkeeper said. Reaching into his pouch, he removed @1 and placed them in @'s hand.
+> \tQuando infine ebbe finito la melodia, scoprì che il pubblico sedeva in un silenzio sbalordito, con gli sguardi tutti fissi su di lui.\n\t"È stato bellissimo," disse il taverniere. Infilando la mano nella borsa, ne tirò fuori @1 e li posò nella mano di @.
+
+@ 63185
+< \tSomething moved.\n\t"On second thought, let's {f1}not sleep here," @4 whispered, gathering up his pack. "I get the uneasy feeling someone may be watching us. Pick up your things as quietly as possible and let's move out."
+> \tQualcosa si mosse.\n\t"Ripensandoci, {f1}non dormiamo qui," sussurrò @4, raccogliendo lo zaino. "Ho la sgradevole sensazione che qualcuno ci osservi. Raccogliete le vostre cose più piano che potete e andiamocene."
+
+@ 63412
+< \tLeft clicking on this stone will start the progression of time so that the party may sleep. The party will wake up when the time reaches the stone you have selected.
+> \tUn clic sinistro su questa pietra fa scorrere il tempo perché il gruppo possa dormire. Il gruppo si sveglierà quando il tempo raggiungerà la pietra scelta.
+
+@ 63588
+< \tLeft clicking on this button will exit the encamp option.
+> \tUn clic sinistro su questo pulsante chiude la schermata dell'accampamento.
+
+@ 63656
+< \tLeft clicking on this button will start the progression of time so that the party may sleep. They will continue to sleep until each member has been healed.
+> \tUn clic sinistro su questo pulsante fa scorrere il tempo perché il gruppo possa dormire. Continueranno a dormire finché ognuno non sarà guarito.
+
+@ 63822
+< \tLeft clicking on this button will stop the progression of time.
+> \tUn clic sinistro su questo pulsante ferma lo scorrere del tempo.
+
+@ 63896
+< \tLeft clicking in this area will view the scenes from the indicated chapter.
+> \tUn clic sinistro in quest'area mostra le scene del capitolo indicato.
+
+@ 63992
+< \tLeft clicking on this button will exit the Contents page.
+> \tUn clic sinistro su questo pulsante chiude la pagina dell'Indice.
+
+@ 64139
+< \tSon of the Baron of Land's End, Locklear has achieved great notoriety while serving Arutha conDoin, Prince of Krondor. Decorated for his service at the battles of Armengar and Sethanon during the war known as the Great Rising, he is one of the most honored nobles at the court of Krondor and in many respects is considered an unofficial member of the royal family.\n\tIn the ninth year of the reign of King Lyam I, Locklear entered the service of a northern Kingdom garrison to investigate reports of a conflict raging in the Northlands. Shortly after his arrival, his military escort was attacked by moredhel raiders and Locklear found himself cut off from his companions. Later, upon seeing someone fleeing a moredhel warrior, Locklear slew the aggressor only to discover the man he had saved was in fact a moredhel himself, Gorath of the Ardanien Clan.
+> \tFiglio del Barone di Land's End, Locklear ha raggiunto grande fama al servizio di Arutha conDoin, Principe di Krondor. Decorato per il suo servizio nelle battaglie di Armengar e Sethanon durante la guerra nota come Grande Insurrezione, è uno dei nobili più onorati alla corte di Krondor e per molti aspetti è considerato un membro non ufficiale della famiglia reale.\n\tNel nono anno del regno di Re Lyam I, Locklear entrò al servizio di una guarnigione settentrionale del Regno per indagare sulle notizie di un conflitto che infuriava nelle Terre del Nord. Poco dopo il suo arrivo, la sua scorta militare fu attaccata da predoni moredhel e Locklear si ritrovò separato dai compagni. In seguito, vedendo qualcuno che fuggiva da un guerriero moredhel, Locklear uccise l'aggressore, solo per scoprire che l'uomo che aveva salvato era a sua volta un moredhel, Gorath del Clan Ardanien.
+
+@ 65003
+< \tAlthough he is an eligible claimant to the moredhel throne in Sar-Sargoth, Gorath has never desired to meddle in the politics of the Northlands, but often he has had little choice. He has been notably vocal in his criticism of the leadership of Delekhan, a moredhel who distinguished himself during the Great Rising as one of Murmandamus' field generals and later claimed the throne of Sar-Sargoth for his own.\n\tGorath himself has led an impressive military career and during the Riftwar, he directed one of the only moredhel defensives to successfully withstand Tsurani aggression. As he beat back invaders, thousands of moredhel escaped their homes in the Green Heart forest to the safety offered by the Northlands. Only starvation and superior Tsurani numbers eventually drove Gorath and his tribe of the Ardanien to flee across the Great Northern Mountains to their waiting cousins.
+> \tAnche se può legittimamente aspirare al trono moredhel di Sar-Sargoth, Gorath non ha mai desiderato immischiarsi nella politica delle Terre del Nord, ma spesso ha avuto poca scelta. Ha criticato apertamente il comando di Delekhan, un moredhel che si distinse durante la Grande Insurrezione come uno dei generali di Murmandamus e in seguito rivendicò per sé il trono di Sar-Sargoth.\n\tGorath stesso ha avuto un'impressionante carriera militare, e durante la Guerra della Fenditura guidò una delle poche difese moredhel che resistettero con successo all'aggressione tsurani. Mentre respingeva gli invasori, migliaia di moredhel fuggirono dalle loro case nella foresta del Cuorverde verso la salvezza delle Terre del Nord. Solo la fame e la superiorità numerica dei Tsurani costrinsero infine Gorath e la sua tribù degli Ardanien a fuggire oltre le Grandi Montagne del Nord, dai cugini che li aspettavano.
+
+@ 65900
+< \tMore often than not, Owyn Beleforte has been a political embarrassment to his father, the Count of Tiburn. As a result, he has been given a degree of freedom even his elder brothers are envious of, though his father hopes he will one day settle down enough to become a marriageable suitor for the daughter of the Duke of Euper. Far craftier than he is often given credit for, Owyn has a keen eye for detail and can often see patterns invisible to those around him.\n\tAll his life, Owyn has dreamed of studying magic and on many occasions has set elaborate plots in motion to spend time with masters of the arcane crafts. He undertook his most notable endeavor when he was only fourteen and vacationing in the city of Ran. Having spent the previous summer needling the household staff about his father's accounts, Owyn discovered a means of redirecting a portion of his father's wealth and managed to hire a magical tutor for nearly seven months. Finally his father detected his activities and recalled him home to Tiburn. Thereafter the Beleforte household staff was ordered to strict silence while in master Owyn's presence.
+> \tIl più delle volte Owyn Beleforte è stato un imbarazzo politico per suo padre, il Conte di Tiburn. Di conseguenza gli è stata concessa una libertà che persino i fratelli maggiori gli invidiano, anche se il padre spera che un giorno metta abbastanza giudizio da diventare un pretendente degno della figlia del Duca di Euper. Molto più astuto di quanto spesso gli si riconosca, Owyn ha un occhio acuto per i dettagli e sa vedere schemi invisibili a chi gli sta intorno.\n\tPer tutta la vita Owyn ha sognato di studiare la magia, e in molte occasioni ha ordito piani elaborati per passare del tempo con maestri delle arti arcane. L'impresa più notevole la compì quando aveva solo quattordici anni ed era in vacanza nella città di Ran. Dopo aver passato l'estate precedente a punzecchiare la servitù sui conti del padre, Owyn scoprì un modo per dirottare una parte delle ricchezze paterne e riuscì a pagarsi un precettore di magia per quasi sette mesi. Alla fine il padre scoprì le sue attività e lo richiamò a casa a Tiburn. Da allora alla servitù dei Beleforte fu ordinato il silenzio assoluto in presenza del signorino Owyn.
+
+@ 67035
+< \tOrphaned at a young age, Pug was raised in the kitchens of Crydee in the Western Empire. Apprenticed to Kulgan the magician, he showed little magical promise initially. Pug was captured and enslaved by the Tsurani during the Riftwar. Seeing vast potential in the boy, the Great Ones of the Tsurani Empire began to train him in the magic of the Greater Path. When Pug returned to Midkemia, he helped bring an end to the Riftwar with the help of Macros the Black. He was adopted into the royal family and awarded land to begin his Academy of Magic at Stardock. His irresistible friendliness belies the fact that he is the unchallenged master of magic in Midkemia. Pug is the father of two, an adopted daughter, Gamina, who possesses telepathic powers, and William, his natural son.
+> \tRimasto orfano da piccolo, Pug crebbe nelle cucine di Crydee, nel Reame Occidentale. Apprendista del mago Kulgan, all'inizio mostrò poche doti magiche. Durante la Guerra della Fenditura fu catturato e reso schiavo dai Tsurani. Vedendo nel ragazzo un enorme potenziale, i Grandi dell'Impero Tsurani cominciarono ad addestrarlo nella magia del Sentiero Superiore. Tornato su Midkemia, Pug contribuì a porre fine alla Guerra della Fenditura con l'aiuto di Macros il Nero. Fu adottato nella famiglia reale e ricevette delle terre per fondare la sua Accademia di Magia a Stardock. La sua irresistibile cordialità nasconde il fatto che è il maestro di magia incontrastato di Midkemia. Pug ha due figli: una figlia adottiva, Gamina, dotata di poteri telepatici, e William, suo figlio naturale.
+
+@ 67825
+< \tOnce known as Jimmy the Hand, Seigneur James is the son of the Upright Man, the leader of the thieves' guild in Krondor, though James is not aware of his true heritage. His thieving skills and quickness were legendary, but now, elevated to the nobility by Prince Arutha, Seigneur James has taken his position of authority very seriously, though he still wanders his old thief haunts in disguise...on occasion. He is extremely loyal to Arutha, and will do anything his liege lord asks him to do.
+> \tUn tempo noto come Jimmy la Mano, il Seigneur James è figlio dell'Uomo Retto, il capo della gilda dei ladri di Krondor, anche se James non conosce le sue vere origini. La sua abilità di ladro e la sua rapidità erano leggendarie, ma ora, elevato alla nobiltà dal Principe Arutha, il Seigneur James prende molto sul serio il suo ruolo di autorità, anche se ancora frequenta travestito i vecchi covi dei ladri...di tanto in tanto. È estremamente leale ad Arutha e farà qualunque cosa il suo signore gli chieda.
+
+@ 68330
+< \tBefore the days of Pug's Academy of Magic at Stardock, Patrus was kept busy with the buzzing questions of his young apprentices. Now he finds himself without students, a fact that bothers him more than he cares to admit. From time to time he is called upon to work some minor magic or another, but few tasks truly challenge his abilities.\n\tAlthough Patrus seems addle-brained at times, his is numbered among the most capable magicians in Midkemia. Wrinkled as yesterday's laundry, his face is greatly expressive. Although he is balding, the sides of his head still foster white wisps of hair and his pointed chin is covered with a haze of beard. He walks with a slight hunch, is still fairly spry for his age and has no problem keeping up with his younger companions.
+> \tPrima dell'Accademia di Magia di Pug a Stardock, Patrus era tenuto occupato dalle domande ronzanti dei suoi giovani apprendisti. Ora si ritrova senza studenti, cosa che lo infastidisce più di quanto voglia ammettere. Di tanto in tanto gli chiedono di compiere qualche piccola magia, ma pochi compiti mettono davvero alla prova le sue capacità.\n\tAnche se a volte Patrus sembra svampito, è annoverato tra i maghi più capaci di Midkemia. Rugoso come il bucato del giorno prima, ha un volto molto espressivo. Anche se è stempiato, ai lati della testa ha ancora ciuffi di capelli bianchi e il mento appuntito è coperto da un velo di barba. Cammina un po' curvo, è ancora piuttosto arzillo per la sua età e non ha problemi a tenere il passo dei compagni più giovani.
+
+@ 69108
+< \tLeft clicking on a skill can {f1}emphasize or {f1}de-emphasize how much the character focuses on learning that skill.
+> \tUn clic sinistro su un'abilità può {f1}aumentare o {f1}diminuire l'impegno del personaggio nell'apprendere quell'abilità.
+
+@ 69230
+< Chapter One:  {f1}Into {f1}a {f1}Dark {f1}Night\nEscort Gorath to Krondor!
+> Capitolo uno:  {f1}In {f1}una {f1}notte {f1}oscura\nScortate Gorath a Krondor!
+
+@ 69311
+< Chapter Two:  {f1}Shadow {f1}of {f1}the {f1}Nighthawks\nGo to the Black Sheep Tavern in Romney!
+> Capitolo due:  {f1}L'ombra {f1}dei {f1}Falchi {f1}Notturni\nAndate alla Taverna della Pecora Nera a Romney!
+
+@ 69413
+< Chapter Three:  {f1}The {f1}Spyglass {f1}and {f1}the {f1}Spider\nSolve the mystery of the Spyglass and the Spider!
+> Capitolo tre:  {f1}Il {f1}cannocchiale {f1}e {f1}il {f1}ragno\nRisolvete il mistero del cannocchiale e del ragno!
+
+@ 69531
+< Chapter Four:  {f1}Marked {f1}for {f1}Death\nEscape from the Northlands!
+> Capitolo quattro:  {f1}Destinati {f1}a {f1}morire\nFuggite dalle Terre del Nord!
+
+@ 69613
+< Chapter Five:  {f1}When {f1}Rivers {f1}Run {f1}Blood\nDefend Northwarden!
+> Capitolo cinque:  {f1}Quando {f1}i {f1}fiumi {f1}sanguinano\nDifendete Northwarden!
+
+@ 69693
+< Chapter Six:  {f1}Betrayal\nFind the Book of Macros!
+> Capitolo sei:  {f1}Tradimento\nTrovate il Libro di Macros!
+
+@ 69761
+< Chapter Seven:  {f1}The {f1}Long {f1}Ride\nDestroy the moredhel rift machine!
+> Capitolo sette:  {f1}La {f1}lunga {f1}cavalcata\nDistruggete la macchina della fenditura dei moredhel!
+
+@ 69848
+< Chapter Eight:  {f1}Of {f1}Lands {f1}Afar\nSave Pug and Gamina!
+> Capitolo otto:  {f1}Di {f1}terre {f1}lontane\nSalvate Pug e Gamina!
+
+@ 69921
+< Chapter Nine:  {f1}Mad {f1}Gods {f1}Rage\nPrevent Makala from reaching the Lifestone!
+> Capitolo nove:  {f1}Furia {f1}del {f1}Dio {f1}Folle\nImpedite a Makala di raggiungere la Pietra della Vita!
+
+@ 70016
+< \tAn important data file could not be created!\n\tYou may not have enough free disk space.
+> \tNon è stato possibile creare un file di dati importante!\n\tForse non c'è abbastanza spazio libero sul disco.
+
+@ 70123
+< \tLeft click on this button to select spells associated with it's symbol.
+> \tClic sinistro su questo pulsante per scegliere gli incantesimi associati al suo simbolo.
+
+@ 70215
+< \tLeft click on this button to end spell selecting.
+> \tClic sinistro su questo pulsante per terminare la scelta degli incantesimi.
+
+@ 70285
+< \tLeft click on this button to select normal quarrels.
+> \tClic sinistro su questo pulsante per scegliere i quadrelli normali.
+
+@ 70358
+< \tLeft click on this button to select elven quarrels.
+> \tClic sinistro su questo pulsante per scegliere i quadrelli elfici.
+
+@ 70430
+< \tLeft click on this button to select Tsurani quarrels.
+> \tClic sinistro su questo pulsante per scegliere i quadrelli tsurani.
+
+@ 70504
+< \tLeft click on this button to select flaming quarrels.
+> \tClic sinistro su questo pulsante per scegliere i quadrelli infuocati.
+
+@ 70578
+< \tLeft click on this button to select poisoned quarrels.
+> \tClic sinistro su questo pulsante per scegliere i quadrelli avvelenati.
+
+@ 70653
+< \tLeft click on this button to select poisoned elven quarrels.
+> \tClic sinistro su questo pulsante per scegliere i quadrelli elfici avvelenati.
+
+@ 70734
+< \tLeft click on this button to select poisoned Tsurani quarrels.
+> \tClic sinistro su questo pulsante per scegliere i quadrelli tsurani avvelenati.
+
+@ 70817
+< \tLeft click on this button to select enchanted quarrels.
+> \tClic sinistro su questo pulsante per scegliere i quadrelli incantati.
+
+@ 70893
+< \tLeft clicking on this button displays more arrow types.
+> \tUn clic sinistro su questo pulsante mostra altri tipi di freccia.
+
+@ 70969
+< \tLeft clicking on this button causes the current character to rest for one round.
+> \tUn clic sinistro su questo pulsante fa riposare il personaggio attuale per un turno.
+
+@ 71070
+< \tLeft clicking on this button will allow the current character to fire his crossbow.
+> \tUn clic sinistro su questo pulsante permette al personaggio attuale di tirare con la balestra.
+
+@ 71174
+< \tLeft clicking on this button will allow the current character to cast a magic spell.
+> \tUn clic sinistro su questo pulsante permette al personaggio attuale di lanciare un incantesimo.
+
+@ 71279
+< \tLeft clicking on this button allows the current character to defend for one turn.
+> \tUn clic sinistro su questo pulsante permette al personaggio attuale di difendersi per un turno.
+
+@ 71381
+< \tLeft clicking on this button allows the current character to inspect one enemy.
+> \tUn clic sinistro su questo pulsante permette al personaggio attuale di esaminare un nemico.
+
+@ 71481
+< \tLeft clicking on this button enters Auto Combat.
+> \tUn clic sinistro su questo pulsante attiva il combattimento automatico.
+
+@ 71550
+< \tLeft clicking on this button causes the entire party to attempt a strategic retreat.
+> \tUn clic sinistro su questo pulsante fa tentare a tutto il gruppo una ritirata strategica.
+
+@ 71655
+< \tLeft clicking on this button allows access to the current character's inventory.
+> \tUn clic sinistro su questo pulsante apre l'inventario del personaggio attuale.
+
+@ 71756
+< \tAre you sure you want to abort this game and exit to the main menu?
+> \tSiete sicuri di voler abbandonare questa partita e tornare al menu principale?
+
+@ 71864
+< \tLeft clicking on this button will allow you to start playing a new game.
+> \tUn clic sinistro su questo pulsante vi permette di cominciare una nuova partita.
+
+@ 71957
+< \tAre you sure you would like to start a new game?
+> \tSiete sicuri di voler cominciare una nuova partita?
+
+@ 72046
+< \tLeft clicking on this button will allow you to save the game that is currently in progress.
+> \tUn clic sinistro su questo pulsante vi permette di salvare la partita in corso.
+
+@ 72158
+< \tAre you sure you would like to remove the directory currently highlighted in the Directories list, including all of the games it contains?
+> \tSiete sicuri di voler eliminare la cartella evidenziata nell'elenco delle Cartelle, con tutte le partite che contiene?
+
+@ 72337
+< \tAre you sure you would like to remove the game currently highlighted in the Games list?
+> \tSiete sicuri di voler eliminare la partita evidenziata nell'elenco delle Partite?
+
+@ 72465
+< \tLeft clicking on this button will allow you to delete the selected directory and all of the games it contains.  The selected directory is highlighted in the Directories list.
+> \tUn clic sinistro su questo pulsante vi permette di eliminare la cartella scelta e tutte le partite che contiene. La cartella scelta è evidenziata nell'elenco delle Cartelle.
+
+@ 72660
+< \tLeft clicking on this button will allow you to delete the selected game.  The selected game is highlighted in the Games list.
+> \tUn clic sinistro su questo pulsante vi permette di eliminare la partita scelta. La partita scelta è evidenziata nell'elenco delle Partite.
+
+@ 72806
+< \tLeft clicking on this button will allow you to save the game that is currently selected or named in the text box.
+> \tUn clic sinistro su questo pulsante vi permette di salvare la partita scelta o indicata nella casella di testo.
+
+@ 72940
+< \tLeft clicking on this button will allow you to cancel any selection made and return to the Options screen.
+> \tUn clic sinistro su questo pulsante vi permette di annullare ogni scelta fatta e tornare alla schermata delle Opzioni.
+
+@ 73067
+< \tThere is no selected directory that can be removed.
+> \tNon c'è nessuna cartella scelta da eliminare.
+
+@ 73139
+< \tThe selected directory could not be completely removed. It is possible that the directory contains an unrecognized subdirectory.
+> \tNon è stato possibile eliminare del tutto la cartella scelta. Forse contiene una sottocartella non riconosciuta.
+
+@ 73288
+< \tThe saved games directory could not be created!\n\tYou may not have enough free disk space.
+> \tNon è stato possibile creare la cartella dei salvataggi!\n\tForse non c'è abbastanza spazio libero sul disco.
+
+@ 73398
+< \tThere are no selected games that can be removed.
+> \tNon c'è nessuna partita scelta da eliminare.
+
+@ 73467
+< \tThe directory name you have entered is not valid. Directory names can be no longer than eight characters and must consist of letters and numbers only. Names reserved by the operating system are also not valid.
+> \tIl nome di cartella inserito non è valido. I nomi delle cartelle possono avere al massimo otto caratteri e solo lettere e numeri. Non sono validi nemmeno i nomi riservati dal sistema operativo.
+
+@ 73697
+< \tThe game could not be saved!\n\tThere are no more slots available for you to create a new save directory. To make a new slot you must remove an existing directory.
+> \tNon è stato possibile salvare la partita!\n\tNon ci sono più posti disponibili per creare una nuova cartella di salvataggio. Per fare posto dovete eliminare una cartella esistente.
+
+@ 73879
+< \tThe new save directory could not be created!\n\tYou may not have enough free disk space.
+> \tNon è stato possibile creare la nuova cartella di salvataggio!\n\tForse non c'è abbastanza spazio libero sul disco.
+
+@ 73986
+< \tThe game could not be saved!\n\tThe current directory is full. You must remove a game from this directory or create a new one.
+> \tNon è stato possibile salvare la partita!\n\tLa cartella attuale è piena. Dovete eliminare una partita da questa cartella o crearne una nuova.
+
+@ 74131
+< \tThe game could not be saved!\n\tYou may not have enough free disk space.
+> \tNon è stato possibile salvare la partita!\n\tForse non c'è abbastanza spazio libero sul disco.
+
+@ 74222
+< \tThe game could not be saved!\n\tYou must enter a file name for your saved game before choosing the save option.
+> \tNon è stato possibile salvare la partita!\n\tDovete inserire un nome per la partita salvata prima di scegliere il salvataggio.
+
+@ 74352
+< \tThe game could not be saved!\n\tYou must enter a directory name before choosing the save option.
+> \tNon è stato possibile salvare la partita!\n\tDovete inserire il nome di una cartella prima di scegliere il salvataggio.
+
+@ 74467
+< \tThe game could not be saved!\n\tYou must enter a directory name, and a file name for your saved game, before choosing the save option.
+> \tNon è stato possibile salvare la partita!\n\tDovete inserire il nome di una cartella e un nome per la partita salvata prima di scegliere il salvataggio.
+
+@ 74620
+< \tLeft clicking on this button will allow you to restore a previously saved game so that you may continue playing it.
+> \tUn clic sinistro su questo pulsante vi permette di caricare una partita salvata per continuare a giocarla.
+
+@ 74756
+< \tLeft clicking on this button will allow you to restore the game that is currently selected so that you may continue playing it.
+> \tUn clic sinistro su questo pulsante vi permette di caricare la partita scelta per continuare a giocarla.
+
+@ 74904
+< \tLeft clicking on this button will allow you to cancel any selection made and return to the Options screen.
+> 
+
+@ 75031
+< \tThere are no saved games to restore!
+> \tNon ci sono partite salvate da caricare!
+
+@ 75088
+< \tThere are no saved games in this directory to restore!
+> \tIn questa cartella non ci sono partite salvate da caricare!
+
+@ 75163
+< \tLeft clicking on this button will allow you to change your preferences file.
+> \tUn clic sinistro su questo pulsante vi permette di modificare le preferenze.
+
+@ 75260
+< \tAre you sure you would like to restore all preference settings to their default values?
+> \tSiete sicuri di voler riportare tutte le preferenze ai valori predefiniti?
+
+@ 75388
+< \tLeft clicking on this button will change the current preference settings to your selections. The file will be automatically saved to disk.
+> \tUn clic sinistro su questo pulsante applica le scelte fatte alle preferenze. Il file sarà salvato automaticamente su disco.
+
+@ 75547
+< \tLeft clicking on this button will allow you to cancel any changes you have made and return to the Options screen.
+> \tUn clic sinistro su questo pulsante vi permette di annullare le modifiche fatte e tornare alla schermata delle Opzioni.
+
+@ 75681
+< \tLeft clicking on this button will allow you to automatically change each preference setting to its default state.
+> \tUn clic sinistro su questo pulsante riporta automaticamente ogni preferenza al valore predefinito.
+
+@ 75815
+< \tThe preference file could not be saved!\n\tYou may not have enough free disk space.
+> \tNon è stato possibile salvare il file delle preferenze!\n\tForse non c'è abbastanza spazio libero sul disco.
+
+@ 75917
+< \tLeft clicking on this button will take you to the Contents page.
+> \tUn clic sinistro su questo pulsante vi porta alla pagina dell'Indice.
+
+@ 76002
+< \tLeft clicking on this button will allow you to exit the game and return to the DOS command line.
+> \tUn clic sinistro su questo pulsante vi permette di uscire dal gioco e tornare alla riga di comando del DOS.
+
+@ 76119
+< \tAre you sure you would like to exit to DOS?
+> \tSiete sicuri di voler uscire al DOS?
+
+@ 76203
+< \tLeft clicking on this button will allow you to resume the current game.
+> \tUn clic sinistro su questo pulsante vi permette di riprendere la partita in corso.
+
+@ 76295
+< \tLeft clicking on this button will allow you to resume the current game.
+> 
+
+@ 76387
+< \tA directory has not been selected or created for your Bookmark. You may select or create one using the Save Game option.
+> \tNon è stata scelta né creata una cartella per il Segnalibro. Potete sceglierne o crearne una con l'opzione Salva partita.
+
+@ 76518
+< \tThe Bookmark could not be saved!\n\tYou may not have enough free disk space.
+> \tNon è stato possibile salvare il Segnalibro!\n\tForse non c'è abbastanza spazio libero sul disco.
+
+@ 76603
+< \t@4 carefully opened the light canvas rucksack.\n\tPraying that its contents hadn't already been discovered by a greedy traveller, he peered inside...
+> \t@4 aprì con cautela lo zaino di tela leggera.\n\tPregando che il contenuto non fosse già stato scoperto da qualche viandante avido, sbirciò dentro...
+
+@ 76761
+< \tIt was a bag.\n\tStitched together from a light canvas material, it looked as though it {f1}could contain a large number of things.
+> \tEra una sacca.\n\tCucita in una tela leggera, sembrava che {f1}potesse contenere un gran numero di cose.
+
+@ 76996
+< \t@0 checked the corpse.\n\t"No sense being squeamish," he said, rifling through a rucksack which lay next to the body. "Supplies are supplies wherever you find them. This fellow won't be needing them anymore."
+> \t@0 controllò il cadavere.\n\t"Non ha senso fare gli schizzinosi," disse, frugando in uno zaino che giaceva accanto al corpo. "Le provviste sono provviste, ovunque le trovi. A questo tizio non serviranno più."
+
+@ 77213
+< \t@0 looked for supplies.\n\tFeeling a bit like a vulture, he turned the body this way and that as he searched for anything that might be of use to them on their journey. All in all, he supposed that if {f1}he were the dead man, it wouldn't matter to him any longer what happened to his belongings.
+> \t@0 cercò delle provviste.\n\tSentendosi un po' un avvoltoio, girò il corpo di qua e di là cercando qualunque cosa potesse servire nel viaggio. Tutto sommato, pensò che se il morto fosse stato {f1}lui, non gli sarebbe più importato niente di che fine facevano le sue cose.
+
+@ 77515
+< \tThinking only made it worse.\n\tSetting aside his reservations about pilfering the fallen, he decided he would take what the goddess of luck had given them. However immoral he might feel about it, he was certain his stomach would quickly assuage his guilt if he found a bit of food to eat.
+> \tPensarci peggiorava solo le cose.\n\tMettendo da parte gli scrupoli sul derubare i caduti, decise di prendere ciò che la dea della fortuna aveva concesso loro. Per quanto immorale potesse sentirsi, era certo che lo stomaco avrebbe placato in fretta il suo senso di colpa se avesse trovato un po' di cibo.
+
+@ 77813
+< \t@0 frowned.\n\t"It's a body," he said. "We might want to look it over."
+> \t@0 si accigliò.\n\t"È un cadavere," disse. "Forse dovremmo dargli un'occhiata."
+
+@ 77903
+< \t"I think he's dead," @0 said, eyeing the @1's corpse.
+> \t"Credo che sia morto," disse @0, guardando il cadavere del @1.
+
+@ 77987
+< \tThe @1 hadn't noticed them.\n\t"It's anybodys guess whether he's out to kill us or is just taking a stroll somewhere," @4 said. "Probably best if we try to avoid him."
+> \tIl @1 non li aveva notati.\n\t"Chissà se vuole ucciderci o se sta solo facendo una passeggiata," disse @4. "Probabilmente è meglio cercare di evitarlo."
+
+@ 78173
+< \tThey agreed to attack.\n\tGoing over the plan as quickly as possible, @4 laid out a simple strategy.\n\t"We're set then," he said. "Let's just hope our advance is undetected or our advantage will be lost."
+> \tDecisero di attaccare.\n\tRipassando il piano più in fretta possibile, @4 illustrò una strategia semplice.\n\t"Allora siamo pronti," disse. "Speriamo solo che la nostra avanzata non venga scoperta, o perderemo il vantaggio."
+
+@ 78385
+< \t@5 shook his head, staring at @3 in disbelief.\n\t"Yes, that {f1}is the group we picked out," he said. "Weren't you listening before? Now be quiet and stick to the plan or we'll lose our advantage."
+> \t@5 scosse la testa, fissando @3 incredulo.\n\t"Sì, {f1}è quello il gruppo che abbiamo scelto," disse. "Non stavi ascoltando prima? Ora sta' zitto e attieniti al piano, o perderemo il vantaggio."
+
+@ 78589
+< \t@4 counted.\n\tAlthough he had beaten tremendous odds on his various adventures, he knew the sheer numbers of opponents could easily overwhelm them. "We won't be able to take all these fellows. Maybe we can try another tactic to get by them."
+> \t@4 contò.\n\tAnche se nelle sue varie avventure aveva superato situazioni disperate, sapeva che il solo numero degli avversari poteva facilmente sopraffarli. "Non riusciremo a battere tutti questi tizi. Forse possiamo tentare un'altra tattica per superarli."
+
+@ 78959
+< \t"Private residence," @0 said. "I'm not sure if anyone is about or not."
+> \t"Abitazione privata," disse @0. "Non so se ci sia qualcuno o no."
+
+@ 79051
+< \tThey scrutinized the building.\n\t"Looks like we've found an inn" @4 said with a smile, indicating the tiny ribbons that had been pinned to the building's frame. "Those offerings to the protector goddess are as good as a traveller's seal of approval. Should be a good place to stay."
+> \tScrutarono l'edificio.\n\t"Sembra che abbiamo trovato una locanda," disse @4 sorridendo, indicando i nastrini appuntati alla cornice dell'edificio. "Quelle offerte alla dea protettrice valgono quanto il sigillo d'approvazione di un viaggiatore. Dovrebbe essere un buon posto dove fermarsi."
+
+@ 79343
+< \t"Shop of some kind," @4 guessed, trying to make out something through it's dark windows. "I'm not sure what they have to sell."
+> \t"Una bottega di qualche tipo," azzardò @4, cercando di distinguere qualcosa attraverso le finestre buie. "Non so che cosa vendano."
+
+@ 79491
+< \tThe building's windows were shoddy.\n\t"Even money says it's a tavern," @4 said. "You don't pay much for windows when you have to replace them often."
+> 
+
+@ 79650
+< \tThe colonnade was typical.\n\tLike most of Midkemia's places of worship, the temple's exterior was devoid of any kind of adornment that might be carried off by wandering thieves. "I would really like to know why it is that the priests who design these Temples can't see fit to let someone know what god or goddess is being worshiped inside," @3 growled. "Would a sign really be too much to ask for?"
+> \tIl colonnato era quello tipico.\n\tCome quasi tutti i luoghi di culto di Midkemia, l'esterno del tempio era privo di qualunque ornamento che potesse essere portato via da ladri di passaggio. "Mi piacerebbe proprio sapere perché i sacerdoti che progettano questi templi non ritengono opportuno far sapere a qualcuno quale dio o dea vi si adori," brontolò @3. "Un'insegna sarebbe davvero chiedere troppo?"
+
+@ 80058
+< \tThe tent was small.\n\tThough he wasn't certain how many men it might hold, it was large enough to hold at least {f1}one person who wished them dead...
+> \tLa tenda era piccola.\n\tAnche se non sapeva quanti uomini potesse contenere, era abbastanza grande da ospitare almeno {f1}una persona che li voleva morti...
+
+@ 80215
+< \tWind toyed with the rope.\n\tGlancing up into the canopy of limbs that spread overhead, @4 could see that the rope provided access to some manner of house.
+> \tIl vento giocava con la corda.\n\tAlzando lo sguardo verso la volta di rami che si stendeva sopra di loro, @4 vide che la corda dava accesso a una specie di casa.
+
+@ 80379
+< \tNo {f1}man had made the structure.\n\tCreated from some material unlike any that @4 had ever seen, the dwelling had qualities about it that reminded him of an animal's burrow.
+> \tNessun {f1}uomo aveva costruito quella struttura.\n\tFatta di un materiale diverso da qualunque altro @4 avesse mai visto, l'abitazione aveva qualcosa che gli ricordava la tana di un animale.
+
+@ 80560
+< \t@0 shrugged.\n\t"Looks like this building is being used for storage," he said. "Beyond that, anyone's guess would be as good as mine."
+> \t@0 alzò le spalle.\n\t"Sembra che questo edificio sia usato come magazzino," disse. "A parte questo, chiunque potrebbe tirare a indovinare quanto me."
+
+@ 80703
+< \t@4 shrugged.\n\t"It's a building," he said. "Beyond that, anyone's guess would be as good as mine."
+> \t@4 alzò le spalle.\n\t"È un edificio," disse. "A parte questo, chiunque potrebbe tirare a indovinare quanto me."
+
+@ 80811
+< \t@4 took a step forward.\n\t"We need to approach this house from the {f1}front{f0}," he said decisively.
+> \t@4 fece un passo avanti.\n\t"Dobbiamo avvicinarci a questa casa dal {f1}davanti{f0}," disse deciso.
+
+@ 80917
+< \t@4 pawed through the thick limbs of the bush.\n\tSampling a small dark berry he nodded then called to the others, "They're edible. Help me see if there are enough here to bundle into a small pack..."
+> \t@4 frugò tra i fitti rami del cespuglio.\n\tAssaggiando una piccola bacca scura annuì, poi chiamò gli altri: "Sono commestibili. Aiutatemi a vedere se ce ne sono abbastanza da fare un piccolo fagotto..."
+
+@ 81125
+< \t@3 pawed through the thick limbs of the bush.\n\tThe small colored berries made his fingers warm and he instantly recognized their restorative potential. He called the others over, "Help me see if there are enough berries here to fill one of my spare vials..."
+> \t@3 frugò tra i fitti rami del cespuglio.\n\tLe piccole bacche colorate gli scaldarono le dita e ne riconobbe subito il potere ristoratore. Chiamò gli altri: "Aiutatemi a vedere se ci sono abbastanza bacche da riempire una delle mie fiale di riserva..."
+
+@ 81394
+< \t@4 pawed through the thick limbs of the bush.\n\tSampling a small dark berry he nodded then called to the others, "These taste a bit funny but help me see if there are enough here to bundle into a small pack..."
+> \t@4 frugò tra i fitti rami del cespuglio.\n\tAssaggiando una piccola bacca scura annuì, poi chiamò gli altri: "Hanno un sapore un po' strano, ma aiutatemi a vedere se ce ne sono abbastanza da fare un piccolo fagotto..."
+
+@ 81614
+< \tThe leaves were dull.\n\tShaded in dull browns and ochres, the bush wasn't much to look at, but it might yield berries that could be eaten.
+> \tLe foglie erano spente.\n\tDi tinte smorte, marroni e ocra, il cespuglio non era granché da vedere, ma poteva dare bacche commestibili.
+
+@ 81772
+< \tThe leaves were dull.\n\tShaded in dull browns and ochres, the bush wasn't much to look at, but it might yield berries that could be useful.
+> \tLe foglie erano spente.\n\tDi tinte smorte, marroni e ocra, il cespuglio non era granché da vedere, ma poteva dare bacche utili.
+
+@ 81931
+< \tThe leaves were colorful.\n\tShaded in bright reds and oranges, the bush was breathtakingly beautiful.
+> \tLe foglie erano variopinte.\n\tDi un rosso e un arancio accesi, il cespuglio era di una bellezza mozzafiato.
+
+@ 82052
+< \tThe ashes were cold.\n\tWiping the grime off his hands, @4 shook his head. "Someone or something obviously set up camp here, but it's hard to say just when."
+> \tLa cenere era fredda.\n\tPulendosi la sporcizia dalle mani, @4 scosse la testa. "Qualcuno o qualcosa si è accampato qui, è chiaro, ma è difficile dire quando."
+
+@ 82218
+< \tSeveral pieces of charred wood and a circle of small stones were all that remained of the small campfire.
+> \tAlcuni pezzi di legno carbonizzato e un cerchio di sassolini erano tutto ciò che restava del piccolo fuoco da campo.
+
+@ 82344
+< \tThe design was standard.\n\t@4 examined the catapult with great interest, noting it was remarkably similar to the models used in the Kingdom. On many occasions he had seen rocks in excess of fifty pounds thrown twice the length of a barrel ball court with such a device.
+> \tIl modello era quello solito.\n\t@4 esaminò la catapulta con grande interesse, notando che era molto simile ai modelli usati nel Regno. In molte occasioni aveva visto macchine come quella scagliare massi di oltre cinquanta libbre al doppio della lunghezza di un campo da palla.
+
+@ 82633
+< \t@3 grabbed @0's shoulder.\n\tStartled by the sudden movement, @0 halted and gazed up at his companion. "What's wrong?"\n\t"The chest," @3 replied. "Give me a moment." Concentrating his thoughts, another scene overlaid the one already before him, different only in the fact that it included a man kneeling before the box, a skin of naphtha in his hand.\n\t"It's {f1}trapped{f0}," @3 replied, dazed by the effects of the spell. "Someone's rigged it to explode the moment the lid is lifted. Shall we try to deactivate it?
+> \t@3 afferrò la spalla di @0.\n\tSorpreso dal gesto improvviso, @0 si fermò e alzò lo sguardo sul compagno. "Che cosa c'è?"\n\t"Il forziere," rispose @3. "Dammi un momento." Concentrando i pensieri, vide un'altra scena sovrapporsi a quella che aveva davanti, diversa solo perché c'era un uomo inginocchiato davanti alla cassa, con un otre di nafta in mano.\n\t"È {f1}protetto da una trappola{f0}," rispose @3, stordito dagli effetti dell'incantesimo. "Qualcuno l'ha preparato per esplodere appena si alza il coperchio. Proviamo a disattivarla?"
+
+@ 83180
+< \tThe trap was deactivated.\n\t@4 breathed a sigh of relief and gently lifted the lid of the box.
+> \tLa trappola era disattivata.\n\t@4 tirò un sospiro di sollievo e sollevò piano il coperchio della cassa.
+
+@ 83284
+< \tSomething clicked...\n\t...and suddenly the box {f1}detonated into flame and hurtling splinters...
+> \tQualcosa scattò...\n\t...e d'un tratto la cassa {f1}esplose in fiamme e schegge volanti...
+
+@ 83417
+< \t@3 stared at the chest.\n\tWith great concentration he closed his eyes and pictured the chest in his mind, studied the wooden grain and metallic bands until the image seemed to come closer and closer. Until he was not only seeing the chest he was seeing {f1}inside the chest.\n\t"I believe it is safe," he said at last. "Shall we attempt to open it?"
+> \t@3 fissò il forziere.\n\tCon grande concentrazione chiuse gli occhi e si figurò il forziere nella mente, ne studiò le venature del legno e le fasce di metallo finché l'immagine non sembrò avvicinarsi sempre più. Finché non vide non solo il forziere ma {f1}l'interno del forziere.\n\t"Credo che sia sicuro," disse infine. "Proviamo ad aprirlo?"
+
+@ 83791
+< \tThe box was charred.\n\tWary that the trap which had incinerated the box the first time might not be completely deactivated, @3 looked to his companions. "Want to risk trying to open it up {f3:now}{f0}?"
+> \tLa cassa era carbonizzata.\n\tTemendo che la trappola che aveva bruciato la cassa la prima volta non fosse del tutto disattivata, @3 guardò i compagni. "Volete rischiare di aprirla {f3:adesso}{f0}?"
+
+@ 84016
+< \t@4 gritted his teeth.\n\tWhile they had agreed the box should be opened, he was privately concerned the previous user might have left behind an unpleasant surprise...
+> \t@4 strinse i denti.\n\tAnche se avevano deciso di aprire la cassa, in cuor suo temeva che chi l'aveva usata prima potesse aver lasciato una sgradevole sorpresa...
+
+@ 84191
+< \t@4 gritted his teeth.\n\tWhile they had agreed the box should be opened, he was privately concerned the previous user might have left behind an unpleasant surprise...
+> 
+
+@ 84366
+< \t"Looks like someone lost a chest," @4 said. "Might be worth investigating."
+> \t"Sembra che qualcuno abbia perso un forziere," disse @4. "Forse vale la pena di dare un'occhiata."
+
+@ 84462
+< \t"It's a chest," @0 said. "It appears to have a special lock on it."
+> \t"È un forziere," disse @0. "Sembra avere una serratura speciale."
+
+@ 84550
+< \t"Looks like someone lost a box," @4 said. "Might be worth investigating."
+> \t"Sembra che qualcuno abbia perso una cassa," disse @4. "Forse vale la pena di dare un'occhiata."
+
+@ 84644
+< \t@4 gritted his teeth.\n\tWhile they had agreed the box should be opened, he was privately concerned the previous user might have left behind an unpleasant surprise...
+> 
+
+@ 84819
+< \t@0 lifted the box lid a fraction of an inch.\n\t"It appears to be unlocked," he said. "Think we should open it?"
+> \t@0 sollevò appena il coperchio della cassa.\n\t"Sembra aperta," disse. "Pensate che dovremmo aprirla?"
+
+@ 84970
+< \tThe lid refused to budge.\n\t"No good," @0 said. "The only way we're going to get this box open is with a set of picklocks."
+> \tIl coperchio non si muoveva.\n\t"Niente da fare," disse @0. "L'unico modo per aprire questa cassa è con un set di grimaldelli."
+
+@ 85103
+< \t@ smiled.\n\tPutting away his picklocks, he gestured to the box. "That was easy enough. Now let's get this lid open."
+> \t@ sorrise.\n\tRiponendo i grimaldelli, indicò la cassa. "È stato abbastanza facile. Ora apriamo questo coperchio."
+
+@ 85229
+< \tAfter half an hour's effort, @ threw down his tools in disgust.\n\t"What little I know about picking locks is evidently not enough," he said. "The lock is too complicated for me to open."
+> \tDopo mezz'ora di sforzi, @ gettò via gli attrezzi disgustato.\n\t"Quel poco che so sullo scassinare le serrature evidentemente non basta," disse. "La serratura è troppo complicata perché io riesca ad aprirla."
+
+@ 85435
+< \tSomething {f1}inhabited the column.\n\tAlerted as much by a feeling that they were being observed as by the strange light which throbbed within the pillars, @4 felt they should exercise caution in dealing with the alien ruins.
+> \tQualcosa {f1}abitava la colonna.\n\tAllarmato tanto dalla sensazione di essere osservati quanto dalla strana luce che pulsava dentro i pilastri, @4 sentì che dovevano muoversi con cautela tra quelle rovine aliene.
+
+@ 85677
+< \tThe corn was too young.\n\tDiscarding the ear he had picked, @4 shrugged his shoulders. "Eating {f1}this would just make us sick. Let's move on."
+> \tIl granturco era troppo acerbo.\n\tGettando via la pannocchia che aveva colto, @4 alzò le spalle. "Mangiare {f1}questo ci farebbe solo star male. Andiamo avanti."
+
+@ 85828
+< \t@4 stared at the corn.\n\tFar too young for consumption, it still looked quite good.
+> \t@4 fissò il granturco.\n\tTroppo acerbo per essere mangiato, aveva comunque un bell'aspetto.
+
+@ 85931
+< \tThe animal was dead.\n\t@4 peeled the creature's corpse, being careful of the trap's iron teeth while trying to find enough meat to wrap up into a packet of rations...
+> \tL'animale era morto.\n\t@4 scuoiò la carcassa della creatura, attento ai denti di ferro della trappola, cercando di ricavarne abbastanza carne da avvolgere in un pacchetto di razioni...
+
+@ 86107
+< \tThe animal was dead.\n\tCaught in a hunter's trap, it didn't appear to have been lying on the ground too long.
+> \tL'animale era morto.\n\tPreso nella trappola di un cacciatore, non sembrava giacere a terra da molto tempo.
+
+@ 86236
+< \t@0 stared at the door.\n\t"You don't put up a barrier unless you want to keep someone hemmed in or keep someone out," he thought aloud. "I wonder which this was for."
+> \t@0 fissò la porta.\n\t"Una barriera si mette solo se si vuole tenere qualcuno chiuso dentro o tenere qualcuno fuori," rifletté ad alta voce. "Chissà a che cosa serviva questa."
+
+@ 86421
+< \t"The door's too solid to listen through," @0 observed. "We'll just have to go through it to find out what's on the other side."
+> \t"La porta è troppo spessa per sentire attraverso," osservò @0. "Dovremo attraversarla per scoprire che cosa c'è dall'altra parte."
+
+@ 86569
+< \t@3 laughed.\n\tQuickly, @4 impaled his mirthful companion with a venomous scowl, not at all amused that he had hit himself in the head trying to close the door.\n\t"I think it'd be easier on your {f1}head if you backed off a step," @3 suggested in a patronizing tone.\n\t"Keep laughing and I'll use yours as a battering ram," @4 replied.
+> \t@3 rise.\n\tSubito @4 trafisse l'allegro compagno con uno sguardo velenoso, per niente divertito di essersi colpito la testa cercando di chiudere la porta.\n\t"Credo che sarebbe meglio per la tua {f1}testa se facessi un passo indietro," suggerì @3 in tono di sufficienza.\n\t"Continua a ridere e userò la tua come ariete," rispose @4.
+
+@ 86918
+< \t"It's a tunnel mouth of some kind," @0 said.
+> \t"È l'imbocco di una specie di galleria," disse @0.
+
+@ 86993
+< \tTurning to @0, @1 said, "Shall we dig up this grave?"
+> \tVoltandosi verso @0, @1 disse: "Scaviamo questa tomba?"
+
+@ 87097
+< \tAfter a brief discussion with @1, @0 shook his head.\n\t"I know the moredhel spies are using graves as secret caches," he said, "but I'm not too comfortable with the idea of accidentally digging up dead people! Besides, we need a shovel. We'd ruin our swords digging."
+> \tDopo una breve discussione con @1, @0 scosse la testa.\n\t"So che le spie moredhel usano le tombe come nascondigli segreti," disse, "ma l'idea di dissotterrare per sbaglio dei morti non mi va molto! E poi ci serve una pala. Rovineremmo le spade a scavare."
+
+@ 87394
+< \tThe digging was exhaustive.\n\tStanding waist deep in the hole, @0 levered open the lid of the pine box with the tip of his shovel. When at last it was open, his face contorted with a look that was a mixture of relief and disappointment .\n\t"That's strange," @0 said. "No body."
+> \tLo scavo fu estenuante.\n\tIn piedi nella buca con la terra fino alla vita, @0 fece leva con la punta della pala per aprire il coperchio della cassa di pino. Quando infine fu aperta, il suo viso si contrasse in un misto di sollievo e delusione.\n\t"Strano," disse @0. "Nessun corpo."
+
+@ 87680
+< \tAn hour passed.\n\tCovered with grime and grave mold, @0 distastefully flung back the heavy lid of the coffin to look at its contents. Immediately he wretched as a thick ammonia scent billowed up from the coffin's corrupting remains.\n\t"Just a body," he gagged.
+> \tPassò un'ora.\n\tCoperto di sudiciume e muffa di tomba, @0 spalancò con disgusto il pesante coperchio della bara per guardarne il contenuto. Subito ebbe un conato quando un denso odore d'ammoniaca si sprigionò dai resti in decomposizione.\n\t"Solo un cadavere," disse, trattenendo i conati.
+
+@ 87959
+< \tSmoke seeped from the earth.\n\tBacking away from the defiled grave, @0 watched in horror as a the gas began to whorl into a sparking maelstrom...
+> \tDalla terra filtrava del fumo.\n\tIndietreggiando dalla tomba profanata, @0 guardò con orrore il gas che cominciava a vorticare in un turbine di scintille...
+
+@ 88114
+< \tIt fascinated him.\n\tNot ordinarily given to morbid moods, @4 allowed himself to study the tombstone, and the name and epitaph inscribed on it.
+> \tLo affascinava.\n\tDi solito non incline a umori morbosi, @4 si concesse di studiare la lapide, con il nome e l'epitaffio che vi erano incisi.
+
+@ 88277
+< \tThe ladder appeared strong enough to support a man's weight without breaking.
+> \tLa scala sembrava abbastanza robusta da reggere il peso di un uomo senza rompersi.
+
+@ 88375
+< \tSomething had been buried under the dirt.\n\t"The hole's not big enough to put a man in, so it's safe to assume it isn't a grave," @4 said. "Might be a secret cache of food or supplies. Let's take a look."
+> \tSotto la terra era stato sepolto qualcosa.\n\t"La buca non è abbastanza grande per metterci un uomo, quindi possiamo supporre che non sia una tomba," disse @4. "Potrebbe essere un nascondiglio segreto di cibo o provviste. Diamo un'occhiata."
+
+@ 88589
+< \tThe small mound of dirt seemed to indicate that someone had recently dug a hole here. It was not clear, however, whether anything valuable was actually buried in it.
+> \tIl piccolo cumulo di terra sembrava indicare che qualcuno avesse scavato di recente una buca qui. Non era chiaro, però, se vi fosse sepolto davvero qualcosa di prezioso.
+
+@ 88775
+< \tThe search was futile.\n\tExasperated, @4 restacked the rocks into a pile, partially relieved that at least there hadn't been a trap of some sort waiting for them under the stones.
+> \tLa ricerca fu inutile.\n\tEsasperato, @4 rimise in pila le pietre, in parte sollevato che almeno sotto non ci fosse una trappola ad aspettarli.
+
+@ 88964
+< \t@4 was suspicious.\n\tAlthough it appeared innocuous enough, the pile of stones could signify any number of things; traps, treasure, graves, chests... {f1}anything{f0}.
+> \t@4 era sospettoso.\n\tAnche se sembrava abbastanza innocuo, il mucchio di pietre poteva significare un'infinità di cose: trappole, tesori, tombe, forzieri... {f1}qualunque cosa{f0}.
+
+@ 89164
+< \tA pit yawned before them.\n\tCareful not to edge too close and fall in, @4 shook his head. "The only way we're getting across {f1}that is to swing across it," he said. Glancing up at a small hook on the ceiling, he nodded. "Apparently, we're not the only ones to have faced this dilemma. I think I could attach a rope up there, shall we try to swing across?"
+> \tDavanti a loro si apriva una fossa.\n\tAttento a non avvicinarsi troppo e cadere, @4 scosse la testa. "L'unico modo per superare {f1}quella è oscillare dall'altra parte," disse. Alzando lo sguardo verso un piccolo gancio sul soffitto, annuì. "A quanto pare non siamo i primi ad affrontare questo dilemma. Credo di poter legare una corda lassù. Proviamo a passare dall'altra parte?"
+
+@ 89558
+< \tA pit yawned before them.\n\tCareful not to edge too close and fall in, @4 shook his head. "The only way we're getting across {f1}that is to swing across it," he said. Glancing up at a small hook on the ceiling, he sighed, "If we only had a rope we could probably swing across this pit."
+> \tDavanti a loro si apriva una fossa.\n\tAttento a non avvicinarsi troppo e cadere, @4 scosse la testa. "L'unico modo per superare {f1}quella è oscillare dall'altra parte," disse. Alzando lo sguardo verso un piccolo gancio sul soffitto, sospirò: "Se solo avessimo una corda, probabilmente potremmo superare questa fossa."
+
+@ 89851
+< \tThe rope had frayed.\n\t"That's it for our good rope," @4 said, discarding the useless length of hemp into the pit. "Let's hope we won't need to get across this pit again."
+> \tLa corda si era sfilacciata.\n\t"Addio alla nostra corda buona," disse @4, gettando nella fossa l'inutile pezzo di canapa. "Speriamo di non dover più attraversare questa fossa."
+
+@ 90032
+< \t@4 flailed.\n\tHis last impressions were those of a dark shaft and hard packed earth rushing up to meet him...
+> \t@4 annaspò.\n\tLe sue ultime impressioni furono un pozzo buio e la terra battuta che gli veniva incontro...
+
+@ 90151
+< \tThe cavernous pit stretched across the narrow corridor.\n\tStanding close to the edge, @4 quickly determined that it was far too wide to jump across, and far too deep to try climbing down.
+> \tLa fossa cavernosa si stendeva da un lato all'altro dello stretto corridoio.\n\tFermo vicino al bordo, @4 capì subito che era troppo larga per saltarla e troppo profonda per tentare di scendere.
+
+@ 90358
+< \t@4's fingers tingled.\n\tGrasping the strange looking crystals, he pulled as hard as he could...
+> \tLe dita di @4 formicolavano.\n\tAfferrando gli strani cristalli, tirò più forte che poteva...
+
+@ 90463
+< \tThe crystals were {f1}odd{f0}.\n\tUnlike anything @4 had ever seen on Midkemia, the formations seemed to pulse with an internal energy.
+> \tI cristalli erano {f1}strani{f0}.\n\tDiverse da qualunque cosa @4 avesse mai visto su Midkemia, quelle formazioni sembravano pulsare di un'energia interna.
+
+@ 90611
+< \tThe rift machine hummed.\n\tFormed by a pair of staves driven into the ground, and topped by two metallic, mushroom shaped objects, it sometimes formed the shadows of the moredhel waiting at the other side of the gate...
+> \tLa macchina della fenditura ronzava.\n\tFormata da due pali piantati nel terreno e sormontati da due oggetti metallici a forma di fungo, a volte vi prendevano forma le ombre dei moredhel che aspettavano dall'altra parte del varco...
+
+@ 90850
+< \t@4 grunted.\n\tDespite his repeated efforts to pull the scarecrow out of the ground, it wouldn't budge.
+> \t@4 grugnì.\n\tNonostante i ripetuti tentativi di strappare lo spaventapasseri dal terreno, quello non si muoveva.
+
+@ 90962
+< \tIt was coming apart.\n\tJudging from the hay which spilled from the figure's shirt, the scarecrow had been assembled in a hurry by a desperate farmer.
+> \tStava cadendo a pezzi.\n\tA giudicare dal fieno che usciva dalla camicia del fantoccio, lo spaventapasseri era stato messo insieme in fretta da un contadino disperato.
+
+@ 91131
+< \tCuriosity overcame him.\n\tPeeling back the thick hide which covered the frame, @0 chanced a look inside...
+> \tLa curiosità ebbe la meglio.\n\tScostando la spessa pelle che copriva l'intelaiatura, @0 azzardò un'occhiata dentro...
+
+@ 91257
+< \tIt was a siege engine.\n\tRoughly large enough to protect three men, the engine had been covered with a thick hide which had been stripped of all its fur. Narrow slits, cut near the top of the tower, would allow archers to fire at oncoming opponents.
+> \tEra una macchina d'assedio.\n\tGrande abbastanza da proteggere tre uomini, la macchina era coperta da una spessa pelle a cui era stato tolto tutto il pelo. Strette feritoie, tagliate vicino alla cima della torre, avrebbero permesso agli arcieri di tirare sugli avversari in arrivo.
+
+@ 91526
+< \t"I'd guess it's a way marker," @0 said.
+> \t"Direi che è un cippo," disse @0.
+
+@ 91596
+< \tThe slab was strange.\n\tSlightly larger than a fully grown dwarf, the stone seemed very old and @0 wondered if it might have been part of some ancient religious ritual.
+> \tLa lastra era strana.\n\tPoco più grande di un nano adulto, la pietra sembrava molto antica, e @0 si chiese se avesse fatto parte di qualche antico rito religioso.
+
+@ 91784
+< \t@4 approached the wooden stump cautiously.\n\tSeeing that it was hollow he looked inside...
+> \t@4 si avvicinò con cautela al ceppo di legno.\n\tVedendo che era cavo, guardò dentro...
+
+@ 91884
+< \tOnce it had been a tree.\n\tRotted and moldy, only a hollow shell of bark remained of the oaken bole.
+> \tUn tempo era stato un albero.\n\tMarcio e ammuffito, del tronco di quercia restava solo un guscio vuoto di corteccia.
+
+@ 92004
+< \tDrawing some water from the small well, they drank greedily.\n\tThen, stopping only long enough to fill their pouches, they packed up and prepared to leave.
+> \tAttingendo un po' d'acqua dal pozzetto, bevvero avidamente.\n\tPoi, fermandosi solo il tempo di riempire le borracce, raccolsero le loro cose e si prepararono a partire.
+
+@ 92199
+< \t@4 studied the well.\n\tHe had hoped, perhaps, the well would have a sign attached to it with some notation of whether its water was good or bad, but no such information seemed to be in evidence anywhere he looked.
+> \t@4 studiò il pozzo.\n\tAveva sperato che il pozzo avesse un cartello con qualche indicazione sulla bontà dell'acqua, ma ovunque guardasse non sembrava esserci alcuna informazione del genere.
+
+@ 92432
+< \t@0 shrugged.\n\t"This must not be very important," he said as he turned to leave.
+> \t@0 alzò le spalle.\n\t"Non dev'essere molto importante," disse voltandosi per andarsene.
+
+@ 92522
+< \t@5 watched in amazement.\n\tThick clouds of fog were rolling out of @3's mouth, as though some terrible fire was burning away inside his stomach and the smoke was rushing from his mouth in a horrified panic to leave his body.\n\tIn less than a minute, the area was completely covered with a dense fog.
+> \t@5 guardava sbalordito.\n\tDense nubi di nebbia uscivano dalla bocca di @3, come se un fuoco terribile gli bruciasse nello stomaco e il fumo si precipitasse fuori dalla bocca in preda al panico pur di lasciare il suo corpo.\n\tIn meno di un minuto, la zona fu completamente coperta da una fitta nebbia.
+
+@ 92830
+< \tAn artificial light dissolved the darkness.\n\t@3 shook his head, trying desperately to break his concentration. Blinking rapidly, he let his eyes adjust to the strange artificial light.\n\t"I'm okay. Let's get going."
+> \tUna luce artificiale dissolse l'oscurità.\n\t@3 scosse la testa, cercando disperatamente di rompere la concentrazione. Sbattendo rapidamente le palpebre, lasciò che gli occhi si abituassero alla strana luce artificiale.\n\t"Sto bene. Andiamo."
+
+@ 93055
+< \tOverhead, the stars flared.\n\t@3 swept his hand in a wide arc over his head, light growing around them like a shimmering dust. Blinking rapidly, he let his eyes adjust to the strange artificial light.\n\t"A small loan from above," @3 said in explanation. "Let's get moving."
+> \tIn alto, le stelle divamparono.\n\t@3 descrisse un ampio arco con la mano sopra la testa, e intorno a loro crebbe una luce simile a polvere scintillante. Sbattendo rapidamente le palpebre, lasciò che gli occhi si abituassero alla strana luce artificiale.\n\t"Un piccolo prestito dall'alto," spiegò @3. "Rimettiamoci in cammino."
+
+@ 93337
+< \t@3 didn't feel any different.\n\tAll seemed normal, save the very faint glow that seemed to surround his body. He held up his hand and wiggled his fingers while @5 watched with bemused interest.\n\t"I'm afraid your spell didn't work," he said. "Perhaps you should try it again."\n\t"But it {f1}did work. You can't see the effects because the spell was specifically designed for Moraeulf. Let's go."
+> \t@3 non si sentiva diverso.\n\tTutto sembrava normale, a parte il debolissimo bagliore che pareva circondargli il corpo. Alzò la mano e mosse le dita mentre @5 guardava con interesse divertito.\n\t"Temo che il tuo incantesimo non abbia funzionato," disse. "Forse dovresti riprovare."\n\t"Ma {f1}ha funzionato. Non ne vedi gli effetti perché l'incantesimo è stato creato apposta per Moraeulf. Andiamo."
+
+@ 93737
+< \t@3 felt a shifting in his mind.\n\tIt was as though his brain had suddenly turned itself around, and the thoughts in his head were scrambling to return order to the chaos and achieve some sense of equilibrium.\n\tAt last, images began to form, and finally...words and letters, though these were not the same thoughts he was accustomed to thinking. They were {f1}moredhel{f0}!
+> \t@3 sentì qualcosa spostarsi nella mente.\n\tEra come se il cervello si fosse d'un tratto rovesciato, e i pensieri nella testa si affannassero a rimettere ordine nel caos e a ritrovare un equilibrio.\n\tInfine cominciarono a formarsi delle immagini, e alla fine...parole e lettere, anche se non erano i pensieri a cui era abituato. Erano {f1}moredhel{f0}!
+
+@ 94113
+< \t@3 muttered the incantation.\n\tKnowing that the effects would be invisible to all but himself, @3 explained as he finished the spell. "Until it wears off, I will be able to...sense...whether a chest has been trapped."
+> \t@3 mormorò l'incantesimo.\n\tSapendo che gli effetti sarebbero stati invisibili a tutti tranne che a lui, @3 spiegò mentre finiva l'incantesimo: "Finché non svanisce, potrò...percepire...se un forziere è protetto da una trappola."
+
+@ 94340
+< \t@3 blundered.\n\tHoping all was not lost, he tried to complete the rest of the incantation but realized too late that it was beyond all hope. "Fouled it up," he snapped bitterly. "Complete waste of time."
+> \t@3 sbagliò.\n\tSperando che non fosse tutto perduto, cercò di completare il resto dell'incantesimo, ma capì troppo tardi che non c'era più speranza. "Rovinato," sbottò amaro. "Tempo completamente sprecato."
+
+@ 94563
+< \t@3 blundered.\n\tHoping all was not lost, he tried to complete the rest of the incantation but realized too late that it was beyond all hope. "Fouled it up," he snapped bitterly. "Complete waste of time."
+> 
+
+@ 94786
+< \t@3 blundered.\n\tHoping all was not lost, he tried to complete the rest of the incantation but realized too late that it was beyond all hope. "Fouled it up," he snapped bitterly. "Complete waste of time."
+> 
+
+@ 95009
+< \tThe character you have selected is not a spellcaster!
+> \tIl personaggio scelto non sa lanciare incantesimi!
+
+@ 95083
+< \tRough in its construction and banded with iron, the moredhel box would be impossible to open without solving its wordlock, and judging by the marks on the face of the chest, others had learned that lesson after much difficulty.
+> \tGrezzo nella fattura e cerchiato di ferro, il forziere moredhel sarebbe stato impossibile da aprire senza risolverne la serratura a parole, e a giudicare dai segni sulla facciata, altri lo avevano imparato a caro prezzo.
+
+@ 95321
+< \t@0 scanned the runes embossed on the moredhel clue plate, its text their only hope of opening the difficult wordlock.
+> \t@0 scorse le rune in rilievo sulla targa dell'indizio moredhel, il cui testo era la loro unica speranza di aprire la difficile serratura a parole.
+
+@ 95469
+< \t@0 rubbed his temples.\n\tThe moredhel words might as well have been unscalable walls. Whatever was within the box would have to remain untouched while he pondered the puzzle.
+> \t@0 si massaggiò le tempie.\n\tLe parole moredhel erano come muri invalicabili. Qualunque cosa ci fosse nel forziere sarebbe rimasta intatta mentre lui rifletteva sull'enigma.
+
+@ 95673
+< \tThe chest thumped.\n\tSatisfied the magical locks had released, @2 tipped open the large wooden lid...
+> \tIl forziere fece un tonfo.\n\tSoddisfatto che le serrature magiche si fossero sbloccate, @2 sollevò il grande coperchio di legno...
+
+@ 95824
+< \tLeft click on the tumbler to turn it to the next position. There are four letters on each tumbler.
+> \tClic sinistro su una rotella per girarla alla posizione successiva. Ogni rotella ha quattro lettere.
+
+@ 95943
+< \tLeft click on this button to exit the puzzle and return to the main view.
+> \tClic sinistro su questo pulsante per lasciare l'enigma e tornare alla vista principale.
+
+@ 96037
+< \tLeft clicking on this button will move the party forward one step provided there are no objects in the way.
+> \tUn clic sinistro su questo pulsante fa avanzare il gruppo di un passo, se non ci sono ostacoli.
+
+@ 96155
+< \tLeft clicking on this button will move the party backward one step provided there are no objects in the way.
+> \tUn clic sinistro su questo pulsante fa indietreggiare il gruppo di un passo, se non ci sono ostacoli.
+
+@ 96274
+< \tLeft clicking on this button will turn the party to the left.
+> \tUn clic sinistro su questo pulsante fa girare il gruppo a sinistra.
+
+@ 96346
+< \tLeft clicking on this button will turn the party to the right.
+> \tUn clic sinistro su questo pulsante fa girare il gruppo a destra.
+
+@ 96419
+< \tWhen this button is active you will see a small section of road appear. Left click to cause your party to automatically follow the road. Left click again to allow unrestricted movement.
+> \tQuando questo pulsante è attivo vedrete comparire un piccolo tratto di strada. Clic sinistro perché il gruppo segua automaticamente la strada. Clic sinistro di nuovo per muoversi liberamente.
+
+@ 96615
+< \tLeft clicking on this button will allow one of your magic users to cast a spell.
+> \tUn clic sinistro su questo pulsante permette a uno dei vostri maghi di lanciare un incantesimo.
+
+@ 96706
+< \tLeft clicking on this button will display the overhead map.
+> \tUn clic sinistro su questo pulsante mostra la mappa dall'alto.
+
+@ 96776
+< \tLeft clicking on this button will allow your party to encamp.
+> \tUn clic sinistro su questo pulsante fa accampare il gruppo.
+
+@ 96848
+< \tLeft clicking on this button will save the current game as a Bookmark. To restore a previously saved Bookmark use the Restore Game options from the Options menu.
+> \tUn clic sinistro su questo pulsante salva la partita in corso come Segnalibro. Per caricare un Segnalibro salvato usate le opzioni Carica partita del menu Opzioni.
+
+@ 97020
+< \tLeft clicking on this button will display the Options menu.
+> \tUn clic sinistro su questo pulsante mostra il menu Opzioni.
+
+@ 97090
+< \tLeft clicking on this button will zoom the map view down.
+> \tUn clic sinistro su questo pulsante allontana la vista della mappa.
+
+@ 97158
+< \tLeft clicking on this button will zoom the map view up.
+> \tUn clic sinistro su questo pulsante avvicina la vista della mappa.
+
+@ 97224
+< \tLeft clicking on this button will display a complete map of Midkemia.
+> \tUn clic sinistro su questo pulsante mostra la mappa completa di Midkemia.
+
+@ 97304
+< \tLeft clicking on this button will return you to the world view.
+> \tUn clic sinistro su questo pulsante vi riporta alla vista del mondo.
+
+@ 97378
+< \tIt was over.\n\tPug stared at Makala's lifeless form as it lay silently on the hard stone floor. Hiding from the grief that threatened to overcome his pain and exhaustion, he turned to Owyn; saw the boy was on his knees. Pug was about to help the boy to his feet when he noticed a strange light filling the chamber...
+> \tEra finita.\n\tPug fissò il corpo senza vita di Makala, steso in silenzio sul duro pavimento di pietra. Sfuggendo al dolore che minacciava di sopraffare la sua sofferenza e la sua stanchezza, si voltò verso Owyn; vide che il ragazzo era in ginocchio. Pug stava per aiutarlo ad alzarsi quando notò una strana luce che riempiva la sala...

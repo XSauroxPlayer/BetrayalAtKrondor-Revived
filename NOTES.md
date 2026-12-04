@@ -103,6 +103,50 @@ intro and chapter book, digitized effects for steps, clicks and menus in the 3D 
 - With the default `sharp`, 4:3, full screen: the picture fills the monitor height (DOSBox's own screenshot is
   1600x1200 on a 1600-high desktop).
 
+## Italian translation
+
+- The game opens a loose file in its folder before looking inside `KRONDOR.001` (verified for BOK, DDX, FNT, DAT), so
+  the translation ships as files: `lang\it\` in the game folder holds the rebuilt resources, the fonts with the
+  accented letters and a translated `KRONDOR.EXE`; `lang\en\` the original `KRONDOR.EXE`. The launcher removes the
+  files of the other languages from `krondor\` and copies the chosen ones in (`[game] language`).
+- Fonts: only ASCII exists; à è é ì ò ù È are drawn into unused slots `{ } | [ ] \ ^` of BOOK, GAME and PUZZLE.FNT
+  (`bakfont.py`). Texts are encoded with those slots.
+- Books (`*.BOK`): paragraphs with style codes; `booklayout.py` reproduces the game's word wrap and page fill and moves
+  ornaments or adds pages when the Italian is longer. Dialogs (`DIAL_Z*.DDX`): snippets with @-names, `#Speaker#`
+  headings and e1/e3/f0-f3 voice codes that must survive (`baktext.py check_markup`).
+- Interface resources (`bakui.py`, all round trips byte-identical):
+  `REQ_*.DAT` requesters (30-byte header, widget count at 0x1c, 33-byte widgets with label offsets at +21/+23, then
+  the string area with its size); `LBL_*.DAT` (10-byte labels); `KEYWORD.DAT` (file offsets); `MNAMES.DAT`,
+  `SPELLS.DAT` (22-byte spells), `SPELLDOC.DAT` (32-bit offsets); `FMAP_TWN.DAT` (x, y, length, name);
+  `OBJINFO.DAT` (138 x 80-byte items, name field 30 bytes) and `INVSPELL.DAT` (24-byte name fields). Requester buttons
+  do not grow: the build checks each label against the widget width with GAME.FNT.
+- `KRONDOR.EXE` (`bakexe.py`): DGROUP starts at file offset 180688; overlay code pushes string offsets as
+  `push imm16` or `mov ..., imm16`, one reference per string. Italian that fits replaces the English in place; six
+  longer strings (Affondo, Fendente, In uso, Velocità:, mancato, Elfo) go into the bytes of the second cheat-menu
+  banner pair, whose references now point at the first pair, and their operands are repointed. Conditions and skill
+  names sit in fixed records in far data. Money: `%ld sovereign%c` gets 's' or 0 from code at 0x354AF; it now gets
+  'e' or 'a' (sovrane/sovrana). Royals get an "s" appended when more than one; the Italian appends nothing ("reali").
+- Pictures (`tools\bakimg.py` formats, `tools\bakart.py` drawing, run by `baktext.py build`):
+  - BMX: u16 0x1066, u16 kind 0, u16 count, u16 packed size, u32 unpacked size, per image u16 size, flags, w, h,
+    then u8 method 2 (LZW), u32 size and the block. Flag 0x80 = RLE, and every RLE image ends with a 0 control
+    byte: the game stops there (without it: black screen). Flag 0x20 = stored column by column. SCX: b6 27 02,
+    u32 size, LZW, 320x200. PAL: "VGA:" chunk, 6-bit RGB.
+  - LZW: the game's files send a clear code once the table is full (4096) and pad the group of 8 codes after it
+    with stale codes; `dynlzw.lzw_compress` does the same (265 of 325 BMX/SCX re-encode byte-identical). An
+    encoder that never clears gives a black screen.
+  - Text buttons in BICONS1 (Camp until Healed, Exit, Stop) use GAME.FNT; BICONS2 is the pressed state, same
+    pixels in other colours, so the changes are copied with a colour remap.
+  - Chapter titles (CHAPTER.BMX 12..21, drawn by CHAPTERn.TTM/CHAPTERE.TTM with DRAW_SPRITE at TT3 body offset 56,
+    whose x is re-centred): capitals and quotes cut from the English titles, lowercase from UnifrakturCook Bold,
+    F and Q from Texturina (both SIL OFL, `tools\fonts\`), coloured like the originals (red ring, dark red, black,
+    brown shadow at (2,3)). "Chapter" on CHAPTER.SCX: the dragon is the C; h and "ter" painted over, "itolo"
+    written. Contents list (INT_MENU.SCX, CONTENTS/CONT2.SCX under CONTENTS.PAL): letters cut from the English
+    list, c m b v F Q ' drawn. Round Exit (13) and Main (61, back to the main view) become Esci; the small framed
+    Exits (20 puzzle, 60 full map, 66 contents, also baked into CONTENTS.SCX at 18,168) too. OPTIONS1.SCX
+    "Options" -> "Opzioni" (z drawn from Book Antiqua, stored as a pattern). OPTIONS0.SCX keeps the English
+    title and copyright line.
+- Not translated: the manual and the copyright line of the main menu.
+
 ## Testing notes
 
 - `tools/run_test.ps1` sends keys with scan codes (SDL ignores keys without them); a foreground change needs a

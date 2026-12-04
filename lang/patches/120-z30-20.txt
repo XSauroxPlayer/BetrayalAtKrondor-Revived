@@ -1,0 +1,97 @@
+# DIAL_Z30.DDX
+@ 187049
+> \tAlmeno è una pista. Grazie, Mitchel. Dove sarete, se avremo di nuovo bisogno di voi?
+@ 187155
+> \tHo qualche debito da saldare per la Gilda dei Vetrai a Sloop, quindi se avrete bisogno di me sarò qui. Arrivederci.
+@ 187740
+> \tNon so chi vi abbia mandati, ma vi sono davvero grato per l'aiuto.
+@ 188597
+> \tI Falchi Notturni li hanno aggrediti alla Taverna della Pecora Nera. Hanno ucciso fino all'ultimo uomo. L'unica cosa che mi è parsa strana è che c'erano pochi segni di resistenza. Il ragazzo che sta al banco mi ha detto che la sera prima erano stati consegnati alcuni barili di Birra Keshiana, ma gli uomini di Bas-Tyra sono molto disciplinati. Vi sembra ragionevole che un distaccamento di uomini sulle tracce dei Falchi Notturni si ubriachi proprio nella città dove sospettano che la Gilda degli Assassini abbia il suo quartier generale?
+@ 189089
+> \tIn effetti sembra un po' strano...
+@ 189136
+> \tÈ sembrato strano anche a me, così ho concluso che la birra fosse stata contaminata in qualche modo. Pensavo che, trovando l'uomo che aveva mandato la birra, sarei stato sulle tracce dei Falchi Notturni. Poi sono stato alla taverna qui in città e ho scoperto una cosa molto inquietante. Gli accordi per la consegna della birra erano stati presi qui, e all'oste era stato ordinato di aggiungere alla miscela una buona quantità di erba catramosa, una miscela che, pur non essendo velenosa, mette a chi beve una sete eccessiva e gli fa continuare a bere fino a ubriacarsi per bene. Ma non era quella l'informazione sconvolgente. Vedete, pare che sia stato il Gran Prevosto locale di una prestigiosa gilda a organizzare la consegna della Birra...Mitchel Waylander.
+@ 189858
+> \tNon ho mai fatto quell'ordine! Quando è stato preso l'accordo dovevo essere a Romney. Non posso aver fatto quell'ordine!
+@ 189995
+> \tLo capisco anch'io. I Falchi Notturni si sono dati un gran da fare per incastrarvi, e questo mi dice che vogliono vendicarsi di qualcosa. Gli uomini mandati qui a uccidervi avrebbero senza dubbio lasciato sul vostro cadavere l'ultima prova. Allora, che cosa potete aver fatto loro?
+@ 190295
+> \tDavvero, non lo so...
+@ 190338
+> \tSapete qualcosa di un ragno d'argento o di un cannocchiale d'ottone?
+@ 190422
+> \tUn cannocchiale d'ottone? Oh, dei del cielo! Ma quell'uomo non poteva essere un Falco Notturno...Aveva un'aria così, così regale...
+@ 190551
+> \tChe cosa avete fatto a quest'uomo? C'entra il cannocchiale?
+@ 190626
+> \tA nord di Romney c'è un posto chiamato Prank's Stone. Quando la gente ci si avvicina, spesso scopre che gli oggetti che ha addosso spariscono. Un mio socio e io abbiamo scoperto dove finiscono gli oggetti scomparsi e vendiamo quelli che troviamo. Comunque, una sera stavo bevendo nel paese con lo stesso nome e ho visto quest'uomo che aveva un cannocchiale d'ottone davvero meraviglioso. La mia gilda in quel periodo aveva delle difficoltà e io ero a corto di soldi, così ho complottato per prendermi il cannocchiale. Avevo notato le attenzioni che rivolgeva a una cameriera piuttosto attraente, e ho fatto in modo che al suo tavolo arrivasse un biglietto che gli diceva di incontrarla vicino a Prank's Stone. Il cannocchiale è diventato nostro.
+@ 191321
+> \tSe l'uomo a cui avete soffiato il cannocchiale ha scoperto che cosa è successo, capisco perché voglia vendicarsi. Dove l'avete venduto?
+@ 191468
+> \tNon sono io a vendere gli oggetti. Lo fa il mio socio e ci dividiamo i guadagni. Di lui non so niente, a parte il fatto che è nativo di Silden. Fin dall'inizio abbiamo deciso di condividere solo il bottino, così che se uno di noi fosse stato preso, l'altro sarebbe stato al sicuro.
+@ 191750
+> \tAllora pare che abbiamo affari a Silden. Tenete un profilo basso. Potrebbe essere l'unica cosa che vi tiene in vita, Mitchel. I Falchi Notturni non sono uomini da far arrabbiare.
+@ 191957
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Mitchel_Waylander
+@ 192274
+> \tAvete scoperto qualcosa di nuovo sull'omicidio?
+@ 192354
+> \tNon ancora. Speravamo che poteste avere qualche intuizione in più sulla faccenda.
+@ 192450
+> \tSiete venuti dall'uomo sbagliato. Ho ancora i tremori da quando quei Falchi Notturni mi sono venuti a cercare...
+@ 192574
+> \tSarei irragionevole a non concedervelo. Allora vi lasceremo riprendere il controllo dei nervi. Buona giornata, Mitchel.
+@ 192737
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Mitchel_Waylander
+@ 193034
+> \tAvete già scoperto chi ha ucciso gli uomini del Re?
+@ 193114
+> \tSiamo sulle loro tracce e ci stiamo avvicinando. Volevo tornare da voi perché sono stato alla taverna qui in città e ho scoperto una cosa molto inquietante. Gli accordi per la consegna della birra erano stati presi qui, e all'oste era stato ordinato di aggiungere alla miscela una buona quantità di erba catramosa, una miscela che, pur non essendo velenosa, mette a chi beve una sete eccessiva e gli fa continuare a bere fino a ubriacarsi per bene. Ma non era quella l'informazione sconvolgente. Vedete, pare che sia stato il Gran Prevosto locale di una prestigiosa gilda a organizzare la consegna della Birra...Mitchel Waylander.
+@ 196179
+> \tAdesso non ho tempo per chiacchierare. Ho degli affari della Gilda dei Vetrai da sbrigare e troppi vasi da invetriare prima che stasera tramonti il sole...
+@ 196361
+> \tVeniamo da Malac's Cross. Ci manda l'Abate Graves.
+@ 196434
+> \tPer che cosa?
+@ 196466
+> \tGli abitanti di Malac's Cross vogliono la sua testa. Ha detto che dovevamo venire a chiedervi aiuto.
+@ 196595
+> \tScommette parecchio sul fatto che lo aiuti proprio io. Se non avessi accettato i suoi legami con lo Strisciante e la Gilda di Romney, la guerra tra gilde forse non sarebbe mai cominciata...maledetto lui. In fondo so che cercava di aiutarci, ma i guai che ha causato...Credete che cercheranno davvero di ucciderlo?
+@ 196933
+> \tIo non ne sono convinto, ma l'Abate sembrava convinto.
+@ 197007
+> \tÈ abbastanza saggio da saperlo...E va bene. Vi darò un biglietto da consegnare all'Abate. A Malac's Cross c'è un ufficio della Gilda dei Vetrai che dovrebbe potergli dare una mano, ma sto chiedendo gli ultimi favori che mi restano. Probabilmente perderò la gilda, ma questo è per un amico.
+@ 197305
+> \tSono sicuro che lo apprezzerà. Grazie, Mitchel.
+@ 197406
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Mitchel_Waylander_HASMET_Abbot_Graves
+@ 197710
+> \tAdesso non ho proprio tempo di parlare. Ho degli affari della Gilda dei Vetrai da sbrigare e troppi vasi da invetriare prima che stasera tramonti il sole. Arrivederci.
+@ 197911
+> \tBuona giornata a voi, allora.
+@ 197982
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Mitchel_Waylander_HASNOTMET_Abbot_Graves
+@ 198138
+> \t@4 fece cenno alla figura dall'altra parte della stanza.\n\tIl ragazzo venne a raggiungerli. Si fermò davanti a loro, con gli occhi bassi.
+@ 198293
+> \tSiete...i Collezionisti?
+@ 198349
+> \tI Collezionisti? Che cosa sai di loro?
+@ 198414
+> \tSolo quello che ha detto il padrone Carolus. Prima di andarsene mi ha detto che un giorno i Collezionisti sarebbero venuti a portarmi in un posto bello dove tutti i ragazzi sarebbero stati come me e non avrei dovuto preoccuparmi, e che non dovevo essere triste se lui doveva andarsene perché andava in un posto bellissimo dove la gente era come lui. Ho cercato di non avere paura ma era difficilissimo, e dopo che il padrone se n'è andato ho pianto tantissimo per giorni finché non mi faceva male la testa. Poi un giorno l'uomo della Pecora Nera mi ha trovato e ha detto che potevo strofinargli le pentole finché i Collezionisti non venivano a prendermi.
+@ 198969
+> \tE quanto ti paga il tuo padrone di adesso?
+@ 199036
+> \tPagarmi?
+@ 199064
+> \tSì, il tuo salario---Che cosa ti dà l'uomo della Pecora Nera perché lo aiuti a pulire qui, a spazzare il pavimento e a strofinare le pentole?
+@ 199218
+> \tOh, be', lui è molto buono con me, signore. Mi fa dormire nel pollaio con le galline così non mi vengono i brividi e mi dà il pane che non è ancora diventato verde.
+@ 199395
+> \tÈ...molto gentile da parte sua. È qui?
+@ 199454
+> \tNo. Una settimana fa è partito per affari a Silden. Ha detto che sarebbe tornato prestissimo e che potevo dormire qui nella bottega. Mi sono scordato di chiudere la porta.
+@ 199623
+> \tBe', allora ti lasciamo. Voglio che chiudi la bottega dopo che siamo usciti e che resti qui finché non torna il tuo padrone. Quando torna, voglio che gli dici che i Collezionisti verranno presto a prendere {f3:lui}, e che lo dice il Seigneur Locklear della corte del Principe Arutha.
+@ 199947
+> \tFINE DEL PERCORSO DI DIALOGO : C1_Jason

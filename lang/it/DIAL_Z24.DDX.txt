@@ -1,0 +1,113 @@
+# DIAL_Z24.DDX
+
+@ 210
+< #Hakha's Cajunlo#\t@3 surveyed the shop. Though he could see no perceptible evidence the shop's owner had placed any special wards around his inventory, he {f1}was dimly aware of something unnatural about the doorway through which they had passed. In the pit of his stomach, he knew that thieves would find themselves the victim of some magical unpleasantness.
+> #Hakha's Cajunlo#\t@3 esaminò la bottega. Benché non vedesse alcun segno che il proprietario avesse posto protezioni particolari intorno alla sua merce, {f1}avvertiva vagamente qualcosa di innaturale nella porta da cui erano entrati. In fondo allo stomaco sapeva che i ladri sarebbero finiti vittime di qualche spiacevole sorpresa magica.
+
+@ 586
+< To Hakha's Cajunlo
+> Verso Hakha's Cajunlo
+
+@ 624
+< #Touchstone Gems#\tWhile many of the things in the shop glittered gold or silver, @4 was travelled enough to know that the items of greatest value were not on display. Instead, they would be locked away elsewhere, brought out by the owner only if he believed that his customers had honest intentions.
+> #Gemme Pietra di Paragone#\tAnche se molti oggetti nella bottega brillavano d'oro o d'argento, @4 aveva viaggiato abbastanza da sapere che i pezzi di maggior valore non erano in mostra. Erano invece chiusi altrove, e il proprietario li tirava fuori solo se credeva che i clienti avessero intenzioni oneste.
+
+@ 943
+< To Touchstone Gems
+> Verso Gemme Pietra di Paragone
+
+@ 981
+< #The Armory#\tEverywhere @4 looked, polished metal gleamed. As much a temple to war as any Temple of Tith, the cramped shop offered a startling variety of weapons and armor.
+> #L'Armeria#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+
+@ 1173
+< To The Armory
+> Verso l'Armeria
+
+@ 1206
+< #Sign of the Sword#\tEverywhere @4 looked, polished metal gleamed. As much a temple to war as any Temple of Tith, the cramped shop offered a startling variety of weapons and armor.
+> #All'Insegna della Spada#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+
+@ 1405
+< To the Sign of the Sword
+> Verso l'Insegna della Spada
+
+@ 1449
+< #The Forge#\tEverywhere @4 looked, polished metal gleamed. As much a temple to war as any Temple of Tith, the cramped shop offered a startling variety of weapons and armor.
+> #La Fucina#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+
+@ 1640
+< To The Forge
+> Verso la Fucina
+
+@ 1672
+< #Scavenger's Meet#\tThe shop was littered with castoffs, forgotten trinkets, lost items which few would want or need to reclaim. Here it seemed that tarnish and rust were the things that were prized, the items to which they clung of only secondary value.
+> #Il Rigattiere#\tLa bottega era ingombra di scarti, ninnoli dimenticati, oggetti perduti che pochi avrebbero voluto o avuto bisogno di recuperare. Qui sembrava che la patina e la ruggine fossero le cose di valore, e gli oggetti a cui erano attaccate valessero solo in secondo luogo.
+
+@ 1945
+< To the Scavenger's Meet
+> Verso il Rigattiere
+
+@ 1988
+< #Joseph the Animal's#\tEverywhere @4 looked, polished metal gleamed. As much a temple to war as any Temple of Tith, the cramped shop contained a startling variety of armor.
+> #Da Joseph la Bestia#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega conteneva una sorprendente varietà di armature.
+
+@ 2179
+< \t@4 surveyed their equipment.\n\t"Which of your items would you like repaired, today?" the mender asked.
+> \t@4 esaminò il loro equipaggiamento.\n\t"Quali dei vostri oggetti volete far riparare, oggi?" chiese l'artigiano.
+
+@ 2301
+< #The Woolen Man#\tThe lay of the goods store was comfortably familiar, arranged in such a common sense fashion that it took only a few moments for @4 to locate the items which interested him.
+> #L'Uomo di Lana#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+
+@ 2511
+< #The Fife and Laurel#\tThe little shop was covered with dust.\nLike delicate wall hangings, silky cobwebs decorated every corner of the quaint old shop. The Dimwood was hardly a well travelled area and it was obvious the establishment received very few visitors.
+> #Il Piffero e l'Alloro#\tLa piccola bottega era coperta di polvere.\nCome delicati arazzi, ragnatele setose decoravano ogni angolo della pittoresca vecchia bottega. Il Dimwood non era certo una zona molto frequentata ed era evidente che il negozio riceveva pochissimi visitatori.
+
+@ 2791
+< #Morgan Hurley's#\tEverywhere @4 looked, polished metal gleamed. As much a temple to war as any Temple of Tith, the cramped shop offered a startling variety of weapons and armor.
+> #Da Morgan Hurley#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+
+@ 2988
+< #Pierce Perry's Weapons#\tEverywhere @4 looked, polished metal gleamed. As much a temple to war as any Temple of Tith, the cramped shop offered a startling variety of weapons and armor.
+> #Armi di Pierce Perry#\tOvunque @4 guardasse, scintillava metallo lucidato. Tempio della guerra quanto un qualsiasi Tempio di Tith, l'angusta bottega offriva una sorprendente varietà di armi e armature.
+
+@ 3192
+< #Split Tree Goods#\tThe lay of the goods store was comfortably familiar, arranged in such a common sense fashion that it took only a few moments for @4 to locate the items which interested him.
+> #Empori dell'Albero Spaccato#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+
+@ 3404
+< #Gallowlees' Jewels#\tThe lay of the goods store was comfortably familiar, arranged in such a common sense fashion that it took only a few moments for @4 to locate the items which interested him.
+> #Gioielli di Gallowlees#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+
+@ 3618
+< #Rygate and Supply#\tThe lay of the goods store was comfortably familiar, arranged in such a common sense fashion that it took only a few moments for @4 to locate the items which interested him.
+> #Rygate Forniture#\tLa disposizione dell'emporio era rassicurante e familiare, ordinata con tanto buon senso che a @4 bastarono pochi istanti per trovare gli articoli che gli interessavano.
+
+@ 3831
+< \tAll were silent.\n\tIn their minds only one thought prevailed.  "{f3:Who among them would dare} {f1}cheat{f3:?}  {f1}Would {f3:anyone} {f1}ever {f3:step forward?}{f0}"
+> \tTutti tacevano.\n\tNelle loro menti prevaleva un solo pensiero. "{f3:Chi di loro oserebbe} {f1}barare{f3:?}  {f1}Qualcuno {f3:si} {f1}farà {f3:mai avanti?}{f0}"
+
+@ 4023
+< \tI will...
+> \tIo...
+
+@ 4063
+< \t"My @0 rating is limited to a mere @1," thought @2.  "Perhaps I should increase it?"
+> \t"Il mio valore di @0 è fermo a un misero @1," pensò @2. "Forse dovrei aumentarlo?"
+
+@ 4276
+< \tIt defied logic.\n\tVisions of a Moredhel Lock chest infused their minds.  Of the many questions that drifted amongst their dreams...  {f3:How?... Why?...}  the most evasive was: {f3:what code could possibly open this lock?}
+> \tSfidava ogni logica.\n\tVisioni di un forziere con Serratura Moredhel riempivano le loro menti. Delle molte domande che vagavano nei loro sogni... {f3:Come?... Perché?...} la più sfuggente era: {f3:quale codice potrebbe mai aprire questa serratura?}
+
+@ 4518
+< \tAll were silent.\n\tPerplexed by the magical device inside the chest, they continued their investigation more carefully.  The device looked as if it might aid in getting past situations that might, because of past mistakes, be insurmountable.\n\t"We should be cautious not to {f1}abuse this power," suggested @4 as they began to explore their options.  "On the other hand," he continued, "perhaps we {f1}are in a situation where we could use it."
+> \tTutti tacevano.\n\tPerplessi per il congegno magico dentro il forziere, continuarono a esaminarlo con più cautela. Il congegno sembrava poter aiutare a superare situazioni che, per errori passati, sarebbero altrimenti insormontabili.\n\t"Dovremmo stare attenti a non {f1}abusare di questo potere," suggerì @4 mentre cominciavano a valutare le possibilità. "D'altra parte," continuò, "forse ci troviamo {f1}proprio in una situazione in cui potrebbe servirci."
+
+@ 4965
+< \tHe stopped.\n\t"{f1}Why," he thought, "do we attempt the cheaters path? Certainly there are {f1}other paths to take..."
+> \tSi fermò.\n\t"{f1}Perché," pensò, "tentare la via degli imbroglioni? Di certo ci sono {f1}altre strade da prendere..."
+
+@ 5087
+< \tThey conferred.\n\t"Perhaps," suggested @4, "your mind has grown weak from the travelling?"\n\t"Yet it {f1}is an option if...", returned @0.\n\t"{f1}Only {f1}if {f1}there {f1}is {f1}NO {f1}OTHER {f1}WAY{f0}," interrupted @4. "Certainly this must be our {f1}last resort!"\n\tIt would be some time before they reached their decision to the question, 'Should this chapter be concluded now?'
+> \tSi consultarono.\n\t"Forse," suggerì @4, "il viaggio ti ha indebolito la mente?"\n\t"Eppure {f1}è un'opzione se...", ribatté @0.\n\t"{f1}Solo {f1}se {f1}non {f1}c'è {f1}NESSUN'{f1}ALTRA {f1}VIA{f0}," lo interruppe @4. "Dev'essere di certo la nostra {f1}ultima risorsa!"\n\tCi sarebbe voluto un po' prima che prendessero una decisione sulla domanda: 'Concludere ora questo capitolo?'

@@ -1,0 +1,77 @@
+# DIAL_Z30.DDX
+@ 27619
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Count_Corvalis
+@ 27771
+> \tAbbiate la cortesia di dirmi, signore, che cosa ho fatto per rendermi così attraente per i minuscoli del mondo? Dal momento in cui stamattina sono uscito dalla mia camera da letto, ho avuto servitori che mi sciamavano intorno come pidocchi e parenti molesti alle caviglie. Volete avere la cortesia di lasciarmi in pace?!
+@ 28093
+> \tAbbiamo una faccenda molto grave da sbrigare e devo parlarvi...
+@ 28181
+> \tQualunque cosa dobbiate fare, sono sicurissimo che non mi riguarda! Non m'importa di che natura siano i vostri affari, Seigneur, ho altre preoccupazioni...
+@ 28354
+> \tDavvero? Avete preoccupazioni che superano quelle del Principe di Krondor? Se è così, ne darò il più sollecito resoconto davanti a lui al mio ritorno. Avanti, elencatele, così posso annotarle. Sono sicuro che Arutha ne sarà affascinato.
+@ 28603
+> \tIl Principe, dite? Vi prego di capire che stanno succedendo delle---cose---di cui non sono del tutto libero di parlare. Basti dire che ho avuto una specie di {f3:disaccordo} con i sacerdoti del Tempio di Kahooli a Kenting Rush per una questione privata. Quindi, se volete scusare il mio sfogo, sarò lieto di essere al servizio del Principe. Che cosa posso fare esattamente per voi?
+@ 29349
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Count_Corvalis
+@ 29473
+> \tNipote, Seigneur, ehm...signore elfo. C'è qualcos'altro in cui posso aiutarvi?
+@ 29920
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Count_Corvalis
+@ 30062
+> \tLo stomaco di Locklear brontolò.\n\tAspettando che un altro cliente finisse di ordinare panini duri e una bottiglia di porto, il seigneur chiamò l'oste distogliendolo dalle sue altre faccende, sperando sia in qualche informazione sia magari in un boccone da mangiare...
+@ 30343
+> \tSono Peter, a volte detto {f3:Peter il Grigio.} Che cosa vi porto oggi?
+@ 30481
+> \tScusate la mia brusca fretta, ma abbiamo altre cose da sbrigare e poco tempo per farle. Magari ci rivedremo.
+@ 30639
+> \tNon vedo l'ora! Buona giornata a voi!
+@ 30701
+> \tAnche a voi. Buona fortuna con gli affari!
+@ 30793
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Peter_the_Grey
+@ 30907
+> \tLocklear fece cenno all'oste.\n\tFermandosi solo il tempo di pulire un tavolo su cui era stato rovesciato un boccale di birra, Peter il Grigio si affrettò verso di loro.
+@ 31108
+> \tTornati per averne ancora! Ah, ultimamente la fortuna mi gira davvero. Allora, che cosa può fare per voi il vecchio Peter il Grigio?
+@ 31580
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Peter_the_Grey
+@ 31722
+> \tLo stomaco di James brontolò.\n\tAspettando che un altro cliente finisse di ordinare una gallina arrosto e un boccale di birra, il seigneur chiamò l'oste distogliendolo dalle sue altre faccende, sperando sia in qualche informazione sia magari in un boccone da mangiare...
+@ 32001
+> \tSpero che non siate venuti in cerca di compagnia stasera. La Testa d'Anatra è un po' tranquilla stanotte. Pare che qualcuno abbia lasciato un cadavere in mezzo al mio pavimento all'ora di cena.
+@ 32229
+> \tNon l'hanno fatto davvero, vero?
+@ 32271
+> \tAh, no! A parte il tentativo di avvelenare la famiglia del Conte qualche mese fa, qui a Cavall Keep le cose sono state piuttosto sonnolente. La gente di campagna di qui tende a farsi gli affari suoi e a preoccuparsi dei raccolti, non degli altri.
+@ 32517
+> \tChi pensate che abbia cercato di avvelenarli?
+@ 32576
+> \tA sentire quelli della Rocca, nessuno. Sono gente coraggiosa, fanno tutti quasi finta che non sia successo. A me non importerebbe, se non avessi perso il mio miglior garzone di cucina quando ha assaggiato il porto. Ora lavora per me un ragazzo nuovo, ma mi manca il mio vecchio sguattero. Era un bravo ragazzo...Allora...Che cosa vi porto, ragazzi, ora che vi ho fatto una testa così?
+@ 32989
+> \tSe volete scusarci, abbiamo altre cose da sbrigare e poco tempo per farle.
+@ 33110
+> \tAh, be', immagino che sopravviverò senza compagnia. Buona giornata a voi!
+@ 33197
+> \tAnche a voi...
+@ 33268
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Peter_the_Grey
+@ 33392
+> \tJames fece cenno all'oste.\n\tFermandosi solo il tempo di pulire un tavolo su cui era stato rovesciato un boccale di birra, Peter il Grigio si affrettò verso di loro.
+@ 33590
+> \tGià di ritorno? Per me va benissimo, mi piace la compagnia. Che cosa può fare Peter per voi?
+@ 34010
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Peter_the_Grey
+@ 34162
+> \tLo stomaco di Owyn brontolò.\n\tAspettando che un altro cliente finisse di ordinare una gallina arrosto e un boccale di birra, il seigneur chiamò l'oste distogliendolo dalle sue altre faccende, sperando sia in qualche informazione sia magari in un boccone da mangiare...
+@ 34440
+> \tBuonasera, signori. Fatemi sapere se vi serve qualcosa.
+@ 34524
+> \tNoi tre stiamo bene, ma voi sembrate aver avuto giorni migliori. C'è qualcosa che vi preoccupa, amico?
+@ 34649
+> \tImmagino che non ti interessi fare lo sguattero, vero, ragazzo?
+@ 34745
+> \tSinceramente non posso dire che al momento sia tra le mie ambizioni, no. Problemi con l'aiuto in cucina?
+@ 34864
+> \tPiù che problemi le chiamerei delusioni. Non so che dire al ragazzo. È un bravo ragazzo, gentile, onesto, gran lavoratore. Ma tutto sommato non ha la minima idea di quale sia il manico della padella. Per settimane ho cercato di insegnargli a cucinare, così io e mia moglie potevamo prenderci un po' di riposo, ma quando si tratta di cucinare è duro come le Steppe di Thunderhell. Non so più che fare. Ma basta parlare di me. Che cosa può fare Peter per voi?
+@ 35653
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Peter_the_Grey

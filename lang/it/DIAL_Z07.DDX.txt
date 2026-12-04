@@ -1,0 +1,105 @@
+# DIAL_Z07.DDX
+
+@ 162
+< \tMist floated in the pass.\n\t"This road branches a little further on," @4 said. "To the west it leads towards Loriel and LaMut. To the south, it leads towards Eggley and eventually Krondor. Which way do you think we should take?"
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada si biforca poco più avanti," disse @4. "A ovest porta verso Loriel e LaMut. A sud porta verso Eggley e infine Krondor. Che strada pensi che dovremmo prendere?"
+
+@ 430
+< \tDays passed.\n\tDisliking the exposed feeling created by the defile, they moved quickly during the nights and left the days to resting under rocky overhangs and listening for assassin's footsteps. At last, footsore and road weary, they emerged near the town of Hawk's Hollow.
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino al paese di Hawk's Hollow.
+
+@ 744
+< \tThe trip was {f3:dull.}\n\tWith only the occasional cold draft to chill their bones as they moved through the pass, it was a relief to finally feel the more temperate winds typical to the southern reaches of the Kingdom.
+> \tIl viaggio fu {f3:noioso.}\n\tCon solo qualche raro spiffero freddo a gelare loro le ossa mentre attraversavano il passo, fu un sollievo sentire finalmente i venti più miti tipici delle regioni meridionali del Regno.
+
+@ 999
+< \tThey turned back.\n\tIn a few moments they were back on the main road.
+> \tTornarono indietro.\n\tIn pochi istanti furono di nuovo sulla strada principale.
+
+@ 1088
+< \tMist floated in the pass.\n\t"This road branches a little further on," @4 said. "To the west it leads towards Eggley and eventually Krondor. To the east, it will take us near Sethanon. Which way do you think we should take?"
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada si biforca poco più avanti," disse @4. "A ovest porta verso Eggley e infine Krondor. A est ci porterà vicino a Sethanon. Che strada pensi che dovremmo prendere?"
+
+@ 1351
+< \tThe trip was {f3:dull.}\n\tWith only the occasional cold draft to chill their bones as they moved through the pass, it was a relief to finally feel the more temperate winds typical to the southern reaches of the Kingdom...
+> \tIl viaggio fu {f3:noioso.}\n\tCon solo qualche raro spiffero freddo a gelare loro le ossa mentre attraversavano il passo, fu un sollievo sentire finalmente i venti più miti tipici delle regioni meridionali del Regno...
+
+@ 1608
+< \tThe landscape flattened.\n\tSlowly the hills and trees began to thin, becoming far more sparse in the grassy midlands of the Kingdom...
+> \tIl paesaggio si fece pianeggiante.\n\tA poco a poco colline e alberi cominciarono a diradarsi, sempre più radi nelle erbose terre centrali del Regno...
+
+@ 1782
+< \tThey turned back.\n\tIn a few moments they were back on the main road.
+> 
+
+@ 1871
+< Beware! Dangerous forest!
+> Attenzione! Foresta pericolosa!
+
+@ 1916
+< Marlen Shephard\n"Threw a stone at a dragon."
+> Marlen Shephard\n"Tirò un sasso a un drago."
+
+@ 1980
+< Raoul du Lezanne\n"Skins were his trade."
+> Raoul du Lezanne\n"Commerciava in pelli."
+
+@ 2040
+< Jarrett Jester\n"Stood beneath the wrong tree."
+> Jarrett Jester\n"Si fermò sotto l'albero sbagliato."
+
+@ 2106
+< Forrest Walker\n"Deadicated"
+> Forrest Walker\n"Dedito fino alla morte"
+
+@ 2153
+< Christopher Madine\n"He was like a brother to us."
+> Christopher Madine\n"Era come un fratello per noi."
+
+@ 2222
+< James Delittle\n"Swallowed his pride and it killed him."
+> James Delittle\n"Ingoiò l'orgoglio e gli fu fatale."
+
+@ 2297
+< Dell Briddle\n"She followed her love wherever he went."
+> Dell Briddle\n"Seguì il suo amore ovunque andasse."
+
+@ 2371
+< Unknown\n"May his soul find the peace he could not."
+> Sconosciuto\n"Che la sua anima trovi la pace che lui non trovò."
+
+@ 2442
+< Red du Wied\n"A stronger man there never was."
+> Red du Wied\n"Non ci fu mai uomo più forte."
+
+@ 2507
+< Julie DeChamp\n"Her smile could warm the coldest day."
+> Julie DeChamp\n"Il suo sorriso scaldava il giorno più freddo."
+
+@ 2580
+< Paulson Berthold\n"Came to the Dimwood looking for peace."
+> Paulson Berthold\n"Venne nel Dimwood in cerca di pace."
+
+@ 2657
+< Barlew Tunns\n"He forgot to concentrate."
+> Barlew Tunns\n"Dimenticò di concentrarsi."
+
+@ 2717
+< Ashlyn Mecchus\n"All who knew her loved her."
+> Ashlyn Mecchus\n"Chi la conobbe la amò."
+
+@ 2781
+< Mitchell Janns\n"Disappeared into the woods. Never came back."
+> Mitchell Janns\n"Sparì nel bosco. Non tornò mai."
+
+@ 2862
+< Miller Dubbs\n"At last he has joined his beloved wife."
+> Miller Dubbs\n"Finalmente ha raggiunto l'amata moglie."
+
+@ 2936
+< Rose Dubbs\n"No wife shall be so missed."
+> Rose Dubbs\n"Nessuna moglie mancherà tanto."
+
+@ 2996
+< Orson du Bas Fadamor\n"Killed the giant that dealt his fatal blow."
+> Orson du Bas Fadamor\n"Uccise il gigante che gli inflisse il colpo fatale."

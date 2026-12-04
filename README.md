@@ -9,6 +9,11 @@
 **Betrayal at Krondor** (Dynamix, 1993), CD version 1.02 with the CD soundtrack, ready to play on Windows 10 and 11.
 It is a 16-bit DOS game: it runs in a bundled, portable DOSBox Staging, set up for it and started by a small launcher.
 A patch to the game's sound driver library fixes the freeze that the Sound Blaster driver causes on any fast CPU.
+It also brings a complete **Italian translation**: books, dialogs, interface, item, spell and monster names.
+
+The story of the game was retold by Raymond E. Feist in the novel
+[*Krondor: The Betrayal*](https://en.wikipedia.org/wiki/Krondor:_the_Betrayal) (1998). It has no Italian edition; Italian readers can start
+the Riftwar saga with [*Il signore della magia*](https://www.libraccio.it/ebook/9788834745069/1.html) (Fanucci).
 
 ## Play
 
@@ -34,6 +39,12 @@ quits at once. The mouse works like the Windows pointer; in a window, Ctrl+F10 l
 - **Running from a folder.** DOSBox Staging is portable (its `dosbox-staging.conf` sits next to `dosbox.exe`), the
   CD is mounted from its image with the soundtrack as OGG tracks, and the launcher starts DOSBox without a console.
 - **Display.** Full screen at the monitor's resolution, 4:3, sharp scaling (or a CRT shader).
+- **Italian translation.** All 6184 texts of the books and dialogs, the menus and labels, the item, spell and
+  monster names and the strings inside `KRONDOR.EXE`, with the accented letters drawn into the game's fonts. The
+  game reads loose resource files before its archive, so the translation is a set of files; the launcher copies
+  the chosen language into the game folder at every start. The words drawn in pictures are redone in the original
+  style: chapter screens and titles, the contents list, the Options title and the Exit and Main buttons. Only
+  `Manual.pdf` and the copyright line stay in English.
 - **Sound and keyboard setup.** The launcher writes the game's sound driver and DOSBox's settings from one ini file,
   and picks the DOS keyboard layout from the Windows one.
 
@@ -49,6 +60,7 @@ quits at once. The mouse works like the Windows pointer; in a window, Ctrl+F10 l
 | `[sound]` | `card` | `sb`, `gm`, `mt32`, `adlib`, `speaker` | Sound Blaster (digitized effects, FM music), General MIDI through the GeneralUser GS soundfont, Roland MT-32 (ROMs in `dosbox\mt32-roms`, not included), AdLib, PC speaker |
 | `[sound]` | `midi_volume` | `100` | soundfont volume in percent |
 | `[game]` | `cycles` | `max`, a number | emulated CPU speed |
+| `[game]` | `language` | `auto`, `en`, `it` | language of the texts: `auto` = Italian when Windows is in Italian, else English |
 | `[game]` | `keyboard_layout` | `auto`, a DOS code (`us`, `uk`, `it`, `gr`, `fr`, `sp`...) | DOS keyboard layout |
 
 The CD soundtrack is a game preference (Preferences > CD Music, on by default). Its tracks do not loop; with it off
@@ -59,7 +71,7 @@ the card's music plays, and loops.
 
 ## Building
 
-Needs Python 3, 7-Zip, Visual Studio 2022 with C++ and the GOG installer `setup_betrayal_at_krondor_*.exe` in `gog\`
+Needs Python 3 with Pillow (`pip install pillow`), 7-Zip, Visual Studio 2022 with C++ and the GOG installer `setup_betrayal_at_krondor_*.exe` in `gog\`
 (it is unpacked with innoextract, never run). The game is not in this repository.
 
 ```
@@ -68,14 +80,15 @@ powershell -ExecutionPolicy Bypass -File tools/make_dist.ps1 [-Installer path\to
 
 It runs `tools\get_deps.py` (downloads DOSBox Staging 0.83.1, GeneralUser GS 2.0.3 and innoextract 1.9 into
 `deps\`, checked by SHA-256), `tools\build.py` (the game folder: game files, patched `SX.OVL`, CD image and
-soundtrack, DOSBox, soundfont, manual, settings) and `build.bat` (the launcher), then writes
+soundtrack, DOSBox, soundfont, manual, settings, the Italian texts built from `lang\it\`) and `build.bat` (the launcher), then writes
 `dist\Betrayal at Krondor\` and `dist\BetrayalAtKrondor-Revived.zip`.
 
 | Path | Contents |
 | --- | --- |
 | `launcher\` | `Krondor.exe` (C): settings from `krondor.ini`, then DOSBox |
 | `src\` | `dosbox-staging.conf` (base DOSBox settings), `krondor.ini` (default settings) |
-| `tools\` | `build.py`, `make_dist.ps1`, `get_deps.py`, `patch_sx.py` (the driver fix), `dynlzw.py` (Dynamix chunk and LZW codec), `run_test.ps1` (automated test runs) |
+| `tools\` | `build.py`, `make_dist.ps1`, `get_deps.py`, `patch_sx.py` (the driver fix), `dynlzw.py` (Dynamix chunk and LZW codec), `run_test.ps1` (automated test runs); translation: `bakres.py` (resource archive), `baktext.py` (extract, apply, build), `bakui.py` (interface resources), `bakexe.py` (`KRONDOR.EXE` strings), `bakfont.py` (accented letters), `bakimg.py` and `bakart.py` (pictures with words; free blackletter fonts in `tools\fonts\`, SIL Open Font License), `booklayout.py` and `bookfit.py` (book pages), `wordlocks.py` (word locks) |
+| `lang\` | `it\` (the Italian texts, one file per game resource), `patches\` (translation batches), `GLOSSARIO.md` (terms) |
 | `NOTES.md` | how the game, its files and the fix work |
 
 ## Testing

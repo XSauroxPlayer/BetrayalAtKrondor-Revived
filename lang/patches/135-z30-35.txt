@@ -1,0 +1,111 @@
+# DIAL_Z30.DDX
+@ 352062
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Joftaz_SAY_NO
+@ 352345
+> \tApprezzo di cuore la vostra clientela, ma vi avverto che altre visite alla Taverna dell'Ancora potrebbero essere...pericolose? Ora che mi avete restituito il sacchetto, cercheranno il ladro che l'ha preso, e io di certo non ho le capacità per riuscirci. Sarebbe meglio che ve ne andaste il più in fretta possibile.
+@ 352693
+> \tForse avete ragione. Buona giornata.
+@ 352775
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Joftaz_YES_GAVE_POUCH_TO_JOFTAZ
+@ 352925
+> \tSembra che oggi Banath abbia sorriso a entrambi. Io ho quello che volete voi, e a quanto pare voi sapete quello che devo sapere io. Il sacchetto in cambio della storia. Questo era il patto. Voglio sentire una storia su un ragno d'argento.
+@ 353171
+> \tEh. Sì, Banath vi ha di certo favorito. Non avrei creduto che qualcuno fosse abbastanza furbo da battere lo Strisciante, ma se l'Allegro Burlone vi ha dato il talento, vi aiuterò volentieri come meglio posso. Allora---il ragno d'argento è un oggetto raro, quindi mi ricordo quando ne ho uno e sono di certo contento quando ci posso guadagnare. Qui nel Regno sono molto ricercati. Sono passati diversi mesi dall'ultima volta che ne ho venduto uno.
+@ 353625
+> \tPotete descrivere l'ultimo uomo che ne ha comprato uno?
+@ 353691
+> \tOh, sì, posso descriverlo. Curvo di schiena, rozzo, uno che contrattava duro. Indossava un mantello nero e aveva un uccello---un'aquila---stampato sul petto.
+@ 353866
+> \tVolete dire un falco? Un falco dorato?
+@ 353918
+> \tHo passato la maggior parte dei miei giorni qui a Silden. Poteva essere un falco come un gabbiano. So solo che quel giorno ho perso parecchio tra lui e il mercante di nome Abuk, che portò dei ninnoli da marinaio che si era procurato a Prank's Stone. Quanto all'uomo con l'uccello sul petto, l'ultima volta che ne ho sentito parlare chiedeva di comprare un passaggio su una nave chiamata Follia del Beffardo diretta a Krondor.
+@ 354367
+> \tUn Falco Notturno diretto a Krondor? Dove potrei trovare il capitano della nave?
+@ 354457
+> \tA Krondor, immagino, anche se non vedo perché dovrebbe importarvi.
+@ 354552
+> \tSono io a decidere che cosa è importante e che cosa no. Ora, e il cannocchiale d'ottone? Ne sapete qualcosa?
+@ 354692
+> \tCome vi ho detto prima, i ninnoli da marinaio sono comuni qui a Silden. Se è un cannocchiale speciale che desiderate, vi consiglierei di cercare il mercante Abuk. Da un oggetto simile potrei sperare di ricavare solo cinque, forse dieci sovrane d'oro, quindi ho deciso che non valeva {f1}la pena di perderci tempo.
+@ 355009
+> \tPotreste scoprire che perdere tempo con i ragni d'argento vi è costato più di quanto immaginiate, Joftaz. Se, quando tornerò, scoprirò che qualcuno della famiglia del Principe è morto avvelenato, avrete ben altro di cui preoccuparvi che del guadagno.
+@ 355301
+> \tFINE DEL PERCORSO DI DIALOGO :GIVE_POUCH_TO_JOFTAZ // END GIVING JOFTAZ THE POUCH
+@ 356525
+> \tFINE DEL PERCORSO DI DIALOGO : C6_Joftaz
+@ 356870
+> \tGrazie. Potremmo tornare.
+@ 357278
+> \tMmh. Terrò presente la vostra offerta.
+@ 357669
+> \tBenvenuti alla Taverna dei Sei Diti. Che cosa posso fare per voi?
+@ 357753
+> \tChe ci fa una bottega aperta qui fuori? Pensavo che tutti avessero fatto i bagagli e se ne fossero andati quando Re Lyam aiutò la gente a evacuare Sethanon.
+@ 357899
+> \tNon se ne sono andati tutti, come vedete, e non è stato facile tirare avanti, non da quando è morto mio padre. Ma in questo momento non ne voglio parlare. Volete qualcosa da mangiare? Ho delle razioni appena preparate e costano solo sette monete d'oro al fagotto. Vi prego, dite di sì. Ve ne porto un po'?
+@ 358442
+> \tSalve di nuovo. Volete qualcosa da mangiare? Ho delle razioni che ho preparato e, come vi ho detto, costano solo sette monete d'oro al fagotto. Vi prego, dite di sì. Ve ne porto un po'?
+@ 358760
+> \t@4 fece cenno alla figura dall'altra parte della stanza.\n\tLa donna attraversò il pavimento di legno finché non si fermò davanti a loro.
+@ 358917
+> \tSalve, posso comprare...
+@ 358963
+> \tNon posso aprire la bottega! Non mi importa quanto avete da offrire o chi siete. Non posso più entrare là dentro...
+@ 359094
+> \tVolevo {f1}offrirvi da bere, signorina.
+@ 359157
+> \tOh...oh, scusate. Pensavo che foste venuti a comprare qualcosa nel mio emporio dall'altra parte della strada. Dalla morte di mio padre gestisco io questi due posti, la taverna qui e l'emporio di fronte. Sapete, è venuta gente qui, quattro a settimana all'ultimo conto, tutti a offrire denaro per una spada fatta da un eremita su al Nord. Sciocca come sono, ho sparso la voce, ma è stato prima che nella mia bottega cominciassero a succedere cose. Da allora ho chiuso per un po'.
+@ 359650
+> \tAvete chiuso la bottega? Perché? Che genere di cose succedevano là dentro?
+@ 359739
+> \tPenserete che sia una sciocca... {f3:Io} penso di essere una sciocca.
+@ 359809
+> \tDitemelo e vi ascolterò. Se rido una volta, anche una sola, potete rovesciarmi in testa un barile di birra.
+@ 359924
+> \tSe lo faccio, il barile lo pagate voi...Va bene, allora. Ve lo dico. Nelle ultime settimane ho visto un uomo aggirarsi nella mia bottega.
+@ 360075
+> \tFacile. Tra i miei compagni e me, possiamo liberarvi del vostro intruso entro l'ora di cena di domani.
+@ 360204
+> \tAh sì? Attraversate i fantasmi così facilmente, abbattete gli spiriti nel tempo libero?
+@ 360317
+> \tFantasmi? Questo vostro intruso è un fantasma?
+@ 360379
+> \tVe l'avevo detto che non mi avreste creduto. Però vi faccio una proposta. Se trovate il modo di dare pace al fantasma della mia bottega, riaprirò la bottega e vi darò la Galon Griefmaker che ho comprato dall'eremita. Semplice.
+@ 360630
+> \tUn'offerta quasi attraente quanto la donna che la fa. Grazie, bella signora.
+@ 361002
+> \tSpero che non siate venuti alla taverna per bere. Stamattina ho finito le ultime scorte e non so quanto ci vorrà prima che ripassino i carri. Nessuno vuole avvicinarsi all'Emporio di Nia, anche se è proprio dall'altra parte dell'incrocio!
+@ 361282
+> \tFaremo ciò che possiamo, buona donna.
+@ 361602
+> \tNon so come ci siate riusciti, ma che siate benedetti. Sono ore che non sento un colpo o un tonfo dalla mia bottega! La prima volta da settimane! Dopo aver tolto un po' di polvere, potrò riaprire. E visto che avete mantenuto la vostra parte del patto, io manterrò la mia. Come promesso, potete avere la Galon Griefmaker di cui vi ho parlato. Grazie ancora, e passate pure alla bottega di fronte quando volete. Vi prometto che vi farò i prezzi migliori che troverete!
+@ 362135
+> \tGrazie, gentile signora. È stato un piacere servirvi.
+@ 362591
+> \tBe', visto che questa è una taverna e avevamo un po' di sete, pensavo di entrare a mangiare un boccone...
+@ 362722
+> \tHo delle razioni appena preparate e costano solo sette monete d'oro al fagotto. Vi prego, dite di sì. Ve ne porto un po'?
+@ 363078
+> \tAh! Qualcosa mi diceva che vi avrei rivisti tutti e tre. Allora, che ne dite di un pasto fresco? Va bene?
+@ 363215
+> \tNon abbiamo proprio tempo di sederci a mangiare. Avete le razioni normali?
+@ 363312
+> \tLe migliori da questa parte di Krondor...
+@ 363409
+> \tVisto che lo chiedete così gentilmente, non sarei un gentiluomo se rifiutassi. Ne prendiamo @3.
+@ 363516
+> \tAspettate qui e ve le porto più in fretta che posso.
+@ 363640
+> \tFINE DEL PERCORSO DI DIALOGO :Nia
+@ 363716
+> \tMi piacerebbe accettare la vostra offerta, ma temo di essere a corto di fondi al momento. Magari ripasseremo più tardi.
+@ 363970
+> \tGrazie, ma no. Credo che per ora siamo abbastanza forniti. Magari un'altra volta.
+@ 364093
+> \tTornerete. Il Sei Diti ha i prezzi migliori della zona, quindi sono abbastanza sicura che vi rivedrò...E se doveste incontrare qualcuno di nome Locklear, gli porgereste i miei saluti? Significherebbe molto per me.
+@ 364333
+> \tCerto. Buona giornata a voi.
+@ 364714
+> \tBenvenuti alla Taverna dei Sei Diti e...oh, salve di nuovo! Non vi vedo dall'ultima volta che siete passati. Eravate diretti a Krondor, di gran fretta se ricordo bene...ah, Orel, vero? E il vostro amico elfo qui era Thorgath?
+@ 364968
+> \tCosa? Oh, sì...Thorgath, certo, ma il {f3:mio} nome è Owyn. Eravamo di passaggio e ho pensato di fermarci per riposare o mangiare qualcosa.

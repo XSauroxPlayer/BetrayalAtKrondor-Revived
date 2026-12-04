@@ -1,0 +1,17 @@
+# C43.BOK
+
+@ p0.0
+< {s1}wyn didn't want to be awake.
+> {s1}wyn non voleva svegliarsi.
+
+@ p0.1
+< {s1}Perhaps it was the drugs they had given him or the endless walking that he'd done in the past month and a half. All he could think about was sleeping now, that restful non-existence that interrupted the beatings and the hauling and the exhaustion. He just wanted to sleep but that irritating jangle wouldn't let him. Where was it coming from?
+> 
+
+@ p0.2
+< {s1}"Gorath?" Owyn asked. "Are you there?"
+> 
+
+@ p0.3
+< {s1}Suddenly the jangle rattled louder, this time accompanied by a loud creak and a flood of torchlight as bright as the sun. Out of that glowing corona lumbered the largest moredhel he had yet seen...
+> 

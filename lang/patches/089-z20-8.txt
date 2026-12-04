@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 64871
+> \tBene, allora. Ti vado a prendere la mia sacca.
+@ 65278
+> \tÈ chiedere troppo, visto che non so che cos'hai. Mi dispiace.
+@ 65359
+> \tVuoi andare sul sicuro, allora? Peccato. E sembrava un bel carico.
+@ 65609
+> \tCi serve da te una divinazione. Quale strada ci porterà in salvo?
+@ 65689
+> \tNon ho bisogno di consultare le stelle per la tua risposta, perché l'ho contemplata per giorni da quando sei partito. Delekhan ammassa truppe ai confini del Regno, i vessilli dei Clan Krieda, Dargelas e Oeirdu sventolano sui campi vicino a Raglam. Non cercherei di passare a sud attraverso i Denti, che porta alle fortezze del Regno di Northwarden o di Highcastle; senza dubbio Narab sarà alla loro testa.
+@ 66091
+> \tNarab si è rivoltato contro il vecchio lupo. Sar-Sargoth è circondata dal suo clan. Non ci darà fastidio.
+@ 66210
+> \tCiononostante, gli eserciti si radunano e tra loro non troverai amici. Né puoi attraversare i Grandi Monti del Nord passando per Moraelin. Moraeulf lavora con i Sei per assicurarsi che nessuno degli antichi clan del Cuorverde possa fuggire lungo i margini di Elvandar.
+@ 66517
+> \tChe Lims-Kragma banchetti con la sua anima! Crede che se non possiamo fuggire ci uniremo alla sua marcia maledetta?!
+@ 66632
+> \tDi nuovo, l'unica via di fuga è lungo l'Inclindel. Per qualche motivo i Sei hanno lasciato che le nevi si sciogliessero. Forse sono occupati altrove a concentrare le loro magie.
+@ 66888
+> \tQuesti Sei che ora servono Delekhan, da quale clan vengono? Forse la loro fedeltà si può rovesciare.
+@ 67013
+> \tSono potenti nelle loro arti, marito, ben oltre perfino i miei poteri. Rivendicano l'antico titolo di Tessitori di incantesimi, anche se sono molto diversi da quelli dei nostri cugini magici di Elvandar. Alcuni sospettano che vengano dal popolo serpente, ma è passato molto tempo da quando ho toccato la mente di quella gente nelle Terre del Nord.
+@ 67438
+> \tSe dobbiamo scivolare inosservati attraverso l'Inclindel, potrebbero servirci le tue arti dell'illusione. Come quella che evocasti quando fuggii per la prima volta dagli uomini di Delekhan.
+@ 67612
+> \tNon sai che cosa chiedi...Quell'incantesimo fu grande nella sua fattura e per un mese non mi lasciò nulla del mio potere! Non posso seguirti dove vai, perché credo che la tua sia la via di un vigliacco!
+@ 67810
+> \tOwyn si agitava.\n\tIncapace di cogliere i significati della lingua moredhel dal suono aspro, capiva comunque il tono della conversazione tra Gorath e la strana moredhel. Qualunque cosa si dicessero, non erano d'accordo.\n\t"Parlerà con te," sbottò Gorath, con il viso rosso di rabbia, avviandosi a grandi passi verso la finestra. "Ascolta quello che dice."\n\t"Ma come farò a capire quello che dice?" chiese Owyn. "Non so il moredhel."\n\t"Weyoda aldeweynn," sussurrò Cullich. Scivolando al suo fianco, gli prese dolcemente la mano e cominciò ad accarezzarla. "Weyoda aldeweynn, Owynna...Capirai."
+@ 68450
+> \tSembrava che fossero passati giorni.\n\t"Che cosa è successo?" Owyn scosse la testa e fu sconvolto di trovarsi disteso a terra. Sopra di lui, Gorath e Cullich lo osservavano con intenso interesse mentre riprendeva i sensi. "Che razza di incantesimo mi avete lanciato?"\n\t"Ciò che ti è stato insegnato è speciale," rispose Cullich, aiutando Owyn ad alzarsi. "Ora capirai tutto ciò che ti dico, e scoprirai anche che le tue capacità di incantatore sono molto più grandi di prima. Cammina un po'. Mio marito e io abbiamo altro di cui discutere."
+@ 69073
+> \tSe dovessimo incontrare Moraeulf e i Sei, vorrei essere più preparato ad affrontarlo.
+@ 69187
+> \tC'è un incantesimo che creai una volta e che posso insegnare al ragazzo. È un'illusione che piega le percezioni di chi sta vicino in modo che non possa vederti per ciò che sei davvero. Invece, sarai visto come un abitante del luogo in cui desideri entrare. È stato fatto apposta per la città di Harlech, forse ti sarà utile quando avrai a che fare con Moraeulf. Se hai 800 monete d'argento posso insegnarlo a Owyn, oppure una somma uguale in oro con cui comprare l'argento che mi serve.
+@ 69682
+> \tCi faresti pagare per questo?
+@ 69732
+> \tAnche se ne avrei il diritto, mi serve l'argento perché è necessario per forgiare l'incantesimo. Avete il denaro?
+@ 69987
+> \tIl denaro è tuo. Fai ciò che va fatto.
+@ 70049
+> \tMolto bene.\n\t\n\tOwyn, vieni qui un momento, ti prego.
+@ 70120
+> \tNon finirò di nuovo svenuto sul pavimento, vero?
+@ 70202
+> \tResterai in piedi per tutta la lezione. \n\tCominciamo...
+@ 70301
+> \tIl tempo passò.\n\tCon la testa che gli girava per i dettagli dell'incantesimo, Owyn ripeté la formula riga per riga a Cullich. Quando le sembrò soddisfatta che avesse imparato tutti i dettagli, annuì.\n\t"Hai imparato bene," disse. "Va' a riposarti qualche momento."
+@ 70636
+> \tÈ più di quanto possiamo pagare. Dovremo trovare l'argento.
+@ 70718
+> \tCosì dev'essere. Sono certa che non l'avrò dimenticato prima del tuo ritorno.
+@ 70850
+> \tCon quel prezzo potremmo comprarci la fedeltà delle guardie di Moraeulf. Non possiamo buttare via i soldi come se fossero pula.
+@ 70987
+> \tE sia. Scegli come devi.
+@ 71084
+> \tCi sono altri incantesimi che potresti insegnarmi? Mi sentirei un po' più tranquillo a fare questo viaggio se fossimo più preparati. Hai incantesimi con cui difenderci?
+@ 71293
+> \tCe n'è uno che potrei insegnarti. Di nuovo, avrò bisogno del tuo argento.
+@ 71387
+> \tMe l'aspettavo. Quanto te ne servirà?
+@ 71451
+> \tTremila monete d'argento dovrebbero bastare ai miei scopi. È un prezzo che siete disposti a pagare?
+@ 71652
+> \tD'accordo. Sarà come le altre lezioni?
+@ 71722
+> \tMolto simile, ma questa volta ti chiederò di chiudere gli occhi. Ora concentrati...
+@ 71826
+> \tIl tempo passò.\n\tCon la testa che gli girava per i dettagli dell'incantesimo, Owyn ripeté la formula riga per riga a Cullich. Quando le sembrò soddisfatta che avesse imparato tutti i dettagli, annuì.\n\t"Hai imparato bene," disse. "Va' a riposarti qualche momento."
+@ 72161
+> \tNon abbiamo tanto denaro con noi.
+@ 72220
+> \tSe tornerai, potrò ancora insegnartelo.
+@ 72322
+> \tTroppo. Con quel prezzo probabilmente ci prepareremmo meglio comprando armature.
+@ 72424
+> \tCredo che cambierai idea, giovane umano, ma sia come vuoi.
+@ 72563
+> \tTi ringrazio per averci salvato la vita. Senza il tuo aiuto il mio compagno e io saremmo morti per mano di Delekhan.
+@ 72703
+> \tNon desidererei la tua morte, ma non è me che devi ringraziare per la tua recente fuga. Perché pensi che io ne abbia fatto parte?
+@ 72835
+> \tC'era di mezzo la magia. Mentre eravamo prigionieri, qualcuno ci ha liberati dai legami. Avevo dato per scontato che fossi stata tu.
+@ 72970
+> \tQualcun altro agisce in tuo favore, Gorath. Non sono stata io. Mi chiederei chi è e quali siano i suoi motivi per farlo.
+@ 73245
+> \tI maghi della macchina della fenditura mi dicono che sembra esserci un guasto al portale. Hanno bisogno di uno dei pezzi che avevano messo via.
+@ 73403
+> \tMa il portale funziona ancora?
+@ 73453
+> \tNo. Si è guastato proprio prima che i maghi ci mandassero, e con quello che hanno non si può riparare. Hanno detto che gli servono i congegni che hanno messo al sicuro da te.
+@ 73617
+> \tÈ nascosto in una cassa, chiusa con le nostre...speciali...serrature. La parola d'ordine è vittoria. La troverai in un canyon vicino all'angolo sud-occidentale di questo bosco. La cassa è lì.
+@ 73870
+> \tLe guardie del Ponte dell'Inclindel hanno respinto delle merci rubate al Regno. Ci serve la parola d'ordine del giorno per autorizzare il passaggio delle merci sul ponte.
+@ 74064
+> \tDove andate con quelle?
+@ 74111
+> \tCon noi, di nuovo all'adunata di Sar-Sargoth. Lì le provviste servono disperatamente. Tanti soldati affamati da sfamare.

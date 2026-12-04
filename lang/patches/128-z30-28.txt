@@ -1,0 +1,113 @@
+# DIAL_Z30.DDX
+@ 273372
+> \tCome tutta la gente tua umana...nessuno de voi se ricorda niente oltre 'na settimana. Se nun fosse pe' noi nani furbi, ve sareste scordati pure d'avè un Regno! T'ho tirato fòri da 'na cantina insieme a 'na ventina de donne alla Battaglia de Sethanon! Nun te ricordi de me, Locky?
+@ 273676
+> \tDubal, ma certo! Che piacere vederti! Non ti avevo riconosciuto senza la benda sull'occhio.
+@ 273777
+> \tChe deve fà un nano? 'Sto graffio l'ho vinto onestamente e me possa venì 'n drago pe' madre se lo ricopro de novo. Nun avrei dovuto fallo fin dall'inizio. Mo' me ne sto qui a chiacchierà co' quer matto de oste tsurani e me faccio quarche birra. Nun c'è granché da fà co' er Mac Mordain Cadal tutto crollato.\n\tLaggiù hanno visto un Brak Nurr. Se la tradizione regge, offriranno 'na bella ricompensa pe' chi l'ammazza, te lo dico io. È 'na bella sfida, perché so' bestiacce feroci pure pe' noi nani.
+@ 274317
+> \tHo sentito racconti su queste creature di pietra. Grazie, Dubal.
+@ 274430
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Dubal_An_Loch
+@ 274553
+> \tIl nano li guardò accigliato.\n\tA quanto pare deciso a non muoversi dallo sgabello per un bel po', tirava di gusto dalla pipa. "Se siete così gentili, preferirei che me lasciaste in pace. La pipa de un nano è 'na faccenda religiosa e la taverna è er suo tempio. Magari chiacchieramo un po' più tardi."
+@ 274909
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Dubal_An_Loch
+@ 275060
+> \t@4 fece cenno alla figura dall'altra parte della stanza.\n\tIl nano venne a raggiungerli. Si fermò davanti a loro, inarcando le sopracciglia con aria interrogativa.
+@ 275223
+> \tTe la tiri parecchio, eh, ragazzo?
+@ 275300
+> \tForse. Che cosa te lo fa pensare?
+@ 275354
+> \tLa maggior parte della gente, quando entra in una stanza, guarda a sinistra, a destra, studia er posto e poi sceglie dove annà. Quando entri tu tutto impettito, vai dritto come 'na freccia come se niente te potesse sbarrà la strada. Nessuno lo fa, se nun è stupido o molto bravo cor coltello.
+@ 275657
+> \tNon sono stupido.
+@ 275693
+> \tNun pensavo che lo fossi, ma scommetterei un mese de paga che hai fatto er ladro per un po'.
+@ 275804
+> \tTi consiglio di puntarci parecchio. Vinceresti. Ma è stato tanto tempo fa. Ora sono al servizio del Principe.
+@ 275954
+> \tAh sì? È quasi un peccato. C'è un tratto novo der Mac Mordain Cadal che li operai hanno appena riaperto---c'è stato un crollo terribile lì nun tanto tempo fa, sai---e dicono che c'è 'na stanza piena zeppa de tesori.
+@ 276232
+> \tPerché lo dici a me? Perché non vai a prenderti il tesoro tu?
+@ 276300
+> \tSarebbe rubbà a me stesso---è un tesoro dei nani, dopotutto---E poi nun c'avrei manco voglia de provacce. Se nun sei un ladro, nun c'ho niente da temé a dittelo, e se lo sei---de novo, nun c'ho niente da temé. Noi nun lasciamo mica li tesori in giro, se nun c'è un bon motivo.
+@ 276620
+> \tE quale sarebbe questo motivo?
+@ 276671
+> \tDiciamo che a 'sto mondo ce so' certe cose che o devi avé o nun devi avé. Se eri destinato a toccà quarcosa, la toccherai. Sennò, be'...a 'ste cose ce pensa er destino.
+@ 276900
+> \tCredo che tu abbia ragione, Dubal. Una lezione che ho imparato a mie spese.
+@ 277027
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Dubal_An_Loch
+@ 277496
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Dubal_An_Loch
+@ 277657
+> \tDubal fece una smorfia.\n\tChino sulla pipa, pigiò col pollice nel fornello di schiuma finché non ne uscì un debole pennacchio azzurro che riempì la stanza. Con un ringhio di frustrazione si ficcò in bocca quell'affare fumante e borbottò ad alta voce con il suo pesante accento nanico.
+@ 277932
+> \tAccendi er tabacco de Midkemia e c'hai un'ora de tregua dar mondo. Accendi l'erbaccia tsurani invece e sei fortunato se te ne esce uno sputo de moscerino de fumo. Pe' quanto ne so, probabilmente la tagliano mezza e mezza co' lo sterco de gwali.
+@ 278216
+> \tTi dispiace se mi siedo con te per un po'?
+@ 278268
+> \tSiediti dove te pare, ragazzo. Li sgabelli nun so' mia, ma se cerchi 'na chiacchierata, Dubal An Loch è er vecchietto giusto. C'hai 'na bella storia da raccontà, ragazzo?
+@ 278444
+> \tDomanda pericolosa, ma scommetterei che le tue risalgono a parecchio prima delle mie. In questo momento sono un po' preoccupato. Siamo sulle tracce di un assassino...
+@ 278624
+> \t{f1}Ah{f0}, me inquini la Ruota Blu co' 'sti discorsi. Qui semo gente allegra e nun c'ho voglia de fammela rovinà. Devi esse un po' più allegro, come Sumani...
+@ 278821
+> \tL'{f1}oste{f0}? Per essere un tsurani è un tipo simpatico, immagino, ma sembra piuttosto impassibile...Non proprio uno spasso.
+@ 278961
+> \tÈ 'no spasso tremendo, quello. C'ha 'na barzelletta che te fa spaccà dar ride e fattela addosso in un battito de cuore. Certo, essendo tsurani, alle sue barzellette ce se deve abituà. C'hanno 'n modo strano e saggio de guardà le cose.
+@ 279211
+> \tSono d'accordo, sono gente strana. Credo che l'unico che abbia mai conosciuto sia un uomo che chiamano Charles---non sono mai riuscito a pronunciare il suo nome tsurani. Lavora per il Duca Martin a Crydee...
+@ 279421
+> \tBe', va' a chiede a Sumani la barzelletta che m'ha raccontato prima. Ner frattempo, me sa che me faccio 'na fumatina in pace per un po'.
+@ 279588
+> \tGiusto. Grazie per la chiacchierata.
+@ 279679
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Dubal_An_Loch
+@ 280168
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Dubal_An_Loch
+@ 280502
+> \tAh, mo' l'hai fatta grossa, ragazzo. Me sorprenderebbe se quer vecchio tsurani te rivolgesse ancora la parola.
+@ 280617
+> \tPerché? Che cosa ho detto?
+@ 280658
+> \tNiente de male, almeno pe' come se ragiona ner Regno. Ma Sumani, lui nun è der Regno, no? Almeno nun c'ha er modo de pensà der Regno. 'Sta gente de Kelewan c'ha modi strani de guardà le cose, e secondo me l'hai appena offeso nell'onore tirando fòri la storia de quando l'hanno cacciato dalla Guarnigione.
+@ 281006
+> \tNon volevo offenderlo. Ero solo curioso.
+@ 281075
+> \tCome chiunque, come chiunque. Ma 'sti tsurani mettono l'onore sopra ogni cosa, e se je manca l'onore pensano de nun avé er diritto de vive. Se nun fosse pe' 'na bugietta che j'ho raccontato un anno fa o più, me sa che a quest'ora se sarebbe già tolto la vita.
+@ 281376
+> \tMa che cosa ha fatto per meritarsi il congedo?
+@ 281439
+> \tNun posso dì che ne abbia parlato granché, ma siccome so' un nano ho ficcato er naso un po' in giro e me pare d'avè rimesso insieme la verità. Pare che tre anni fa o giù de lì Sumani fosse stato messo per sbaglio de guardia ar cimitero de LaMut. Mo', quer giorno aveva già fatto un turno doppio perché un amico suo se potesse sposà, e la notte prima era stato sveglio fino a tardi a badà a 'na vacca che partoriva. Purtroppo quarche zuccone che lavorava pe' er Conte se scordò de tenerne conto e fece in modo che Sumani facesse la guardia pe' ventisei ore! Pe' quanto ce provasse, alla fine crollò dalla stanchezza e s'appisolò ar suo posto..
+@ 282126
+> \tMa non era colpa sua.
+@ 282171
+> \tVero, ma nun è la fine della storia. Quando arrivò er cambio, era un certo capitano bastardo e arrogante la cui famiglia c'aveva 'na faida co' la famiglia de Sumani. Pe' punizione costrinse Sumani a dormì la notte dopo in 'na fossa appena scavata insieme a un cadavere morto da poco de tisi. L'errore de quer cretino de scrivano alla fine fu scoperto dar Conte Kasumi, ma Sumani sentiva d'avè portato er disonore su de sé e sulla sua vecchia casata addormentandosi.
+@ 282642
+> \tÈ terribile! E vive ancora con questo sulla coscienza?
+@ 282731
+> \tÈ questo er problema. Di solito li tsurani s'avvelenano o se trafiggono co' 'na cosa der genere per la testa. Semplicemente nun hanno mai imparato a lascià perde un errore e annà avanti. Pe' fortuna sta imparando er modo der Regno de affrontà un problema.
+@ 283108
+> \tA conosce la maggior parte de li tsurani, penseresti che nessuno de loro rida mai de niente, men che meno de se stesso. Ma so' riuscito un po' a fà prenne a Sumani la situazione co' un po' d'umorismo. A modo suo, è un gran barzellettiere.
+@ 283372
+> \tNon puoi dire sul serio. È gioviale come un cadavere.
+@ 283442
+> \tNun direi proprio così, e de sicuro nun con 'ste parole in faccia a lui. Ma vai, fatte raccontà la barzelletta che m'ha detto mezz'ora fa. Me sa che je tirerà un po' su er morale, dopo che glielo hai fatto a pezzi. Vai. Ner frattempo, me sa che me faccio 'na fumatina in pace per un po'.
+@ 283766
+> \tVale la pena di provare. Grazie, Dubal.
+@ 283852
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Dubal_An_Loch
+@ 284350
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Dubal_An_Loch
+@ 284710
+> \tBenvenuti, signori. Che cosa vi porta all'Abbaye Ishap?
+@ 284796
+> \tIl mio giovane protetto voleva visitare la vostra famosa scuola per nobili. Non credo che ci avrebbe lasciati partire da Malac's Cross senza farvi visita.
+@ 284961
+> \tBene, bene, bene. Sono lieto di vedere che la nostra fama ci precede. Devo supporre che vogliate diventare un nuovo allievo, o venite in visita dalla nostra stimata rivale, l'Accademia dei Maghi di Stardock?
+@ 285195
+> \tMio padre non mi permetterebbe mai di studiare formalmente la magia. Anche se ha i mezzi più che sufficienti per mandarmi a Stardock, pensa che sia uno spreco di tempo per un giovane nobile passare dieci o vent'anni con il naso in un libro ed essere a malapena capace di fare qualcos'altro. Se non fosse per un mago di nome Patrus che ho conosciuto una volta, non saprei niente di magia.

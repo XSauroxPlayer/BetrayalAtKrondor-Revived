@@ -1,0 +1,77 @@
+# LBL_PREF.DAT
+
+@ 0
+< Preferences
+> Preferenze
+
+@ 12
+< Step Size:
+> Passo:
+
+@ 23
+< Turn Size:
+> Rotazione:
+
+@ 34
+< Detail:
+> Dettaglio:
+
+@ 42
+< Text Speed:
+> Velocità testo:
+
+@ 54
+< Sound
+> Suoni
+
+@ 60
+< Music
+> Musica
+
+@ 66
+< Combat Music
+> Musica battaglia
+
+@ 79
+< Introduction
+> Introduzione
+
+@ 92
+< Small
+> Piccolo
+
+@ 98
+< Medium
+> Medio
+
+@ 105
+< Large
+> Grande
+
+@ 111
+< Minimum
+> Minimo
+
+@ 119
+< Low
+> Basso
+
+@ 123
+< High
+> Alto
+
+@ 128
+< Maximum
+> Massimo
+
+@ 136
+< Wait
+> Attendi
+
+@ 141
+< Fast
+> Veloce
+
+@ 146
+< CD Music
+> Musica CD

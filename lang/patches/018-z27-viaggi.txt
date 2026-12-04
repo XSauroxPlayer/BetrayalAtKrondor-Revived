@@ -1,0 +1,135 @@
+# DIAL_Z27.DDX
+@ 450
+> \tQuesta {f1}non è la direzione giusta. Torniamo dall'altra parte.
+@ 538
+> \tIl passo era deserto.\n\t"Se c'è da credere al cartello, sono cinque giorni di viaggio," osservò @4. "Sarebbe anche un posto eccellente per un'imboscata. Pensi che dovremmo rischiare?"
+@ 750
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino alla costa del Mare Amaro.
+@ 1047
+> \tIl passo davanti a loro era deserto.\n\t"Se c'è da credere al cartello, sono due giorni di viaggio," osservò @5. "Pensi che dovremmo tentare?"
+@ 1440
+> \t@5 guardò giù per il passo.\n\t"Se ricordo bene la geografia, questa strada passa tra l'High Wold e i Denti del Mondo," disse. "Alla fine porta oltre le guarnigioni settentrionali di Highcastle e Northwarden. Che ne pensi? Prendiamo questa strada?"
+@ 1722
+> \tPassarono i giorni.\n\tA nord i monti ondeggiavano come le scaglie di un grande drago, sempre più alti mentre le Steppe di Thunderhell lasciavano il posto alla catena ancora più maestosa dei Denti del Mondo. A sud i monti si appiattivano, diventando infine un'ampia pianura chiamata High Wold, che si stendeva verso sud e si arricciava ai piedi di una catena minore di colline...
+@ 2115
+> \t@4 scosse la testa.\n\t"Se non ci uccidono i moredhel, ci ucciderà il freddo," disse. "Come diceva Finn, per ora dovremo considerare chiuso l'Inclindel."
+@ 2289
+> \tNel vento c'era un fetore di zolfo.\n\t"Questo dev'essere il Mac Mordain Cadal," disse @4, lo sguardo perso nei suoi pensieri. "Sapevo che era qui vicino. Se ricordo bene, {f1}Mac in nanico vuol dire miniera o caverna o qualcosa del genere. Visto che i nani non sono amici dei moredhel, potrebbero esserci d'aiuto, sempre che non abbiano niente da ridire su Gorath. Andiamo a vedere o no?"
+@ 2736
+> \tLe gallerie erano umide.\n\tAnche se la volta di terra venata d'argento sopra le loro teste era abbastanza alta da non doversi chinare, @4 si sentiva soffocare nel cunicolo. Dentro di sé era grato che i nani fossero più alti di quanto si dicesse nelle leggende...
+@ 3212
+> \tLa strada era disseminata di sassi.\n\tD'istinto sapeva che erano semplicemente caduti dai fianchi della gola rocciosa che ora avevano davanti, ma una parte di lui considerava l'idea che fossero finiti sulla strada mentre qualcuno si arrampicava {f1}su per le pareti ad aspettare il loro gruppo.\n\t"Se andiamo a nord, c'è sempre la possibilità che i moredhel abbiano altri assassini ad aspettarci," disse @4. "Rischiamo?"
+@ 3674
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino al paese di Zun.
+@ 3959
+> \tLa strada era disseminata di sassi.\n\tD'istinto sapeva che erano semplicemente caduti dai fianchi della gola rocciosa che ora avevano davanti, ma una parte di lui considerava l'idea che fossero finiti sulla strada mentre qualcuno si arrampicava {f1}su per le pareti ad aspettarli.\n\t"Se andiamo a nord, c'è sempre la possibilità che i moredhel abbiano altri assassini ad aspettarci," disse @4. "Rischiamo?"
+@ 4410
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino al paese di Hawk's Hollow.
+@ 4705
+> \tLa strada portava a est.\n\tFermandosi un momento a valutare le possibilità, @4 guardò verso il cuore popoloso del Regno. "Se andiamo da questa parte passeremo per Malac's Cross o Sethanon. Pensate che sia l'idea migliore?"
+@ 4965
+> \tIl paesaggio si fece pianeggiante.\n\tA poco a poco colline e alberi cominciarono a diradarsi, molto più radi nelle erbose terre centrali del Regno...
+@ 5110
+> \tIl passaggio era bloccato.\n\t"Torniamo dall'altra parte," disse @4. "Sembra che questo ingresso sia chiuso per sempre."
+@ 5236
+> \tLa strada portava a ovest.\n\t"A occhio e croce Krondor è a altri 4 giorni da qui," disse @4, pensando ad alta voce. "Qualcuno ha un buon motivo per {f1}non andare da questa parte?"
+@ 5660
+> \tOwyn fischiettava.\n\tAccorgendosi d'un tratto che il compagno di viaggio era diventato irrefrenabilmente allegro nelle ultime miglia, @0 si voltò e rivolse allo scudiero uno sguardo interrogativo. "Come mai questo improvviso buonumore?"\n\t"Se non sbaglio, stiamo andando verso le terre di mio zio Corvalis a Cavall Keep, se continuiamo da questa parte. {f3:Stiamo} andando da quella parte, vero?"
+@ 6082
+> \tOwyn chiacchierava durante il viaggio.\n\tIndicando luoghi a lui familiari, raccontò un bel po' della storia della regione mentre cercavano di guadare un fiumiciattolo. Presto si ritrovarono su una strada principale...
+@ 6335
+> \tLa strada portava a sud.\n\tFermandosi un momento a valutare le possibilità, @4 guardò verso il cuore popoloso del Regno. "Se andiamo da questa parte passeremo per Malac's Cross o Sethanon. Pensate che sia l'idea migliore?"
+@ 6596
+> \tIl paesaggio si fece pianeggiante.\n\tA poco a poco colline e alberi cominciarono a diradarsi, molto più radi nelle erbose terre centrali del Regno che nella regione da cui erano appena arrivati...
+@ 6788
+> \tA @4 dolevano le gambe.\n\tGli sembrava di camminare da un'eternità, e il lungo tratto di strada che portava a nord non faceva nulla per il suo entusiasmo. "Possiamo andare avanti o tornare indietro. Proseguiamo?"
+@ 7029
+> \tLa neve copriva le cime dei monti.\n\t@4 fece cenno di fermarsi un momento mentre uscivano dal passo nel nuovo paesaggio. Sentiva vagamente il freddo che scendeva da nord e immaginava che dall'altra parte dei Denti del Mondo sarebbe stato ancora più gelido...
+@ 7326
+> \tLa strada era disseminata di sassi.\n\tD'istinto sapeva che erano semplicemente caduti dai fianchi della gola rocciosa che ora avevano davanti, ma una parte di lui considerava l'idea che fossero finiti sulla strada mentre qualcuno si arrampicava {f1}su per le pareti ad aspettare il loro gruppo.\n\t"Se andiamo a ovest, c'è sempre la possibilità che i moredhel abbiano altri assassini ad aspettarci," disse @4. "Rischiamo?"
+@ 7783
+> \tPassarono i giorni.\n\tPoco contenti di sentirsi così esposti nella gola, si mossero in fretta di notte e passarono le giornate a riposare sotto sporgenze di roccia, in ascolto dei passi di eventuali assassini. Infine, coi piedi doloranti e stanchi del viaggio, sbucarono vicino al paese di Tyr-Sog.
+@ 8072
+> \tOwyn fischiettava.\n\tAccorgendosi d'un tratto che il compagno di viaggio era diventato irrefrenabilmente allegro nelle ultime miglia, @0 si voltò e rivolse allo scudiero uno sguardo interrogativo.\n\t"Come mai questo improvviso buonumore?" chiese @0.\n\t"Stiamo andando verso le terre di mio zio Corvalis a Cavall Keep, se continuiamo da questa parte. {f3:Stiamo} andando da quella parte, vero?"
+@ 8484
+> \tOwyn chiacchierava durante il viaggio.\n\tIndicando luoghi a lui familiari, raccontò un bel po' della storia della regione mentre si facevano strada attraverso una siepe. Presto si ritrovarono su una strada principale...
+@ 8731
+> \tIl vento ululava.\n\tGuardando la gola che segnava l'imbocco del passo di Northwarden, James si voltò verso Locklear e gli diede una pacca sulla spalla. "Allora, che ne dici di divertirci un po', vecchio mio?"\n\t"Sai, ogni volta che sono andato nelle Terre del Nord ho perso degli amici," rispose freddo Locklear. "Bronwynn, il capitano Moyiet..."\n\tJames annuì. "Allora mi sembra che tu abbia qualche conto da regolare. Che ne dici se andiamo a dare fastidio alle truppe di Delekhan nelle Terre del Nord?"
+@ 9216
+> \tMarciavano in silenzio.\n\tTemendo che il suono della loro lingua del Regno si propagasse nel freddo, attraversarono il più in fretta possibile l'insidioso passo di Northwarden, ciascuno preparandosi alle difficoltà che li attendevano mentre osservavano il paesaggio coperto di neve...
+@ 9515
+> \t@4 scosse la testa.\n\t"Se non ci uccidono i moredhel, ci ucciderà la neve gelata," disse. "Per ora dovremo considerare chiuso il Cutter's Gap."
+@ 9676
+> \tLa nebbia fluttuava nel passo.\n\t"Questa strada attraversa la foresta del Dimwood," disse @4. "Potrebbe essere un buon modo per nascondere il nostro passaggio agli occhi indiscreti. Pensi che dovremmo andare da questa parte?"
+@ 9890
+> \tAndarono verso sud.\n\tPer giorni camminarono nella nebbia, con l'umidità che inzuppava gli abiti e li gelava di notte. Quando infine i monti presero a scendere, la nebbia si alzò e si ritrovarono al limitare di un grande bosco...
+@ 10151
+> \tLa porta non era chiusa a chiave.\n\tSocchiudendola, @4 scrutò nell'oscurità informe del pozzo. Quando nessuno rispose ai suoi saluti gridati, si voltò verso @0. "Laggiù non c'è nessuno," disse @4. "Potrebbe essere interessante dare un'occhiata. Ti va di andare a tentoni al buio per qualche minuto?"
+@ 10472
+> \tPassò un'ora.\n\tDopo aver percorso una lunga scala che sembrava torcersi e girare in direzioni inaspettate, si ritrovarono su un pavimento di terra battuta...
+@ 10657
+> \t@4 scosse la testa.\n\t"Non mi piace l'idea di andare da questa parte," disse. "Così a nord non possiamo concludere nulla. Lassù tutto è completamente in mano ai Moredhel, e finiremmo dritti nelle mani del nemico."
+@ 11147
+> \tLa strada era disseminata di sassi.\n\tD'istinto sapeva che erano semplicemente caduti dai fianchi della gola rocciosa che ora avevano davanti, ma una parte di lui considerava l'idea che fossero finiti sulla strada mentre qualcuno si arrampicava {f1}su per le pareti ad aspettare il loro gruppo.\n\t"Siamo quasi di nuovo nel Regno," disse @4. "Pensate che dovremmo proseguire subito o aspettare un po'?"
+@ 11869
+> \tA @4 dolevano le gambe.\n\tGli sembrava di camminare da un'eternità, e il lungo tratto di strada che portava a sud non faceva nulla per il suo entusiasmo. "Possiamo andare avanti o tornare indietro. Proseguiamo?"
+@ 12110
+> \tLa neve copriva le cime dei monti.\n\t@4 fece cenno di fermarsi un momento mentre uscivano dal passo nel nuovo paesaggio. Sentiva vagamente il freddo che scendeva da nord e immaginava che dall'altra parte dei Denti del Mondo sarebbe stato ancora più gelido...
+@ 12649
+> \tLa neve copriva le cime dei monti.\n\t@4 fece cenno di fermarsi un momento mentre uscivano dal passo nel nuovo paesaggio. Sentiva vagamente il freddo che scendeva da nord e immaginava che dall'altra parte dei Denti del Mondo sarebbe stato ancora più gelido...
+@ 12936
+> \tQUESTO MESSAGGIO NON DOVREBBE MAI COMPARIRE. SE SIETE RIUSCITI A FARLO APPARIRE, SEGNALATE IN QUALE CAPITOLO E IN QUALE PUNTO ESATTO. N. H.
+@ 14059
+> \tNel vento c'era un fetore di zolfo.\n\t"A quanto pare siamo di nuovo al Mac Mordain Cadal," disse @4. "Vi viene in mente un motivo per tornare laggiù?"
+@ 14239
+> \tLe gallerie erano umide.\n\tAnche se la volta di terra venata d'argento sopra le loro teste era abbastanza alta da non doversi chinare, @4 si sentiva soffocare nel cunicolo, grato dentro di sé che i nani fossero più alti di quanto si dicesse nelle leggende...
+@ 15547
+> \tDall'alto filtrava la luce del giorno.\n\t"Di qui si torna sulla strada principale, a sud di LaMut," disse @0. "Pensi che dovremmo andarcene?"
+@ 15899
+> \tDavanti a loro si stendeva un lungo corridoio.\n\t"Dev'essere il passaggio per Elvandar," osservò @3. "Se andiamo da questa parte ci vorrà qualche ora per arrivare in fondo. Ce la sentiamo di salire adesso?"
+@ 16120
+> \tPassarono le ore.\n\tProprio quando @4 cominciava a chiedersi se avrebbero mai rivisto la luce del giorno, le pareti della scala si allargarono, illuminate da fiochi raggi di luce che trafiggevano il buio attraverso una porta di quercia. Spingendola, @4 rimase senza fiato davanti alla meraviglia della volta di foglie che si stendeva sopra di loro...
+@ 16449
+> \tLa scala scendeva a spirale.\n\t"Be'," chiese @5. "Andiamo?"
+@ 16547
+> \tScesero rumorosamente.\n\tPiù volte @3 per poco non mise un piede in fallo sui gradini coperti di muschio, ma per fortuna si riprese prima di farli ruzzolare tutti giù per la scala dei nani.\n\tInfine sbucarono in un ampio corridoio...
+@ 16783
+> \t@5 guardò su per la scala stretta.\n\tEra di sicuro una via per salire, ma si chiedeva se fosse la direzione giusta da prendere in quel momento. "Che ne pensi, @3?" chiese. "Ti va di risalire fin lassù?"
+@ 17038
+> \t@3 per poco non si ruppe l'osso del collo.\n\tMeno agile di @5 e per giunta impacciato dal suo ingombrante bastone, faticava di continuo a restare in piedi mentre risalivano i gradini muschiosi della miniera dei nani. Quando raggiunsero di nuovo il terreno piano, resistette all'impulso di buttarsi a terra e baciarla...
+@ 17338
+> \tDall'alto filtrava la luce del giorno.\n\t"Di qui si torna sulla strada principale," disse @4. "Sei sicuro di essere pronto a rimetterti in marcia, @0?"
+@ 17508
+> \tLa luce li guidava.\n\tSeguendo il pozzo in salita fino alla luce del giorno, sbucarono infine su un sentiero che portava a Sarth...
+@ 17654
+> \tDall'alto filtrava la luce del giorno.\n\t"Di qui si esce," disse @0. "Sei sicuro di essere pronto a rimetterti in marcia, @4?"
+@ 17810
+> \tLa luce li guidava.\n\tSeguendo il pozzo in salita fino a una strana luce del giorno, sbucarono infine su un sentiero che portava a sud...
+@ 17958
+> \tQualcuno più avanti gridò.\n\tAffrettandosi lungo il corridoio per vedere la causa del trambusto, @4 fu fermato da un nano dall'aria arrabbiata.\n\t"Nun un passo di più, ragazzo!" disse il nano strascicando le parole. "Nun m'importa cosa t'ha detto o nun t'ha detto Naddur su quel che succede quaggiù. Abbiam già abbastanza da fare a sgomberare 'sto disastro senza che ti ci metti in mezzo. Ora torna da dove sei venuto e lasciaci al nostro lavoro."\n\tVisto che con il nano non c'era modo di ragionare, @4 tornò indietro lungo il corridoio.
+@ 18435
+> \tQualcuno più avanti gridò.\n\tAffrettandosi lungo il corridoio per vedere la causa del trambusto, @4 fu fermato da un nano dall'aria arrabbiata.\n\t"Non un passo di più, ragazzo!" disse il nano strascicando le parole. "Non abbiamo ancora sgomberato la strada per le caverne di sotto e c'è il rischio di un altro crollo. Girati e lasciaci al nostro lavoro."\n\tQuando @4 capì che con il nano non c'era modo di ragionare, tornarono indietro lungo il corridoio dal soffitto basso.
+@ 18863
+> \tLe pareti si restrinsero un poco.\n\tPresto il corridoio piegava di colpo, finendo in un ammasso di travi spezzate, terra e muratura sbriciolata. "Un crollo," rifletté @4 ad alta voce. "Dovremo passare da un'altra parte."\n\tVoltandosi, il gruppo risalì il corridoio da cui era venuto...
+@ 19158
+> \tLe macerie riempivano la scala.\n\t"Non c'è modo di scavare attraverso tutto questo da soli," disse @4. "Tanto meglio. Al momento abbiamo altre cose di cui occuparci."
+@ 19356
+> \tLe macerie ostruivano la scala.\n\t"Non possiamo ancora lasciare questo buco," disse Pug dispiaciuto, vedendo la faccia cupa di Owyn. "Venite. Abbiamo un appuntamento con Makala."
+@ 19536
+> \tPug frugò nella memoria.\n\tCon le facoltà ancora annebbiate dagli effetti residui di ciò che aveva subito su Timirianya, cercò di ricordare l'esatta sequenza dei passaggi nelle antiche rovine dei Valheru.\n\tVedendo l'espressione stordita del maestro mago, Owyn lo tirò per la manica. "Scendiamo a un altro livello?" chiese.
+@ 19890
+> \t"Certo," rispose Pug distratto. "Stavo solo pensando ad altro."\n\tSenza aggiungere altro, Pug li guidò giù per i gradini sbriciolati.
+@ 20041
+> \tDal pozzo scendeva un gelo.\n\tPer quanto desiderasse disperatamente uscire da quelle caverne maleodoranti, Owyn capì che né Venutrier né le sue guardie gli avrebbero permesso di fuggire vivo. L'unica possibilità era trovare un modo per liberare sia se stesso sia Obkhar dalla prigionia.
+@ 20323
+> \tScesero la scala.\n\tA metà della spirale trovarono una pesante porta di ferro che impediva di scendere oltre. "Sembra bloccata dalla ruggine," disse @4, esaminando la polvere rossastra incrostata sulla serratura. "Per ora non si va avanti."\n\tScoraggiato, fece strada fino all'imbocco della scala...
+@ 20677
+> \t@4 annusò l'aria.\n\tAspettandosi un fetore tremendo dai livelli inferiori delle fogne, fu piacevolmente sorpreso di trovarli meno rancidi delle fogne che avevano già attraversato. "Che ci crediate o no, laggiù {f1}si sente un odore migliore," osservò. "Scendiamo a dare un'occhiata?"
+@ 21004
+> \tScesero rumorosamente.\n\tPiù volte @3 per poco non mise un piede in fallo sui gradini coperti di muschio, ma per fortuna si riprese prima di farli ruzzolare tutti giù per la scala.\n\tInfine sbucarono in un ampio corridoio...
+@ 21497
+> \t@3 per poco non si ruppe l'osso del collo.\n\tMeno agile di @5 e per giunta impacciato dal suo ingombrante bastone, faticava di continuo a restare in piedi mentre risalivano i gradini muschiosi. Per quanto fosse contento di vedere il terreno piano, lo era meno degli {f1}odori che ora lo assalivano...
+@ 21788
+> \tGorath si fermò alla scala.\n\tPer un momento socchiuse gli occhi come se ascoltasse con attenzione, poi si voltò verso il compagno. "Vorrei sapere la tua opinione," disse, gli occhi che brillavano nella semioscurità. "È possibile che Delekhan abbia messo delle guardie dall'altra parte di questa scala. Se è così, potremmo morire ancora prima di estrarre le armi."\n\t"Per come la vedo io, se non saliamo moriremo comunque," rispose Owyn. "Morire in una segreta o morire lottando per la vita. Almeno vorrei pensare di aver tentato {f1}qualcosa."\n\tGorath sorrise. "A volte non sei il ragazzo che fingi di essere. Ma la decisione resta. Sei pronto a salire adesso?"
+@ 22475
+> \tLa scala non era sorvegliata.\n\tTirando un sospiro di sollievo, Owyn seguì l'amico lungo i corridoi della prigione...

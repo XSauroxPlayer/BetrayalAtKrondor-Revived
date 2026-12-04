@@ -1,0 +1,71 @@
+# DIAL_Z30.DDX
+@ 20062
+> \tChe ci fai fuori da Cavall Keep?
+@ 20121
+> \tSiamo saliti quando alcuni uomini del Principe Arutha sono passati da Cavall Keep. Hanno detto che sta per esserci una battaglia e che qui si sarebbero radunate truppe con la Dama Boswich. È vero? Andiamo davvero di nuovo in guerra con i moredhel?
+@ 20395
+> \tNon so quanto mi sia permesso dire, ma è molto probabile. A dire il vero Gorath e io {f3:dovremmo} cercare un mago di Stardock di nome Pug, ma con la guerra in corso qui...volevo assicurarmi che tu e tuo padre steste bene.
+@ 20689
+> \tE perché non dovremmo? Non è che i combattimenti arriveranno così a sud...vero?
+@ 20792
+> \tNo...è solo che...Ci sono diverse cose di cui dovremo parlare quando le acque si saranno calmate. Sono solo contento che tu sia al sicuro. Temevo che ti fosse successo qualcosa.
+@ 21007
+> \tStai diventando sciocco quanto me. Allora...che cosa hai mangiato? Sei magro come un osso. Posso fare qualcosa per voi due?
+@ 21193
+> \tBe', ora che so che stai bene, credo che dobbiamo andare. Non so per quanto ancora resteremo in zona. Ti serve qualcosa?
+@ 21358
+> \tNo, credo che starò bene. Abbi cura di te, cugino.
+@ 21440
+> \tAnche tu, Ugyne. Te lo prometto, verrò a trovarti appena potrò.
+@ 21554
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Ugyne_Corvalis
+@ 21821
+> \tSei tornato! Che c'è?
+@ 22271
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Ugyne_Corvalis
+@ 22423
+> \tAvevo dato ordini precisi di non essere disturbato oggi, ma Miri sembrava pensare che la vostra visita potesse essere di una certa importanza.
+@ 22589
+> \tNon so se sia {f3:importante}{f0}, ma penserei che foste un po' più ben disposto verso la vostra stessa famiglia, {f3:zio}{f0}.
+@ 22724
+> \tNon permetterti di farmi la predica sulle buone maniere, Owyn. Se fossi lo scudiero come si deve che tuo padre nominò anni fa, saresti a Tiburn al fianco di tuo fratello Harold. Invece ti si lascia girovagare dove ti pare, senza rendere conto a nessuno. Mia {f3:figlia} Ugyne ha un senso di responsabilità molto maggiore...
+@ 23063
+> \tAvete un bel po' di opinioni per uno che non mi vede da tre anni. Mi avete sempre odiato così tanto?
+@ 23196
+> \tNon è questione di {f3:odio}{f0}, Owyn. Ma il tuo girovagare per il mondo come un giullare o un mercenario è un imbarazzo per la famiglia. Come speri di ottenere la mano della figlia di un duca o di un conte, se continui a comportarti così? Come imparerai a governare?
+@ 23498
+> \tCome? Stando seduto tutto il giorno a dire a piccoli possidenti litigiosi di chi è questo pezzo di terra e di chi è quello? Io non lo {f3:voglio}. Voglio diventare un mago, come Pug di Stardock.
+@ 23690
+> \tE ti guadagnerai da vivere facendo giochi di prestigio per Re Lyam? Ti farai uscire il fumo dalle orecchie per avere qualcosina da mangiare la sera...
+@ 23894
+> \tMi spiace interrompere la vostra discussione, Conte, ma al momento è al mio servizio come {f3:mio} scudiero. Sono il Seigneur Locklear di Krondor, consigliere del Principe Arutha...
+@ 24069
+> \tDa Krondor? Perdonatemi, non avevo notato i vostri colori. E io me ne stavo qui a fare una lite di famiglia! Che cosa posso fare per voi?
+@ 24257
+> \tSiete stato molto d'aiuto, Conte Corvalis, ma è ora di tornare ai nostri affari. Vi prego, porgete i miei saluti a vostra figlia Ugyne.
+@ 24408
+> \tLo farò, Seigneur. Buon viaggio, e tenete d'{f3:occhio} mio nipote.
+@ 24494
+> \tOh, lo farò, credetemi. Arrivederci.
+@ 24577
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Count_Corvalis
+@ 24701
+> \tOggi ho parecchie cose da fare, quindi, per favore, dite in fretta che cosa vi porta qui...
+@ 25172
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Count_Corvalis
+@ 25324
+> \tAl momento non ho tempo per parlare. Forse tuo padre giù a Tiburn conduce i suoi affari in modo più rilassato, ma qui a Cavall---qui facciamo le cose come si deve. Se devo crescere una figlia che sarà una futura principessa, devo fare in modo che sia ben abituata ai modi della vita di corte.
+@ 25647
+> \tLa {f3:Principessa} Ugyne? E come pensate di riuscirci? Credevo che fosse fidanzata con il Baronetto Ferone...
+@ 25774
+> \tLa parola chiave è {f1}era{f0}, nipote. Ho deciso che per lei dobbiamo puntare più in alto. Il Principe di Krondor ha due ragazzi, entrambi non sposati e più che degni della mano della mia bella figlia. Credo che l'uno o l'altro sarebbe un ottimo marito.
+@ 26034
+> \tSono d'accordo, ma con tutto il rispetto, Borric ed Erland sono solo due scalmanatissimi ragazzini di {f3:undici} anni che scappano ancora dalle ragazze. Credo che entrambi sarebbero inorriditi da una proposta a questo punto, anche se immagino che il Principe Arutha potrebbe trovare l'idea allettante.
+@ 26322
+> \tNon suggerirei che si sposino già, naturalmente. Avranno bisogno di un po' di tempo per crescere naturalmente, diciamo due anni. Tredici anni è un'età da marito più che adatta.
+@ 26491
+> \tEhm. Una volta tornato a Krondor, ne parlerò al Principe Arutha.
+@ 26577
+> \tVi sarei per sempre debitore, Seigneur. C'è qualcosa che posso fare per voi in cambio?
+@ 27034
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Count_Corvalis

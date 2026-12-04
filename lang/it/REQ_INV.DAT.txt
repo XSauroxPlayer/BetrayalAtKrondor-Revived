@@ -1,0 +1,5 @@
+# REQ_INV.DAT
+
+@ 0
+< More Info
+> Dettagli

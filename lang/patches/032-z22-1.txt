@@ -1,0 +1,61 @@
+# DIAL_Z22.DDX
+@ 448
+> \t"Chi di voi vorrebbe comprare?" chiese il bottegaio. "Vi costeranno solo @1 a confezione."\n\t@4 scoprì che avevano @2 da spendere...
+@ 928
+> \tFurono fermati da due uomini.\n\t"Non andrete oltre," ordinò uno degli uomini. "Prima di entrare nel tempio di Banath bisogna togliersi tutti i metalli."\n\t@4 si accigliò. "Con quale autorità avanzate queste pretese? Siamo rappresentanti del Principe Arutha e vi ordiniamo di lasciarci passare."\n\tGli uomini parvero un po' spiazzati dalla notizia, ma mentre si allontanavano continuarono a parlare del loro tributo.\n\t"Il metallo è vile e offende il nostro dio. Chi entra in questo tempio con del metallo addosso sarà fulminato..." Dall'altra parte del tempio, quasi fuori portata d'orecchio, @4 sentì: "...per volere di Banath!"
+@ 1624
+> \tUna freccia sibilò accanto alla testa di @4.\n\tSorpreso, ma con abbastanza presenza di spirito da reagire, si fermò subito e alzò entrambe le mani, sibilando ai compagni di fare lo stesso. Si erano imbattuti nelle guardie del Conte Corvalis.\n\tMuovendosi nell'erba alta con un'agilità quasi felina, un soldato dalle lunghe membra si fermò a pochi passi, guardandoli con sospetto. "Che cosa fate qui?" disse l'uomo.\n\t"A dire il vero cercavamo proprio voi," disse @4, ancora sollevato che il quadrello non lo avesse colpito. "Siete una delle guardie del Conte Corvalis, vero?"\n\t"E se lo fossi?" rispose l'uomo.\n\tIndicando col pollice la strada da cui erano venuti, @4 riferì ciò che il possidente aveva spiegato loro sui ragni della zona. "Chiedono che veniate ad aiutarli il prima possibile."\n\tVoltandosi verso gli altri uomini che aspettavano nel campo, il soldato fece loro un cenno e ordinò ad alcuni di mandare qualcuno ad aiutare.\n\t"E noi?" chiese @4.\n\t"Fate come vi pare," rispose il soldato. "Comunque non avete l'aria di bracconieri. Solo, non fatevi sorprendere a ficcanasare vicino alle rovine del Mastio."
+@ 2772
+> \tUna freccia sibilò accanto alla testa di @4.\n\tSorpreso, ma con abbastanza presenza di spirito da reagire, si fermò subito e alzò entrambe le mani, sibilando ai compagni di fare lo stesso. Si erano imbattuti nelle guardie del Conte Corvalis.\n\tMuovendosi nell'erba alta con un'agilità quasi felina, un soldato dalle lunghe membra si fermò a pochi passi, guardandoli con sospetto. "Che cosa fate qui?" disse l'uomo.\n\t"A dire il vero cercavamo proprio voi," disse @4, ancora sollevato che il quadrello non lo avesse colpito. "Siete una delle guardie del Conte Corvalis, vero?"\n\t"E se lo fossi?" rispose l'uomo.\n\t"Cerchiamo Ugyne," spiegò @4. Indicando Owyn, continuò nervoso: "Questo è il nipote del Conte."\n\tAvvicinandosi un po', l'uomo superò @4 per guardare bene il ragazzo. "{f3:Somiglia} un po' al Conte," confermò l'uomo. "Ma non posso lasciarvi proseguire solo per una vaga somiglianza e sulla vostra parola. Se ci tenete a restare vivi, vi consiglio di tornare indietro."
+@ 3848
+> \t@4 notò qualcosa nella terra.\n\tChinandosi a raccoglierlo, spazzò via la terra che in parte nascondeva ciò che c'era. Sollevandolo con delicatezza, rivolse ai compagni un sorriso sorpreso. "Qualcuno ha combinato qualcosa. Questa è Silverthorn!"
+@ 4168
+> \tQualcosa attirò lo sguardo di @4.\n\tChinandosi per guardare meglio, vide che era una serie di impronte fresche che sembravano dirigersi a est.
+@ 4343
+> \t@4 batté sulla spalla del tizio.\n\tPulendosi la schiuma di birra dalle labbra, l'uomo squadrò gli ospiti, poi mise da parte la coppa. "Volete far portare qualcosa all'adunata di Northwarden?" chiese.\n\t"Sei un messaggero?" rispose Owyn.\n\t"Non proprio, ma se qualcuno vuole far recapitare un messaggio a Northwarden, sono io quello che lo fa," disse l'uomo. "Diciamo che mi è toccato l'incarico."
+@ 4781
+> \tTirando fuori il biglietto che avevano trovato, Owyn glielo porse. "È importante che questo messaggio arrivi a qualcuno che abbia autorità a Northwarden. Ho avuto modo di leggerlo, e credo che il contenuto possa cambiare le sorti della battaglia."\n\t"Davvero?" disse l'uomo, alzandosi. "Va bene, allora. Farò in modo che arrivi nientemeno che al Duca Martin in persona. Ma ti avverto, se è una specie di scherzo, ti darò la caccia ovunque tu sia e ti darò la batosta della tua vita."
+@ 5307
+> \tOwyn annuì. "Lo terrò a mente," disse. "Però sta' attento durante la corsa. Ho sentito che lassù le cose si stanno mettendo male."\n\tTornando alla sua birra, l'uomo borbottò sull'orlo della coppa: "Non ne sai neanche la metà."
+@ 5545
+> \tIl mercenario si avvicinò.\n\tSquadrandoli, tamburellava le dita sull'elsa della spada, camminando avanti e indietro davanti a loro. Infine, a quanto pareva molto sicuro di sé, li schernì...
+@ 5799
+> \tAllora...siete venuti a battervi con i {f3:ragazzi grandi,} eh? Credi di essere abbastanza uomo da affrontare un vero soldato, {f3:bel faccino}{f0}? Vediamo un po' se hai la stoffa per combattere una vera battaglia, che ne dici?
+@ 5998
+> \tE voi due dove credete di andare, eh? Sentirete il filo della mia lama prima che vi lasci passare di qui. Girate i fondoschiena e andate dall'altra parte!
+@ 6174
+> \tAndatevene, {f1}bei {f1}faccini{f0}! Tornate dalle vostre mamme o ve le {f3:rispediamo} a pezzi!
+@ 6276
+> \tChe cosa credi di {f3:guardare}, ragazzo? Rispondimi!
+@ 6398
+> \tFammi indovinare...Un vecchio soldato grasso e pomposo che non ha modo migliore di servire il Re che fermare onesti cittadini diretti a combattere a Northwarden? Mi sembra un mestiere {f3:ammirevole}...
+@ 6631
+> \tSe dovessi tirare a indovinare, direi il deretano di un gwali, e non posso dire che la vista mi piaccia...
+@ 6739
+> \tNiente, niente...solo il terreno.
+@ 6785
+> \tChiedo scusa, non siamo venuti a creare problemi. Se ci lasciate passare, non vi daremo alcun fastidio.
+@ 6921
+> \tQuello che vedo è un bambino ridicolo travestito nel corpo di un uomo adulto. Faresti bene a lasciarci passare...
+@ 7059
+> \tQuello che guardo o non guardo non è affar tuo. Potrei darti una lezione di scherma, ma il prezzo sarebbe troppo alto...ti costerebbe la vita. Ti consiglio di farti da parte...
+@ 7262
+> \t@4 fece una smorfia.\n\tNessuno degli uomini schierati davanti a loro sembrava di buon umore, e anche se non avevano nulla contro di loro, era del tutto possibile che la loro presenza sulla strada significasse guai più avanti. Non desiderando proprio uno scontro armato, @4 cercò di trarre il meglio dalla situazione.
+@ 7614
+> \tPossiamo esservi d'aiuto, amici? Sembrate turbati.
+@ 7702
+> \tTurbati? Oh sì, siamo {f3:turbati} all'estremo. C'è quel terribile pasticcio giù a Romney e noialtri andiamo a dare una mano alla Gilda dei Barcaioli. E voi? State con Mitchel e quella dannata Gilda dei Vetrai?
+@ 7969
+> \tAllora dovete sostenere Ian?
+@ 8026
+> \tUomini senza impegni, eh? Be', meglio bugiardi che uno della marmaglia che comanda a Romney in questo momento. Ma vi avverto, fareste meglio a stare alla larga da tutto quel pasticcio!
+@ 8201
+> \tMitchel Waylander è un {f3:serpente} e Ian non è da meno! La corona stessa ha concesso ai Barcaioli un accordo commerciale esclusivo, e tutti e due hanno chiamato i loro uomini. Ora le loro lotte tirano dentro altre gilde, gilde che ci rovinano gli affari! Come osate stare dalla loro parte!
+@ 8579
+> \tLurough passò loro davanti in fretta.\n\t"Sono un tantino occupato, ragazzi," si scusò, correndo a servire un altro soldato che pretendeva da bere. Quando infine ebbe messo davanti all'uomo una birra spumeggiante, tornò con uno strofinaccio in mano. "Però non so davvero come ringraziarvi tutti e due per avermi salvato la pelle."\n\t"Allora, pensi che i clienti si tratterranno dal radere al suolo la tua taverna?" chiese @4.\n\tL'oste arricciò il naso lentigginoso verso i visitatori. "Be', non mi azzarderei ancora a fare ipotesi sulle loro intenzioni, ma credo che il {f3:Pugnale e Stella} sia abbastanza al sicuro, per ora." Trasalendo mentre un altro cliente chiedeva qualcosa a gran voce, alzò le spalle. "Devo lavorare. Buona giornata a tutti e due."
+@ 9299
+> \tL'oste scosse la testa.\n\tPassando accanto a un mercenario dall'aria dura, abbassò la testa mentre parlava, temendo di essere sentito. "Con tutto questo trambusto per i moredhel, non so se potrei stare peggio di come sono stato nelle ultime settimane," brontolò Lurough. "Ieri sera, dopo l'ultimo turno di guardia, è entrato un gruppo di soldati. Hanno minacciato di dare fuoco al {f3:Pugnale e Stella} se non gli davo da bere. Per fortuna Dabney è riuscito a farli ragionare."\n\tGuardandosi intorno nel locale, Owyn capì che l'umore era cambiato poco dopo lo scontro. "Abbiamo cercato per te..."\n\t"Sì?" disse Lurough con improvviso interesse. "Avete trovato qualcosa?"
+@ 9996
+> \tL'oste scosse la testa.\n\tPassando accanto a un mercenario dall'aria dura, abbassò la testa mentre parlava, temendo di essere sentito. "Con tutto questo trambusto per i moredhel, non so se potrei stare peggio di come sono stato nelle ultime settimane," brontolò Lurough. "Ieri sera, dopo l'ultimo turno di guardia, è entrato un gruppo di soldati. Hanno minacciato di dare fuoco al {f3:Pugnale e Stella} se non gli davo da bere. Per fortuna Dabney è riuscito a farli ragionare."\n\tGuardandosi intorno nel locale, Owyn capì che l'umore era cambiato poco dopo lo scontro. "Abbiamo cercato per te..."\n\t"Sì?" disse Lurough con improvviso interesse. "Avete trovato qualcosa?"\n\tOwyn si accigliò. "Ancora niente. Continueremo a cercare."
+@ 10728
+> \t@4 sorrise.\n\tSentendosi come Padre Carità alla Festa di Mezzo Inverno, slacciò la patta della bisaccia e mostrò per un attimo il loro trofeo al taverniere, guardandosi intorno al tempo stesso per vedere se qualcuno li osservava.\n\tCon la gioia che gli danzava negli occhi, l'oste riuscì a stento a contenersi mentre li accompagnava nel retro della taverna. "Forse non è molto, ma almeno eviterà che qui scoppi una rivolta!" squittì, cedendo alla voglia di saltellare ora che era lontano dagli occhi dei clienti. "Lasciate che vi ricompensi!"\n\tFrugando tra la merce nel retro, trovò un oggetto lungo avvolto nella tela di sacco e lo porse loro.\n\t"È una spada," disse @5, guardando l'arma finemente lavorata. "E dall'aria piuttosto letale, a mio giudizio."\n\tLurough annuì. "Mio nonno la usò durante la Grande Insurrezione," disse. "Spero che possiate farne un uso migliore di quello che potrei farne io."\n\tRiprendendo un'aria tranquilla, Lurough li riaccompagnò nella sala comune della taverna...

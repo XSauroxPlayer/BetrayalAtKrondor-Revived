@@ -1,0 +1,93 @@
+# C43.BOK
+@ p0.0
+> {s1}wyn non voleva svegliarsi.
+
+# C44.BOK
+@ p0.0
+> {s1}elekhan si allontanò a grandi passi.
+@ p0.1
+> {s1}Ancora scosso dall'interrogatorio, Owyn cercò di raccogliere i pensieri annebbiati in un insieme coerente. Per fortuna il suo ingegno gli aveva fornito le menzogne necessarie, ma solo per un soffio aveva resistito all'impulso di raccontare tutto ciò che sapeva. Era quasi come se qualcuno lo avesse spinto, costretto, stregato...{s5}
+@ p0.2
+> {s5}Magia?{s1}
+@ p0.3
+> {s1}Stupito di non essersene accorto sul momento, il ragazzo guardò di nuovo il massiccio guerriero che ora stava chino a sussurrare sopra il corpo inerte di Gorath. Dapprima credette che Delekhan stesse recitando un incantesimo, forse per strappare la verità alla sua vittima, ma dopo qualche istante fu chiaro che il signore della guerra stava parlando con il suo amico, a malapena cosciente.
+@ p0.4
+> {s1}"No!" gracchiò Gorath, scuotendo la testa.
+@ p0.5
+> {s1}"...piani...incompiuti," sussurrò infine Delekhan. All'improvviso colpì...
+
+# C45.BOK
+@ p0.0
+> {s1}mpossibile assimilare tutto.
+@ p0.1
+> {s1}Anche se gli eventi che si dispiegavano davanti a lui non erano apertamente compromettenti, Owyn aveva visto abbastanza da restare a nuotare in un mare di dubbi, tutti incentrati sulla lealtà del suo amico e compagno di viaggio. Peggio ancora, doveva consegnare il messaggio al Principe Arutha fuori dal Dimwood, e per farlo avrebbe avuto bisogno dell'aiuto di Gorath. Desiderò disperatamente di avere il tempo per chiarirsi le idee, ma il tempo era proprio l'unica cosa che non aveva.
+@ p0.2
+> {s1}"Godetevi la morte. Io di certo me la godrò." La voce stridula di Delekhan strappò Owyn ai suoi pensieri e attirò la sua attenzione sul moredhel, ritto sulla soglia, che faceva cenno a qualcuno nel corridoio della prigione. Dal nulla una porta monolitica ruotò al suo posto, e la stanza tornò a essere un regno di ombre.
+@ p0.3
+> {s1}Per prova, Owyn colpì le sbarre della gabbia, ben sapendo che la struttura corrosa era troppo solida per cedere. Ma proprio mentre staccava le dita dal metallo, le sbarre cominciarono a vibrare con un lamento acuto, armonie di ferro che evocavano lontane campane di un tempio.
+@ p0.4
+> {s1}Qualcuno stava facendo una magia...{s5}{s5} e non era lui.{s1}
+
+# C46.BOK
+@ p0.0
+> {s1}Owyn non perse tempo.
+@ p0.1
+> {s1}Più tardi avrebbe potuto discutere quanto voleva su chi li avesse liberati e per quali ragioni, ma in quel momento non aveva altro in mente che trovare un modo per uscire vivi dalla cella buia. Corse da Gorath, lo liberò dalle manette di ferro e lasciò che il moredhel si appoggiasse alla sua spalla mentre zoppicavano insieme verso la pesante porta della prigione. Di nuovo, tirando la maniglia, scoprirono che la serratura era aperta, un altro dono del loro ignoto benefattore.
+@ p0.2
+> {s1}"E la guardia?" sussurrò Owyn, lasciando che Gorath si reggesse di nuovo da solo.
+@ p0.3
+> {s1}Gorath alzò la testa e parlò, la voce ancora impastata dalle droghe che erano state loro somministrate. "Continua a camminare," disse, indicando la porta con un cenno della mano. "Non c'è nessuno."
+@ p0.4
+> {s1}Spingendo la porta, si trovarono davanti un ampio corridoio, da cui partivano passaggi in altre tre direzioni....
+
+# C51.BOK
+@ p0.0
+> {s1}ames emise il fiato in una nuvola bianca e gelida.
+@ p0.1
+> {s1}Più in basso, il Seigneur Locklear si districava tra gli arbusti risalendo il tortuoso sentiero di montagna. Imprecò abbondantemente quando un cespuglio di rovi gli si impigliò nelle giunture degli schinieri, e si fermò per lanciare all'amico un'occhiata esasperata. James sorrise, poi si voltò a contemplare le cime innevate che segnavano il confine del territorio moredhel.
+@ p0.2
+> {s1}Cinque ore dopo il loro arrivo a Northwarden, il Barone Gabot aveva convocato lui e Locklear nella sua sala delle riunioni. Benché preoccupato dal racconto di James sui Falchi Notturni, lo era molto di più perché il suo consigliere magico non era tornato a riferire dopo aver indagato su una possibile attività dei moredhel. Con una grossa banda di Fratelli Oscuri in marcia verso il castello, temeva che il vecchio mago fosse caduto in mano al nemico, e così, a malincuore, aveva chiesto ai due Seigneur di portare a termine il lavoro di Patrus.
+@ p0.3
+> {s1}Locklear arrivò ansimando, il volto avvolto da un alone di nebbia.
+@ p0.4
+> {s1}"Pensavo di dover scendere a prenderti in braccio," disse James sogghignando. "Non avresti dovuto restare sveglio tutta la notte con quella servetta."
+@ p0.5
+> {s1}"Non mi aspettavo di dovermi alzare alle prime luci dell'alba," ringhiò Locklear, strappandosi un rametto dalla cotta di maglia. "Scalare montagne e indossare un'armatura non vanno d'accordo."
+@ p0.6
+> {s1}All'improvviso i due Seigneur si voltarono di scatto verso un orribile miagolio lamentoso...
+
+# C52.BOK
+@ p0.0
+> {s1}remando e cigolando, la saracinesca si sollevò.
+@ p0.1
+> {s1}Un soldato dal volto cinereo tremava mentre faticava all'enorme ruota a pioli, la schiena inarcata all'indietro, tesa come la corda di un arco, per tirare su il cancello di ferro. Con uno scatto del collo, ansimò a denti stretti a James e ai suoi compagni di sbrigarsi a entrare.
+@ p0.2
+> {s1}All'interno, un pugno di soldati correva alle varie mansioni sui bastioni, e capitani in preda al panico cercavano di radunare i reparti sopravvissuti ai combattimenti della giornata.
+@ p0.3
+> {s1}"Qualcosa non va," mormorò James, osservando lo scompiglio. "Che cosa è successo?"
+@ p0.4
+> {s1}"Il Barone Gabot è stato assassinato, ecco cosa è successo!" gridò un soldato lì vicino, alzando lo sguardo dal barile d'olio che cercava febbrilmente di stappare. "Abbiamo trovato un maledetto nido di Falchi Notturni in mezzo a noi! Hanno ucciso lo stato maggiore del Barone e tre capitani prima che li mettessimo all'angolo in un magazzino."
+@ p0.5
+> {s1}"Bruciate subito quei cadaveri," ordinò James. "Potrebbero essere Sicari Neri. Dov'è il Duca Martin?"
+@ p0.6
+> {s1}"Non lo so. Al momento siete la cosa più vicina a un nobile che abbiamo. Credo che questo vi metta al comando, Seigneur."
+@ p0.7
+> {s1}James non disse nulla mentre un rombo di tuono squarciava il cielo.
+@ p0.8
+> {s1}Soldati mezzi morti passavano arrancando, gli occhi scavati dalla stanchezza, dandosi il cambio con uomini altrettanto sfiniti portati dalla sala da pranzo trasformata in infermeria. Pochi uomini avevano ancora abiti non macchiati di sangue.
+@ p0.9
+> {s1}Cupo per la piega degli eventi, James scrutava l'orizzonte in cerca di un segno di soccorso. Con ogni probabilità i moredhel avrebbero tentato di sfondare le mura quel giorno stesso, e lui poteva farci ben poco. Il tradimento dei Falchi Notturni aveva messo a tacere i loro cannoni e troppi uomini erano caduti in quattro giorni di duri combattimenti.{s5}
+@ p0.10
+> {s5}"All'attacco!"{s1}{s1} gridò una voce nell'immobilità.{s5}{s5} "All'attacco! Uomini sul lato sud!"{s1}
+@ p0.11
+> {s1}James lanciò una furiosa maledizione verso l'alba. Poteva anche morire, ma prima di cadere avrebbe mandato nelle sale della Dea della Morte quanti più moredhel avesse potuto raggiungere...
+
+# C53.BOK
+@ p0.0
+> {s1}ra spasmi e convulsioni, il moredhel si dibatteva.
+@ p0.1
+> {s1}Mentre la vita si spegneva nei suoi occhi inorriditi, crollò all'indietro contro una balaustra di legno. Con uno stridio assordante la ringhiera si spezzò in schegge volanti e precipitò dietro i suoi piedi che scalciavano, mentre lui spariva nel nulla.
+@ p0.2
+> {s1}Quasi troppo stordito per respirare, James si precipitò al muro per scorgere l'avversario caduto. Un ammasso accartocciato di armatura giaceva molto più in basso, schizzato di sangue e circondato da una macchia rossa che si allargava. Lì vicino, una figura dall'aria cupa abbassò la balestra e sollevò la testa scura e arruffata per rivolgere al Seigneur un raro sorriso.{s5}
+@ p0.3
+> {s5}Arutha!{s1}

@@ -1,0 +1,121 @@
+# DIAL_Z30.DDX
+@ 175827
+> \tBuona giornata a voi. Ne riparleremo.
+@ 175915
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C1_Mitchel_Waylander_PAY_FOR_IT_NO
+@ 176215
+> \tPerdonatemi se sembro un po' sorpreso, ma quasi mi aspettavo che foste morti. Sono contento di vedere che i Barcaioli non vi hanno mandati nella tomba.
+@ 176397
+> \tCe la siamo cavata. Avete sbrigato i vostri affari a Sloop?
+@ 176475
+> \tI Vetrai di là hanno detto che avrebbero mandato qualche uomo di rinforzo, ma non sapevano quanti né quando. Dovrò fidarmi della loro parola e sperare che il loro aiuto non diventi necessario. Allora, che ne dite di quella lezione sul contrattare? Mi farebbero ancora comodo i soldi. Interessati?
+@ 176797
+> \tSpiacenti, ma come vi abbiamo già detto, il prezzo è troppo alto per noi.
+@ 176881
+> \tAlla fine finirete per pagare di più, ma è una vostra scelta. Buona giornata a voi.
+@ 176993
+> \tAnche a voi.
+@ 177058
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C1_Mitchel_Waylander_PAY_FOR_IT_NO
+@ 177257
+> \tDirei che siete matti come il vecchio Re Rodric, ma non posso biasimarvi se volete guadagnare onestamente una sovrana. Affare fatto.
+@ 177397
+> \tPrima cosa: non incrociate le braccia quando parlate. So che da nobili vi hanno insegnato ad avere l'aria più imponente possibile, ma non funziona quando cercate di comprare una pezza di stoffa. Sembrate vulnerabili, o almeno non imponenti. Una volta che sembrate umani, è molto più facile credere che abbiate bisogno di uno sconto.
+@ 177731
+> \tSembra ragionevole. Che altro?
+@ 177781
+> \tGuardate un uomo negli occhi quando vi parla. Gli fa credere che abbiate interessi in comune con lui e di solito lo culla in uno stato d'animo generoso. È molto più malleabile quando crede di essere lui l'autorità in materia...
+@ 178032
+> \tE se non lo è?
+@ 178074
+> \t...Lezione tre: non interrompete mai l'uomo da cui cercate di comprare. Lezione quattro: giusto e sbagliato perdono significato in una trattativa. Non importa davvero se la spada che il bottegaio vi presenta non è la lama più bella del paese. O vi interessa la lama al prezzo che vi dice, o no. Offendere l'integrità della sua merce vi farà guadagnare solo il suo disprezzo. Il disinteresse vi porterà più spesso a prezzi migliori.
+@ 178553
+> \tMmm. Un po' di cose su cui riflettere, e oserei dire che troveremo altri usi per la vostra saggezza.
+@ 178665
+> \tÈ stato un piacere. Mi piacerebbe restare a chiacchierare ancora, ma ho dei conti da sbrigare. Addio.
+@ 178779
+> \tGrazie, Mitchel. Addio.
+@ 178858
+> \tFINE DEL PERCORSO DI DIALOGO :WANT_LESSON_FROM_Mitchel_Waylander_ENOUGH_MONEY
+@ 178997
+> \tCome al solito ho lasciato che la mia lingua si impegnasse in un affare che la mia borsa non poteva onorare. Non ho il denaro per ricompensarvi.
+@ 179151
+> \tAllora mi dispiace, non ho il denaro per perdere tempo qui. Mi dispiace, Seigneur, ma forse potrò rivedervi quando avrò concluso i miei affari altrove. Addio.
+@ 179331
+> \tAddio, Mitchel.
+@ 179399
+> \tFINE DEL PERCORSO DI DIALOGO :WANT_LESSON_FROM_Mitchel_Waylander_NOT_ENOUGH_MONEY // END: WANT_LESSON_FROM_Mitchel_Waylander
+@ 179792
+> \tAvete un Sigillo della Gilda dei Vetrai? Devo vederne uno prima di potervi far attraversare il ponte. Cerchiamo di evitare una guerra tra gilde su vasta scala e dobbiamo assicurarci che non si presentino indesiderati. È solo una formalità finché non riusciremo a sistemare di nuovo le cose qui.
+@ 180096
+> \tGuerra tra gilde? Che cosa intendete?
+@ 180145
+> \tQui c'è stata una rivolta. È durata diversi mesi. La Gilda dei Barcaioli ha preso il comando delle altre gilde dei lavoratori e ha circondato Romney. Le gilde degli artigiani hanno cercato di aprirsi la strada combattendo e sembrava una battaglia persa finché non sono arrivati gli uomini del Re da Bas-Tyra. Sono riusciti a calmare il capo dei Barcaioli. Il Duca di Romney ha impedito che le cose peggiorassero, ma non posso garantire per quanto ancora ci riuscirà. Comunque probabilmente passerà un po' prima che riapriamo le strade a tutti.
+@ 180664
+> \tGli abitanti possono andare e venire a piacimento?
+@ 180725
+> \tAbbiamo limitato i visitatori da fuori, non imprigionato i cittadini. Qualunque abitante può andare e venire come gli pare.
+@ 180868
+> \tImmagino che lo stesso valga per i vostri ospiti? Gli uomini della compagnia del Re possono uscire a giocare? Abbiamo affari con loro.
+@ 181015
+> \tSarei felice di aiutarvi, ma non sono del tutto sicuro di sapere come contattarli. È difficile trovarli tutti in un posto e non sono sicuro di aver mai conosciuto il loro capo. Sono un branco di uomini piuttosto diffidenti.
+@ 181250
+> \tE devono esserlo. Quando dai la caccia agli assassini, devi essere più astuto e un po' meno morale della tua preda.\n\tAllora, dove andrei a procurarmi uno di questi sigilli?
+@ 181438
+> \tNon è così facile. C'è un gruppo vicino a Silden che chiede l'ammissione da un bel po'. Ma sono una banda indisciplinata e non trovano nessuno che faccia loro da garante.
+@ 181634
+> \tMa se presento un sigillo vi farete da parte senza fare domande?
+@ 181723
+> \tBe', non senza fare domande, ma dimostrerebbe che qualcuno della gilda garantisce per voi.
+@ 181846
+> \tBasta così, prevosto. Torneremo. Nel frattempo, vi prego di consegnare un messaggio agli uomini del Re da Bas-Tyra: tre uomini saranno presto qui a far loro visita riguardo a un uccello notturno che uccide di notte. Capiranno che cosa significa il messaggio.
+@ 182148
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Mitchel_Waylander_HAS_NO_SEAL
+@ 182316
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Mitchel_Waylander_HAS_SEAL
+@ 182629
+> \tAlt. Non posso farvi passare senza un Sigillo della Gilda...
+@ 182700
+> \t...dei Vetrai, sì, ce l'avete già detto. Gli affari che ho con gli uomini del Re sono molto importanti e non posso tollerare altri impedimenti da un branco di bestiame pieno di sé! Fateci passare!
+@ 182910
+> \tPresentate il sigillo e la città è vostra. Fino ad allora dormite nel fango, Seigneur. Si addice alle vostre maniere.
+@ 183033
+> \tIn questo momento le mie "maniere" sono l'unica cosa che separa il vostro cranio dal mio stivale. Torneremo.
+@ 183176
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Mitchel_Waylander_HAS_NO_SEAL
+@ 183343
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C2_Mitchel_Waylander_HAS_SEAL
+@ 183637
+> \tAl momento la città di Romney è chiusa a tutti tranne che ai cittadini e ai membri della Gilda dei Vetrai. Avete uno dei nostri sigilli?
+@ 183803
+> \tSì. Perché è una gilda a comandare la città?
+@ 183866
+> \tLe guardie cittadine sono state tutte uccise durante la rivolta dalla Gilda dei Barcaioli, e non è rimasto vivo nessun altro con l'autorità per amministrare. Quando mi hanno chiesto di prendere il comando, ho deciso di usare i miei uomini della Gilda per aiutare a mantenere l'ordine finché il Duca non fosse potuto arrivare dalle sue tenute.
+@ 184199
+> \tHa un certo senso. Dove possiamo trovare gli uomini del Re da Bas-Tyra?
+@ 184293
+> \tSono rintanati alla Taverna della Pecora Nera per una specie di festeggiamento. Mi pare di aver sentito uno di loro dire che hanno trovato qualcosa che cercavano. Non so bene di che cosa si tratti.
+@ 184508
+> \tCredo che possa essere una buona notizia anche per noi. Buonanotte, prevosto. Proseguiamo verso Romney.
+@ 184636
+> \tFINE DEL PERCORSO DI DIALOGO :SHOW_Mitchel_Waylander_THE_SEAL
+@ 184797
+> \t@4 bussò con cautela alla porta.\n\tDopo qualche momento di tensione il legno cominciò a cigolare e la porta si spalancò. Dalla stanza buia emerse una figura e @4 strinse più forte la spada, pronto a ogni evenienza. Anche se Mitchel Waylander non era tra le sue persone preferite, fu un po' sollevato nel vedere la sua faccia familiare...e Mitchel sembrò un po' sollevato nel vedere {f3:loro}{f0}.
+@ 185230
+> \tNon so chi vi abbia mandati, ma vi sono davvero grato per l'aiuto!
+@ 185324
+> \tDiciamo che di questi tempi chiunque si trovi dalla parte sbagliata della spada di un Falco Notturno mi interessa. Non è da loro mandare più assassini, a meno che il bersaglio non sia considerato un pericolo per la gilda.
+@ 185546
+> \tMa io sono un mercante! Non so niente della Gilda degli Assassini!
+@ 185638
+> \tNon dovreste per forza sapere qualcosa di loro. Potreste aver visto qualcosa che preferivano non fosse visto, forse pensano che gli abbiate fatto un torto in qualche modo. Dov'eravate la notte in cui sono stati assassinati gli uomini del Re del reggimento di Bas-Tyra?
+@ 185909
+> \tCosa?! Non ne sapevo niente...Dei, erano brave persone! Se non fosse stato per loro, non avremmo mai spezzato l'assedio dei Barcaioli a Romney. Come sono morti?
+@ 186087
+> \tI Falchi Notturni li hanno aggrediti alla Taverna della Pecora Nera. Hanno ucciso fino all'ultimo uomo. L'unica cosa che mi è parsa strana è che c'erano pochi segni di resistenza. Il ragazzo che sta al banco mi ha detto che la sera prima erano stati consegnati alcuni barili di Birra Keshiana, ma gli uomini di Bas-Tyra sono molto disciplinati. Dubito che si ubriacassero mentre seguivano le tracce dei Falchi Notturni. Sospetto che la birra fosse stata contaminata in qualche modo, perché gli assassini avessero meno difficoltà possibile. Sui corpi abbiamo anche trovato un ragno d'argento e un cannocchiale d'ottone.
+@ 186647
+> \tUn cannocchiale d'ottone? Sono d'accordo, è molto strano, davvero molto strano. Chissà che cosa ci facevano. Il ragno d'argento invece è sicuramente un segno. È uno strumento da assassini...
+@ 186856
+> \tDavvero? Come si usa?
+@ 186900
+> \tNon ne ho idea. Ho solo sentito dire che a volte i Falchi Notturni li portano con sé. Forse l'hanno lasciato cadere sui corpi mentre combattevano.

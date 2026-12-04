@@ -1,0 +1,71 @@
+# DIAL_Z31.DDX
+@ 23943
+> \tLa porta restò chiusa.\n\t"Ho la sensazione che qui non siamo i benvenuti," disse @4, con un debole sorriso sulle labbra. "Certo, ora che ci penso, mi pare di ricordare che potremmo aver fatto qualcosa che ha irritato gli inquilini."
+@ 24179
+> \tLa porta restò chiusa.\n\t"Andatevene," gridò una voce dall'interno. "Lasciatemi in pace."\n\t@4 alzò le spalle e fece cenno di essere pronto ad andare.
+@ 24347
+> \t@4 scosse la testa.\n\t"Mi dispiace," disse. "Per ora non possiamo aiutarvi."\n\tLa donna si morse il labbro inferiore. "Va bene, ma vi prego, tornate se cambiate idea."
+@ 24519
+> \t@4 scosse la testa.\n\t"Mi dispiace," disse. "Per ora non possiamo aiutarvi."\n\tL'uomo sospirò. "Va bene, ma vi prego, tornate se cambiate idea."
+@ 24736
+> \tUn tempo la fattoria in rovina aveva probabilmente ospitato una piccola famiglia. Ora era un rudere, vittima di un terreno sfruttato troppo, o forse di una siccità di decenni prima.\n\t"Qui non troveremo niente," disse @4. "Andiamo avanti."
+@ 25006
+> \t"Entrate! Entrate!" trillò una giovane donna cortese con un grembiule dai colori vivaci, tenendo aperta la porta della casetta.\n\tInginocchiato davanti a un camino di pietra, un giovane stava mettendo qualche ciocco in un fuoco scoppiettante. L'uomo alzò lo sguardo sorridendo. "Sì, prego! Abbiamo appena finito di mangiare, ma oggi ho avuto fortuna a pesca, quindi ce n'è per tutti."\n\tLe narici di @4 si allargarono al profumo della spigola alla brace e del pane fresco che ancora aleggiava nell'aria. "È un'offerta allettante, ma temo che dobbiamo andare," disse. "Basterà un sorso d'acqua fresca."\n\t"Certo. Ma non volete almeno portarvi via un po' di cibo? Potrei far preparare a Loralyn un pacchetto per ciascuno di voi---buono per almeno due giorni. Sapete, è proprio una brava cuoca."
+@ 25815
+> \t"D'accordo, allora," disse l'uomo, accompagnandoli alla porta. "Magari la prossima volta."
+@ 25904
+> \tCon un sorriso, il giovane fece un cenno alla moglie. Le si avvicinò e la aiutò a preparare le razioni, fermandosi solo il tempo di mimare alcuni momenti salienti di una storia di pesca più o meno credibile su un pesce enorme che gli era sfuggito.\n\tQuando ebbero finito porsero diversi pacchetti a @4, che li accettò con garbo. "Siete stati fin troppo gentili," disse.
+@ 26325
+> \t@4 bussò forte.\n\tPoco dopo un uomo vestito con eleganza li accolse, e mentre parlava si asciugava il sudore dalla fronte con un fazzoletto di seta. "Bella giornata, non trovate? Sono Tad Questor. Siete venuti per una lezione?" Inarcò le sopracciglia, speranzoso.\n\t"Lezione?" domandò @4.\n\tL'uomo sparì in casa e tornò con un fioretto dalla punta smussata. "Siete venuti a imparare le finezze dell'arte della spada?" chiese, sottolineando la domanda con diverse manovre impressionanti. "Potrei darvi una lezione veloce a tutti per sole 75 sovrane. Che ne dite?"
+@ 26958
+> \t"Ah, be'. Magari un'altra volta," disse. "Ora, se volete scusarmi, devo preparare una lezione." Senza un'altra parola, chiuse la porta.
+@ 27150
+> \t"Magnifico! Oh, sono così contento che abbiate accettato la mia offerta," disse eccitato.\n\tMentre seguiva Tad nella casetta, @5 era un po' preoccupato per le credenziali dell'uomo. Dopotutto, quel pavone impettito sembrava non aver mai combattuto in vita sua.\n\tI loro dubbi svanirono in fretta quando Tad mostrò loro le finezze dell'uso della spada. Anche se forse non aveva molta esperienza sul campo, era evidente a tutti che era un maestro nella sua arte. Riuscì perfino a dare a @3 qualche consiglio su come usare al meglio il bastone nel corpo a corpo.\n\tLa lezione durò diverse ore e alla fine erano sfiniti, ma tutti convennero che il denaro era stato ben speso.
+@ 27895
+> \t@4 scosse la testa.\n\t"Mi dispiace," disse. "Temo che al momento non abbiamo i fondi."\n\tTad risucchiò le guance e li guardò un po' acido. "Be', quando avrete abbastanza per pagare i miei servigi sarete i benvenuti. Ma per ora devo prepararmi per i miei clienti {f1}paganti. Arrivederci."
+@ 28206
+> \t@4 bussò alla porta della casa di Tad.\n\tLui li accolse con un sorriso. "Bentornati. Siete venuti per quella lezione?"
+@ 28424
+> \tIn casa qualcosa si mosse.\n\tDopo un po' un ragazzo robusto sui tredici anni venne alla porta e la spalancò. "Se cercate mio fratello, adesso non c'è."\n\t"A dire il vero, no," rispose @4. "Ci sono i tuoi genitori?"\n\tIl ragazzo esitò per un battito di cuore. "I miei sono stati uccisi un anno fa. Mitch e io ci siamo trasferiti qui qualche mese fa per studiare la scherma con Tad Questor. Troveremo quei maledetti briganti che l'hanno fatto e gli faremo mangiare il loro cuore!"\n\t@4 stava per dargli qualche consiglio paterno sul lasciare quel genere di lavoro a chi era più grande e più preparato, ma vedendo l'espressione del ragazzo ci ripensò. Invece chiese: "Tad è bravo con la spada?"\n\t"Ma state scherzando? È il MIGLIORE! Abita proprio lì." Il ragazzo indicò la casa di Tad, poi si congedò, chiudendosi la porta alle spalle.
+@ 29331
+> \tLa casa non era in buono stato.\n\tUn muschio verde scuro copriva parti della porta, e se ne vedevano grosse chiazze sulle assi della facciata. L'attenzione di @4 tornò alla porta, che si aprì lentamente.\n\tUn odore di muffa nauseabondo riempì l'aria quando sulla soglia comparve una vecchia. Portava uno scialle a brandelli e una scarpa diversa a ciascun piede nodoso.\n\t"Siete di quella gente d'ombra? Io la odio quella gente d'ombra!" gracchiò.\n\tIl suo sguardo di disprezzo si trasformò d'un tratto in paura. "Sono dappertutto, lo sapete! Potrebbero infilarsi dalla mia porta proprio adesso!" Il pensiero la terrorizzava evidentemente, e senza preavviso sparì in casa sbattendo la porta.
+@ 30114
+> \t@4 restò immobile, in attesa di una risposta. Qualche secondo dopo una donna grossa e formosa venne alla porta, con un bambino piccolo su un fianco.\n\t"Mio marito ha ancora delle faccende da sbrigare. Voi tornatevene pure allo Straniero, e forse vi raggiungerà quando avrà finito."\n\tPrima che potesse rispondere, la porta si chiuse sbattendo. Dall'altra parte @4 sentì un uomo protestare debolmente: "Ma Polpettina, quegli uomini non li ho mai visti." Seguì un TUMP e un grido soffocato. Poi silenzio.
+@ 30718
+> \tLa porta si spalancò e @4 si trovò a fissare gli occhi sgranati di un bambino.\n\t"Ciao, piccoletto. La tua mamma è--"\n\tAlla porta comparve un'altra figura, una giovane donna. Salutò i visitatori e si presentò mentre il bambino spariva tra le pieghe della sua gonna. Dopo una conversazione breve e poco illuminante, offrì loro un po' d'acqua.\n\t@0 si chinò e salutò con la mano mentre si preparavano a partire, facendo sparire il bambino in casa con un grido eccitato.
+@ 31286
+> \tIl padrone della casetta, un contadino che si faceva chiamare "Covey", li invitò a entrare.\n\tParlarono per diversi minuti di vari argomenti, mentre la moglie di Covey prendeva qualcosa che potessero portarsi via partendo.\n\t"Possiamo darvi qualcosa da mangiare, giovanotti robusti come siete?" chiese.
+@ 31617
+> \t"D'accordo, allora," disse il contadino, accompagnandoli alla porta. "Magari la prossima volta."
+@ 31709
+> \tCon un sorriso, il contadino fece un cenno alla moglie. Le si avvicinò e la aiutò a preparare le razioni.\n\tQuando ebbero finito porsero diversi pacchetti a @4, che li accettò con garbo. "Siete stati fin troppo gentili," disse.
+@ 31982
+> \tGuardando dentro la stalla, @0 credette di distinguere le sagome di una mucca e di alcune pecorelle. Gli parve anche di sentire delle galline, anche se non sapeva bene da dove venisse il suono. Comunque, le galline gli fecero pensare alle uova fresche, e la mucca al latte fresco. Gli venne l'acquolina in bocca.\n\t"Forse il padrone di quella casa potrebbe darci qualcosa da mangiare," disse.
+@ 32380
+> \tGuardando dentro la stalla, @0 credette di distinguere le sagome di una mucca e di alcune pecorelle. Gli parve anche di sentire delle galline, anche se non sapeva bene da dove venisse il suono. Gli fece pensare alla gentile offerta di Covey.\n\t"Andiamo. Dobbiamo rimetterci in cammino," disse @4.
+@ 32705
+> \t@4 bussò, e quasi subito si sentì un movimento frenetico dentro la casa. Poi silenzio. Bussò di nuovo. Niente.\n\t"C'è qualcuno?" Silenzio. "C'è nessuno? Siamo viandanti stanchi e chiediamo solo un momento del vostro tempo, e magari un sorso d'acqua." @4 attese paziente per un momento, poi disse severo: "Sentite, sappiamo che siete lì dentro. Vi abbiamo sentiti muovervi."\n\tAlla fine, con la porta ancora chiusa, un uomo rispose debolmente: "Sappiamo chi siete davvero. Avrete il resto delle tasse appena avremo i soldi."\n\tNon ci fu discussione o spiegazione che convincesse l'uomo della verità. La porta restò chiusa.
+@ 33412
+> \tLa porta si aprì cigolando.\n\t"Buongiorno," disse una signora sui venticinque anni. "Che cosa porta dei gentili signori come voi a Lyton?"\n\t@4 lanciò un'occhiata a @0, poi rispose con naturalezza: "Siamo solo di passaggio. Possiamo disturbarvi per qualcosa da bere?"\n\t"Troverete un pozzo accanto alla strada vicino al centro del paese," disse lei.\n\tCapendo che probabilmente diffidava un po' a parlare con uomini sconosciuti, @4 la ringraziò per l'informazione e la salutò.
+@ 33880
+> \tFurono accolti calorosamente.\n\tDopo una chiacchierata cordiale e una teiera fumante, rifiutarono ogni altra ospitalità del padrone di casa. "Siete stato più che generoso," disse @4, prendendo lo zaino. "Ma credo che sia ora di rimetterci in strada."
+@ 34161
+> \t@5 stava per bussare alla porta d'ingresso quando sentì uno strano ruggito provenire dalla casa. Durò diversi secondi, si fermò. Poi ricominciò.\n\t"Ma che cosa, in nome di Ishap?--" @5 restò con l'orecchio teso verso la porta. D'un tratto capì, e con un sorriso si voltò per andarsene.\n\t@3 lo guardò perplesso. "Ce ne andiamo? Sembra che là dentro ci sia una bestia feroce, forse dovremmo vedere se c'è qualcuno che ha bisogno d'aiuto."\n\t"Temo che neanche se fossi un maestro mago come Pug potresti curare un russare come quello. Andiamo, lasciamolo dormire."
+@ 34775
+> \t@4 si guardò intorno nella piccola stalla. Dalla varietà del bestiame immaginò che fosse una proprietà comune, forse degli abitanti di Lyton.\n\tFrugò in giro per qualche minuto, poi disse: "Niente di molto interessante qui. Andiamo avanti."
+@ 35119
+> \tIl padrone della casa, un uomo barbuto sulla cinquantina, evidentemente aveva visto arrivare @4, perché la porta si spalancò prima che potesse bussare.\n\t"Buongiorno a voi, signori! Mi chiamo Buck Rausch. E voi chi siete?"\n\t@4 fece le dovute presentazioni e l'uomo sorrise loro calorosamente. Poi disse: "Il fiume è stato generoso questa stagione. Posso tentarvi con un po' di trota essiccata, signori? O magari vi va di comprare una delle mie pale fatte a mano---o forse una torcia?"
+@ 35636
+> \t"Non sapete che cosa vi perdete," disse l'uomo. "Ma forse tornerete un'altra volta."
+@ 35753
+> \t"Benissimo allora. Da questa parte, signori. Aspettate di assaggiare la mia trota essiccata; la condisco con basilico fresco e la giusta quantità di sale marino."\n\tSchioccò rumorosamente le labbra mentre li faceva entrare.
+@ 36008
+> \tUna bella donna sulla trentina rispose quando @4 bussò.\n\tVenne alla porta con in mano un libro rilegato in pelle. Guardando oltre lei dentro la casa, @4 vide quattro o cinque bambini di varie età.\n\t"Temo che voi signori siate un po' troppo grandi per le mie lezioni," disse.\n\t"Ehm... Sì... D'accordo, be', allora non vi disturbiamo oltre. Arrivederci, signorina."\n\tChiusa la porta, @4 si voltò verso @0 e disse: "Non guardarmi così. Le maestre mi hanno sempre messo in soggezione."
+@ 36536
+> \tDavanti alla porta di legno @4 si fermò ad ammirare la costruzione della casa. A differenza di molte case simili, questa a quanto pare era stata costruita molto solidamente, e con buoni materiali. Bussò alla robusta porta.\n\tUn momento dopo un omone comparve sulla soglia, con i capelli color sabbia che gli danzavano in testa grazie a una brezza leggera.\n\t"Siete venuti per una casa? Nessuno le costruisce meglio!" disse orgoglioso.\n\t@4 fece un passo indietro. "Stavamo solo ammirando l'ottimo lavoro che avete fatto. Davvero un bel lavoro. Purtroppo siamo solo di passaggio."\n\tParlarono con l'uomo per qualche minuto, scoprirono che dall'altra parte del paese c'era un tempio, poi se ne andarono.
+@ 37301
+> \tSulla porta della casetta c'era un cartello fatto alla buona, che diceva "OGIETTI INUTILI IN VENDDITA." @4 bussò e aspettò che qualcuno venisse ad aprire.\n\tUn uomo alto dall'aria losca comparve e li fece entrare. "Venuti a comprare qualcosa, sì?" chiese tra i denti storti e gialli.\n\t"Direi che dipende da quello che vendi, amico," rispose @0. Seguirono l'uomo fino a un grande tavolo di legno. Era coperto da una dozzina di oggetti, quasi tutti cianfrusaglie, ma uno attirò lo sguardo di @4. "Parlami di questo pezzo. Dove l'hai preso?" chiese, prendendo un medaglione rotto che sembrava essere stato calpestato più di una volta.\n\tL'uomo li guardò nervoso. "L'ho trovato qui in giro da qualche parte. Volete comprarlo?"\n\tFece un tentativo di vendita poco convinto, poi sembrò quasi sollevato quando l'offerta fu respinta e gli dissero che dovevano andare.\n\tVoltandosi verso @0, @4 disse: "Hai notato l'emblema dei Falchi Notturni su quel medaglione? Direi che in questa zona ci sono di sicuro---o c'erano---dei Falchi Notturni."
+@ 38364
+> \tLa casa era evidentemente deserta. Eppure @4 pensò che fosse una buona idea bussare. Appena le nocche toccarono il legno, la porta si spalancò da sola.\n\tSbatté le palpebre diverse volte mentre gli occhi si abituavano al buio torbido. "Non sembra che ci sia niente qu--"\n\tD'un tratto una palla di pelo smilza esplose fuori dalla casa, graffiando dolorosamente @0 in faccia.\n\t"Dannazione!" gridò @4. "Il gatto dev'essere rimasto chiuso lì dentro per giorni!" Riprese fiato, poi andò a controllare la ferita di @0.
+@ 38916
+> \tLa casa aveva qualcosa di molto strano.\n\t@4 non riusciva a capire che cosa, ma la casa aveva un'aria da sogno. O era un incubo? Ricordava appena di aver bussato alla porta, ma era sicuro che nessuno avesse risposto.

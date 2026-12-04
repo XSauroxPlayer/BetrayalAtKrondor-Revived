@@ -1,0 +1,119 @@
+# DIAL_Z30.DDX
+@ 252826
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Finn
+@ 252910
+> \tUn uomo si avvicinò.\n\tAncora col fiato grosso per il combattimento, @3 riuscì a stento a fare un cenno di saluto al soldato del Regno che arrancava verso di loro...
+@ 253105
+> \tRagazzo, sei proprio il figlio di buona donna più fortunato che abbia mai visto. Se non avessimo sentito il trambusto giù al passo, credo che a quest'ora quei goblin si starebbero facendo uno stufato di nobile. Stavo per far fuori anche il tuo amico qui, finché non ho visto che sembrava combattere al tuo fianco. Ora, non so che cosa credi di fare nelle Terre del Nord con questi moredhel...
+@ 253493
+> \tÈ molto importante che ci porti dal Principe Arutha.
+@ 253569
+> \tCosa?! Il freddo ti ha dato alla testa, ragazzo. Che cosa ti fa pensare che lascerò i miei doveri per scarrozzarti il sedere fino a Krondor?
+@ 253728
+> \tIl Principe Arutha non è {f3:a} Krondor. Probabilmente è ancora accampato con i suoi Lancieri di Krondor appena fuori dal Dimwood, vicino a Sethanon. Abbiamo bisogno che ci scorti al suo campo.
+@ 253918
+> \tPerché dovrebbe essere lì? E perché dovrebbe voler vedere un ragazzo e un {f3:moredhel?}
+@ 254013
+> \tIl Principe ci ha mandati a spiarli, va bene? Non sospetterebbero mai di un ragazzino gracile di diciannove anni e di un moredhel, quindi...ecco perché ci ha mandati. Abbiamo informazioni su un attacco progettato contro il Regno ed è vitale fargliele avere.
+@ 254286
+> \tCome faccio a sapere che dici la verità?
+@ 254346
+> \tNon puoi saperlo, ma se non ci porti e i moredhel travolgono Northwarden, pensi davvero che riuscirai a dormire con la coscienza a posto?
+@ 254508
+> \tUna cosa te la devo concedere. Se sei un giocatore, di sicuro non punti basso... Avanti, muoviamoci. Il Dimwood è dall'altra parte dell'inferno e ritorno, da qui, e il Principe non vorrà aspettare. Muoviamoci.
+@ 254728
+> \tPortaci via di qui e basta, Tenente. Prima è, meglio è.
+@ 254846
+> \tFINE DEL PERCORSO DI DIALOGO : C4_Finn
+@ 255237
+> \tChe ci fate di nuovo quassù voi due? Il Principe Arutha vi manda in un'altra missione segreta?
+@ 255363
+> \tPiù o meno...Cerchiamo un libro che è andato perduto.
+@ 255435
+> \tBe', detto tra noi, non vi pare un posto dannatamente strano per trovare un libro? Non è che qualcuno di noi abbia mai l'occasione di stare fermo abbastanza a lungo da leggere un libro, e quanto ai moredhel... non credo che rubare libri sia molto in alto nella loro lista di priorità.
+@ 255751
+> \tL'Inclindel è percorribile?
+@ 255798
+> \tO voi due avete il gusto della punizione o siete proprio duri di comprendonio...No, l'Inclindel non è aperto. Qualche settimana fa l'hanno chiuso di nuovo con un'esplosione. Personalmente penso che dovremmo lasciarlo chiuso, quel dannato passo, ma gli ordini sono ordini, quindi i miei uomini hanno ricominciato a sgomberare. Non so perché Re Lyam ci tenga tanto a tenere aperto il passaggio verso Armengar, ma d'altra parte non credo che spetti a me chiedermelo.
+@ 256242
+> \tGrazie per le informazioni, Tenente Finn.
+@ 256337
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Finn
+@ 256703
+> \tL'Inclindel è chiuso...mi sentite...CHIUSO. Vuol dire che tu e il tuo amico moredhel dovrete trovare un'altra strada per il Nord, se ci tenete tanto ad andarci.
+@ 256910
+> \tDovremmo rimetterci in cammino. Grazie per il tuo tempo, Finn.
+@ 257021
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Finn
+@ 257192
+> \t@4 scorse un uomo in un campo.\n\tChino com'era, sembrava un contadino di qualche tipo, anche se il suo lavoro parve farsi più operoso man mano che si avvicinavano. Senza dubbio anche lui li aveva visti...
+@ 257425
+> \tAvete proprio un bel poderetto qui.
+@ 257486
+> \tSe vi piace spaccare zolle, immagino di sì. Un paio di volte ho pensato di vendere. Per come vanno le cose qui ultimamente, mi piacciono sempre meno. Magari vendo tutto, come dico a tutti. Certo non mi aspetto che un ragazzino mantenuto come voi capisca.
+@ 257777
+> \tProbabilmente no, ma sembra un così bel terreno da lasciare. Perché vorreste farlo?
+@ 257887
+> \tTutti sanno che alla Battaglia di Sethanon è successo qualcosa di malvagio, di sicuro contro natura. Io abitavo in centro, prima che Re Lyam mi offrisse i soldi per andarmene. Non mi importava molto di andarmene, ma pensavo che il male sarebbe rimasto lì.
+@ 258186
+> \tE invece no? Sta strisciando giù per la strada da Sethanon?
+@ 258264
+> \tSenti, ragazzo, il tuo atteggiamento non mi piace. Sarai anche istruito, ma non vuol dire che sai qualcosa del mondo. Se sei saggio, starai lontano da Sethanon e ti porterai via chiunque voglia venire con te. Qui intorno c'è qualcosa di malvagio e non voglio esserci quando alla fine arriverà.
+@ 258585
+> \tAllora, quanto volete per la vostra terra?
+@ 258645
+> \tIo...ehm...cosa?
+@ 258680
+> \tSe questo male è così imminente e siete ansioso di allontanarvene, mi interesserebbe comprare questo vostro terreno. Io non ho paura dei fantasmi. A quanto me lo vendereste?
+@ 258880
+> \tBe', veramente non ho ancora deciso di trasferirmi...Non voglio mettere il carro davanti ai buoi, sapete...Probabilmente passerà un po' prima che venda, vedete...Non voglio affrettare le cose.
+@ 259081
+> \tPer caso sapete qualcosa del terreno confinante con il vostro? È in vendita?
+@ 259187
+> \tEhm, no. Non più. L'ho comprato io quando la vecchia vedova Petrumh se n'è andata...
+@ 259276
+> \tL'avete comprato? Pensavo aveste detto di volervene andare?
+@ 259346
+> \tSì, e...Senti, non ho tempo di stare qui a parlare tutto il giorno. Se ti interessa la terra, va' pure a dare un'occhiata--- basta che stai lontano dal mio podere. Ora ho da fare. Buona giornata.
+@ 259555
+> \tBuona giornata a voi, signore.
+@ 259626
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_CX_Max_Feeber
+@ 259746
+> \tIl contadino era ancora nel suo campo.\n\tGuardandoli con sospetto, si scostò dagli occhi i capelli fradici di sudore con il dorso della mano e aspettò, con gli occhi socchiusi mentre si avvicinavano. Non sembrava contento di avere ospiti.
+@ 260011
+> \tHo pensato alla tua offerta di comprare la mia terra, ma non ho ancora deciso...Torna un'altra volta e ne discuteremo.
+@ 260170
+> \tSarò nei paraggi.
+@ 260235
+> \tFINE DEL PERCORSO DI DIALOGO : HM_CX_Max_Feeber_CLOTH_NOT_FOUND
+@ 260642
+> \tSapete per caso chi abita in quella casa qui vicino?
+@ 260719
+> \tDovrei saperlo. Ci ho vissuto mezza vita. Mi chiamo Max Feeber.
+@ 260796
+> \tSiete sicuro?
+@ 260833
+> \tSei matto, ragazzo? Certo che sono sicuro. Come potrei non esserlo?
+@ 260961
+> \tIl contadino era ancora nel suo campo.\n\tGuardandoli con sospetto, il contadino si scostò dagli occhi i capelli fradici di sudore con il dorso della mano e aspettò, con gli occhi socchiusi mentre si avvicinavano. Non sembrava contento di avere ospiti.
+@ 261244
+> \tAvete spesso l'abitudine di andare a scavare nei cimiteri?
+@ 261322
+> \tChe cosa intendi?
+@ 261360
+> \tIntendo che noi tre abbiamo trovato un sudario e pensiamo che abbiate qualcosa a che fare con tutto il male che succede qui intorno. Avete profanato delle tombe, vero?
+@ 261556
+> \tSiete entrati in casa mia! Lo dirò al conestabile!
+@ 261635
+> \tSe abitasse ancora in paese potrei sentirmi minacciato, ma immagino che siate già riuscito a farlo scappare. Ora parlate, o farò una bella chiacchierata con un mio amico di nome Nivek---l'esattore del Principe Arutha---Un tipo simpatico. Credo che voi due andrete d'accordo a meraviglia.
+@ 261956
+> \tUna tomba! Ne ho scavata una sola. Ora non ricordo il nome del tizio, ma era il padrone della Taverna dei Sei Diti prima che la prendesse Nia. Pensavo di poterla spaventare per farla andare via e farmi vendere, ma è troppo dannatamente testarda.
+@ 262224
+> \tChe cosa avete fatto del cadavere?
+@ 262277
+> \tDi cadavere non ce n'era! Era ridotto allo scheletro. Ho cercato di riseppellirlo, ma non ho mai trovato una delle sue mani. Dev'essere per forza vicino al cimitero. Credo di averla persa quando ero vicino alla casa del vecchio Hershel...
+@ 262511
+> \tE poi?
+@ 262542
+> \tÈ tutto. È tutto quello che so! Davvero. L'ho dissotterrato e poi l'ho riseppellito.

@@ -1,0 +1,117 @@
+# DIAL_Z16.DDX
+@ 12902
+> #Gorath#\n\tSe avessi motivo di ingannare te o il tuo Principe, avrei trovato un modo molto meno contorto per confondere il senno reale. Cerca altrove i tuoi nemici, James. Forse non siamo amici, ma non ti voglio alcun male.
+@ 13144
+> #James#\n\tCercherò dove mi pare, finché non sarai più sotto la mia responsabilità.
+@ 13241
+> #James#\n\tForse non possiamo colpire la roccaforte dei Falchi Notturni, ma se riusciamo a trovarla potremmo comunque entrare e scoprire le informazioni che servono al Principe Arutha.
+@ 13433
+> #Gorath#\n\tI Falchi Notturni staranno alla larga da Romney per un po'. Per quanto siano audaci nelle loro notti assassine, fuggono quando spunta il giorno.
+@ 13590
+> #James#\n\tNessuno cammina senza lasciare impronte, e questi uomini non fanno eccezione. Per quanto siano abili ad assassinare, non sono mai stati bravi a coprire le proprie tracce. Fammi vedere le cose che hai trovato nella taverna.
+@ 13841
+> #Gorath#\nEccole.
+@ 13884
+> #James#\n\tBene. Ecco le nostre impronte. Di tutti gli oggetti trovati sulla compagnia morta, queste due cose sembravano decisamente fuori posto e potrebbero essere legate in qualche modo ai nostri sfuggenti assassini.
+@ 14099
+> #James#\n\tCominciamo la caccia ai Falchi Notturni con un ragno e un cannocchiale.
+@ 14194
+> #Narab#\n\tPer quanto mi piacerebbe consegnare la tua carcassa a Delekhan, lascerò a lui il piacere della tua esecuzione.
+@ 14338
+> #Narab#\nNon muoverti, Gorath. Sei circondato.
+@ 14418
+> #Delekhan#\n\tVedo che i miei aiutanti hanno esagerato con lo zelo nel sedarti! È giusto {f3:tremare} quando ti rivolge la parola Delekhan, capo delle tribù unite delle Terre del Nord!
+@ 14632
+> #Delekhan#\n\tAbbiamo trovato questo tra le tue cose, cane del Regno. Dimmi dove lo stavi portando!
+@ 14746
+> #Owyn#\n\tNon lo stavamo portando da nessuna parte. Abbiamo solo preso tutto quello che potevamo portare e siamo scappati. Ci serviva oro...
+@ 14875
+> #Delekhan#\n\tMenzogne! Il sigillo che i Falchi Notturni usano per i nostri messaggi era rotto. La nuova scritta in fondo alla pagina conferma la tua colpa. Che cosa significa la Follia di Gabot? Chi sono Arthur e Jimmy la Mano?
+@ 15103
+> #Owyn#\n\tDavvero non ne ho idea. Qualcun altro deve esserci arrivato prima e avere aperto la pergamena. Abbiamo preso quello che abbiamo trovato e ce ne siamo andati prima di farci beccare. Volete che vi diamo una parte del bottino?
+@ 15331
+> #Delekhan#\n\tQuello che voglio sono informazioni! Il tuo compagno Gorath ti condanna con la stessa certezza della tua menzogna. Finché non ha tradito i suoi, era secondo per potere soltanto a me. Morirà per la sua slealtà.
+@ 15548
+> #Delekhan#\n\tVisto che preferisci tacere, ti farò tagliare la lingua e la darò in pasto ai miei ratti. Riprenditi il tuo messaggio, spia. Ti servirà a poco nella tomba.
+@ 15734
+> #Gorath#\n\t...siamo sfuggiti alla cattura e infine siamo stati intercettati dalle tue guardie al Passo di Inclindel. Il viaggio verso sud fino al tuo accampamento qui fuori dal Dimwood ha richiesto molti lunghi giorni, ma ci siamo mossi in gran fretta perché il nostro messaggio è vitale.
+@ 15982
+> #Arutha#\n\tUna storia molto interessante, ma come faccio a sapere che ne è vera anche una sola parola? Come posso credere che questa pergamena che mi hai dato sia autentica e non un falso architettato da Delekhan?
+@ 16192
+> #Arutha#\n\tSono stato molto chiaro con te, Gorath. Mi rifiuto di agire finché non avrò notizie dal Seigneur James!
+@ 16321
+> #Owyn#\n\tCi ha detto di darvi un messaggio, ma è...strano, sire.
+@ 16404
+> #Arutha#\n\tChe cosa ha detto {f3:esattamente}?
+@ 16459
+> #Owyn#\n\tHa detto di dirvi che c'è una festa da Mother's...
+@ 16542
+> #Arutha#\n\t...e tutti si divertiranno un mondo. Dei, Laurie e Jimmy usavano quella frase anni fa! Allora va tutto bene! James ha appena salvato il collo a tutti e due voi e a me un bel po' di dispiaceri.
+@ 16759
+> #Arutha#\n\tOra devo mettermi a capire che cosa ha in mente Delekhan. Se questo rapporto è corretto, la forza più grande che potrebbe radunare conterebbe al massimo duemila guerrieri, uno sputo patetico in un occhio, per assaltare un castello.
+@ 17026
+> #Gorath#\n\tCredi che abbia in mente qualcos'altro.
+@ 17098
+> #Arutha#\n\tSenza dubbio. Come ha indicato James nel suo breve messaggio, a Delekhan servirebbe una strategia spettacolare per prendere il castello, e onestamente non ha mai dimostrato quel genere di {f1}acume{f0}. Lo abbiamo già affrontato quando era ancora un capitano sul campo di Murmandamus. Ovunque sia diretto, colpirà rapido e correrà verso un'altura. Ora dobbiamo stabilire dove sia quell'altura.
+@ 17509
+> #Gorath#\n\tTi accompagneremo a Northwarden?
+@ 17577
+> #Arutha#\n\tNo. Ho un compito molto più importante per voi, anche se dubito che lo troverete altrettanto emozionante. Ho bisogno che torniate subito a Krondor.
+@ 17743
+> #Arutha#\n\tInformate il Maestro Mago Pug della situazione. Viste le sue tattiche, ho la sensazione che Delekhan abbia in serbo qualche sorpresa per noi. Se quel bastardo mette in campo qualcosa di magico, voglio sapere che cos'è e come contrastarlo.
+@ 18010
+> #Arutha#\nPartite subito.
+@ 18295
+> #Patrus#\n\t...E come se non bastava dovervi correre dietro, m'avete fatto entrare i sassi nelle scarpe buone! Ho le vesciche! Lo sapete quanto m'arrabbio quando mi fanno male i piedi? Divento arrabbiato come un tasso preso a randellate nel fango del fiume...
+@ 18522
+> #James#\n\tScusateci...
+@ 18563
+> #Patrus#\n\tAndate via. Adesso ho da fare, sto sistemando 'sto moredhel qua...
+@ 18651
+> #James#\n\tPerdonate, ma io sono il Seigneur James...e questo...e questo è...il Seigneur Locklear. Siamo stati mandati...dal Barone Gabot...a cercare...voi. Siete il suo consigliere magico, vero?
+@ 18867
+> #Patrus#\n\tSolo Patrus, per favore. I titoli non fanno per me. Piacere di conoscervi. Ero giusto uscito a cercare notizie su 'sti moredhel. Si stavano avvicinando troppo al castello e mi prudeva la lingua. Un uomo non può mangiare in pace, così.
+@ 19151
+> #James#\n\tAvete...scoperto qualcosa sull'attacco?
+@ 19225
+> #Patrus#\n\tSolo che ce ne sono sei compagnie che strisciano nei boschi da qualche parte, ma ancora non so di preciso dove. Credo che abbiano pure i loro maghi.
+@ 19411
+> #James#\n\tMaghi?! Scommetto che al Barone dispiacerà saperlo. Dobbiamo tornare al castello. Qual è la strada più breve?
+@ 19562
+> #Patrus#\n\tNorthwarden? Oh, be', è DA QUELLA PARTE...
+@ 19630
+> #James#\n\tCominciavo a credere che vi sareste perso tutto il divertimento!
+@ 19721
+> #Arutha#\n\tDelekhan mi avrebbe ritenuto scortese se non fossi venuto alla sua festicciola. Come stanno gli uomini?
+@ 19837
+> #James#\n\tMolto male. Della guarnigione originaria di quattrocentoquindici uomini, duecentoventisette sono morti, trentacinque sono feriti a morte e gli altri soffrono di dissenteria o sono troppo sfiniti per brandire una spada. Il vostro arrivo è giunto appena in tempo.
+@ 20115
+> #James#\n\tSenza voler essere scortese, Principe, perché avete tardato tanto?
+@ 20216
+> #Arutha#\n\tAbbiamo fatto tutta la fretta possibile, quasi fino al disastro! I tuoi messaggeri, pieni di buone intenzioni, si sono imbattuti in guai e per poco non sono riusciti a cavarsela. Così non abbiamo ricevuto il tuo messaggio finché non era quasi troppo tardi per rispondere. Siamo stati molto fortunati ad arrivare così presto.
+@ 20529
+> #James#\n\tI moredhel si ritirano?
+@ 20586
+> #Arutha#\n\tI pochi rimasti. Secondo i miei esploratori, sulle colline potrebbero esserci state almeno sei compagnie.
+@ 20744
+> #James#\n\tA questo proposito: visto che non hanno avuto la decenza di attaccare tutti insieme, non potevamo saperlo.
+@ 20860
+> #Arutha#\n\tSe c'è da credere ai nostri battitori, quattro di quelle compagnie sono sgusciate via una settimana fa, mentre le altre due tenevano inchiodate le tue forze. Il resto a quanto pare ha piegato a sud-ovest.
+@ 21060
+> #James#\n\tSembra che vogliano colpire Highcastle.
+@ 21135
+> #Arutha#\n\tSenza dubbio. Visto che il capo moredhel ha imitato molte delle mosse del suo predecessore Murmandamus, è logico che possa commettere molti degli stessi errori.
+@ 21332
+> #Arutha#\n\tPer precauzione ho diviso le mie forze e ne ho dirottato metà a Highcastle. Appena avremo finito di ripulire qui, porterò le altre compagnie ad affrontarlo laggiù.
+@ 21541
+> #Pug#\nAvvolto nel fuoco il nemico verrà,\nsu tamburi d'ossa il suo passo urlerà...
+@ 21643
+> #Makala#\n...A dispetto del tuono il richiamo alzeremo,\nanche se l'Impero intero crollare vedremo.
+@ 21754
+> #Makala#\n\tUn poeta tsurani. Credo fosse della Casata Omechan...
+@ 21833
+> #Pug#\n\tCasata Minwanabi, regno della cinquantatreesima Luce del Cielo.
+@ 21918
+> #Pug#\n\tC'è qualcosa per cui devi vedermi, Makala? Sono...occupato.
+@ 22009
+> #Makala#\n\tOccupato? Ti comporti come un toro needra con un riccio nel morso! Sono venuto a chiederti che cosa distrae tanto Pug di Stardock da non trovare il tempo di incontrare i suoi colleghi maghi. La sua fama è cresciuta tanto che un membro dell'Assemblea tsurani non è più degno della sua attenzione?

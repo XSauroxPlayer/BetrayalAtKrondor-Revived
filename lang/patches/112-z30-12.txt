@@ -1,0 +1,105 @@
+# DIAL_Z30.DDX
+@ 101776
+> \tOh, be', clienti, sì. Non riesco a fare scorta di birra abbastanza in fretta da farli galleggiare, ma per uno che deve fare da balia ai loro nobili deretani...quella è un'altra faccenda. Io dico di chiudere quei poveri babbei in cantina finché non c'hanno vent'anni o giù di lì.
+@ 102047
+> \tSei sicuro di non aver parlato con il Principe? Sembra una cosa che direbbe dei suoi gemelli. Borric ed Erland saranno anche principi di sangue reale, ma agli occhi di Arutha non sono altro che una regale spina nel fianco.
+@ 102306
+> \tI ragazzi sono tutti uguali, che abbiano il sangue blu o no. Che cosa vi porto oggi?
+@ 102727
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Ivan_Skaald
+@ 102999
+> \tDevo pulire qualche pentola sul retro, ma un minuto o due per chiacchierare potrei averlo. Che cosa posso fare per voi?
+@ 103449
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Ivan_Skaald
+@ 103749
+> \tClienti coraggiosi stasera! E io che pensavo di dover badare al focolare con questi ragazzetti mingherlini.
+@ 103871
+> \tE come ci siamo meritati il coraggio, oste?
+@ 103929
+> \tNon avete sentito le storie? Ma come, ci sono {f3:uomini serpente} in giro, che vagano per le strade rubando i bambini dalle braccia delle madri e facendo venire alle pecore il vomito blu. Hanno rubato le grondaie dalla casa della vecchia balia Finch e intasato i canali di scolo all'Abbaye Ishap.
+@ 104212
+> \tA te non sembra che abbiano dato problemi.
+@ 104277
+> \tAh, no. Per forza! Io ci abito qui e non devo battere le strade. Non posso mica chiudere bottega perché qualche studente balordo decide di spaventare la gente del posto.
+@ 104446
+> \tQuindi pensi che sia tutto uno scherzo?
+@ 104508
+> \tMa va', ragazzo! Serpenti che sembrano persone e vanno in giro a rubare galline? Se non è uno scherzo, io sono lo zio di un gwali! Certo che è uno scherzo! Per chi mi hai preso, per un vecchio rimbambito? Allora, che cosa posso fare per voi due?
+@ 105071
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Ivan_Skaald
+@ 105343
+> \tAmmazzato qualche uomo serpente venendo qui? Se sì, ammucchiate i corpi vicino alla porta, che li scuoio per farmi un paio di stivali nuovi! Che cosa vi porto?
+@ 105830
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Ivan_Skaald
+@ 105979
+> \tSalve, Owyn.
+@ 106016
+> \tCo...?! Dove {f1}sono?
+@ 106058
+> \tMentre il tuo corpo giace, al sicuro, immobile e silenzioso in una caletta vicino a Malac's Cross, la tua mente ha viaggiato altrove... {f1}qui{f0}...\n\tIl tuo arrivo era atteso. Sono lieto di averti come mio ospite d'onore, Owyn Beleforte di Tiburn.
+@ 106309
+> \tIo?
+@ 106333
+> \tAlla fine del viaggio non sarai più come sei, né potrai tornare per la via da cui sei venuto. I tempi che ti attendono saranno pieni di avversità, e molte volte ti crederai molto meno importante di quanto tu sia davvero. Nei giorni a venire potresti trovarti a un bivio cruciale tra Rythar e Mythar, e se ciò dovesse accadere devi sapere questo: per ogni cosa viene il tempo di morire.
+@ 106745
+> \tChe cosa significa? Chi sono Rythar e Mythar?
+@ 106813
+> \tNon posso spiegarti di più, per come ancora comprendi il tuo mondo. Con gli anni e la saggezza tornerai da me, e per allora un grande destino sarà su di te. Quel giorno lontano sarai pronto per la pienezza della verità. Fino ad allora potrai consultarmi su altre questioni.
+@ 107114
+> \tLe storie dicono che i draghi conoscono il proprio destino, ma non avevo mai sentito che conoscessero il destino degli altri.
+@ 107243
+> \tNon sono un drago, anche se ne porto la pelle. Sono l'Oracolo di Aal e sono l'ultimo della mia razza. Sono antico, più antico dei nani e degli elfi, più antico dei draghi e dei Valheru che ne erano i padroni. Stelle che alla mia nascita ardevano di violenta potenza si sono raffreddate da tempo, si sono spente. Tutte queste cose ho visto, e ancora più lontano vedo nelle cose che potrebbero essere.
+@ 107637
+> \tPuoi vedere il futuro?
+@ 107681
+> \tPosso intravedere cose che potrebbero essere. Tale fu il dono fatto a tutti quelli della mia razza.
+@ 107842
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_CX_Oracle_of_Aal
+@ 107965
+> \tL'Oracolo ti attende. Quale domanda vuoi porre?
+@ 108106
+> \tFINE DEL PERCORSO DI DIALOGO : HM_CX_Oracle_of_Aal
+@ 108228
+> \tTi ho chiamato, ma non sono riuscito a raggiungere la tua mente. Il mago possiede un amuleto che rende debole questo corpo, e sta disattivando le ultime difese che circondano la Pietra della Vita.
+@ 108450
+> \tMakala è avventato, ma non credo che ti abbia menomato per sempre. Deve aver dissotterrato qualche manufatto Valheru, probabilmente opera di Lyron-Baktos, il Signore dei Draghi. Anche se non sarebbe in grado di dominare la tua mente, potrebbe comunque comandare la tua carne di drago.
+@ 108744
+> \tL'incapacità di conoscere il mio stesso futuro ci ha resi ciechi a questa possibilità.
+@ 108830
+> \tÈ una cosa di cui dovremo occuparci più tardi.\n\tGorath, voglio che tu resti qui a proteggere l'Oracolo.
+@ 108953
+> \tTi ringrazio. Mi addolora che una protezione sia necessaria.
+@ 109026
+> \tPug, potresti aver bisogno della mia forza quando raggiungerai il mago tsurani...
+@ 109118
+> \tNella camera della Pietra della Vita {f1}avrai vita difficile.
+@ 109196
+> \tNo, Gorath. Hai già dato troppo a questa impresa e visto ciò che nessuno all'infuori di me avrebbe dovuto vedere. Non riusciresti nemmeno a graffiare la pelle di Makala prima che ti riducesse in cenere. In presenza di maghi sarà più rispettoso e meno incline a fare qualcosa di avventato. Per ora hai il compito di proteggere l'Oracolo.
+@ 109569
+> \tPug spinse in fretta Owyn sotto un arco.\n\tIl corridoio scendeva bruscamente, con il rozzo pavimento di terra cosparso di un materiale ceramico scivoloso che scricchiolava sotto i piedi a ogni passo. Qua e là il ragazzo intravide antichi affreschi di una razza dall'aspetto simile ai moredhel che lo fissavano con occhi colmi di un odio enigmatico, la cui causa era morta da milioni di anni.\n\tSeguendo una lenta curva, arrivarono infine a quello che sembrava un muro di pietra, ma Pug mormorò in fretta qualche parola e la porta svanì nel nulla tremolando. Al di là si apriva una vasta sala, e Makala li stava aspettando...
+@ 110265
+> \tFINE DEL PERCORSO DI DIALOGO : C9_Oracle_of_Aal
+@ 110665
+> \tQuando ho visto il Seigneur Locklear aggirarsi con il Barone Gabot, sapevo che tu non potevi essere lontano. Come sta il mio principesco fratello Arutha?
+@ 110825
+> \tBene, l'ultima volta che l'ho visto. È fuori dal Dimwood con una piccola forza, in attesa che lo raggiungano i miei messaggeri. Ma che ci fai così lontano da Crydee? Briana ti ha mandato a caccia di conigli per lo stufato ducale?
+@ 111058
+> \tNo, ma presto noi quattro daremo la caccia a selvaggina molto più grossa. Pare che questa piccola grana che si sta sviluppando nelle Terre del Nord stia per diventare un problema del Regno, se quello che mi ha detto Locklear è vero. Sono solo contento di avere voi due qui a darmi una mano.
+@ 111322
+> \tRe Lyam si unirà alla festa?
+@ 111380
+> \tDifficile. Questo scontro non è abbastanza grave da giustificare il coinvolgimento del Re, e lui ha già le mani piene con l'Impero del Kesh. Pare che una delle nostre navi del Regno abbia scambiato per errore una delle fregate imperiali della sua Imperatrice per una nave pirata e l'abbia affondata con tutto l'equipaggio a bordo. Naturalmente Lord Hazra-Khan è su tutte le furie. La battaglia di Northwarden dovremo combatterla da soli.
+@ 111796
+> \tChe cosa possiamo fare Locklear e io?
+@ 111844
+> \tHo mandato quasi tutti gli esploratori del Barone Gabot a controllare i movimenti del nemico, quindi avrò bisogno che voi tre mi diate una mano con varie missioni. Spero che abbiate voglia di correre un po' qua e là.
+@ 112102
+> \tBe', almeno questo risponde a qualche domanda. Faremmo meglio a tornare a mettere in ordine questa battaglia. Ti serve qualcos'altro per il momento?
+@ 112265
+> \tSolo che voi tre stiate {f3:attenti.} Non possiamo permetterci di perdere altri uomini.
+@ 112358
+> \tCredo che possiamo eseguire quest'ordine. Anche tu stai lontano dai guai, Duca. Arutha non mi perdonerebbe se in qualche modo ti beccassi una freccia da qualche arciere goblin! Addio!
+@ 112573
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C5_Duke_Martin
+@ 112946
+> \tLe cose non vanno per niente bene. Ho cominciato a ricevere rapporti da alcuni dei nostri esploratori e, da come stanno le cose, non sarà un assedio facile... Allora, che cosa vi ha portati a cercarmi?

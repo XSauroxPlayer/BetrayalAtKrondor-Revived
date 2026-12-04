@@ -1,0 +1,245 @@
+# DIAL_Z06.DDX
+
+@ 314
+< Harlech
+> Harlech
+
+@ 341
+< Sar Sargoth
+> Sar Sargoth
+
+@ 372
+< Caern
+> Caern
+
+@ 397
+< Wyke
+> Wyke
+
+@ 421
+< Raglam EAST
+> Raglam EST
+
+@ 452
+< Bronwynn Alpress\n"My first love."
+> Bronwynn Alpress\n"Il mio primo amore."
+
+@ 505
+< Delynne Malpress\n"Died in the battle of Armengar."
+> Delynne Malpress\n"Morta nella battaglia di Armengar."
+
+@ 575
+< Braddock Alwynne\n"Died for the Protector."
+> Braddock Alwynne\n"Morto per il Protettore."
+
+@ 637
+< Larston Alwynne\n"The death of the city consumed him."
+> Larston Alwynne\n"La morte della città lo consumò."
+
+@ 710
+< Quentin Alwynne\n"A good soldier."
+> Quentin Alwynne\n"Un buon soldato."
+
+@ 763
+< Walton Dannis\n"Fought valiantly at the battle of Armengar."
+> Walton Dannis\n"Combatté con valore nella battaglia di Armengar."
+
+@ 842
+< Trell Dannis\n"Killed by a troll at the battle of Armengar."
+> Trell Dannis\n"Ucciso da un troll nella battaglia di Armengar."
+
+@ 921
+< Keshia Marne\n"Mother. Lover. Soldier."
+> Keshia Marne\n"Madre. Amante. Soldato."
+
+@ 979
+< Indall Marne\n"Murmandamus killed him."
+> Indall Marne\n"Lo uccise Murmandamus."
+
+@ 1037
+< Peller Caldwynne\n"Died fighting for the Protector."
+> Peller Caldwynne\n"Morto combattendo per il Protettore."
+
+@ 1108
+< Oliver Caldwynne\n"His victories surpassed his years."
+> Oliver Caldwynne\n"Le sue vittorie superarono i suoi anni."
+
+@ 1181
+< "The battle of Sar Sargoth was fought here.  Let all who visit this place remember the strength and courage of our ancestors. May their legacy stand forever. "
+> "Qui fu combattuta la battaglia di Sar Sargoth. Chiunque visiti questo luogo ricordi la forza e il coraggio dei nostri antenati. Che la loro eredità resti in eterno. "
+
+@ 1350
+< Gorath of the Greenheart Clan\n"His death was slow and torturous."
+> Gorath del Clan Cuorverde\n"La sua morte fu lenta e straziante."
+
+@ 1435
+< Owyn Belleforte\n"His luck finally ran out."
+> Owyn Belleforte\n"Alla fine la fortuna lo abbandonò."
+
+@ 1498
+< Gorath of the Greenheart Clan\n"A traitor to his people."
+> Gorath del Clan Cuorverde\n"Un traditore del suo popolo."
+
+@ 1574
+< Gorath of the Greenheart Clan\n"He died on his knees."
+> Gorath del Clan Cuorverde\n"Morì in ginocchio."
+
+@ 1647
+< Owyn Belleforte\n"Called himself a magician."
+> Owyn Belleforte\n"Si faceva chiamare mago."
+
+@ 1711
+< Gorath of the Greenheart Clan\n"Betrayed his people. Choked to death on his own blood."
+> Gorath del Clan Cuorverde\n"Tradì il suo popolo. Soffocò nel suo stesso sangue."
+
+@ 1817
+< Owyn Belleforte\n"Merely a pawn in a grand game."
+> Owyn Belleforte\n"Solo una pedina in un grande gioco."
+
+@ 1885
+< Gorath of the Greenheart Clan\n"Delekhan ran him through."
+> Gorath del Clan Cuorverde\n"Delekhan lo trafisse."
+
+@ 1962
+< Gorath of the Greenheart Clan\n"His human blood made him weak."
+> Gorath del Clan Cuorverde\n"Il sangue umano lo rese debole."
+
+@ 2044
+< Gorath of the Greenheart Clan\n"Lay with beasts."
+> Gorath del Clan Cuorverde\n"Giacque con le bestie."
+
+@ 2112
+< Eldoban\n"Beldogal Clan"
+> Eldoban\n"Clan Beldogal"
+
+@ 2155
+< Weldaam\n"Beldogal Clan"
+> Weldaam\n"Clan Beldogal"
+
+@ 2198
+< Nundekamp\n"Beldogal Clan"
+> Nundekamp\n"Clan Beldogal"
+
+@ 2243
+< Indabul Laz\n"Golbandek Clan"
+> Indabul Laz\n"Clan Golbandek"
+
+@ 2291
+< Mobalgalf\n"Golbandek Clan"
+> Mobalgalf\n"Clan Golbandek"
+
+@ 2337
+< Slubnovak\n"Yulvend Clan"
+> Slubnovak\n"Clan Yulvend"
+
+@ 2381
+< Culdenvalk\n"Yulvend Clan"
+> Culdenvalk\n"Clan Yulvend"
+
+@ 2426
+< Plubneband\n"Pobel Clan"
+> Plubneband\n"Clan Pobel"
+
+@ 2469
+< Vell Hulbandek\n"Pobel Clan"
+> Vell Hulbandek\n"Clan Pobel"
+
+@ 2516
+< Olvundekai\n"Pobel Clan"
+> Olvundekai\n"Clan Pobel"
+
+@ 2559
+< \t@3 gasped.\n\tLooking from one headstone to the next, he was horrified that each bore either his or @5's names...
+> \t@3 trasalì.\n\tPassando con lo sguardo da una lapide all'altra, vide con orrore che ognuna portava il suo nome o quello di @5...
+
+@ 2701
+< \tHow can they have made these stones so quickly?
+> \tCome hanno fatto a preparare queste pietre così in fretta?
+
+@ 2769
+< \tThey are possessed of an evil magic, these stones. They are known as the Terror Stones. Condemned of Sar-Sargoth are sometimes on the eve of their execution brought to this place and interred so that their head remains above ground. Until the time they are to die, they gaze onto their names and often go mad. I can only assume Delekhan intended that we were to be brought here...
+> \tSono pervase da una magia malvagia, queste pietre. Sono note come le Pietre del Terrore. A volte i condannati di Sar-Sargoth, alla vigilia dell'esecuzione, vengono portati in questo luogo e sepolti in modo che solo la testa resti fuori dal terreno. Finché non giunge l'ora di morire, fissano i loro nomi e spesso impazziscono. Posso solo supporre che Delekhan intendesse farci portare qui...
+
+@ 3170
+< \tAfter people are executed, are they buried here?
+> \tE dopo l'esecuzione, la gente viene sepolta qui?
+
+@ 3239
+< \tWe are like unto the Eledhel in our ways of the dead. Once a moredhel falls in death, that which lies upon the ground is a living thing no more, only rotting meat, unworthy of further attention. Only when we intend great insult do we inter our kin.
+> \tNei riguardi dei morti siamo simili agli Eledhel. Quando un moredhel cade morto, ciò che giace a terra non è più una cosa viva, solo carne che marcisce, indegna di ulteriori attenzioni. Seppelliamo i nostri solo quando intendiamo arrecare un grave insulto.
+
+@ 3527
+< \tBefore us lies Harlech. We will have to turn to the east and skirt along the mountains...
+> \tDavanti a noi c'è Harlech. Dovremo piegare a est e costeggiare i monti...
+
+@ 3647
+< \tWhy? We could probably do with picking up a few supplies. Surely we can get through if we just duck in and back out...
+> \tPerché? Ci farebbe comodo procurarci qualche provvista. Di sicuro possiamo passare, se entriamo e usciamo in fretta...
+
+@ 3786
+< \tIt is not that simple. Among my kin, my appearance is...well known.
+> \tNon è così semplice. Fra la mia gente, il mio aspetto è...ben noto.
+
+@ 3874
+< \tWhy? Are you a prince or something?
+> \tPerché? Sei un principe o qualcosa del genere?
+
+@ 3930
+< \tAside from Delekhan, there is only one other moredhel of high station other than myself. I suspect him long dead, slain by Moraeulf when I fled the Northlands and encountered your Seigneur Locklear...
+> \tA parte Delekhan, c'è un solo altro moredhel di alto rango oltre a me. Sospetto che sia morto da tempo, ucciso da Moraeulf quando fuggii dalle Terre del Nord e incontrai il tuo Seigneur Locklear...
+
+@ 4151
+< \tBut if you're so important, then surely we can find {f3:help!}
+> \tMa se sei così importante, di sicuro possiamo trovare {f3:aiuto!}
+
+@ 4230
+< \tNo...all claims I may have once had were sundered when first I left the Northlands. I have unresolvable differences with most of my kindred.\n\tThis is not the time to be discussing such things. We {f3:must} turn to the east. Be careful of how you walk here, Owyn.
+> \tNo...qualunque diritto potessi avere un tempo si è spezzato quando ho lasciato le Terre del Nord. Con gran parte della mia gente ho divergenze insanabili.\n\tNon è il momento di parlare di queste cose. {f3:Dobbiamo} piegare a est. Fa' attenzione a dove metti i piedi, Owyn.
+
+@ 4518
+< \tWe haven't moved far enough away from Harlech. We should skirt the mountains to the far east to travel around it.
+> \tNon ci siamo allontanati abbastanza da Harlech. Dovremmo costeggiare i monti più a est per aggirarla.
+
+@ 4661
+< \tIf my nose does not mislead, we must be nearing the naphtha caves of which Irmelyn spoke. It will be critical for you to cooperate with all that I say if we are to get Obkhar out of these caves alive.
+> \tSe il naso non m'inganna, dobbiamo essere vicini alle caverne di nafta di cui parlava Irmelyn. Sarà fondamentale che tu faccia tutto ciò che dico, se vogliamo portare Obkhar fuori vivo da queste caverne.
+
+@ 4882
+< \tWhy are we even doing this? Why don't we simply {f1}head {f1}south{f0}?
+> \tMa perché lo facciamo? Perché non andiamo semplicemente {f1}verso {f1}sud{f0}?
+
+@ 4965
+< \tObkhar is a name familiar to me and I believe he may serve a purpose with his freedom. Kin to me in irritation, he has pricked Delekhan's ire times enough that we may {f3:depend} he will avenge himself upon his captor.
+> \tObkhar è un nome che conosco, e credo che la sua libertà possa servire a uno scopo. Simile a me nel dare fastidio, ha stuzzicato l'ira di Delekhan abbastanza volte da poter {f3:contare} sul fatto che si vendicherà di chi lo tiene prigioniero.
+
+@ 5200
+< \tYou're hoping that he's as much a bother to Delekhan as Narab then... So what will we need to do?
+> \tAllora speri che dia a Delekhan tanto fastidio quanto Narab... E noi che cosa dovremo fare?
+
+@ 5318
+< \tVenutrier of Lan operates in this locale and is known as a trader of slaves. I will offer you into slavery...
+> \tVenutrier di Lan opera da queste parti ed è noto come mercante di schiavi. Ti offrirò come schiavo...
+
+@ 5448
+< \tYou're going to {f1}what{f0}?!
+> \tTu farai {f1}cosa{f0}?!
+
+@ 5493
+< \tDo not alarm yourself overmuch. Venutrier would have no need of a scrawny young boy in his naphtha caves and will undoubtedly insist {f3:I} see his operations---reassurance you will not be ill treated---and when we have entered the caves, undoubtedly the both of us will be taken captive.
+> \tNon allarmarti troppo. A Venutrier non servirebbe un ragazzino gracile nelle sue caverne di nafta, e insisterà di sicuro perché {f3:io} veda come lavora---a garanzia che non sarai maltrattato---e quando saremo entrati nelle caverne, senza dubbio ci faranno prigionieri tutti e due.
+
+@ 5798
+< \tThis is your brilliant plan? We just got away from Delekhan in Sar-Sargoth and you want to get us taken captive again?
+> \tSarebbe questo il tuo piano geniale? Siamo appena sfuggiti a Delekhan a Sar-Sargoth e vuoi farci catturare di nuovo?
+
+@ 5937
+< \tWe have a way out, however. As you may detect by the stench of this river that runs hard by, the naphtha mixes with it from and underground river which runs through the caves---it has since the day Guy du Bas-Tyra torched Armengar. I know this because I have had words with others once held captive by Venutrier. Once we are ready to leave, we dive in the underground river and will emerge somewhere downstream.
+> \tPerò abbiamo una via d'uscita. Come forse capisci dal fetore di questo fiume che scorre qui vicino, la nafta vi si mescola da un fiume sotterraneo che attraversa le caverne---succede dal giorno in cui Guy du Bas-Tyra diede fuoco ad Armengar. Lo so perché ho parlato con altri che un tempo furono prigionieri di Venutrier. Quando saremo pronti ad andarcene, ci tufferemo nel fiume sotterraneo e riemergeremo da qualche parte più a valle.
+
+@ 6369
+< \tNo one has ever died doing this?
+> \tE nessuno è mai morto facendolo?
+
+@ 6422
+< \tI have met none that have. Come, we have business to attend to.
+> \tNon ne ho mai conosciuto nessuno. Vieni, abbiamo da fare.

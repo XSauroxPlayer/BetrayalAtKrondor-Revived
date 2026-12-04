@@ -1,0 +1,609 @@
+# DIAL_Z17.DDX
+
+@ 1306
+< DAY NIGHT\n#\nDRV SAGHO\nOAB FIRMT\nFLC HRUNI\nEPY NGHSK\n#\nThe light one breaks but never falls.\nHis brother falls but never breaks.
+> LUCE BUIO\n#\nGPVI PDFO\nLGCM DNDI\nVCEE BBGA\nBUBB CUIV\n#\nLa chiara spunta ma non cala mai.\nIl suo fratello cala ma non spunta mai.
+
+@ 1453
+< HANGMAN\n#\nWORGSEL\nHBNBMSE\nSHINETN\nAAEOTAR\n#\nSwollag, the famous moredhel\ncraftsman, guarantees his work\nuntil the end of time.
+> BOIA\n#\nPTRN\nOSII\nUOSA\nBAOU\n#\nSwollag, il famoso artigiano\nmoredhel, garantisce il suo lavoro\nfino alla fine dei tuoi giorni.
+
+@ 1599
+< FIRE\n#\nWSTE\nAINL\nFORN\nBREH\n#\nThe chill of its death,\nYou may soon mourn.\nBut though it dies,\nIt cannot be born.
+> FUOCO\n#\nBAMCO\nNUIME\nREENI\nFROSL\n#\nIl gelo della sua morte\npresto potresti piangere.\nMa anche se muore,\nnon può nascere.
+
+@ 1730
+< RAIN\n#\nRSOE\nSERN\nENAT\nLAIO\n#\nYou see it about in field and town,\nIt cannot get up,\nBut will oft fall down.
+> PIOGGIA\n#\nOVIGGOB\nPCOISIU\nSFMRETI\nAINPILA\n#\nLa vedi nei campi e in città,\nnon si può alzare,\nma spesso cade.
+
+@ 1856
+< THE DEAD\n#\nSHT WESD\nOBS DAET\nLEE RIAS\nTRN ORTO\n#\nThey feel no pain,\nNo sorrow, no greed.\nThey have no anger,\nNo hatred, nor need.
+> I MORTI\n#\nI MOOAI\nA LLREO\nL TNCNN\nB UUGTM\n#\nNon provano dolore,\nné tristezza, né avidità.\nNon hanno rabbia,\nné odio, né bisogni.
+
+@ 2005
+< SMOKE\n#\nRMEES\nSHPKT\nTERLR\nALOBE\n#\nThough easy to spot,\nwhen allowed to plume,\nIt is hard to see,\nWhen held in a room.
+> FUMO\n#\nGAPA\nEPMU\nOINO\nFUAI\n#\nFacile da vedere\nquando può salire,\nè difficile da scorgere\nse resta chiuso in una stanza.
+
+@ 2142
+< EYES\n#\nAHAE\nTAET\nSYIS\nELNN\n#\nBe you ever so quick,\nWith vision keen,\nBy your eyes,\nWe are never seen.\nUnless, perchance,\nIt should come to pass,\nYou see our reflection,\nIn a looking glass.
+> OCCHI\n#\nREGHP\nLOCNI\nAASTF\nOCTOL\n#\nPer quanto tu sia svelto,\ne acuta la tua vista,\nnoi, da te stesso,\nnon siamo mai visti.\nA meno che per caso\nnon ti accada\ndi vedere il nostro riflesso\nin uno specchio.
+
+@ 2350
+< RING\n#\nROBN\nOLEG\nSHIE\nTINS\n#\nA precious gift, this,\nYet it has no end or beginning,\nAnd in the middle, nothing.
+> ANELLO\n#\nFEITRC\nADALFM\nOTECLR\nTNFOCO\n#\nUn dono prezioso, questo,\neppure non ha né fine né inizio,\ne in mezzo, niente.
+
+@ 2481
+< SHADOW\n#\nRHNBFT\nSLEDNW\nAEATOL\nNILORK\n#\nSilently he stalks me,\nRunning as I run,\nCreeping as I creep.\nDressed in black,\nHe disappears at night,\nOnly to return with the sun.
+> OMBRA\n#\nPADGA\nOOBRE\nAMLMG\nNIFDI\n#\nIn silenzio mi segue,\ncorre se corro,\nstriscia se striscio.\nVestita di nero,\nsparisce di notte\ne torna col sole.
+
+@ 2672
+< GLOVES\n#\nSHORAS\nTLLDTR\nGREESH\nAERVEE\n#\nBuckets, barrels, baskets, cans;\nWhat must you fill with empty hands?
+> GUANTI\n#\nDBFNTB\nIUAEDE\nAATMUI\nGERGIN\n#\nSecchi, barili, ceste e scodelle;\ncosa riempi a mani vuote?
+
+@ 2800
+< ARROW\n#\nPSAOS\nLRWTW\nETRHE\nAOSET\n#\nIt flies without wings,\nStrikes without beak, teeth,\nor talons. It has no eyes\nin its pointed head,\nbut it can kill birds in flight.
+> FRECCIA\n#\nFRSITIO\nGEAACGE\nBAECNPA\nOGVBITU\n#\nVola senza ali,\ncolpisce senza becco, denti\nné artigli. Non ha occhi\nnella testa appuntita,\nma uccide gli uccelli in volo.
+
+@ 2986
+< STAIRS\n#\nTERIES\nRHARRE\nSTESTT\nALLOND\n#\nUp and down they go,\nbut never move...
+> SCALE\n#\nLSORE\nUOACB\nSCTEO\nDIFLP\n#\nSalgono e scendono,\nma non si muovono mai...
+
+@ 3083
+< CANDLE\n#\nRHEDLS\nSTNBET\nTARLAO\nCIGORE\n#\nHe gets short when he gets old.\nHe goes out then it gets cold.
+> CANDELA\n#\nCNDPEAA\nMTNAUVN\nEAEIVRG\nAIBDILI\n#\nSi accorcia quando invecchia.\nSi spegne e fa freddo.
+
+@ 3204
+< WIND\n#\nPATD\nNIDE\nAHNS\nWOSH\n#\nThe strongest chains will not bind it,\nditch and rampart will not slow it down.\nA thousand soldiers cannot beat it,\nit can knock down trees with a single push.
+> VENTO\n#\nIBITE\nMERUO\nVINFI\nUFSPC\n#\nLe catene più forti non lo legano,\nfossati e bastioni non lo frenano.\nMille soldati non lo battono,\nabbatte alberi con una spinta sola.
+
+@ 3412
+< BLOOD\n#\nTROPS\nBHEDT\nCERRD\nOLAOA\n#\nMoredhel brothers, make it rain,\nKingdom rivers, crimson pain!
+> SANGUE\n#\nSECEUE\nAAEGIC\nGDTFDA\nUINNOO\n#\nFratelli moredhel, fatelo piovere,\nfiumi del Regno, dolore cremisi!
+
+@ 3528
+< RIVER\n#\nMORIT\nWHATS\nAIVSR\nRRIEE\n#\nAn untiring servant it is,\ncarrying loads across muddy earth.\nBut one thing that cannot be forced,\nis a return to the place of its birth.
+> FIUME\n#\nADPNI\nDCUMO\nFIVTC\nORTBE\n#\nÈ un servo instancabile,\nporta carichi per terre fangose.\nMa una cosa non gli si può imporre:\ntornare al luogo dove è nato.
+
+@ 3719
+< SWORD\n#\nSOOES\nJHDRI\nEUEST\nMWNGD\n#\nWith sharp edged wit,\nAnd pointed poise,\nIt can settle disputes,\nWithout a noise.
+> SPADA\n#\nFSMPC\nEPAIR\nUFUDA\nSGVBI\n#\nCon arguzia affilata\ne contegno appuntito,\nrisolve le dispute\nsenza un rumore.
+
+@ 3854
+< ICE\n#\nTHR\nSCO\nIET\nWSE\n#\nPower enough to smash ships\nand crush roofs. Yet it still\nmust fear the sun.
+> GHIACCIO\n#\nOIIMAALA\nAHFACVBS\nGDBEPCIO\nPVAFEPUB\n#\nAbbastanza forte da spezzare navi\ne schiacciare tetti. Eppure\ndeve temere il sole.
+
+@ 3974
+< ALCOHOL\n#\nAROOLET\nTLIHHVS\nBOCROOL\nFAEETRE\n#\nToday he is there to trip you up,\nAnd he will torture you tomorrow.\nYet he is also there to ease the pain,\nWhen you are lost in grief and sorrow.
+> ALCOL\n#\nBICIL\nCCBNN\nEVOLV\nALLOS\n#\nOggi è lì per farti inciampare,\ne domani ti tormenterà.\nMa è anche lì ad alleviare il dolore,\nquando sei perso nel lutto e nel pianto.
+
+@ 4183
+< DELEKHAN\n#\nBREETOEW\nFLRUSNVN\nDOLTRHPR\nAEKOKDAM\n#\nDeath to our Enemies!\nno Living adversary shall\nEscape the new King of\nthese isles. He will lead us\nto glory And provide New\nlands for our people!
+> DELEKHAN\n#\nBREETOEW\nFLRUSNVN\nDOLTRHPR\nAEKOKDAM\n#\nDistruggi i nemici! nessun\nEssere vivo sfuggirà\nal Leggendario nuovo re di\nqueste isole. Egli ci guiderà\nalla gloria fino a Krondor,\nHarlech sarà nostra, e\nAvremo Nuove terre per il\nnostro popolo!
+
+@ 4398
+< TREASURE\n#\nTAALREWL\nPREHOUPB\nOHDASWLE\nSLSEITRX\n#\nMoredhel And Pantathian,\nGuarding Our Lid, Did\nClose Her Ever So Tightly.
+> TESORO\n#\nERRIES\nTESRUG\nNAIURO\nPGMOOU\n#\nOgni Ricchezza Occultata\nEsige Mani Accorte,\nPazienza, Più Astuzia.
+
+@ 4540
+< HOLE\n#\nRTLE\nSOES\nERRL\nHAVT\n#\nIt can hold you,\nBut you cannot hold it.\nAnd the more you remove,\nThe bigger it will get.
+> BUCA\n#\nBTIO\nOAAF\nLUVU\nEFCA\n#\nTi può contenere,\nma tu non puoi contenerla.\nE più ne togli,\npiù diventa grande.
+
+@ 4678
+< RUST\n#\nTULD\nRSOE\nHESS\nADVT\n#\nIt can pierce the best armor,\nAnd make swords crumble with a rub.\nYet for all its power,\nIt can't harm a club.
+> RUGGINE\n#\nSUUDISI\nRAMGTBE\nADGUNAN\nFLNABNM\n#\nPuò trapassare l'armatura migliore\ne sbriciolare le spade al tocco.\nMa con tutto il suo potere\nnon può nuocere a un bastone.
+
+@ 4837
+< VICTORY\n#\nSHOTEED\nTICOSIT\nARESOTY\nVARITRS\n#\nWith this one thing alone,\nyou will have defeated\neven the strongest foe.
+> VITTORIA\n#\nGOSEECVA\nVLNDOAGI\nEEETTSIN\nRITCURMS\n#\nCon questa sola cosa\navrai sconfitto\nanche il nemico più forte.
+
+@ 4974
+< EYE TO EYE\n#\nRAE IN SOL\nBRS OO TYA\nEOI TE LIQ\nSYN AS EDE\n#\nThree fools did once sacrifice,\nTo win a contest long ago.\nDobe Oyle, a Kingdom lad,\ngave his blood to start.\nA goblin man, Ethorat,\nhacked out his dying heart.\nSou Oyle, Dobe's sister, won,\nshe cast away her soul.
+> UNO A UNO\n#\nUAR A AVO\nINS B UMR\nDVO U FGS\nAPV C SNF\n#\nTre stolti si sacrificarono\nper vincere una gara, tanto tempo fa.\nSean Gunou, un ragazzo del Regno,\ndiede il sangue per primo.\nUn goblin, Acuero,\ngli strappò il cuore morente.\nNaima Nuo, sorella di Sean, vinse:\ngettò via la sua anima.
+
+@ 5267
+< THORN\n#\nSHSTE\nCLIRD\nARAUN\nTEOGS\n#\nHe got it in the woods and\nbrought it home in his hand\nbecause he couldn't find it.\nThe more he looked for it the\nmore he felt it. When he finally\nfound it he threw it away.
+> SPINA\n#\nSNANA\nIRIAN\nAFMFU\nPPRGV\n#\nL'ha presa nel bosco e\nportata a casa nella mano\nperché non riusciva a trovarla.\nPiù la cercava, più\nla sentiva. Quando infine\nla trovò, la buttò via.
+
+@ 5494
+< HOLES\n#\nWEMHI\nGOPTD\nHRLEF\nNHIOS\n#\nA barrel of rainwater\nweighs twenty pounds.\nWhat must you add\nto make it weigh fifteen?
+> BUCHI\n#\nBTVHI\nTUCTA\nEIGIN\nCPBET\n#\nUn barile d'acqua piovana\npesa venti libbre.\nCosa devi aggiungere\nperché ne pesi quindici?
+
+@ 5635
+< HAIR\n#\nTRKY\nEAIE\nHLLD\nBEER\n#\nKingdom fools are born without,\nA lot of this, there is no doubt.
+> CAPELLI\n#\nAIPIEAU\nMBLEOCB\nCAIDINI\nESNALLR\n#\nSenza nascono gli stolti del Regno,\nma poi ne hanno in abbondanza.
+
+@ 5749
+< EGGS\n#\nEITL\nTOEE\nRGLS\nSNGD\n#\nThey go up white,\nbut come down yellow and white.
+> UOVA\n#\nBISO\nILDA\nUGVL\nNOIE\n#\nSalgono bianche,\nma scendono gialle e bianche.
+
+@ 5847
+< NOTHING\n#\nSOSLPLG\nPLTHNEK\nEHCOINS\nNEIEKSE\n#\nWe love it more than life.\nWe fear it more than death.\nThe wealthy want for it.\nThe poor have it in plenty.
+> NIENTE\n#\nNSEOGF\nMEBNEE\nTONINL\nIIIATP\n#\nLo amiamo più della vita.\nLo temiamo più della morte.\nI ricchi ne hanno bisogno.\nI poveri ne hanno in abbondanza.
+
+@ 6018
+< KNOCKER\n#\nKLICBTR\nTERTOIE\nAIDECES\nINOLKST\n#\nIt asks no questions,\nbut demands many answers.\nDon't knock it until you\nare ready to see what waits\non the other side.
+> BATTENTE\n#\nBULICNDM\nVTITESTA\nCAOCSTMC\nTOTSBGAE\n#\nNon fa domande,\nma esige molte risposte.\nNon bussare finché\nnon sei pronto a vedere\nche cosa aspetta dall'altra parte.
+
+@ 6201
+< CHEST\n#\nSASSU\nTLILT\nCREOS\nAHRIE\n#\nMAGIC\nDEATH\nTEMPLE\nBLESS\nREST\nAt last you may solve this.
+> CASSA\n#\nNVSSA\nEBUEU\nCAAFL\nIIICS\n#\nCRIPTA\nANIMA\nSPIRITO\nSANGUE\nALTARE\nDall'inizio potrai risolverlo.
+
+@ 6312
+< MILK\n#\nSOSK\nMRLS\nATOT\nDIDE\n#\nYou can spin, wheel and twist.\nBut it can turn without moving.
+> LATTE\n#\nFTIME\nILTAV\nCDVIF\nLAOTC\n#\nPuoi girarlo, rigirarlo e torcerlo.\nMa può girare senza muoversi.
+
+@ 6423
+< BARD\n#\nBSRO\nAOTT\nRASN\nFRUD\n#\nWho works when he plays,\nand plays when he works?
+> BARDO\n#\nBDIGO\nRGRFU\nFSSDA\nTAOUI\n#\nChi lavora quando suona,\ne suona quando lavora?
+
+@ 6521
+< DIE\n#\nDOC\nARE\nFEW\nSIN\n#\nPrince Arutha, from his lofty perch,\nWill find our troops without a search.\nHis men will fall, his castle too,\nAnd then what will Prince Arutha do?
+> MORIRE\n#\nMNAVEI\nIFDIOO\nEORERE\nTGGAUG\n#\nIl Principe Arutha, dall'alto castello,\nvedrà le nostre truppe senza cercarle.\nCadranno i suoi uomini, e il castello con loro,\ne allora che cosa toccherà ad Arutha?
+
+@ 6712
+< SILENCE\n#\nTUVETED\nRPINNCE\nSHOOYSS\nOILSRRY\n#\nNames give power.\nMagic to control.\nBut what is broken,\nby naming it?
+> SILENZIO\n#\nFDSENZEO\nSCDLMNPL\nIIMALMLI\nPRLURTIN\n#\nI nomi danno potere.\nMagia per controllare.\nMa che cosa si rompe\nnominandolo?
+
+@ 6845
+< WRONG\n#\nPERDE\nWOISD\nTHONS\nIREOG\n#\nThe language of men,\ncan be mastered.\nBut what Kingdom word\nis always pronounced wrong?
+> SBAGLIATO\n#\nCVCETONIL\nTBPTLGTNF\nSEAAVIAFO\nVNLGDALTA\n#\nLa lingua degli uomini\nsi può padroneggiare.\nMa quale parola del Regno\nsi pronuncia sempre sbagliato?
+
+@ 6986
+< CARDS\n#\nSLLAT\nCARSD\nATIRS\nOUSDE\n#\nBrought to the table.\nCut and served.\nNever eaten.
+> CARTE\n#\nDDBIE\nALFMD\nCARTS\nFUDOV\n#\nPortate al tavolo.\nTagliate e servite.\nMai mangiate.
+
+@ 7090
+< PEACE\n#\nSIADE\nTHOCT\nPRTLS\nAESIY\n#\nWidows and orphans,\nParents and kin.\nThis is disturbed most\nby riots and war.
+> PACE\n#\nAAAL\nPREI\nBTCE\nGOSB\n#\nVedove e orfani,\ngenitori e parenti.\nÈ turbata soprattutto\nda rivolte e guerre.
+
+@ 7221
+< SHADOW\n#\nTHTATW\nSRAUUY\nWEILSS\nAOVDOE\n#\nIt can move over water,\nBut cannot fly.\nIt can move under water,\nBut stay quite dry.
+> OMBRA\n#\nOMBRG\nTOLIA\nNFSOC\nICGUO\n#\nPuò muoversi sull'acqua,\nma non sa volare.\nPuò muoversi sott'acqua,\nma resta asciutta.
+
+@ 7364
+< WAGON\n#\nRARPE\nWHGMD\nEITEB\nSLCON\n#\nHas tongue,\nBut cannot talk.\nRuns,\nBut cannot walk.
+> CARRO\n#\nEAMRN\nOLNVO\nCPPEV\nFTRGA\n#\nHa un timone,\nma non naviga.\nCorre,\nma non cammina.
+
+@ 7469
+< SAWS\n#\nTIWE\nSREY\nWHIT\nOADS\n#\nWe don't need wine,\nWe don't need meat.\nWe have sharp teeth,\nBut cannot eat.
+> SEGHE\n#\nOVFSM\nUIOHG\nFUGNE\nSERGI\n#\nNon ci serve il vino,\nnon ci serve la carne.\nAbbiamo denti aguzzi,\nma non mangiamo.
+
+@ 7594
+< TABLE\n#\nCLAYS\nSATRE\nIHBID\nTOELO\n#\nIt stands while others sit.\nIt groans when it is too full.\nIt has four legs, but cannot run.
+> TAVOLO\n#\nOSCTET\nEAVBLU\nDFUOVR\nTUDLOO\n#\nSta in piedi mentre gli altri siedono.\nGeme quando è troppo pieno.\nHa quattro gambe, ma non corre.
+
+@ 7740
+< WALL\n#\nSAMT\nWILS\nPROL\nETUE\n#\nIt goes past gates,\nbut asks no one's leave.\nIt runs clear around castles,\nwithout taking a step.
+> MURA\n#\nOBEV\nGUFD\nCGRA\nMIUC\n#\nPassano accanto ai cancelli\nsenza chiedere permesso.\nCorrono tutto intorno ai castelli\nsenza fare un passo.
+
+@ 7886
+< SUNSHINE\n#\nTUORBCTN\nARNNEIAE\nSOLOTENT\nMHTSHYKS\n#\nNever resting, never still.\nMoving silently, hill to hill.\nIt does not walk, run or trot,\nAll is cool where it is not.
+> SOLE\n#\nAUCE\nOIMT\nMOPM\nSBLA\n#\nMai a riposo, mai fermo.\nSi muove in silenzio, di colle in colle.\nNon cammina, non corre, non trotta,\ne dove non c'è, è tutto fresco.
+
+@ 8073
+< NAME\n#\nTRSE\nPENS\nMAMY\nNIOT\n#\nPassed from father to son,\nAnd shared between brothers.\nIts importance is unquestioned,\nThough it is used more by others.
+> NOME\n#\nIOTE\nNCMI\nOEAR\nMAPB\n#\nPassa di padre in figlio\ne si divide tra fratelli.\nLa sua importanza è indiscussa,\neppure lo usano più gli altri.
+
+@ 8243
+< NOISE\n#\nBESTD\nSLESE\nNRILT\nFOTOY\n#\nWhat goes with a wagon that\ndoesn't benefit the wagon,\nbut the wagon cannot move without?
+> RUMORE\n#\nPRARRU\nANMGOC\nCUTOET\nRMPTVE\n#\nChe cosa accompagna il carro\nsenza giovargli,\nma senza cui il carro non si muove?
+
+@ 8386
+< COFFIN\n#\nTAFKTE\nPREFEL\nIOISFS\nCHSEIN\n#\nThe one who made it,\ndidn't want it.\nThe one who bought it,\ndidn't need it.\nThe one who used it,\nnever saw it.
+> BARA\n#\nIPAA\nOLOO\nNFLB\nBARD\n#\nChi l'ha fatta\nnon la voleva.\nChi l'ha comprata\nnon ne aveva bisogno.\nChi l'ha usata\nnon l'ha mai vista.
+
+@ 8555
+< COLTS\n#\nBILET\nTLABN\nCRONE\nSOTTS\n#\nWhat has a mare,\nThat the cow has not?
+> PULEDRI\n#\nNEEMDUF\nPRBTOAI\nIDLAVDU\nMUIEIRM\n#\nChe cosa ha la cavalla\nche la mucca non ha?
+
+@ 8647
+< OUTSIDE\n#\nTREGCDS\nPLTORWD\nOHISINY\nCUSTEAE\n#\nThis side of a wolfhound\nhas the most hair.
+> FUORI\n#\nAFEME\nFUONU\nGDFBI\nNONRR\n#\nDa quale lato un levriero\nha più pelo?
+
+@ 8754
+< CANDLE\n#\nTAEDIE\nCHNSRT\nILOULD\nBRTHES\n#\nIts orange eye blinks.\nThe burning tears flow.\nBut what its sorrow is,\nNone may ever know.
+> CANDELA\n#\nSCEAPUI\nCLNPUIE\nAOREELM\nDADDDAA\n#\nIl suo occhio arancio ammicca.\nLe lacrime ardenti scorrono.\nMa quale sia il suo dolore,\nnessuno mai lo saprà.
+
+@ 8903
+< BARROW\n#\nETRIOS\nRSWLNW\nOAOHDG\nBUTRTE\n#\nTwo legs it has,\nAnd this will confound:\nOnly at rest,\nDo they touch the ground.
+> CARRIOLA\n#\nOCNENECG\nUEARIUIR\nCNRLCOEC\nIAEFOCLA\n#\nHa due gambe,\ne questo ti confonderà:\nsolo quando riposa\ntoccano terra.
+
+@ 9042
+< ONION\n#\nKIIEN\nOEVFE\nSHROP\nTNELS\n#\nShe has tasteful friends\nAnd tasteless enemies.\nTears are often shed on her behalf,\nYet never has she broken a heart.
+> CIPOLLA\n#\nDFGCTUO\nMIPFLFD\nCBTTBLA\nOLLODDU\n#\nHa amici saporiti\ne nemici insipidi.\nSi versano spesso lacrime per lei,\neppure non ha mai spezzato un cuore.
+
+@ 9213
+< SPIDER\n#\nTRLDRY\nCHATEE\nAPSEOR\nSEISTS\n#\nIn all the world, none can compare,\nTo this tiny weaver, his deadly cloth\nSo silky and fair.
+> RAGNO\n#\nRASOE\nDOGNS\nNSDAO\nVLILA\n#\nIn tutto il mondo nessuno è pari\na questo piccolo tessitore, la sua tela mortale\ncosì setosa e bella.
+
+@ 9364
+< BREATH\n#\nTHTHCS\nPISRFE\nBLEANH\nAROLTG\n#\nYou can see it in winter,\nnever in summer.\nEven though it is as light\nas a feather, the mightiest moredhel\nin the North can't hold it for long.
+> FIATO\n#\nTGANI\nFOFTD\nERLOG\nLIDBO\n#\nLo vedi d'inverno,\nmai d'estate.\nAnche se è leggero\ncome una piuma, il moredhel più forte\ndel Nord non lo trattiene a lungo.
+
+@ 9566
+< YESTERDAY\n#\nTOLIELIOE\nYHORNRPTS\nSETTHTDRY\nPRSELETAD\n#\nEvery creature in the world has seen it.\nBut to their dying day they'll never see\nthe same one again.
+> IERI\n#\nPGOV\nAEGE\nIURI\nUSPT\n#\nOgni creatura al mondo l'ha visto.\nMa fino al giorno della morte non rivedrà\nmai lo stesso.
+
+@ 9741
+< BOTTLE\n#\nCOEVLS\nBRSIRD\nFLTOWE\nASATOT\n#\nKingdom soldiers will look like it,\nWhen the headsman gives them a lop.\nFor then, like it, they'll have a neck,\nBut not a head on top.
+> BOTTIGLIA\n#\nENEDACOTE\nUOIGRSBSA\nBTTMVGLFU\nRERTIDCII\n#\nI soldati del Regno le somiglieranno\nquando il boia darà il suo colpo.\nPerché allora, come lei, avranno il collo,\nma niente testa in cima.
+
+@ 9934
+< GAUNTLET\n#\nSHUETSEC\nERRVEESE\nGATNLLNT\nCLNBMYOR\n#\nWhat is the thing\nwith fingers long,\nThat grips our deadly\nswords so strong?
+> GUANTO\n#\nDUAOAV\nEVCDNP\nMFUPCE\nGCPNTO\n#\nChe cos'è la cosa\ndalle dita lunghe\nche stringe forte\nle nostre spade mortali?
+
+@ 10079
+< HORSEMAN\n#\nWOTSOMEN\nSERETNSP\nHTHPSIAX\nOCEIEUNW\n#\nSix legs, two heads,\ntwo hands, one long nose.\nYet he uses only four legs\nwherever he goes.
+> CAVALIERE\n#\nFVVOVODNE\nIMPVLDCON\nTETANAVAP\nCADTUIERT\n#\nSei gambe, due teste,\ndue mani, un naso lungo.\nEppure usa solo quattro gambe\novunque vada.
+
+@ 10239
+< COALS\n#\nTHPLE\nPRKSS\nGOLTD\nCEAOY\n#\nBlack when bought.\nRed when used.\nGrey when thrown away.
+> CARBONI\n#\nAARBOSN\nGOFEDVU\nCFTVSNI\nDIOIICE\n#\nNeri quando li compri.\nRossi quando li usi.\nGrigi quando li butti.
+
+@ 10349
+< SECRET\n#\nTEIRAE\nSHOCLT\nCLCEKS\nARLMEY\n#\nIt is too much for one.\nTwo it is meant for.\nBut it no longer exists,\nWhen the two become more.
+> SEGRETO\n#\nIMPRTTB\nSALOOLO\nBLUNECM\nAEGUVVF\n#\nÈ troppo per uno.\nÈ fatto per due.\nMa non esiste più\nquando i due diventano di più.
+
+@ 10503
+< FUTURE\n#\nBELUAE\nFRIESD\nSUSTET\nPLTSRR\n#\nIt never was before.\nIt is not now.\nFools wait for it forever.
+> FUTURO\n#\nFILUGU\nIUREFV\nELOSSS\nSGTBRO\n#\nNon è mai stato prima.\nNon è adesso.\nGli stolti lo aspettano per sempre.
+
+@ 10624
+< THOUGHT\n#\nPHENGSS\nSRPBSHE\nASLUIOD\nTEOVTLT\n#\nWhat ranges far and\ncannot be confined,\nyet stays in one spot?\nThe correct one will\nopen this chest.
+> PENSIERO\n#\nMSSMRERM\nPLNICNUN\nFEAUIAIO\nLBTSBIBL\n#\nChe cosa vaga lontano\ne non può essere rinchiuso,\neppure resta in un punto?\nQuello giusto\naprirà questo forziere.
+
+@ 10788
+< PADDLE\n#\nTASDOY\nPHOSLS\nCREREK\nGIDLCE\n#\nHeld firmly in the hands,\nLike a sword it cuts deep.\nBloodless strokes, all,\nThen forward we leap.
+> PAGAIA\n#\nSAMTFD\nPUPLOO\nIBAGIM\nDTGABA\n#\nStretta saldamente in mano,\ncome una spada taglia a fondo.\nColpi senza sangue, tutti,\npoi balziamo in avanti.
+
+@ 10945
+< SNAIL\n#\nKOSPL\nONETS\nSHAYT\nTELIR\n#\nBloodless and boneless\nit travels about.\nYet it never leaves home.
+> CHIOCCIOLA\n#\nCBDIOCUSTO\nECSMCDIDIP\nGHEPRECLPA\nVOIOMNBOLL\n#\nSenza sangue e senza ossa\nva in giro.\nEppure non lascia mai casa.
+
+@ 11065
+< BELL\n#\nSLCK\nBIWS\nRETL\nARLE\n#\nYou hear it speak,\nFor it has a hard tongue.\nBut it cannot breathe,\nFor it has not a lung.
+> CAMPANA\n#\nCPMECNA\nIIGPOOL\nSUCMMIF\nDADUABO\n#\nLa senti parlare,\nperché ha una lingua dura.\nMa non può respirare,\nperché non ha polmoni.
+
+@ 11204
+< SHOE\n#\nCHLT\nSLOS\nTEPE\nAIAY\n#\nHas a tongue,\nBut never talks.\nHas no legs,\nBut sometimes walks.
+> SCARPA\n#\nFCTNDA\nEOSTIM\nSLABPC\nNVORLL\n#\nHa una lingua,\nma non parla mai.\nNon ha gambe,\nma a volte cammina.
+
+@ 11317
+< STOVE\n#\nCHSVD\nWTLOE\nSLISS\nOEOET\n#\nYou seek it out,\nWhen your hunger's ripe.\nIt sits on four legs,\nAnd smokes a pipe.
+> STUFA\n#\nSOTFD\nABUAV\nTNETA\nITGMR\n#\nLa cerchi\nquando la fame è matura.\nSta su quattro gambe\ne fuma la pipa.
+
+@ 11453
+< MATTRESS\n#\nBLTERIST\nMEIRTEEY\nCRETSPLD\nAASSEDDS\n#\nHas feathers\nbut can't fly.\nRests on legs\nbut can't walk.
+> MATERASSO\n#\nMAPFERSSE\nSPUEPAPUR\nICTCUDILT\nOIMURMBCO\n#\nHa le piume\nma non vola.\nPoggia sulle gambe\nma non cammina.
+
+@ 11579
+< SQUARE\n#\nCQATRL\nPHTADK\nSAUDOE\nAEIEPR\n#\nOne pace to the North.\nTwo paces to the East.\nTwo paces to the South.\nTwo paces to the West.\nOne pace to the North.
+> QUADRATO\n#\nEUELRATL\nQFADUFEO\nODGMOBSN\nBALCTCDC\n#\nUn passo a nord.\nDue passi a est.\nDue passi a sud.\nDue passi a ovest.\nUn passo a nord.
+
+@ 11753
+< SNOWFLAKE\n#\nTNFIFDRKY\nWHRWLEAST\nOREUISCEE\nSEOBTLEOD\n#\nIt flies without wings,\nDrops without fear,\nBut held in warm hands,\nIt will soon disappear.
+> NEVE\n#\nTTVI\nMEFE\nLAGF\nNFRL\n#\nVola senza ali,\ncade senza paura,\nma stretta in mani calde\npresto sparisce.
+
+@ 11918
+< FLEAS\n#\nBLUER\nARERT\nCETAD\nFIOTS\n#\nWhen they are caught,\nThey are thrown away.\nWhen they escape,\nYou itch all day.
+> PULCI\n#\nGUEFI\nDLMTO\nPDIIT\nMGLCP\n#\nQuando le prendi\nle butti via.\nQuando scappano\nti gratti tutto il giorno.
+
+@ 12051
+< THISTLE\n#\nCESSHDN\nWRITTOL\nOHAESPE\nTILVILP\n#\nHe stands beside the road in a\npurple cap and tattered green cloak.\nThose who touch him, curse him.
+> CARDO\n#\nSEENM\nLARDV\nGOMEA\nCVAGO\n#\nSta sul ciglio della strada con un\nberretto viola e un mantello verde a brandelli.\nChi lo tocca, lo maledice.
+
+@ 12214
+< BROOM\n#\nFSAOT\nBIETM\nARRSH\nGLORE\n#\nAll about the house,\nWith his Lady he dances.\nYet he always works,\nAnd never romances.
+> SCOPA\n#\nTUOPR\nFCFAO\nSAGME\nNPINA\n#\nPer tutta la casa\nballa con la padrona.\nEppure lavora sempre\ne non amoreggia mai.
+
+@ 12354
+< PATH\n#\nCICH\nPLTY\nFROM\nGALL\n#\nAll across the countryside,\nto front doors he travels.\nBut you never invite him in.
+> SENTIERO\n#\nRSNEOOAG\nEASIEDIU\nSERTAMDO\nLBUUIERB\n#\nAttraversa tutte le campagne,\nfino alle porte di casa viaggia.\nMa non lo inviti mai a entrare.
+
+@ 12486
+< KEY\n#\nTOB\nHRT\nEEY\nKNI\n#\nAxes and swords,\nWill not help you through.\nYet it and a little push will do.\nSome in the road would\nhave fought and soon died,\nWere it not close at hand,\nto let them inside.
+> CHIAVE\n#\nGFMAAB\nEGBBVF\nVHCVEE\nCDIEOV\n#\nAsce e spade\nnon ti aiuteranno a passare.\nMa lei e una piccola spinta basteranno.\nAlcuni per strada avrebbero\ncombattuto e presto sarebbero morti,\nse non fosse stata a portata di mano\nper farli entrare.
+
+@ 12704
+< SURF\n#\nAUOD\nWRIF\nMTVT\nSARY\n#\nPounds all day,\nBeats all night,\nNever rests.
+> ONDE\n#\nATVM\nVNGE\nMAEU\nODDF\n#\nBattono tutto il giorno,\npicchiano tutta la notte,\nnon riposano mai.
+
+@ 12798
+< WATERFALL\n#\nTRYOEUCIE\nOHTRONBOL\nCAIHRAATS\nWEDEMFELT\n#\nThis old one runs forever,\nBut never moves at all.\nHe has not lungs, nor throat,\nStill, a mighty roaring call.
+> CASCATA\n#\nIIGDIRA\nCAPABNO\nECSCSTD\nBNANAAC\n#\nQuesta vecchia corre per sempre,\nma non si muove affatto.\nNon ha polmoni né gola,\neppure lancia un possente ruggito.
+
+@ 12982
+< DICE\n#\nBIEE\nALCK\nDUOH\nOSLY\n#\nYou can count on them, though\nsome would rather curse\nthem. You can speak dear to them,\nthough well all know 'tis\njust in vain.
+> DADI\n#\nTOMI\nVMAV\nNADM\nDIOP\n#\nPuoi contarci, anche se\nqualcuno preferirebbe maledirli.\nPuoi parlar loro con dolcezza,\nanche se tutti sappiamo che è\ntutto inutile.
+
+@ 13158
+< LOGS\n#\nTIAD\nLRSE\nIOTG\nDMGS\n#\nThey have not lips nor tongues,\nYet lead them green to the pit,\nAnd as they die you will hear,\nThem sputter, hiss and spit.
+> CEPPI\n#\nEFRON\nCADAB\nAOASF\nOEPPI\n#\nNon hanno labbra né lingua,\neppure portali verdi alla fossa,\ne mentre muoiono li sentirai\nscoppiettare, sibilare e sputare.
+
+@ 13330
+< FARRIER\n#\nBRIROED\nFALTLAR\nALSOTLS\nCERSIFE\n#\nThere is a shoemaker in the dell.\nMakes his shoes with steel and nail.\nAlthough his goods last right well,\nFolks need two pair, without fail.
+> MANISCALCO\n#\nMANIIOLMAD\nTNEAVCBTPO\nNCDBERALVA\nBURFSFEECP\n#\nC'è un calzolaio nella valle.\nFa le scarpe con acciaio e chiodi.\nAnche se la sua merce dura bene,\nla gente ne vuole due paia, sempre.
+
+@ 13535
+< BRIDGE\n#\nTHEDTS\nCRINEE\nBOSAGL\nWANHSY\n#\nWhen it is stout,\nPeople gladly tread.\nWhen it is thin,\nPeople walk in dread.
+> PONTE\n#\nPENEM\nEOUTT\nAVCAO\nLPPOE\n#\nQuando è robusto,\nla gente ci passa volentieri.\nQuando è sottile,\nla gente ci cammina col terrore.
+
+@ 13671
+< MIRROR\n#\nVAEOST\nMEREOE\nLISRUS\nHOTTNR\n#\nLook in my face,\nI am somebody.\nLook at my back,\nI am nobody.
+> SPECCHIO\n#\nSPEBCHIM\nAOOLSRES\nVDDCDNOP\nEALVPPDO\n#\nGuardami in faccia,\nsono qualcuno.\nGuardami di schiena,\nnon sono nessuno.
+
+@ 13791
+< SNARES\n#\nBRATLY\nSKOLSD\nTEIRES\nANBATT\n#\nThe bones of the dead,\nCan be used to trap the living.
+> TRAPPOLE\n#\nFCEIAOBM\nTRAFCCIG\nMUFOPAAO\nSIRPVNLE\n#\nLe ossa dei morti\npossono servire a catturare i vivi.
+
+@ 13904
+< TROLLS\n#\nTOTELC\nBROSDV\nCHALSA\nWLPIYS\n#\nSay away fom these hideus\nbeasts, they kil our females\nand chidrens.
+> TROLL\n#\nARBFF\nLVOOP\nVPRIL\nTBELM\n#\nState lontani da queste orende\nbestie, ucidono le nostre femmine\ne i bambbini.
+
+@ 14031
+< BOOK\n#\nTORA\nBRTK\nCLOS\nSAST\n#\nIt is a journey whose path\ndepends, on another's vision\nof where it ends.
+> LIBRO\n#\nLIOCI\nTFERO\nETREL\nCPBNM\n#\nÈ un viaggio il cui percorso\ndipende dalla visione di un altro\nsu dove finisce.
+
+@ 14153
+< BLADE\n#\nBRINK\nFOALM\nANFIE\nKLNDG\n#\nBlessed are the first.\nSlow are the second.\nPlayful are the third.\nBold are the fourth.\nBrave are the fifth.
+> LAMA\n#\nUAGA\nFVFG\nIDME\nLSIF\n#\nLieti sono i primi.\nSaggi sono i secondi.\nImmobili sono i terzi.\nFidati sono i quarti.
+
+@ 14315
+< ASHES\n#\nSLOOY\nAHTED\nCSSWS\nTEHST\n#\nAfter the final fire,\nthe winds will blow.\nAnd these, which are already dead,\nwill cover the ones who have\nyet to die.
+> CENERI\n#\nFENCDI\nNCRBUL\nCMTERT\nBGAFIM\n#\nDopo il fuoco finale\nsoffieranno i venti.\nE queste, già morte,\ncopriranno chi deve\nancora morire.
+
+@ 14487
+< ORANGE\n#\nTHAORT\nCRNDDE\nOAINSY\nPMSCGS\n#\nMen seize it from its home,\ntear apart its flesh,\ndrink the sweet blood,\nthen cast its skin aside.
+> ARANCIA\n#\nMLGNAIE\nEMFSVUA\nAUAOOSP\nORECCLO\n#\nGli uomini la strappano alla sua casa,\nne lacerano la carne,\nne bevono il dolce sangue,\npoi ne gettano via la pelle.
+
+@ 14644
+< ICICLE\n#\nLEIELT\nIRTRHL\nGCOHTE\nCACCES\n#\nYou see me oft,\nIn woods and town.\nWith my roots above,\nI must grow down.
+> GHIACCIOLO\n#\nIROECCAPAO\nEHNANBDOLN\nATIOGMIERS\nGBGULLPDUT\n#\nMi vedi spesso\nnei boschi e in città.\nCon le radici in alto,\ndevo crescere in giù.
+
+@ 14776
+< GRAVE\n#\nSELET\nGHTTS\nDREVR\nALAAE\n#\nA strange earthen house,\nThat brings nought but disdain.\nAnd yet those who stay there,\nNever do complain.
+> TOMBA\n#\nTOSDO\nEIMAS\nGLEIP\nOUUBA\n#\nUna strana casa di terra\nche porta solo disprezzo.\nEppure chi ci abita\nnon si lamenta mai.
+
+@ 14935
+< EYES\n#\nSARD\nTLES\nEHTY\nCYOB\n#\nTwins on either side of\na ridge that smells.\nThey shall never see\neach other directly.
+> OCCHI\n#\nRORST\nOLMHP\nGCDEI\nEICMO\n#\nGemelli ai due lati\ndi una cresta che annusa.\nNon si vedranno mai\ndirettamente l'un l'altro.
+
+@ 15070
+< RAIN\n#\nRIAC\nHRLN\nOOTV\nDAIG\n#\nWith flashing sword and booming cry,\nWith darkness staining land and sky,\nThe army comes, prepared to die.\nSoldiers fall in glistening dress,\nAs battles are joined without egress,\nSave comfort in the earth's caress.
+> PIOGGIA\n#\nPNECIRG\nOMANNCU\nDISGGIA\nEROIPAS\n#\nCon spada lampeggiante e grido tonante,\ncon il buio che macchia terra e cielo,\nl'esercito avanza, pronto a morire.\nI soldati cadono in veste lucente,\nin battaglie senza via di scampo,\nse non il conforto dell'abbraccio della terra.
+
+@ 15334
+< STARS\n#\nSARDS\nTLASL\nEHTYM\nCTORA\n#\nThe wheel is steered,\nDespite the night.\nThey prefer our lead,\nMore than the light.
+> STELLE\n#\nONBLVO\nVEEINL\nSOTEIE\nITUSLI\n#\nIl timone si governa\nanche di notte.\nSeguono la nostra guida\npiù che la luce.
+
+@ 15471
+< SADDLE\n#\nTHDELY\nCAEDRS\nORBWSE\nSTVIEL\n#\nWhen it is down,\nIt is lower than a horse's belly.\nWhen it is up,\nIt is higher than a horse's back.
+> SELLA\n#\nSIDLA\nNOLMF\nOEPTP\nLBOSS\n#\nQuando è giù\nè più in basso della pancia del cavallo.\nQuando è su\nè più in alto della groppa del cavallo.
+
+@ 15629
+< SPONGE\n#\nCPTEGY\nRRNSTD\nSHITSS\nIEONEE\n#\nHoles at the top.\nHoles at the bottom.\nHoles in the middle.\nBut still it holds water.
+> SPUGNA\n#\nLEATNU\nTMUICP\nSISGVN\nEPGUOA\n#\nBuchi in cima.\nBuchi in fondo.\nBuchi nel mezzo.\nEppure tiene l'acqua.
+
+@ 15773
+< BRIARS\n#\nTHIURS\nCLETDT\nORSASE\nBEAROH\n#\nClaws like a cat,\nCrooked as a snake's hiss.\nPatch together your guesses,\nYou won't guess this.
+> ROVI\n#\nPUEC\nAPUP\nROVI\nUCRE\n#\nArtigli come un gatto,\nstorti come il sibilo di un serpente.\nMetti insieme le tue ipotesi,\nnon li indovinerai.
+
+@ 15927
+< SIEVE\n#\nBREEL\nSHAVE\nALLST\nWIOLD\n#\nRound as an apple,\nDeep as a cup,\nAll the Bitter Sea,\nCan't fill it up.
+> SETACCIO\n#\nEOLGMAMT\nMEUVTCSO\nSMRCCILI\nFATAVDIA\n#\nRotondo come una mela,\nfondo come una tazza,\ntutto il Mare Amaro\nnon lo può riempire.
+
+@ 16052
+< DRUM\n#\nTRAK\nBIUP\nDLCM\nEOTH\n#\nAlthough my cow is dead,\nI continue to beat her.\nWhat a racket she makes!
+> TAMBURO\n#\nSAMFTSI\nTGLOUNO\nRPELVPA\nPLPBIRE\n#\nAnche se la mia mucca è morta,\ncontinuo a batterla.\nChe baccano fa!
+
+@ 16174
+< BUTTON\n#\nCUOHHD\nBLITRY\nPRSPES\nGETEON\n#\nFlat as a leaf,\nRound as a ring,\nHas two eyes,\nBut can't see a thing.
+> BOTTONE\n#\nUOFODEO\nCTBTRAE\nSNELONL\nBATRISP\n#\nPiatto come una foglia,\ntondo come un anello,\nha due occhi\nma non vede niente.
+
+@ 16302
+< TRADE MARES\n#\nRWRDL ATJSN\nOENCE TOKOT\nTLIPC MNFEV\nSRANK UARHS\n#\nTwo brothers wanted to race a course,\nTo see which had the slowest horse.\nSince neither wanted to spur his mare,\nWhat must they do to make it fair?
+> SCAMBIARLE\n#\nEAGMEUANME\nCCARIIRRLB\nSIEAVELOOL\nFORIBNEVVI\n#\nDue fratelli volevano fare una corsa\nper vedere chi avesse il cavallo più lento.\nPoiché nessuno voleva spronare la sua cavalla,\ncosa devono fare per essere giusti?
+
+@ 16533
+< WALNUT\n#\nSAETES\nCTRLUT\nWHLORD\nARSNSY\n#\nA box beneath a tree,\nInside some tasty meat.\nKept for a month or more,\nIt still tastes just as sweet.
+> NOCE\n#\nNGEA\nPPAE\nASCG\nBOIU\n#\nUna scatola sotto un albero,\ndentro della carne gustosa.\nConservata per un mese o più,\nha ancora lo stesso sapore.
+
+@ 16694
+< PIPE\n#\nOHDE\nPLER\nSRPD\nCIST\n#\nIts tail is round and hollow,\nSeems to get chewed a bit,\nBut you'll rarely see this thing,\nUnless the other end is lit.
+> PIPA\n#\nRAAA\nPOII\nDICM\nATPT\n#\nLa sua coda è tonda e cava,\nsembra un po' masticata,\nma raramente la vedrai\nse l'altra estremità non è accesa.
+
+@ 16862
+< DOOR\n#\nBOTN\nDRSE\nELOL\nFSAR\n#\nIt doesn't live within a house,\nNor does it live without.\nMost will use it when they come in,\nAnd again when they go out.
+> PORTA\n#\nPGDAV\nGIRCA\nUOBFO\nBTFTG\n#\nNon vive dentro una casa,\nné vive fuori.\nQuasi tutti la usano quando entrano,\ne di nuovo quando escono.
+
+@ 17032
+< STAKE\n#\nTEFBT\nSAAMS\nIHOKY\nRTLEE\n#\nAlthough lower than a fence,\nAnd thinner than a rail,\nIt can still be used to hold a horse;\nHooves, mane and tail.
+> PALO\n#\nOVCO\nPGNS\nCELL\nIAAR\n#\nAnche se più basso di uno steccato\ne più sottile di una sbarra,\npuò ancora tenere un cavallo:\nzoccoli, criniera e coda.
+
+@ 17200
+< BOOK\n#\nCONS\nBLEE\nGRSK\nIEOT\n#\nThough not a plant, has leaves.\nThough not a beast, has spine.\nThough many wouldn't need this thing,\n'Tis more valuable than wine.
+> LIBRO\n#\nODORA\nAEBAB\nVIEEO\nLFUFI\n#\nNon è una pianta, ma ha i fogli.\nNon è una bestia, ma ha il dorso.\nAnche se a molti non serve,\nvale più del vino.
+
+@ 17379
+< PLOW\n#\nCLIW\nPHAT\nSEOP\nTRSY\n#\nFour legs in front, two behind.\nIts steely armor scratched and\ndented by rocks and sticks.\nStill it toils as it helps feed\nthe hungry.
+> ARATRO\n#\nASOFFO\nTIUTRA\nMFALOI\nLRCSAD\n#\nQuattro gambe davanti, due dietro.\nLa sua armatura d'acciaio è graffiata e\nammaccata da sassi e bastoni.\nEppure fatica per aiutare a sfamare\ngli affamati.
+
+@ 17562
+< BULL\n#\nBATI\nTELS\nCREL\nOUST\n#\nIn the fields a frightful thing,\nWatch it and you will find,\nIt has a pitchfork in the front,\nAnd a broom back behind.
+> TORO\n#\nTRRR\nUSMB\nLOVS\nIDPO\n#\nNei campi è una cosa spaventosa,\nguardalo e scoprirai\nche ha un forcone davanti\ne una scopa dietro.
+
+@ 17729
+< PROMISE\n#\nJARMLAY\nPLSITTE\nBRASWSS\nCEOTIET\n#\nOur valiant leaders will keep this.\nBut only after they have given it.
+> PROMESSA\n#\nGBPMCSFA\nLEIIGESG\nOROVEAGE\nPTGODVUP\n#\nI nostri valorosi capi la manterranno.\nMa solo dopo averla fatta.
+
+@ 17872
+< DEATH\n#\nTHACK\nDRTTE\nRESHY\nCOUEH\n#\nWhat is this thing that having it,\nYou can no longer give it away,\nBut lacking it, for the moment at least,\nYou can give it to those who must pay?
+> MORTE\n#\nMSGSE\nERUAM\nUORIA\nGEETI\n#\nChe cos'è questa cosa che, se ce l'hai,\nnon la puoi più dare,\nma se ti manca, almeno per il momento,\npuoi darla a chi deve pagare?
+
+@ 18072
+< DISPUTE\n#\nDSWPSTY\nHISOILE\nLTOHUER\nEAISRID\n#\nWhoever has it is angry,\nWhoever loses it is angrier,\nWhoever wins it has it no more.
+> LITE\n#\nPTOS\nEIAU\nCUMC\nLBTE\n#\nChi ce l'ha è arrabbiato,\nchi la perde è più arrabbiato,\nchi la vince non ce l'ha più.
+
+@ 18221
+< MUSIC\n#\nRTHIC\nNSSST\nMOILO\nAUTDY\n#\nThis wondrous thing, though not\nan herb, can help comfort the weak\nand the dying. It can even be used to\nrally the troops, or make one start\nlaughing or crying.
+> MUSICA\n#\nPEITEE\nALOACA\nLUEILG\nMTSOUF\n#\nQuesta cosa meravigliosa, pur non essendo\nun'erba, può confortare i deboli\ne i morenti. Può persino servire\na radunare le truppe, o far scoppiare\na ridere o a piangere.
+
+@ 18435
+< BUBBLE\n#\nFOBPLY\nPLDSHE\nBRINOS\nEUABIT\n#\nThis sparkling globe\ncan float on water,\nand weighs not more\nthan a feather.\nYet despite its weight ten\ngiants could\nnever pick it up.
+> BOLLA\n#\nBICLO\nUNVMA\nDBLAV\nEOEEI\n#\nQuesto globo scintillante\npuò galleggiare sull'acqua,\ne non pesa più\ndi una piuma.\nEppure, nonostante il peso, dieci\ngiganti non potrebbero\nmai sollevarla.
+
+@ 18628
+< ROPE\n#\nMBTN\nRVSE\nOOES\nPEPT\n#\nTen troll's strength,\nTen troll's length,\nOne troll can pick it up,\nNo troll can stand it up.
+> CORDA\n#\nCSRBV\nIEORT\nOFFDU\nNOEAA\n#\nForza di dieci troll,\nlunga dieci troll,\nun troll la può sollevare,\nnessun troll la tiene dritta.
+
+@ 18770
+< OCEAN\n#\nCCASE\nOIEON\nTRBAL\nPHCLS\n#\nA shimmering field that reaches far.\nYet it has no tracks,\nAnd is crossed without paths.
+> OCEANO\n#\nOUEUVM\nICBONA\nUOGNCC\nDBIAGO\n#\nUn campo scintillante che arriva lontano.\nEppure non ha tracce\ne si attraversa senza sentieri.
+
+@ 18912
+< SHOES\n#\nBDREY\nSLOSL\nHOSLT\nAHEIS\n#\nYou tie these things,\nBefore you go.\nAnd untie them,\nAfter you stop.
+> SCARPE\n#\nTNCGPO\nSSBROP\nACAOTE\nDLESCU\n#\nLe allacci\nprima di partire.\nE le slacci\ndopo esserti fermato.
+
+@ 19034
+< DARKNESS\n#\nTATHEENW\nGRETANYB\nDUSKHLSZ\nAIRENOTS\n#\nThis engulfing thing,\nis strange indeed.\nThe greater it grows,\nthe less you see.
+> BUIO\n#\nBOVP\nAAIE\nDUTB\nIIEO\n#\nQuesta cosa che inghiotte\nè davvero strana.\nPiù cresce,\nmeno vedi.
+
+@ 19183
+< LIFE\n#\nPSTE\nHEFS\nAIED\nLTDT\n#\nDon't grow too attached to this thing.\nWithout it you will never even know it\nis gone. But be careful friend, it is\nmuch easier to lose on Kingdom soil.
+> VITA\n#\nAETA\nUPOV\nVIGD\nSAIO\n#\nNon affezionarti troppo a questa cosa.\nSenza di lei non saprai nemmeno\nche se n'è andata. Ma attento, amico,\nè molto più facile perderla sul suolo del Regno.
+
+@ 19384
+< EQUALS\n#\nSHTABY\nTINBSL\nWQATLD\nESUEES\n#\nWhat is it of yours that you\nsee every day, but our Leader\nsees only rarely?
+> PARI\n#\nAMNE\nPIOL\nNAPV\nDSRI\n#\nChe cosa vedi dei tuoi\nogni giorno, mentre il nostro Capo\nli vede solo di rado?
+
+@ 19519
+< GLAMREDHEL\n#\nRCONCADGSR\nMMAHOOONEY\nATRMGNTARN\nSANDIBURDS\nGEIORIRQUT\nILUVASHELL\nCIESDELAAE\nKRSPMUBHBD\n#\nWhere once there were three,\nNow only are two,\nAncient kin ours,\nWhom we sent to their doom.
+> GLAMREDHEL\n#\nRCONCADGSR\nMMAHOOONEY\nATRMGNTARN\nSANDIBURDS\nGEIORIRQUT\nILUVASHELL\nCIESDELAAE\nKRSPMUBHBD\n#\nDove un tempo erano tre,\nora sono solo due,\nantica stirpe nostra,\nche mandammo alla rovina.
+
+@ 19734
+< JACKET\n#\nMAOHLL\nJLEKST\nEIRLES\nKOCIOD\n#\nNeck, but no head.\nArms, but no hands.\nWaist, but no legs.
+> GIACCA\n#\nBABITA\nLIPCOO\nGECBCL\nCMANAE\n#\nCollo, ma niente testa.\nBraccia, ma niente mani.\nVita, ma niente gambe.
+
+@ 19851
+< SAWDUST\n#\nCEORLIY\nTHNDUES\nALWQRLT\nSATOESE\n#\nA carpenter left some wood,\nWould not take it back.\nI saw some dust where he left it,\nBut couldn't find his stack.
+> SEGATURA\n#\nDSGSRABP\nIEIAOPOA\nSBLDTURE\nLRDOSFPU\n#\nUn falegname lasciò del legno,\nnon volle riprenderlo.\nDove l'aveva lasciato vidi polvere,\nma della sua catasta nessuna traccia.
+
+@ 20029
+< NOOSE\n#\nTOSES\nRSODE\nNLLSW\nEATOD\n#\nOnce alive, but now twisted 'round.\nIt is used by moredhel and men to\npunish their own kind.
+> CAPPIO\n#\nPGLAOO\nTAITVF\nCMPOFG\nLNRPIN\n#\nUn tempo viva, ora attorcigliata.\nLa usano moredhel e uomini\nper punire i loro simili.
+
+@ 20175
+< EGGS\n#\nTOGY\nETET\nLSID\nAGTS\n#\nNo visible flesh,\nNor blood, nor bone,\nBut given time,\nThey will walk alone.
+> UOVA\n#\nPDIF\nUABT\nMSUI\nCOVA\n#\nNiente carne visibile,\nné sangue, né ossa,\nma col tempo\ncammineranno da sole.
+
+@ 20318
+< FIRE\n#\nBRRD\nGLFS\nFIAT\nASEE\n#\nPut into a pit.\nLocked behind a steel grate.\nGuarded all through the night,\nstill it goes out.
+> FUOCO\n#\nBOOVE\nUUUCL\nSIERI\nFVTTO\n#\nMesso in una fossa.\nChiuso dietro una grata d'acciaio.\nSorvegliato tutta la notte,\neppure si spegne.
+
+@ 20461
+< ECHO\n#\nTCKD\nEHHO\nCLOS\nSAWT\n#\nAnswers its caller without being\nasked. Responds within seconds, and\nspeaks all languages with equal ease.
+> ECO\n#\nECB\nNEO\nOAL\nAVG\n#\nRisponde a chi chiama senza che\nglielo chiedano. Risponde in un attimo e\nparla tutte le lingue con la stessa facilità.
+
+@ 20616
+< ALPHABET\n#\nWRSHTDEE\nTLATOIAS\nASEPMBST\nBEPOANTY\n#\nThis marvelous thing,\nThough it sounds absurd,\nContains all our letters,\nBut is only a word.
+> ALFABETO\n#\nALFMVIIL\nNTOVBETO\nUULENMDC\nCBPAISEU\n#\nQuesta cosa meravigliosa,\nper quanto sembri assurdo,\ncontiene tutte le nostre lettere,\nma è una parola sola.
+
+@ 20786
+< PRIEST\n#\nBRLESD\nPLELHT\nDEITOS\nAOPSUY\n#\nThis Kingdom fool has married\nmany women. Yet he has never\nbeen married.
+> PRETE\n#\nVRLRE\nPOEPF\nOERTT\nLAPCP\n#\nQuesto stolto del Regno ha sposato\nmolte donne. Eppure non si è mai\nsposato.
+
+@ 20917
+< TOWEL\n#\nHLALY\nTEWAT\nROSED\nEDRSL\n#\nThis odd thing seems to get wetter,\nThe more it dries.
+> TELO\n#\nTALS\nOLCO\nGIVI\nREAU\n#\nQuesta strana cosa sembra bagnarsi\npiù asciuga.
+
+@ 21025
+< CANE\n#\nTATE\nCHND\nBLIL\nORPS\n#\nThough blind as well,\nCan lead the blind well.
+> BASTONE\n#\nABPUIIE\nSRSMBEG\nPEOTONO\nBAUOCAM\n#\nAnche se cieco pure lui,\nsa guidare bene i ciechi.
+
+@ 21129
+< MOUSER\n#\nQISSHD\nKLATAS\nMUEHTR\nEOUAEY\n#\nWhat goes down to the cellar\nwith four legs,\nbut comes back with eight?
+> GATTO\n#\nALUDI\nGETUE\nOOSSU\nLAGTO\n#\nChe cosa scende in cantina\ncon quattro zampe\ne torna con otto?
+
+@ 21259
+< TEMPER\n#\nCLAPVT\nTRMSEE\nSHERLD\nOEPASR\n#\nYou must keep this thing.\nIts loss will affect your brothers,\nFor once yours is lost,\nIt will soon be lost by others.
+> CALMA\n#\nSGIMP\nISLLI\nCAAEA\nGRPRG\n#\nDevi conservarla.\nPerderla toccherà i tuoi fratelli,\nperché una volta persa la tua,\npresto la perderanno anche gli altri.
+
+@ 21435
+< HONEY\n#\nRSMST\nLANNS\nHEAED\nIOPAY\n#\nThough a tasty treat,\nMade in spiral towers,\nRarely will it be eaten alone.
+> MIELE\n#\nMIDNF\nIONLG\nDSERE\nNNOBM\n#\nAnche se è una ghiottoneria,\nfatto in torri a spirale,\nraramente si mangia da solo.
+
+@ 21564
+< WATER\n#\nPLESR\nWRTED\nSHALT\nCAOAY\n#\nThis great thing can be swallowed,\nBut can also swallow us.
+> ACQUA\n#\nSAQEA\nACODU\nFBPLE\nIMEUI\n#\nQuesta grande cosa si può inghiottire,\nma può anche inghiottire noi.
+
+@ 21686
+< HASTE\n#\nROSET\nLSLSS\nAAORD\nHITTE\n#\nInside a burning house,\nThis thing is best to make.\nAnd best to make it quickly before,\nThe fire's too much to take.
+> FRETTA\n#\nFVAOEI\nAEESTR\nIBGTOO\nMRLRDA\n#\nDentro una casa che brucia\nè la cosa migliore da avere.\nE conviene averne molta, prima\nche il fuoco ti raggiunga.
+
+@ 21856
+< WEARY\n#\nTIAPY\nCRIRT\nWHOEN\nOERSR\n#\nPlow and hoe, reap and sow,\nWhat soon does every farmer grow?
+> STANCO\n#\nOTORCL\nRAIOOP\nSUMNAO\nPNAELE\n#\nAra e zappa, mieti e semina,\nche cosa diventa presto ogni contadino?
+
+@ 21989
+< ADVICE\n#\nPIESCS\nAHOIED\nCDVCHE\nTRAATY\n#\nEveryone offers this thing.\nBut few will take it when it\nis offered by someone else.
+> CONSIGLIO\n#\nIODOAIBUL\nEBNIIPLIG\nCGESVSOGO\nGTIEOGROE\n#\nTutti lo offrono.\nMa pochi lo accettano quando\nè un altro a offrirlo.
+
+@ 22159
+< STRANGER\n#\nCOSAEFIE\nSRISPALT\nPTETNEED\nAHRDRGSR\n#\nYou will invite him into your house,\nYet you know him not.\nOnce you get to know him,\nThis thing he will no longer be.
+> ESTRANEO\n#\nFIPDANCO\nVOTREBEF\nISLBNTBL\nEFIIOEFV\n#\nLo inviterai in casa tua,\neppure non lo conosci.\nUna volta che lo conoscerai,\nnon sarà più questa cosa.
+
+@ 22345
+< LAKE\n#\nHSKO\nLOLJ\nMAOL\nEISE\n#\nI saw him where he never was,\nAnd where he could not be.\nAnd yet within this place,\nI saw a wavering face,\nStaring back at me.
+> LAGO\n#\nLBEO\nGSIP\nEAME\nFNGG\n#\nL'ho visto dove non è mai stato,\ne dove non poteva essere.\nEppure in questo luogo\nho visto un volto tremolante\nche mi fissava.
+
+@ 22520
+< SPURS\n#\nCRETY\nSHUSD\nPPAES\nAIYRT\n#\nWe travel much, yet prisoners are,\nAnd close confined, to boot.\nYet with any horse we will keep pace,\nAnd always go on foot.
+> SPERONI\n#\nCNCEOOI\nFPERUIO\nSEPVPNB\nUOMODAD\n#\nViaggiamo molto, eppure siamo prigionieri,\ne per giunta ben legati.\nTeniamo il passo di qualunque cavallo,\ne andiamo sempre a piedi.
+
+@ 22698
+< GALLOWS\n#\nEHEPETS\nGRASCET\nCLLEBWD\nSAOLONY\n#\nWhen people come for me to meet,\nThey come to me with heavy feet.\nThe one I hold,\nWhen I get my chance,\nWill turn and spin,\nAnd start to dance.
+> FORCA\n#\nCSDCU\nTOMPP\nFVRIA\nRMVRI\n#\nQuando la gente viene a incontrarmi,\nviene da me con passo pesante.\nChi tengo stretto,\nquando ne ho l'occasione,\nsi gira e volteggia\ne comincia a ballare.
+
+@ 22905
+< FOG\n#\nEOE\nGRA\nFLL\nSAG\n#\nWhen it comes in,\nFrom sea to shore,\nTwenty paces you'll see,\nNo less, no more.
+> NEBBIA\n#\nNEEOUI\nBSGBPO\nFNFPEM\nIVBCIA\n#\nQuando arriva\ndal mare alla riva,\nvedrai venti passi,\nné meno né più.
+
+@ 23028
+< BARK\n#\nEOEN\nGRAM\nBLLK\nSARB\n#\nLike dogs shouting at the moon,\nOr armor worn by the trees.\nLike a sharply spoken command,\nOr a tiny vessel upon the seas.
+> PIANTA\n#\nIVPPOT\nPDTNTF\nRIASIA\nVOMLDV\n#\nCresce nell'orto e nel vaso,\ndi una città mostra le strade.\nSta sotto il tuo piede,\ne a volte ti lascia in asso.
+
+@ 23199
+< 6478\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 1 requires\nthis code,\nfor you to reach the\nmotherlode.
+> 6478\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 1 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+
+@ 23340
+< 9216\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 2 requires\nthis code,\nfor you to reach the\nmotherlode.
+> 9216\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 2 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+
+@ 23481
+< 7702\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 3 requires\nthis code,\nfor you to reach the\nmotherlode.
+> 7702\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 3 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+
+@ 23622
+< 2132\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 4 requires\nthis code,\nfor you to reach the\nmotherlode.
+> 2132\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 4 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+
+@ 23763
+< 5052\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 5 requires\nhis code,\nfor you to reach the\nmotherlode.
+> 5052\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 5 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+
+@ 23903
+< 0680\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 6 requires\nthis code,\nfor you to reach the\nmotherlode.
+> 0680\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 6 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+
+@ 24044
+< 0194\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 7 requires\nthis code,\nfor you to reach the\nmotherlode.
+> 0194\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 7 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+
+@ 24185
+< 4743\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 8 requires\nthis code,\nfor you to reach the\nmotherlode.
+> 4743\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 8 richiede\nquesto codice,\nper raggiungere\nil tesoro.
+
+@ 24326
+< 9995\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nChapter 9 requires\nthis code,\nfor you to reach the\nmotherlode.
+> 9995\n#\n1111\n2222\n3333\n4444\n5555\n6666\n7777\n8888\n9999\n0000\n#\nIl capitolo 9 richiede\nquesto codice,\nper raggiungere\nil tesoro.

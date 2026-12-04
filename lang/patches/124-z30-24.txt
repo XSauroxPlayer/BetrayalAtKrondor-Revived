@@ -1,0 +1,115 @@
+# DIAL_Z30.DDX
+@ 222322
+> \tDovete aprirvi alle cose nuove. Questo è il primo insegnamento. Senza questa apertura non sarete completo. Aprire se stessi è come aprire una serratura. Se non riuscite ad aprirvi, la serratura potrebbe non aprirsi. Dovete capire che non c'è differenza tra voi e la serratura che scassinate. Tutte queste cose ve le dimostrerò con una serratura di prova che porto con me. Ora voglio che osserviate...
+@ 231403
+> \tFINE DEL PERCORSO DI DIALOGO :X_Beyla_SUBSEQUENTLY_INJURED_YES
+@ 231600
+> \tNon c'è di che, giovane mago. Ora devo tornare ai miei doveri nel Tempio.
+@ 231730
+> \tFINE DEL PERCORSO DI DIALOGO :X_Beyla_SUBSEQUENTLY_INJURED_NO
+@ 232144
+> \tNon siete Beffardi! Chi...da dove siete sbucati?!
+@ 232226
+> \tDa sopra, dal palazzo. Da Krondor.
+@ 232284
+> \tDa sopra? Allora sei uno degli allievi di Pug? Ti ha mandato quaggiù ad aiutarci?
+@ 232381
+> \tNo...
+@ 232407
+> \tNon capisco. Perché siete qui?
+@ 232465
+> \tCrediamo che il Duca Pug sappia di alcuni maghi che vivono nelle fogne sotto Krondor, e dobbiamo parlare con loro di una cosa. Ne sai qualcosa?
+@ 232654
+> \tNon ho tempo per questo. Devo trovare una cosa e i Beffardi stanno setacciando le fogne. Se mi trovano, all'alba galleggerò nel porto...
+@ 232855
+> \tI Beffardi cercheranno pure te, ma non cercano noi. Se troviamo ciò che cerchi, potremmo riuscire a evitare la tua morte. In cambio rispondi a qualche domanda e fra mezz'ora potrai essere sulla strada per Sarth o Malac's Cross o dove vuoi.
+@ 233162
+> \tCome faccio a sapere che non mi farete trovare la Gilda dei Ladri in agguato?
+@ 233252
+> \tNon puoi saperlo, ma come hai detto tu, senza il nostro aiuto sei già spacciata. Per come la vedo io, almeno possiamo offrirti una scelta che non finisce in una tomba. Aiutiamoci a vicenda---dimmi che cosa cerchi.
+@ 233486
+> \tUna statua di bronzo, credo che si chiami l'Idolo di Lassur. Anni fa lo Strisciante ha sentito da un keshiano una leggenda su questo oggetto---è il motivo principale per cui ha cominciato a cercare maghi che lo aiutassero---e si dice che conferisca al suo possessore il potere sulla salute. Secondo la leggenda l'idolo era a bordo di una nave affondata vicino a Krondor, ma lo Strisciante crede che sia arrivato a terra e che alla fine sia stato sepolto qui quando questa città era keshiana.
+@ 233967
+> \tE se ti portiamo questa statua, ci dirai ciò che ci serve sapere?
+@ 234059
+> \tHai la mia parola. Tutto ciò che vi serve sapere.
+@ 234144
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Kat
+@ 234286
+> \t@4 fece cenno alla figura dall'altra parte della sala.\n\tLa donna annuì, poi attraversò il pavimento di legno finché non fu davanti a loro.
+@ 234459
+> \tNell'ultima ora ho sentito per tre volte il passo dei Beffardi. Dov'è l'idolo?
+@ 234575
+> \tNon l'abbiamo ancora trovato. Devi darci tempo...
+@ 234650
+> \tNon ho tempo da darvi! Sono viva solo grazie al cervello che mi ha dato lo Strisciante. Trovate l'idolo o il nostro accordo salta.
+@ 234824
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Kat_HAS_NO_IDOL
+@ 234968
+> \tNon erano soli.\n\tIl polso di @0 accelerò quando vide la figura solitaria avvicinarsi; ma quando fu chiaro che non venivano attaccati, si rilassò un po'. La donna attraversò il pavimento di legno finché non fu davanti a loro.
+@ 235236
+> \tSento i Beffardi sempre più vicini. Avete trovato l'Idolo di Lassur per me?
+@ 235347
+> \tNon temi che lo Strisciante abusi dell'Idolo? Con quello potrebbe uccidere centinaia di persone, il Principe o forse perfino il Re. Sei sicura di volerglielo dare?
+@ 235544
+> \tConto proprio sul fatto che lo usi. Vedi, non ha imparato tutto quello che c'è da sapere sull'Idolo. L'Idolo di Lassur dà davvero al suo possessore il potere sulla vita, ma nessuno su Midkemia può esserne il vero possessore---il suo possessore è Lassur, e quello non è che un altro nome isalani di Lims-Kragma, la Dea della Morte. Chiunque altro lo reclami muore entro un mese.
+@ 235928
+> \tPensavo che lavorassi per lo Strisciante!
+@ 235986
+> \tNessuno lavora per lo Strisciante. Gli uomini che lo circondano lo fanno per paura o per debiti, ma nessuno per lealtà! Ho intenzione di mandare in rovina i suoi piani, ma non abbiamo tempo di parlarne. Torniamo al nostro accordo. Che cosa vi serve sapere?
+@ 236245
+> \tChi guida i maghi dello Strisciante?
+@ 236300
+> \tNon ne sono sicura, ma credo che sia l'Abate Graves a Malac's Cross. Un tempo era noto come scrivano eccezionale, e gli venivano affidati i libri provenienti da Stardock finché Pug non scoprì che cosa stava succedendo.
+@ 236527
+> \tQuindi all'Abate sarebbero stati affidati libri di magia da trascrivere?
+@ 236618
+> \tLibri di ogni genere. È stato lui a scoprire la vera natura dell'Idolo di Lassur e a riferirmela.
+@ 236754
+> \tCredo che tu mi abbia detto ciò che mi serviva sapere. Grazie, e spero che tu...ti auguro ogni bene.
+@ 236864
+> \tAlla fine si riduce sempre al male minore, no? Forse un giorno le nostre scelte non saranno così cupe. Addio, ragazzo, e buona fortuna anche a te.
+@ 237053
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Kat_HAS_IDOL
+@ 237213
+> \tGorath si fermò.\n\tFissando Owyn intensamente, aspettò che il ragazzo si spiegasse. "Mi hai toccato la spalla. Volevi parlarmi?" brontolò Gorath.\n\t"No," rispose una voce alle loro spalle. "Sono stato {f1}io..."
+@ 237452
+> \tAll'inizio credevo di illudermi, ma vedo che non è così. Come mai sei qui? Ho sentito dire che la tua testa era stata infilzata su un palo fuori Sar-Sargoth.
+@ 237641
+> \tNon tutti quelli che vivono nelle Terre del Nord si piegano alla volontà di Delekhan. La provvidenza ha voluto che fuori dalla mia cella mettesse di guardia un mio cugino stretto, che aveva compassione della mia situazione. Mi ha fatto guadagnare il tempo per fuggire.
+@ 237871
+> \tCosì ora al tuo posto è appesa la testa di tuo cugino...Porti una grave responsabilità sulle spalle.
+@ 237990
+> \tUna ragione in più per vedere la fine del regno di Delekhan, Obkhar! Pagherà il suo sangue per il mio; per ogni offesa contro la mia gente, la raddoppierò contro la sua carne. Non gli darò tregua, non gli concederò pietà, non tratterrò alcun colpo contro di lui per tutto ciò che ha fatto al nostro popolo. Penserei che tu fossi d'accordo, Obkhar!
+@ 238325
+> \tSulle tombe di tutti quelli che ha ucciso, giuro che la tua causa è la mia, Gorath! In qualunque modo io possa aiutarti, devi solo chiedere. Ma tutti questi discorsi sono inutili. Prima dobbiamo fuggire da questo posto, o non resterà niente da vendicare.
+@ 238567
+> \tAlcuni che sono stati prigionieri qui prima di noi mi hanno detto che c'è un fiume che scorre sottoterra e si mescola con il fiume Isbandi.
+@ 238725
+> \tL'ho visto con i miei occhi, ma i fumi che ne escono possono togliere le forze a un uomo. A volte ho visto alcuni degli uomini di Venutrier indossare maschere fatte di osso e stoffa...Se le avessimo noi tre, credo che potremmo fuggire.
+@ 239017
+> \tResta qui. La tua assenza potrebbe attirare troppa attenzione. Il ragazzo e io troveremo le maschere e torneremo.
+@ 239222
+> \tAllora è la provvidenza che le abbiamo già ottenute. Prendi questa e fuggi.
+@ 239336
+> \tVedo che nelle Terre del Nord ci sono molti che dovranno fare ammenda quando questa guerra di Delekhan sarà fermata.
+@ 239474
+> \tDelle ammende non m'importa, Obkhar. Ho smesso da tempo di pensare al trono di Sar-Sargoth. Sogno solo la fine di questo incubo.
+@ 239628
+> \tÈ triste che chi più dovrebbe guidare desideri spesso tutt'altro. Ma non ti costringerò a prendere ciò che non vuoi. Sei una creatura d'onore, Gorath.
+@ 239823
+> \tMagra consolazione in un mondo impazzito. Va', Obkhar, e buona salute. Dividiamoci e conquistiamo.
+@ 240021
+> \tObkhar ricomparve.\n\tSembrava di umore migliore dell'ultima volta che l'avevano visto, e @4 pensò che la possibilità di fuggire gli avesse restituito il coraggio rubato da settimane nelle caverne. Come lui e Owyn, forse cominciava a vedere una speranza...
+@ 240290
+> \tSei tornato con le maschere?
+@ 240344
+> \tNo. Abbiamo qualche difficoltà a muoverci nel buio quaggiù.
+@ 240440
+> \tTi ci abituerai. Ci vuole solo un po' di tempo...
+@ 240517
+> \tNon ho nessuna intenzione di {f1}abituarmi {f1}a nessun tipo di prigionia. Troveremo quelle maschere e torneremo con quelle, Obkhar. Ci scommetto la mia morte. Fino ad allora, resta vivo...
+@ 241031
+> \tNon sono riuscito a procurarmi una maschera. Le vostre imprese hanno avuto più successo?
+@ 241131
+> \tSì. Prendi questa e fuggi. Noi faremo lo stesso.

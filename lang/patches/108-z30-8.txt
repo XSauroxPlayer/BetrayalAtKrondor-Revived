@@ -1,0 +1,107 @@
+# DIAL_Z30.DDX
+@ 63212
+> \tAl momento semo fermi de brutto. C'avevamo un tratto de miniera scoperto, quasi tutta la lunghezza fino a Elvandar, quando avemo trovato n'antro maledetto buco de Brak Nurr! Era solo un cucciolo e semo riusciti a ammazzallo, ma c'ha tenuti piegati pe' settimane. Da solo è riuscito a fà crollà diverse centinaia de metri de roccia. Dovemo assicuracce che la miniera regga a novi colpi de martello. N'antri pochi mesi e dovremmo arrivà a Elvandar.
+@ 64023
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C3_Naddur_Ban_Dok
+@ 64610
+> \tDateme pure la colpa pe' coraggio o chiamateme toro ubriacone, ma c'ho la mano sur martello svelta come chiunque sotto 'ste montagne. Nun posso levà mesi de scavi de Brak Nurr in un battito de ciglia, sapete! Se dovete proprio vedé Elvandar, tornate fra un mese o giù de lì e magari avremo sfondato!
+@ 65304
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C3_Naddur_Ban_Dok
+@ 65708
+> \tV'ho sentito venì giù pe' er passaggio, e pe' un momento ho pensato che eravate n'antra de quelle bestiacce venuta a sbatacchiamme l'ossa. Me sa che quaggiù semo ancora tutti un tantino nervosi.
+@ 65924
+> \tSpero di non avervi spaventato troppo. Stavamo solo cercando un modo per arrivare a Elvandar. Credo di aver sentito una volta che è dall'altra parte delle Grey Towers...
+@ 66107
+> \tL'avete {f3:trovato} er modo! 'Ste miniere vanno da 'na parte all'antra delle Grey Towers. Qui c'era stato un crollo, ma avemo sfondato mezz'ora fa. Ho visto mi' fratello McCannur pe' la prima vorta da mesi! Oh, ma c'è stata pure qualche perdita tragica. Nelle caverne c'era 'na cascata, e li passaggi pe' arrivacce so' stati danneggiati de brutto. Nun so se la rivedremo mai. 'Na cosa terribile, terribile, er macello che hanno fatto 'sti Brak Nurr...
+@ 66566
+> \tMa possiamo passare fino a Elvandar?
+@ 66622
+> \tSì! Ma ve consiglio de restà nei passaggi principali, perché ce so' certi tratti tortuosi che a quarche umano je danno fastidio. Di solito nun ve lasceremmo annà da soli perché ve perdereste, ma so' stati liberati solo li passaggi principali. Ce la farete senza pericolo.
+@ 66886
+> \tPrima di andare, possiamo farvi qualche domanda?
+@ 66954
+> \tNun vedo perché no. Che te serve sapé, ragazzo?
+@ 67056
+> \tImmagino che dovremmo andare. Gorath e io abbiamo parecchio da fare.
+@ 67166
+> \tE chi nun ce l'ha! Ma 'na giornata più felice nun l'avevo da un pezzo. Se volete passà fino a Elvandar, seguite er naso verso ovest finché nun vedete la luce der giorno.
+@ 67341
+> \tCome si dice `grazie' nella vostra lingua?
+@ 67414
+> \tNun credo che la lingua tua ce se riuscirebbe a girà intorno, sennò te lo direi, ma te ringrazio lo stesso. Bon viaggio.
+@ 67557
+> \tGrazie, allora. Gorath, perché non fai strada tu?
+@ 67659
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C6_Naddur_Ban_Dok
+@ 68025
+> \tNun m'aspettavo de vedevve pe' un po'. Ve sete persi ner Mac?
+@ 68117
+> \tNo, mi è solo venuto in mente che forse potreste rispondere a qualche domanda.
+@ 68218
+> \tNun te posso garantì de ditte quello che vòi sapé, ma farò der mio meglio. Fa' le tue domande.
+@ 68362
+> \tGrazie ancora per la pazienza. Ci siete stato d'aiuto.
+@ 68438
+> \tLo spero, pe' er bene tuo. Se nun te dispiace, me sa che torno ar lavoro. C'ho ancora un sacco de cose da fà.
+@ 68562
+> \tCerto. Grazie ancora per la pazienza. Anche Gorath e io abbiamo qualcosa da fare...
+@ 68708
+> \tFINE DEL PERCORSO DI DIALOGO : HM_C6_Naddur_Ban_Dok
+@ 68831
+> \tUna figura si mosse nella galleria.\n\tComparso apparentemente dal nulla, un ragazzino li fermò prima che potessero andare oltre.
+@ 69009
+> \tChi siete e che volete sulla Strada Maestra dei Ladri?
+@ 69084
+> \tSono il Seigneur Locklear e nelle fogne del Principe faccio quello che mi pare! Se sei sveglio anche solo la metà di quanto sembri, ti consiglio di toglierti di mezzo.
+@ 69263
+> \tSono svelto con la lama, io. Fate un altro passo e vi sistemo, eccome!
+@ 69349
+> \tL'unica cosa che farai, mio giovane amico, è morire di una brutta morte sulla punta della mia spada. Tiravo di scherma con Jimmy Manolesta e sono una lama più veloce di lui. Vuoi ancora sbarrarmi la strada?
+@ 69564
+> \tJimmy Manolesta? È una {f3:leggenda}{f0}, signore. Tra un po' mi direte che siete andato a letto con l'Imperatrice Lakeisha del Kesh...Però vi consiglio di fare i bravi, perché c'ho cinque tipi che aspettano un po' più giù per assicurarsi che non mi succeda niente, capito? Non è che siete venuti per conto del Seigneur James, eh?
+@ 69893
+> \tIl Seigneur James? Allora tu non...be', forse sì.
+@ 69969
+> \tVa bene, allora, veniamo al sodo. Se non vi ha mandati lui, {f3:sarete} voi a risponderne all'Uomo Retto e non io, quindi me ne lavo le mani. Solo, attenti a dove mettete i piedi quaggiù, perché c'è un po' di maretta. Salve.
+@ 70207
+> \tAspetta...non sappiamo orientarci quaggiù.
+@ 70274
+> \tVi sembro un dannato paggio? C'ho affari miei da sbrigare...
+@ 70377
+> \tSolo qualche domanda?
+@ 70426
+> \tVa be', purché non mi chiediate niente che mi metta nei guai con il Maestro della Notte. Che volete sapere?
+@ 70599
+> \tOra me ne vado, che c'ho affari con l'Uomo Retto. Dovete venire a raccontarmi qualche altra delle vostre favole su Jimmy Manolesta.
+@ 70757
+> \tMagari lo faremo. Grazie dell'aiuto.
+@ 70845
+> \tFINE DEL PERCORSO DI DIALOGO : C1_Limm
+@ 71162
+> \tAltolà, voi tre. Questa è la Strada Maestra dei Ladri e nessuno di voi mi sembra un Beffardo. Sparite.
+@ 71293
+> \tE che cosa mi impedisce di portare quaggiù il Corpo dei Lancieri di Krondor a sfondare il vostro cancello?
+@ 71411
+> \tLa stessa cosa che ha impedito a tutti i Principi di Krondor di fare proprio questo. Lo sapremmo una settimana e un giorno prima, con il tempo per farci un pisolino in mezzo. Mentre loro arrancavano quaggiù, noi saccheggeremmo le loro case e le loro caserme e ci arricchiremmo con la spedizione.
+@ 71701
+> \tVia da quattordici anni e i Beffardi sono proprio come li ho lasciati...Voglio che tu faccia sapere all'Uomo Retto che il Seigneur James ha bisogno di accedere alle fogne, solo per qualche ora.
+@ 71896
+> \tIl Seigneur James? Oh, be', allora è diverso. Al Riposo dei Beffardi non si parla d'altro da quasi due mesi! Il Maestro della Notte è stato chiarissimo: dobbiamo aiutarvi in qualunque modo possiamo.
+@ 72132
+> \tE come mai?
+@ 72165
+> \tNon ne ho proprio idea. Io faccio quello che dice il Maestro della Notte. Ha anche detto che dobbiamo rispondere a qualunque domanda abbiate.
+@ 72333
+> \tDevo andare a controllare un paio di cose dall'altra parte delle gallerie, quindi ora me ne vado. Badate di non sconfinare nel mio territorio.
+@ 72491
+> \tIl tuo territorio è al sicuro con noi, stai tranquillo. Di' all'Uomo Retto che James lo saluta.
+@ 72634
+> \tFINE DEL PERCORSO DI DIALOGO : HNM_C2_Limm
+@ 72926
+> \tSalve, Seigneur. La Strada Maestra è vostra, almeno per ora. Però state attenti agli uomini dello Strisciante.
+@ 73094
+> \tAdesso dobbiamo andare, Limm. Grazie ancora per l'aiuto.
+@ 73182
+> \tSe foste davvero grato, mi direste come si entra in quel palazzo di Arutha, così potrei procurarmi qualche cosina luccicante...
+@ 73331
+> \tFarò finta di non averlo sentito e saremo {f3:pari.} Abbi cura di te, Limm.

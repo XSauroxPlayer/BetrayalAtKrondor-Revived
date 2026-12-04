@@ -1,0 +1,91 @@
+# DIAL_Z20.DDX
+@ 21153
+> \tSospetto che il cimitero fuori LaMut si riempirà più in fretta di quanto il becchino riesca a scavare buche, se le strade diventeranno ancora più pericolose.
+@ 21311
+> \tÈ più vero di quanto immaginiate. Ora di notte le strade sono pattugliate dalla guardia di LaMut. Chiunque venga trovato fuori dopo il tramonto sarà ucciso a vista.
+@ 21476
+> \tNessuna eccezione?
+@ 21511
+> \tDubal mi ha detto che è riuscito a...mercanteggiare, si dice così?...per passare una delle guardie, ma d'altra parte lui ha un dono speciale con le parole. Io, personalmente, non vorrei affidarmi a un'abilità simile.
+@ 21769
+> \tQuando ho provato a mercanteggiare, mi è sempre andata male. Chiedetemi di sfilare il vestito a una contadinella con il fascino, nessun problema. Ma quando si tratta di convincere un mercante a vendermi qualcosa sottocosto, sono tutt'altro che esperto.
+@ 22034
+> \tNon siete nato sapendo camminare, eppure non sembrate avere difficoltà a mettere un piede davanti all'altro. Si può imparare qualunque cosa, purché si voglia davvero impararla.
+@ 22229
+> \tAllora con chi dovrei parlare per imparare a mercanteggiare? Con Dubal?
+@ 22310
+> \tDubal è Dubal. Il suo talento fa parte di lui e dubito che capisca le sue stesse capacità. A Romney però vive una persona che credo possa esservi d'aiuto. Si chiama Mitchel Waylander ed è il capo di una gilda molto potente, la Gilda dei Vetrai. Ho avuto una lunghissima conversazione con lui quando voleva comprare alcuni dei nostri vasi tsurani. Credo che potrebbe insegnarvi qualcosa sul mercanteggiare.
+@ 22934
+> \tNon dico che ci interessi uccidere il vostro Brak Nurr, ma se lo cercassimo, com'è fatto?
+@ 23067
+> \tAlto 'na volta e mezza voi, e fatto de pietra, come roccia viva, ecco. Dalle narici soffiano 'na nebbia verde, ma io starei attento a nun avvicinarmi troppo pe' guardare, ché ve tirano 'n masso in testa de sicuro. Abbiamo già avuto qualche spaccone venuto a provare a far fuori la bestiaccia, ma più de tanto nun sono riusciti a fare, a parte farsi conciare così male da aver bisogno dell'aiuto de 'n tempio. Però io starei attento a loro quanto alla bestiaccia. Nessuno de loro vuole altro che pigliarsi l'oro che abbiamo offerto a chi ammazza la creatura.
+@ 23721
+> \tCon come ci stanno andando le cose ultimamente, forse faremmo bene a cercare un po' d'aiuto nei templi anche noi. Dove sono i più vicini?
+@ 23888
+> \tNoi nani nun ce perdiamo granché fuori dalle Grey Towers o da Stone Mountain, ma per quel che so c'è un Tempio di Killian tra Zun e Hawk's Hollow. Credo che ci sia pure un Tempio di Ishap qua vicino, ma nun mi ricordo di preciso dove.
+@ 24216
+> \tChe cos'è una serratura a parole moredhel?
+@ 24264
+> \tUna serratura più bastarda nun è mai stata fatta, né da nani né da uomini. Ha delle rotelline che uno gira, ognuna con una lettera dell'alfabeto. Per aprire il forziere bisogna far comporre alle lettere la parola che chi ha fatto la serratura aveva in mente per aprirla. Quasi tutte hanno una piastra con un indizio sul davanti, scritta in moredhel---caso mai il fabbro si scordasse la parola. Certo, alla stragrande maggioranza della gente del Regno la piastra nun serve a niente. Scritta in quel maledetto moredhel!
+@ 24847
+> \tL'oste della Locanda della Ruota Blu a LaMut ha detto che potreste riparare le nostre armature...
+@ 24963
+> \tSe nun stessimo a scavare per tirarci fuori da 'sto bel pasticcio, sì, qualcosa per voi potremmo fare, ma siamo tutti occupati, fino all'ultimo. Scusate se ve lo dico, ma abbiamo problemi un po' più urgenti delle armature ammaccate. Potreste provare da un eremita che abita vicino a Hawk's Hollow. Negli ultimi anni s'è fatto una certa fama.
+@ 25386
+> \tChi o che cos'era Rhuargh, e che cos'è la sua camera? Ho sentito qualcuno parlare di lui...di quella cosa?
+@ 25499
+> \tSentito, un corno! Siete andati a ficcanasare, eh? Ma nun c'è niente di male. Rhuargh era una bestia magnifica, un drago! Per secoli ha vissuto qua nel Mac Mordain, ma alla fine se n'è andato quasi dieci anni fa. Ho sentito il nostro Re Dolgan dire che il consorte elfo Tomas era presente quando Rhuargh è morto, ma faccio fatica a crederci. La camera però è una meraviglia, sepolta da qualche parte oltre il punto dove stiamo scavando adesso. Un tempo lì c'era parecchio tesoro---una quantità sfortunatamente grande chiusa in forzieri con serrature a parole moredhel---e forse c'è ancora. Tornate più tardi, e magari andiamo a vederla insieme!
+@ 26207
+> \tSe non potete riparare le nostre armature, pensate almeno di poter fare qualcosa per le nostre spade? Mi spiace essere difficile, ma siamo davvero in una situazione critica.
+@ 26386
+> \tSei sordo, ragazzo? Te l'ho detto prima che al momento nun abbiamo tempo per mettersi a riparare roba. Siamo in una situazione critica pure noi, se nun l'hai notato!
+@ 26567
+> \tSaremmo disposti a pagarvi...
+@ 26621
+> \tNe sono sicuro, così come so che i nani là sotto sarebbero disposti a pagare per uscire da sotto la roccia! È questione di tempo, di tempo! \n\tBah! Senti, se vi faccio vedere un trucco per affilare le spade, mi promettete di nun dar fastidio a nessun altro nella miniera? Credo di poter far fruttare una manciata di sovrane a LaMut e ingaggiare qualche schiena robusta.
+@ 27005
+> \tAvete la mia parola d'onore.
+@ 27052
+> \tMe la farò bastare. Vi insegno in fretta qualcosa sulla fabbricazione delle armi, ma per il disturbo voglio 50 sovrane. Affare fatto?
+@ 27310
+> \tAvrete l'oro prima che ce ne andiamo. Ora vediamo questo vostro trucco.
+@ 27404
+> \tGuardate quello che faccio, e attenti. Nun voglio ripetermi più del necessario. Per prima cosa, vi serve una cote a portata di mano. Senza, il mio trucco è inutile come le ginocchia a un pesce. \n\tLa cosa più importante da tenere a mente è l'angolo con cui si passa la lama sulla pietra...Si fa così...
+@ 27748
+> \tInteressante... \n\tSi affila la lama in modo che il filo del metallo abbia piani contrari. Lati opposti, direzioni opposte nella grana. Dovrebbe dare un taglio interessante.
+@ 27941
+> \tDarà un taglio che il vostro avversario nun scorderà in fretta. La lezione sulla fabbricazione delle armi è finita, ragazzo. Abbiamo tutti e due cose più importanti da fare.
+@ 28146
+> \tAvete mai avuto la sensazione che gli dei si prendessero gioco di voi...
+@ 28234
+> \tNun avete i soldi per pagarmi. Se nun potete spendere i soldi, io nun posso spendere il tempo. È semplice.
+@ 28410
+> \tA dire il vero al momento non pensavo a una lezione. Vedremo se troviamo qualcun altro che ci affili le spade.
+@ 28553
+> \tCome vi pare. Abbiamo tutti e due cose da fare.
+@ 28665
+> \tMi sorprende che non abbiamo visto molti casi di Febbre Queghiana da queste parti. Giù all'Abbazia di Ishap a Sarth ci hanno dei problemi.
+@ 28825
+> \tBah! Se dovete parlare di Bourgalan, chiamatela col suo nome come si deve, nun con quel latrato keshiano.
+@ 28946
+> \tSarth era dei nani?
+@ 28985
+> \tL'abbazia in sé no, ma le caverne sotto sì! Era la più grande miniera di smeraldi che i nani abbiano mai scavato, il Mac Bourgalan Dok. Si stendeva per miglia in ogni direzione e parte delle camere passava proprio sotto il punto dove adesso sorge l'Abbazia, anche se mi risulta che quei preti sciocchi abbiano riempito le gallerie di libri fino al soffitto. Le caverne sarebbero ancora nostre, ma abbiamo fatto un accordo con Mejakaar Toppanera quando si è trasferito nella rocca costruita sopra uno degli ingressi.
+@ 29495
+> \tE Mejakaar possiede ancora la miniera?
+@ 29549
+> \tSì, se si può dire che i cadaveri possiedono qualcosa. È morto da un bel pezzo, anche per come contano il tempo i nani. Adesso le miniere sono proprietà dei Fratelli di Ishap, anche se dubito che sappiano come arrivare dalle loro cripte ai passaggi principali della miniera.
+@ 29884
+> \tAvete idea di dove potremmo mettere le mani su un'armatura a piastre delle Grey Towers?
+@ 29972
+> \tAh, maledizione! Me li mangio a cena quei disgraziati se continuano così...Avete parlato con quei maledetti coboldi, eh? Per che cosa vi hanno detto che vogliono l'armatura a piastre? Un tesoro per Rhuargh? Un riscatto per una principessa coboldo perduta? Vi stanno prendendo in giro, e a spese nostre. Una Piastra delle Grey Towers da questa parte del Cadal nun la trovate!
+@ 30334
+> \tChe sciocco che sono. Immagino che i nani abbiano giurato di non portare più armature?
+@ 30423
+> \tTonti come mandriani...tutti voi del Regno. Noi nani nun viviamo in queste miniere più di quanto il vostro Re Lyam viva nell'oceano, anche se governa il suo regno da un'isola! La gran parte della nostra gente vive in villaggi molto simili ai vostri, l'unica differenza è che quasi tutti i nostri villaggi sono sul lato occidentale delle Grey Towers. Da questa parte di LaMut nun c'è molta richiesta di armature naniche.
+@ 30853
+> \tAllora non c'è assolutamente modo di trovare un'armatura nanica.
+@ 30943
+> \tNun ho detto proprio questo, mi pare. Potreste andare a guardare in uno dei vecchi campi di battaglia. A volte lì saltano fuori pezzi delle vecchie guerre.
+@ 31148
+> \tOwyn, ti piacerebbe vedere un campo di battaglia dei nani? A me sì, e sono sicuro che Naddur scoppierà se non ci dice come trovarne uno. Vero, Naddur?

@@ -1,0 +1,57 @@
+# C11.BOK
+
+@ p0.0
+< {s1}lood soaked rags collected at the boy's feet.
+> {s1}ende intrise di sangue si ammucchiavano ai piedi del ragazzo.
+
+@ p0.1
+< {s1}One by one he tended the wincing soldier's purple wounds, stitched, salved, bandaged, did what little he could in the leaping golden halo of firelight. Fortunately for his roadside patient, he could do more than most.
+> {s1}Una dopo l'altra curò le ferite violacee del soldato, che sussultava: le ricucì, le unse, le fasciò, fece quel poco che poteva nel guizzante alone dorato del fuoco. Per fortuna del suo paziente di strada, lui poteva fare più della maggior parte della gente.
+
+@ p0.2
+< {s1}Fingers slick with alum ointment, he worked fervently to tie off a catgut cord, then brushed the injury with a light touch that to the untrained eye would seem only a friendly pat---others would recognize the telltale hand gesture as a magical ward against infection.
+> {s1}Con le dita unte di unguento all'allume, lavorò con fervore per annodare un filo di budello, poi sfiorò la ferita con un tocco leggero che a un occhio inesperto sarebbe sembrato solo una pacca amichevole---altri avrebbero riconosciuto in quel gesto della mano un sigillo magico contro l'infezione.
+
+@ p0.3
+< {s1}"Done," Owyn sighed, wiping his hand in a rust colored cloth. "No guarantees, though. The stitches may hold all the way to LaMut and then again, push too hard and you could be bleeding like a stuck pig on Midsummers..."
+> {s1}"Fatto," sospirò Owyn, pulendosi la mano in uno straccio color ruggine. "Però niente garanzie. I punti potrebbero reggere fino a LaMut, ma se ti sforzi troppo potresti sanguinare come un maiale sgozzato a Mezza Estate..."
+
+@ p0.4
+< {s1}"You did---fine," Seigneur Locklear replied, smiling approval before rolling down his sleeve. "It'll scar but it's good for a noble's reputation. Lets the kingdom folk know he isn't resting on his laurels and it impresses the ladies. I'll be sure to look you up in Tiburn if ever I need stitching up again."
+> {s1}"Hai fatto---bene," rispose il Seigneur Locklear, sorridendo con approvazione prima di riabbassarsi la manica. "Resterà la cicatrice, ma fa bene alla reputazione di un nobile. Fa sapere alla gente del regno che non dorme sugli allori, e fa colpo sulle dame. Se mai avrò ancora bisogno di qualche punto, verrò di sicuro a cercarti a Tiburn."
+
+@ p0.5
+< {s1}The boy accepted the compliment with a humble nod while he packaged away the rest of his medical supplies, his thoughts focused instead on a third man who slumped in the shadows across from them. Despite the manacles that bound the stranger's hands and the distance that separated them, the boy felt dreadfully exposed, his avenues of escape limited should Locklear's elven-looking prisoner decide to liberate himself.
+> {s1}Il ragazzo accolse il complimento con un umile cenno del capo mentre riponeva il resto delle sue medicine, ma i suoi pensieri erano rivolti a un terzo uomo, accasciato nell'ombra di fronte a loro. Nonostante i ceppi che legavano le mani dello straniero e la distanza che li separava, il ragazzo si sentiva terribilmente esposto, con poche vie di fuga se il prigioniero dall'aspetto elfico di Locklear avesse deciso di liberarsi.
+
+@ p0.6
+< {s1}"What did he do?" Owyn whispered, jerking his head towards the man.
+> {s1}"Che cosa ha fatto?" sussurrò Owyn, indicando l'uomo con un cenno della testa.
+
+@ p0.7
+< {s1}"Gorath? Let's just say that he had the disadvantage of being at the wrong place at the wrong time," Locklear said cautiously. He snatched a greenish apple out of his knapsack, offering one to Owyn. "I have to take him to Krondor."
+> {s1}"Gorath? Diciamo solo che ha avuto lo svantaggio di trovarsi nel posto sbagliato al momento sbagliato," disse Locklear con cautela. Tirò fuori dallo zaino una mela verdognola e ne offrì una a Owyn. "Devo portarlo a Krondor."
+
+@ p0.8
+< {s1}"Did he kill someone?" Owyn asked.
+> {s1}"Ha ucciso qualcuno?" chiese Owyn.
+
+@ p0.9
+< {s1}"No."
+> {s1}"No."
+
+@ p0.10
+< {s1}"He attacked you."
+> {s1}"Ti ha aggredito."
+
+@ p0.11
+< {s1}The Seigneur wiped apple juice from his mouth, shook his head. "No, no, not exactly."
+> {s1}Il Seigneur si pulì il succo di mela dalla bocca e scosse la testa. "No, no, non proprio."
+
+@ p0.12
+< {s1}"Well, who cut you up then?"
+> {s1}"Be', allora chi ti ha conciato così?"
+
+@ p0.13
+< {s1}Before Locklear could reply...
+> {s1}Prima che Locklear potesse rispondere...

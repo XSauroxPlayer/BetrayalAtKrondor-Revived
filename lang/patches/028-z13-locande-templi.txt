@@ -1,0 +1,91 @@
+# DIAL_Z13.DDX
+@ 12271
+> \t@4 bussò sul banco.\n\tPoco dopo comparve il guardiano notturno, con un'espressione seccata. "Ancora voi. Possiamo sistemarvi di nuovo, alla stessa tariffa di @0 a notte. Stanotte però {f1}gradirei che non prendeste a calci gli altri clienti mentre cercate il vaso da notte. Allora...un'altra notte?"
+@ 12618
+> \tIl registro degli ospiti era aperto.\n\tIncuriosito, @4 si assicurò che il guardiano notturno non stesse arrivando, poi scorse le pagine. Anche se non c'erano nomi che conoscesse, rimase perplesso da un cerchio rosso tracciato intorno ai falsi nomi con cui viaggiavano.\n\t"Togli il naso da lì," sbottò il guardiano notturno, comparendo sulla soglia. "Sono informazioni {f1}riservate. L'unica cosa che hai da fare qui è segnarti per un'altra notte. È questo che vuoi?"
+@ 13099
+> \t@5 sbadigliò.\n\t"Dormito bene?" chiese il guardiano notturno.\n\t"Non proprio," rispose @3, stropicciandosi gli occhi. "Il tizio che divideva il letto con noi si è rigirato tutta la notte. Continuava a piantarci i gomiti nella pancia."\n\t"E le dita nelle nostre {f1}borse {f1}dei soldi{f0}!" ringhiò @5, controllando le loro finanze. "Ci ha rubato una manciata di sovrane d'oro."\n\tIl guardiano notturno sorrise nervoso. "Capirete che niente...che...il locale non può essere ritenuto {f1}responsabile{f0}. Però posso segnarvi per un'altra notte. Vi...ehm, interessa?"
+@ 13644
+> \t@4 tamburellò le dita sul banco.\n\tDopo una breve attesa, il guardiano notturno entrò fischiettando, con un'espressione allegra. "Allora, signori, avete passato una bella notte?"\n\t"Eccellente," declamò @4 con falsa sincerità. "Non ricordo di aver mai dormito meglio. Quando, naturalmente, {f1}riuscivo a dormire. Che cosa facevate quaggiù, scuoiavate gatti?"\n\tUn rossore intenso si diffuse sul viso del locandiere. "Avevo {f1}compagnia{f0}. Era da un po'," disse imbarazzato. "Non potete fargliene una colpa, a un uomo, no? Allora...vi segno per un'altra notte?"
+@ 14228
+> \tArrivò il giorno.\n\tCon gli occhi cerchiati di rosso e lo stomaco sottosopra, @4 scese barcollando le scale per cercare il guardiano notturno della locanda. Furioso, picchiò sul banco.\n\t"Sì?" disse l'uomo, guardando torvo @4. "Che c'è?"\n\t"Uno dei vostri clienti di stanotte doveva avere qualche malattia. Ho passato tutta la mattina a vuotarmi lo stomaco nei vostri pitali."\n\tIl guardiano notturno non parve commosso. "Dovrò farli pulire." Abbassando gli occhi sul registro degli ospiti, fece scorrere il dito lungo i nomi. "Sembra che stasera abbia ancora posto. Restate di nuovo?"
+@ 14835
+> \tIl guardiano notturno li aspettava.\n\t"C'è un messaggio per voi," disse, vedendo @4. Infilando la mano sotto il banco, tirò fuori @0 sovrane. "Uno degli ospiti di stanotte mi ha detto di darvi queste e di dirvi che sono un regalo di Delekhan."\n\t@4 si irrigidì, la mano stretta sulle monete. "Nient'altro?"\n\t"No, era tutto," disse l'uomo allegro. "Solo dargli queste monete e dirgli che venivano da Delekhan. Allora, che ne dite di spendere un po' di questa fortuna inattesa per un'altra notte qui, eh? Basterà ampiamente a coprire la spesa."
+@ 15419
+> \t@4 sorrise.\n\tAncora intontito dal meritato sonno, attese paziente che il guardiano notturno uscisse dal suo ufficio dietro il banco.\n\t"Sembrate di buon umore," disse l'uomo, prendendo il registro degli ospiti.\n\t@4 si limitò a un cenno evasivo del capo, sapendo che il locandiere avrebbe potuto alzare le tariffe se fosse sembrato troppo soddisfatto del servizio.\n\t"Visto che avete dormito così bene, che ne dite di un'altra notte?" chiese il guardiano notturno. "E per mostrarvi quanto sono generoso, vi lascio la stessa tariffa. @0 a notte. Che ne dite?"
+@ 15994
+> \t@4 si accigliò.\n\t"Un'altra volta, guardiano," disse, battendo una nocca sul banco. "Un consiglio, però. Se volete più clienti, vi consiglio di abbassare i prezzi. Persino l'Imperatrice di Kesh si tirerebbe indietro davanti a quello che chiedete."
+@ 16267
+> \tIl locandiere si accigliò.\n\t"Lasciatemi indovinare," disse, leggendo l'angoscia sul viso di @4 mentre cercava il denaro nello zaino. "Non avete soldi ma vi serve solo un posto dove dormire stanotte perché vi inseguono dei furfanti, e mi sarete eternamente debitori se vi lascio passare la notte. Giusto?"\n\t"Credevo davvero di avere il denaro," disse @4.\n\t"Centinaia di uomini mi sono eternamente debitori, ma non pagano i conti. Fuori di qui."\n\tCon garbo il locandiere li accompagnò alla porta.
+@ 16809
+> \t@4 saldò il conto.\n\t"La stanza è di sopra," disse il guardiano notturno. "Buon riposo."
+@ 16928
+> \tLa stanza era angusta.\n\tAlzando le spalle, @3 scavalcò corpi che russavano e scelse un pezzo di pavimento che sembrava abbastanza comodo per la notte, mentre @5 si infilò in un letto già occupato da tre uomini dall'aria trasandata.\n\t"Ah, il romanticismo del viaggio," disse @3 ridacchiando. "Ci vediamo domattina."\n\tIn pochi istanti dormivano tutti profondamente...
+@ 17299
+> \tIn pochi istanti dormivano tutti profondamente...
+@ 17389
+> \tUn clic sinistro su questo pulsante chiude la schermata delle cure.
+@ 17468
+> \tUn clic sinistro su questo pulsante cura un personaggio.
+@ 17537
+> \tUn clic sinistro su questo pulsante passa al personaggio successivo.
+@ 17609
+> \tIl sacerdote scosse la testa.\n\tDue volte aveva esaminato tutti da capo a piedi, ma a quanto pareva non aveva trovato nulla che non andasse nei suoi pazienti.\n\t"Se siete maledetti o malati, non ne vedo alcun segno," disse a @4. "Siete sani quanto potrei immaginare."
+@ 17874
+> \tIl sacerdote alzò le spalle.\n\t"Non avete nulla che io possa curare," disse infine. "Le vostre ferite guariranno da sole col tempo o potranno essere curate da un cerusico, ma io posso guarire solo i mali di natura {f1}spirituale. Su di voi non c'è alcuna maledizione, né Lims-Kragma vi ha segnato per chiamarvi presto nelle sue sale. Sopravviverete senza aiuto."
+@ 18242
+> \t@ impallidì.\n\t"Temo di aver fatto il passo più lungo della gamba. Sembra che non abbia il denaro che credevo di avere."
+@ 18363
+> \t@ fu esaminato.\n\t"Ci vorranno molte ore del nostro tempo, e anche i sacerdoti devono trovare il modo di provvedere ai loro bisogni. Per la vostra condizione ci serviranno molti oli e candele... @0 dovrebbero coprire il costo dei nostri servigi."
+@ 18605
+> \t@ si mise a sedere.\n\tGuardandosi intorno nella stanza, sbatté le palpebre verso il sacerdote guaritore dall'aria sfinita che stava appoggiato nell'angolo. Vagamente ricordò gli eventi delle estenuanti ore trascorse, ore in cui si era dibattuto sul letto mentre i chierici salmodiavano su di lui, e altre in cui era sprofondato in sogni febbrili pieni di creature da incubo.\n\t"Siete libero dai vostri demoni," disse il sacerdote con un debole sorriso. La sua voce era roca per lo sforzo. "È stata una dura battaglia, ma ora state abbastanza bene. Potete andare."
+@ 19158
+> \t@ presentò @1 a un sacerdote.\n\tPassando la mano sul metallo, il giovane si accigliò, poi alzò lo sguardo su @. "Questo è {f1}già stato favorito dagli dei. Se volete, posso rimuoverne l'incantamento, ma dovete sapere che la potenza di un incantamento varia da tempio a tempio. Può darsi che la nostra benedizione sia meno efficace."\n\t"In che senso?" chiese @.\n\t"Dipende dalla natura degli dei. Le divinità considerate più potenti danno gli incantamenti più forti: sono Lims-Kragma, Kahooli, Dala e Tith. Dopo di loro vengono gli dei moderati: Killian, Silban, Ruthia, Banath e Astalon. Gli altri dei e dee sembrano più passivi riguardo alle faccende umane, e le loro benedizioni tendono a essere meno efficaci. Anche se non posso sapere con certezza quale tempio abbia benedetto quest'arma, posso comunque rimuoverne l'incantamento. Volete che lo faccia?"
+@ 20107
+> \tUn sacerdote accettò l'oggetto.\n\tCon cura posò @0 su un tavolino coperto da un panno bianco mentre apriva un libro preso da uno scaffale ingombro. Sfogliandone le pagine logore, trovò una colonna di numeri e vi fece scorrere il dito.\n\t"Mi sono sempre chiesto perché il prezzo di una benedizione cambi da oggetto a oggetto," disse @4, osservando il sacerdote. "Ha qualcosa a che fare con gli dei?"\n\t"Ha più a che fare con il modo in cui l'oggetto è stato fatto," spiegò il sacerdote. "Se nella sua fabbricazione sono stati usati metalli speciali o incantesimi per piegare il metallo, influiscono su quanto sarà difficile per noi far {f3:attecchire} una benedizione." Chinandosi sulla pagina, puntò il dito su una cifra. "Ah! Eccolo... per @0, saranno @1," disse il sacerdote.
+@ 20981
+> \t@ impallidì rendendosi conto di non avere abbastanza denaro. "Temo di aver fatto il passo più lungo della gamba. Sembra che non abbia il denaro che credevo di avere."
+@ 21177
+> \t@ attese.\n\tIn lontananza sentiva la bassa salmodia dei sacerdoti nelle loro nicchie, le cui preghiere tessevano la trama dell'incantamento. Sembrava che fosse passata buona parte della giornata mentre ascoltava i sussurri sonori salire e scendere nella penombra. D'un tratto le porte di una grande sala si spalancarono e ne uscì il sacerdote, con la lama adagiata tra le braccia, avvolta in un panno bianco.\n\t"La vostra arma è stata incantata," disse il sacerdote con un inchino. "Usatela come vi impone il vostro posto sulla Grande Ruota."
+@ 21726
+> \t@ attese.\n\tIn lontananza sentiva la bassa salmodia dei sacerdoti nelle loro nicchie, le cui preghiere tessevano la trama dell'incantamento. Sembrava che fosse passata buona parte della giornata mentre ascoltava i sussurri sonori salire e scendere nella penombra. D'un tratto le porte di una grande sala si spalancarono e ne uscì il sacerdote, con l'armatura adagiata tra le braccia, avvolta in un panno bianco.\n\t"La vostra armatura è stata incantata," disse il sacerdote con un inchino. "Usatela come vi impone il vostro posto sulla Grande Ruota."
+@ 22274
+> \t@ consegnò l'oggetto.\n\tMentre il sacerdote si allontanava in fretta con @0, osservò gli arazzi del santuario interno del tempio. Molti sembravano vecchi di centinaia d'anni, i loro temi religiosi sfilacciati o consunti, rattoppati con umile impegno da tessitori assai meno abili degli autori originali.\n\t"Mi dispiace, ma la vostra richiesta è stata {f3:respinta."} Sorpreso, @ si voltò e vide che il sacerdote era tornato, con un cipiglio inciso sul volto. "Non può essere benedetto. Per qualche motivo è stato giudicato... {f3:inadatto."}
+@ 22835
+> \t@4 scostò le tende.\n\tLa parte posteriore del tempio era suggestiva quanto la sala della meditazione: una grande vasca occupava il centro di un cortile rigoglioso, chiuso su tutti i lati da un peristilio d'alabastro coperto di rampicanti. Subito fuori dallo spazio aperto si aprivano diversi archi, porte chiuse da pesanti tende tessute o invase da nubi di incenso che velavano la vista.\n\tLì vicino risuonò un gong e subito un sacerdote uscì in fretta da una porta, fermandosi alla vista dei supplicanti inattesi...
+@ 23426
+> \tI sacerdoti li salutarono.\n\tLasciando il rigoglioso cortile centrale, ripassarono attraverso le tende nella sala della meditazione deserta.
+@ 23689
+> \t@4 frugò nello zaino.\n\t"Quale dei vostri oggetti volete far benedire oggi?" chiese un sacerdote.
+@ 23849
+> \tIl sacerdote li fissò.\n\tCon gli occhi simili a fiammelle di candela che si spengono, si appoggiò al muro del tempio per sostenersi. "Non posso aiutarvi, non ora. Non finché non avrò dormito un po'," mormorò. "Dormire..."
+@ 24091
+> \tIl sacerdote scosse la testa.\n\t"Sto appena cominciando a imparare a guarire," disse, tenendo lo sguardo sul pavimento. "Finché non avrò imparato di più, dovrete rivolgervi all'Alta Sacerdotessa Beyla per qualunque cura vi serva."
+@ 24344
+> #Tempio di Killian#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 24948
+> #Tempio di Silban#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 25250
+> #Tempio di Sung#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 25550
+> #Tempio di Lims-Kragma#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 25857
+> #Tempio di Ruthia#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 26159
+> #Tempio di Banath#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 26461
+> #Tempio di Kahooli#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 26764
+> #Tempio di Dala#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 27064
+> #Tempio di Tith#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 27364
+> #Tempio di Guiswa#\tLa sala della meditazione era spartana e stranamente fredda, e sembrava ancora più fredda per la fiamma senza calore che ardeva nel sacro incensiere. L'unica concessione all'ornamento nel tempio sembrava lo strano disegno inciso sulla parete.
+@ 27792
+> \t@4 strizzò gli occhi.\n\tLa parete sembrava stranamente spoglia, come se lo spazio fosse stato preparato per una decorazione non ancora realizzata.
+@ 27941
+> \tIl fuoco era {f1}freddo{f0}.\n\tTurbato da quella fiamma innaturale, @4 decise di esplorare altrove.
+@ 28059
+> Lascia il tempio.
+@ 28096
+> Le tende sembravano portare a un santuario interno.

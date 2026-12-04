@@ -1,0 +1,529 @@
+# SPELLDOC.DAT
+
+@ 0
+< Dragon's Breath
+> Soffio del Drago
+
+@ 16
+< Duration: 10 minutes X Cost
+> Durata: 10 minuti x Costoo
+
+@ 44
+< Creates thick fog
+> Crea una fitta nebbia
+
+@ 62
+< Dannon's Delusions
+> Illusioni di Dannon
+
+@ 81
+< Cost: 5-10 Health/Stamina
+> Costo: 5-10 Salute/Vigore
+
+@ 107
+< Creates illusionary character
+> Crea un personaggio illusorio
+
+@ 137
+< Candle Glow
+> Luce di Candela
+
+@ 149
+< Cost: 1-15 Health
+> Costo: 1-15 Salute
+
+@ 167
+< Creates light below ground
+> Fa luce sottoterra
+
+@ 194
+< Despair thy Eyes
+> Dispera dei Tuoi Occhi
+
+@ 211
+< Cost: 2 Health/Stamina
+> Costo: 2 Salute/Vigore
+
+@ 234
+< Blinds target for short time
+> Acceca il bersaglio per poco
+
+@ 263
+< Flamecast
+> Getto di Fiamma
+
+@ 273
+< Damage: 3 x Cost
+> Danno: 3 x Costo
+
+@ 290
+< Area fire damage
+> Danni da fuoco ad area
+
+@ 307
+< Skyfire
+> Fuoco del Cielo
+
+@ 315
+< Cost: 12 Health/Stamina
+> Costo: 12 Salute/Vigore
+
+@ 339
+< Damage: 40
+> Danno: 40
+
+@ 350
+< Opponent must be carrying metal
+> Il nemico deve portare metallo
+
+@ 382
+< Hocho's Haven
+> Rifugio di Hocho
+
+@ 396
+< Cost: 7-14 Health/Stamina
+> Costo: 7-14 Salute/Vigore
+
+@ 422
+< Shields target from damage
+> Protegge il bersaglio dai danni
+
+@ 449
+< Gift of Sung
+> Dono di Sung
+
+@ 462
+< Health/Stamina transfer
+> Trasferisce Salute/Vigore
+
+@ 486
+< Scent of Sarig
+> Odore di Sarig
+
+@ 501
+< Duration: 12 hours
+> Durata: 12 ore
+
+@ 520
+< Caster can sense trapped chests
+> Rivela i forzieri con trappole
+
+@ 552
+< Bane of the Black Slayers
+> Flagello dei Sicari Neri
+
+@ 578
+< Cost: 10-15 Health/Stamina
+> Costo: 10-15 Salute/Vigore
+
+@ 605
+< Damage: 5 x Cost
+> Danno: 5 x Costo
+
+@ 622
+< Use on Black Slayers
+> Da usare sui Sicari Neri
+
+@ 643
+< Eyes of Ishap
+> Occhi di Ishap
+
+@ 657
+< Caster can sense vessels
+> Rivela i recipienti
+
+@ 682
+< Night Fingers
+> Ditanotte
+
+@ 696
+< Cost: 14 Health/Stamina
+> Costo: 14 Salute/Vigore
+
+@ 720
+< Allows caster to steal items.
+> Permette di rubare oggetti.
+
+@ 750
+< Requires Glory Hand
+> Serve la Mano della gloria
+
+@ 770
+< Grief of 1000 Nights
+> Dolore di 1000 Notti
+
+@ 791
+< Cost: 4-16 Health/Stamina
+> Costo: 4-16 Salute/Vigore
+
+@ 817
+< Opponent Held
+> Nemico immobilizzato
+
+@ 831
+< Mirror Wall
+> Muro Specchio
+
+@ 843
+< Cost: 20 Health/Stamina
+> Costo: 20 Salute/Vigore
+
+@ 867
+< Reflects projectile spells
+> Riflette le magie a proiettile
+
+@ 894
+< Touch of Lims Kragma
+> Tocco di Lims-Kragma
+
+@ 915
+< Cost: 50 Health/Stamina
+> Costo: 50 Salute/Vigore
+
+@ 939
+< Kills one enemy
+> Uccide un nemico
+
+@ 955
+< River Song
+> Canto del Fiume
+
+@ 966
+< Cost: 20 Health/Stamina
+> Costo: 20 Salute/Vigore
+
+@ 990
+< Summons Rusalki
+> Evoca le Rusalki
+
+@ 1006
+< The Unseen
+> L'Invisibile
+
+@ 1017
+< Caster can sense food
+> Rivela il cibo
+
+@ 1039
+< Nacre Cicatrix
+> Cicatrice di Madreperla
+
+@ 1054
+< Cost: 5-14 Health/Stamina
+> Costo: 5-14 Salute/Vigore
+
+@ 1080
+< Caster can sense magic items
+> Rivela gli oggetti magici
+
+@ 1109
+< Wrath of Killian
+> Ira di Killian
+
+@ 1126
+< Cost: 20 Health/Stamina
+> Costo: 20 Salute/Vigore
+
+@ 1150
+< Damage: 10-20
+> Danno: 10-20
+
+@ 1164
+< Earthquake trap
+> Trappola sismica
+
+@ 1180
+< Unfortunate Flux
+> Flusso Sfortunato
+
+@ 1197
+< Summons sprites to attack enemy.
+> Evoca folletti contro il nemico.
+
+@ 1230
+< Mad God's Rage
+> Furia del Dio Folle
+
+@ 1245
+< Cost: 3 / Strike
+> Costo: 3 / colpo
+
+@ 1262
+< Damage: 15 - 25 / Strike
+> Danno: 15 - 25 / colpo
+
+@ 1287
+< Strikes all opponents until dead.
+> Colpisce tutti fino alla morte.
+
+@ 1321
+< Could kill caster.
+> Può uccidere chi lo lancia.
+
+@ 1340
+< Mind Melt
+> Fondimente
+
+@ 1350
+< Damage: 3 x cost
+> Danno: 3 x Costo
+
+@ 1367
+< Damages opponent's psyche
+> Danneggia la psiche del nemico
+
+@ 1393
+< Skin of the Dragon
+> Pelle del Drago
+
+@ 1412
+< Cost: 4-20 Health/Stamina
+> Costo: 4-20 Salute/Vigore
+
+@ 1438
+< Duration: 
+> Durata: 
+
+@ 1449
+< Invisible armor
+> Armatura invisibile
+
+@ 1465
+< Steelfire
+> Acciaiofuoco
+
+@ 1475
+< Cost: 10 Health/Stamina
+> Costo: 10 Salute/Vigore
+
+@ 1499
+< Damage: Special
+> Danno: speciale
+
+@ 1515
+< Causes blade to do extra
+> Dà alla lama danni extra
+
+@ 1540
+< fire damage.
+> da fuoco.
+
+@ 1553
+< Winds of Eortis
+> Venti di Eortis
+
+@ 1569
+< Cost: 1-14 Health/Stamina
+> Costo: 1-14 Salute/Vigore
+
+@ 1595
+< Pushes target away from caster.
+> Respinge lontano il bersaglio.
+
+@ 1627
+< Firestorm
+> Tempesta di Fuoco
+
+@ 1637
+< Cost: 1-30 Health/Stamina
+> Costo: 1-30 Salute/Vigore
+
+@ 1663
+< Damage: 4 x Cost
+> Danno: 4 x Costo
+
+@ 1680
+< Strikes all targets within LOS.
+> Colpisce tutti quelli in vista.
+
+@ 1712
+< Gambit of the Eight
+> Gambetto degli Otto
+
+@ 1732
+< Cost: 2-18 Health/Stamina
+> Costo: 2-18 Salute/Vigore
+
+@ 1758
+< Creates a magic 'mine'
+> Crea una 'mina' magica
+
+@ 1781
+< Invitation
+> Invito
+
+@ 1792
+< Pulls target forward
+> Attira a sé il bersaglio
+
+@ 1813
+< Thoughts Like Clouds
+> Pensieri come Nuvole
+
+@ 1834
+< Cost: 10-20 Health/Stamina
+> Costo: 10-20 Salute/Vigore
+
+@ 1861
+< Confuses enemy spellcasters
+> Confonde i maghi nemici
+
+@ 1889
+< Final Rest
+> Ultimo Riposo
+
+@ 1900
+< Affects Black Slayers & Nighthawks
+> Su Sicari Neri e Falchi Notturni
+
+@ 1935
+< Stardusk
+> Crepuscolo Stellato
+
+@ 1944
+< Creates light above ground
+> Fa luce in superficie
+
+@ 1971
+< Union
+> Unione
+
+@ 1977
+< Cost: 15 Health/Stamina
+> Costo: 15 Salute/Vigore
+
+@ 2001
+< Duration: 20 minutes
+> Durata: 20 minuti
+
+@ 2022
+< Allows caster to read moredhel
+> Permette di leggere il moredhel
+
+@ 2053
+< And the Light Shall Lie
+> E la Luce Mentirà
+
+@ 2077
+< Cost: 15 Health/Stamina
+> Costo: 15 Salute/Vigore
+
+@ 2101
+< Duration: 2 hours
+> Durata: 2 ore
+
+@ 2119
+< Caster appears to be moredhel
+> Fa sembrare un moredhel
+
+@ 2149
+< Fetters of Rime
+> Ceppi della Brina
+
+@ 2165
+< Damage: 2 x Cost
+> Danno: 2 x Costo
+
+@ 2182
+< Freezes opponents
+> Congela i nemici
+
+@ 2200
+< Black Nimbus
+> Nembo Nero
+
+@ 2213
+< Deactivates trap crystals
+> Disattiva i cristalli trappola
+
+@ 2239
+< Thy Masters Will
+> Volere del Tuo Padrone
+
+@ 2256
+< Forces Wyverns to retreat.
+> Fa ritirare le viverne.
+
+@ 2283
+< Requires a wyvern egg.
+> Serve un uovo di viverna.
+
+@ 2306
+< Strength Drain
+> Prosciuga Forza
+
+@ 2321
+< Cost: 10-20 Health/Stamina
+> Costo: 10-20 Salute/Vigore
+
+@ 2348
+< Drains strength from victim and
+> Sottrae forza alla vittima e
+
+@ 2380
+< gives to caster.
+> la dà a chi lancia.
+
+@ 2397
+< Evil Seek
+> Cerca il Male
+
+@ 2407
+< Cost: 20-30 Health/Stamina
+> Costo: 20-30 Salute/Vigore
+
+@ 2434
+< Strikes more than one target
+> Colpisce più bersagli
+
+@ 2464
+< Line of sight: Yes
+> Linea di vista: Sì
+
+@ 2483
+< Line of sight: No
+> Linea di vista: No
+
+@ 2501
+< Damage: None
+> Danno: nessuno
+
+@ 2514
+< Duration: Variable
+> Durata: variabile
+
+@ 2533
+< Cost: Variable
+> Costo: variabile
+
+@ 2548
+< Damage: Variable
+> Danno: variabile
+
+@ 2565
+< Duration: Indefinite
+> Durata: indefinita
+
+@ 2586
+< Cost: 5-15 Health/Stamina
+> Costo: 5-15 Salute/Vigore
+
+@ 2612
+< Cost: 1-20 Health/Stamina
+> Costo: 1-20 Salute/Vigore
+
+@ 2638
+< Cost: 5 Health/Stamina
+> Costo: 5 Salute/Vigore
+
+@ 2661
+< Cost: 1-10 Health/Stamina
+> Costo: 1-10 Salute/Vigore
+
+@ 2687
+< Cost: 20 Health/Stamina
+> Costo: 20 Salute/Vigore
+
+@ 2711
+< Duration: 48 minutes X Cost
+> Durata: 48 minuti x Costoo

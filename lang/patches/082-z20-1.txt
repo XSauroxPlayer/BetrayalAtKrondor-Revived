@@ -1,0 +1,61 @@
+# DIAL_Z20.DDX
+@ 3209
+> \tA dire il vero, {f3:io...be'...no.} Quando vi ho visto mi era venuto in mente di chiedervi una cosa, ma qualunque cosa fosse, al momento mi è sfuggita del tutto. Vi dispiace se torno a chiedervela più tardi? Abbiamo alcune faccende da sbrigare altrove...
+@ 3518
+> \tAndate pure. Anch'io ho alcune cose da fare.
+@ 3584
+> \tSiete molto gentile. Grazie e addio...
+@ 3818
+> \tTemo che il mio senso dell'orientamento e delle distanze sia un po' confuso al momento. Ieri sera abbiamo bevuto tutti un po' e stiamo ancora cercando di smaltirne gli effetti. Da che parte è il posto più vicino dove potremmo darci una ripulita?
+@ 4052
+> \tDev'essere stata una bella sbronza, se siete così confusi! Andate dritti a sud lungo la strada principale e vi porterà fino a LaMut. Se cercate buon cibo, la Ruota Blu è una scommessa sicura, anche se vi avverto che il loro cibo tsurani può essere un po' piccante.
+@ 4388
+> \tIo, per primo, farei volentieri a meno di dormire per terra. Ci sono buone locande che potete consigliarci?
+@ 4508
+> \tC'è la Locanda della Ruota Blu a LaMut, oppure potreste provare il Nano Polveroso a Hawk's Hollow. Immagino che se foste proprio disperati potreste provare a entrare in una delle case abbandonate da quelle parti, ma io non riesco a dormire bene in una casa che potrebbe crollarmi addosso. Certo, può darsi che la gente se ne sia andata per buoni motivi. Ho sentito che parecchie persone a sud di Loriel se ne sono andate dopo che lì vicino ha cominciato a diffondersi un contagio.
+@ 5038
+> \tÈ rimasto qualcosa in qualcuna delle case abbandonate che avete visto?
+@ 5123
+> \tNiente di veramente prezioso. Avanzi di cibo in qualche credenza, ogni tanto una moneta d'oro finita sotto le fondamenta della casa. Per lo più oggetti perduti. La maggior parte dei posti che ho visitato avevano quelle serrature che non si possono forzare---come si chiamano----serrature Webber, ecco. Avevano le serrature Webber, e quindi non sono riuscito a entrare.
+@ 5515
+> \tSembrerà una follia, ma vi dispiacerebbe farmi vedere le mani?
+@ 5613
+> \tLe mani? Va bene...Perché?
+@ 5655
+> \tAssecondatemi. Un uomo con cui abbiamo parlato a Hawk's Hollow ha detto che dovevamo cercare un uomo con un segno sulle mani. Ha detto che quell'uomo aveva dei rotoli molto importanti nello zaino e che dovevamo ascoltarlo. \n\tLe vostre mani mi sembrano a posto.
+@ 5913
+> \tRotoli? Sembra che l'uomo con cui avete parlato sia uscito di senno.
+@ 6057
+> \tNon ne sono sicuro, ma credo di aver smarrito un mio oggetto di grande valore...
+@ 6162
+> \tNon me ne preoccuperei. A seconda di dove l'avete perso, è probabile che sia {f1}ancora lì.
+@ 6336
+> \tNon so che cosa ne pensi il mio amico Locklear, ma vi sarei grato se poteste indicarci dove trovare un pasto decente. Abbiamo avuto difficoltà a trovare qualcosa da mangiare.
+@ 6518
+> \tNon mi sorprende. Abbiamo prove che i moredhel spiano Sethanon da diversi mesi, ed è logico pensare che abbiano saccheggiato le risorse del posto per spianare la strada a questo attacco. Hanno usato lo stesso trucco l'ultima volta che si sono diretti a Sethanon. Avevamo previsto che qualcosa bolliva in pentola e ci siamo presi la libertà di fare un po' di provviste per conto nostro. Wilindi ci ha gentilmente prestato la sua casa per un po' per tenerci le merci. Prendete quello che vi serve, ma per favore non di più. Siamo molto a corto del necessario. Se tenete d'occhio i vecchi tronchi d'albero, troverete alcune delle razioni che abbiamo messo da parte per questa evenienza, anche se al vostro posto starei attento. Alcune ormai saranno probabilmente andate a male.
+@ 7302
+> \tSiete mai passato in una taverna che si chiama Il Piffero e l'Alloro? È un po' a nord di qui, se non ho perso l'orientamento. Servono un pasticcio di carne meraviglioso.
+@ 7479
+> \tIl Piffero? Ci sono andato apposta, e in molte occasioni. Se non fosse stato per una pinta della birra del vecchio Kelly, sono sicuro che sarei morto di sete più di una volta. Peccato che abbiano dovuto chiudere quando il vecchio è morto.
+@ 7747
+> \tNon era chiusa quando ci siamo passati. Anzi, il vecchio che la gestiva mi è sembrato in ottima salute. Siete sicuro che parliamo dello stesso posto?
+@ 7923
+> \tIl Piffero è l'unica taverna di tutto il Dimwood. C'è qualcosa di molto strano in tutto questo. Il vecchio Kelly è morto quasi un anno fa e non aveva parenti che la prendessero in mano dopo la sua morte.
+@ 8143
+> \tNe parlate come se fosse uno di famiglia. Dovevate passarci spesso.
+@ 8237
+> \tIl Dimwood è sul mio percorso, per così dire. Quando viaggio mi preoccupo sempre di trovare dei visi amici.
+@ 8420
+> \tSapete qualcosa di un uomo di nome Craig?
+@ 8486
+> \tAbita a sud...cioè, se ricordo bene, qualcuno che risponde a quel nome abita vicino a Sethanon.
+@ 8616
+> \tAllora forse potete chiarirci una cosa. Quando l'abbiamo incontrato, sosteneva di avere ventitré anni, ma era chiarissimo che non poteva averne meno di settanta o ottanta. Dice che gli è successo qualcosa mentre era a caccia con le trappole nell'angolo sud-orientale del Dimwood e ha cominciato a invecchiare all'improvviso. Certo, sembra pura follia, ma ci chiedevamo se sapeste che cosa l'ha fatto impazzire.
+@ 9087
+> \tL'unico Craig che conosco ha ventitré estati e, che io sappia, suo padre non si chiama Craig. Sembrava in buona salute?
+@ 9235
+> \tPer un uomo di ottant'anni, forte come un cavallo.
+@ 9305
+> \tNon so che cosa ci sia sotto tutto questo, ma vi do un consiglio. Io starei lontano dalla parte del Dimwood dove si trovava, finché uno di noi non riesce a scoprire che cosa sta succedendo.
+@ 9565
+> \tAbbiamo trovato il vostro biglietto nel forziere moredhel. Avete ancora la Waani che c'era dentro?

@@ -1,0 +1,81 @@
+# DIAL_Z19.DDX
+@ 137894
+> \t"Che Pug sia {f3:coinvolto} sembra probabile, ma l'istinto mi dice che non è stato lui a costruirla. Perché mettere una barriera di forza intorno a una tenda? Immagino che la sua priorità qui sia trovare il posto dove è sparita sua figlia Gamina e tornare a casa."
+@ 138165
+> \t"Allora sospetti che questa tenda sia in qualche modo una prigione?"
+@ 138255
+> \t"Qualcosa del genere, sì. O per Pug, o per Gamina, o per {f3:entrambi}. Dobbiamo trovare chi ha il mana e scoprire che cosa vuole prima che liberi Pug."
+@ 138975
+> \t"Anzi...Dev'essere qui che Dhatsavan lo tiene prigioniero! Pug dev'essere qua dentro!"
+@ 139082
+> \t"La voce che hai sentito nei pilastri?"
+@ 139144
+> \t"Sì... Be', almeno sapremo dove venirlo a prendere una volta recuperata questa coppa che vuole. Torniamo a cercare..."
+@ 139322
+> \t"Pare che siamo finiti contro un altro angolo della barriera protettiva. Proviamo da un'altra parte."
+@ 139481
+> \tQualcosa si mosse nella tenda.\n\tScostando il lembo dalla strana trama che chiudeva la tenda, un uomo basso si fece avanti e li guardò strizzando gli occhi. Dall'aspetto modesto, avanzò con disinvoltura, come se non fosse affatto inatteso trovare degli esseri umani in quello strano mondo desertico...
+@ 139787
+> \t"Dov'è Tomas? È importante che gli parli."
+@ 139859
+> \t"Non ha potuto venire e ha mandato noi a cercarvi. Ci ha dato l'incantesimo che gli avevate lasciato..."
+@ 139975
+> \t"Non ha potuto venire? Perché? Che cosa gli è successo?"
+@ 140044
+> \t"È stato ferito durante un attacco dei moredhel a Elvandar. La Regina Aglaranna ci assicura che si riprenderà..."
+@ 140183
+> \t"Non credo che mandarvi qui servirebbe ai piani di Makala, quindi per il momento dovrò fidarmi della vostra parola... Guardandoti, mi viene in mente che il tuo viso mi è {f3:familiare.} Sei il ragazzo mago che è venuto a Krondor con il Seigneur Locklear qualche mese fa?"
+@ 140477
+> \t"Sì, e vi ricordate di Gorath?"
+@ 140529
+> \t"Il suo viso è stato difficile da {f3:dimenticare} in queste ultime notti. È stato il primo strumento di Makala in questo grande disegno..."
+@ 140673
+> \t"Ci accusi di essere bugiardi e spie?"
+@ 140735
+> \t"Non sto insinuando che tu sia stato un complice {f3:consapevole}, Gorath. Tu eri all'oscuro della tua parte quanto devo supporre lo sia Delekhan della sua. Quando hai detto che aveva issato i vessilli di guerra di Murmandamus su Sar-Sargoth, mi sono un po' allarmato."\n\t"Avendo visto con i miei occhi la morte di Murmandamus, non avevo motivo di credere che fosse ancora vivo, ma forze che agivano in suo nome avevano provocato la calamità di Sethanon, e ho pensato che i Pantathiani potessero esserne di nuovo responsabili. Dopo qualche indagine ho scoperto che {f3:effettivamente} interferivano con le faccende del Regno, ma agivano tramite una banda di ladri magici in cerca di vari oggetti magici---ninnoli---e non erano in alcun modo direttamente responsabili di ciò che accadeva nelle Terre del Nord, né costituivano una minaccia immediata per Midkemia.\n\tRisolta la questione, ho creduto allora che Delekhan stesse solo sfruttando la reputazione del suo predecessore per ottenere il potere..."
+@ 141649
+> \t"E allora che cosa vi ha detto Gorath di tanto importante?"
+@ 141727
+> \t"Solo dopo che Makala mi ha attirato qui con l'inganno la testimonianza di Gorath al Principe Arutha ha acquistato importanza. Di passaggio aveva detto che Delekhan portava un elmo nero a forma di drago. Murmandamus portava un elmo simile e lo aveva con sé quando il Principe Arutha lo abbatté...Chiunque avesse dato a Delekhan l'elmo di Murmandamus doveva essere stato {f3:dentro} le caverne sotto Sethanon."\n\t"Mi vengono in mente solo quattro maghi che potrebbero aver avuto l'astuzia di superare il primo perimetro di difese posto là. Uno è Macros, ma dato che è stato decisivo per evitare la catastrofe, non posso credere che sia responsabile. Un altro è un mago di cui Macros mi parlò una volta, Nakor l'Isalani; ma anche in questo caso ho motivo di credere che le Terre del Nord gli interessino poco. Gli unici altri capaci di farlo sarebbero Elghar e Makala, ma Elghar è stato molto occupato con i suoi allievi a Stardock..."
+@ 142699
+> \t"Quindi il vostro unico sospettato è Makala. Ma perché fa tutto questo? Perché dovrebbe spingere Delekhan in una guerra con il Regno?"
+@ 142853
+> \t"Anche se {f3:fosse} stato abbastanza ingegnoso da entrare nelle caverne, avrebbe comunque bisogno di un aiuto considerevole per raggiungere il suo obiettivo finale---una camera che contiene un manufatto dal potere distruttivo incredibile, che lo interessa instancabilmente. Ho lasciato un drago a guardia, e perfino i {f3:miei} poteri sarebbero messi a dura prova in una sola battaglia contro un drago della sua età, figuriamoci contro uno con le capacità speciali di quello che dorme sotto Sethanon. Una volta allarmata, senza dubbio chiamerà in aiuto una guarnigione segreta di soldati che Re Lyam ha ordinato di tenere nella regione di Sethanon, soldati che Makala avrà sicuramente scoperto alla sua prima visita e che intende contrastare con le truppe moredhel di Delekhan..."
+@ 143594
+> \t"Ma è proprio per questo che il Principe Arutha ci ha mandati a cercarvi! Teme che Delekhan avrà dei maghi all'opera nell'assedio di Northwarden! Forse se riusciamo a fermarli là..."
+@ 143791
+> \t"Purtroppo al momento non sono utile a nessuno, figuriamoci al Principe Arutha. Nella fretta cieca di trovare Gamina, ho usato un manufatto magico che era meglio lasciare stare..."
+@ 143992
+> \t"Ne sappiamo già qualcosa. Avete detto prima che avreste dovuto fidarvi di noi, quindi ora dovrete fidarvi di me quando vi dico che credo di potervi aiutare. Spero per il bene di tutti di non sbagliarmi..."
+@ 144232
+> \tPug tremò sollevando la Coppa di Rlnn Skrr ingioiellata, sentendo il potere divampare nel manufatto. In cerchi sempre più ampi la sua coscienza si allargò, sfiorò le menti di coloro con cui viaggiava, trovando stupore, confusione, paura, dolore, {f1}conoscenza{f0}...\n\tCon una brusca scossa la mente di Owyn si unì a quella di Pug, ed entrambi rimasero storditi dall'intimità del contatto. {e1:Concentrati su cio che sai dell'arte magica.} pensò Pug. {e1:Io faro lo stesso, anche se, debilitato come sono, credo che ne trarro piu beneficio io di te.}
+@ 144955
+> \tOwyn si riscosse e vide Gorath chino su di lui, con un'espressione preoccupata. "Mi chiedevo come steste voi due," disse.\n\t"Per quanto sono rimasto...{f1}siamo rimasti svenuti?" chiese Owyn, mettendosi a sedere.\n\t"Due giorni," rispose Gorath, sorridendo della reazione sorpresa di Owyn. "Per fortuna avete avuto tutti e due la presenza di spirito di mangiare quando vi mettevo il cibo in mano."
+@ 145325
+> \t@4 attese.\n\tQuando fu finalmente chiaro che l'entità all'interno non si poteva più raggiungere, tolse la mano dal pilastro cristallino. "Sparito," disse @4. "O dorme o è morto. Non so dire quale delle due."
+@ 145572
+> \tIl pilastro era liscio al tatto.\n\tTorreggiante su @3, sembrava fatto di uno splendido cristallo di qualche genere, anche se del tutto diverso da qualunque cosa avesse mai visto su Midkemia. Attraverso di esso vedeva immagini rifratte del deserto al di là, ma quando cambiava l'angolo della testa, gli sembrava di vedere altri luoghi che {f3:non} stavano dall'altra parte della colonna. Sembravano invece immagini di oceani e di cieli di altri colori...\n\t{e3:Le tue osservazioni mi incuriosiscono. Sei un savani, non e vero?}\n\tColto alla sprovvista dalla presenza di quella coscienza aliena nella mente, @3 scosse la testa. Incerto se dovesse semplicemente pensare la risposta o dirla ad alta voce, decise che parlare sarebbe stata la via più sicura. "Non conosco la parola {f3:savani} quindi non so se lo sono o no. Con chi sto parlando?"\n\tLì vicino, @5 lanciò a @3 un'occhiata sorpresa, a quanto pare allarmato che l'amico parlasse all'aria. Prima che @3 potesse sciorinare una spiegazione, la voce nella sua mente tornò. {e3:Sono Sutakami, Madre dei Mille Misteri, un tempo dea di Timirianya. Mi hai chiamata. Che cosa desideri sapere?}\n\t"Non sono sicuro di che cosa mi chiedete," disse Owyn. "Siete un oracolo?"\n\t{e3:No}, rispose la voce. {e3:Posso dirti solo cio che e gia noto, anche se percepisco vagamente cose che potrebbero accadere. Sento che sei giunto da poco in questo mondo. Forse desideri vedere qualcosa delle creature che abitano la desolazione del nostro mondo...}\n\tD'un tratto la mente di @3 vacillò sotto visioni di uomini con scaglie invece della pelle e di grosse creature massicce dai carapaci lucenti che vagavano per i deserti. Cercando di trattenere ciò che apprendeva sulle creature mentre le informazioni gli inondavano la mente come una marea, alla fine si aggrappò all'immagine di una figura evanescente.\n\t"Che cosa sono queste cose che vedo?" chiese @3. "Sembrano fatte di fumo."\n\t{e3:Sono gli antichi servitori di Relynn Skarr, l'ultimo sacerdote di Dhatsavan prima della Desolazione. Creature della magia, possono essere uccise solo da incantesimi speciali che prosciugano direttamente la loro materialita, la loro forza. Ancora oggi vagano tra le rovine dell'antico Tempio di Dhatsavan.} Per un momento l'immagine vacillò, poi tornò stabile. {e3:Devo riposare...c'e bisogno di me...altrove...}
+@ 148666
+> \tDalla colonna esplose un'ondata di energia.\n\tStordito, @3 si rialzò da dove era caduto nella sabbia, afferrando la mano che Gorath gli tendeva. "C'era questa...{f3:presenza}{f0}...dentro la colonna. Quando l'ho toccata mi sono sentito come se potessi uccidere ogni singolo Panath Tiandn sulla faccia di questo mondo...come se {f3:potessi} strangolarli tutti a mani nude, e poi la sensazione è sparita."\n\t"È strano che tu lo dica, ma anch'io d'un tratto mi sento pieno di vigore. Ma che cosa sono questi Panath Tiandn?" rispose @5. "È una parola che non conosco."\n\t"Gli uomini serpente in cui ci siamo imbattuti. Non so perché lo so, ma so che su questo mondo si chiamano così."
+@ 149377
+> \tLa colonna aveva qualcosa di strano.\n\tTogliendo la mano, @4 faticò a trovare le parole per ciò che provava. "Sai com'è quando qualcuno ti sta dietro, e sai che è lì, anche se non l'hai sentito arrivare?"\n\tSorridendo appena, Gorath alzò le spalle. "È una sensazione di cui ho sentito parlare, ma temo che sia un'esperienza quasi sconosciuta alla mia gente." Alzando la mano, si tirò un orecchio. "Poco sfugge al nostro udito."\n\t"Oh." Guardando a terra, Owyn arrossì d'un tratto, rendendosi conto di quanto poco sapesse davvero di Gorath e del suo popolo. Un giorno si sarebbe impegnato a conoscerlo meglio. "Be', non so come spiegare quello che ho sentito nel pilastro, se non che sembrava vivo. Come se ci fosse una presenza dentro, se solo sapessi come raggiungerla."
+@ 150247
+> \tDalla colonna si irradiava calore.\n\tDapprima @4 pensò che il cristallo irradiasse il calore riflesso del sole alieno, ma anche sul lato lontano dal riverbero il pilastro sembrava altrettanto caldo.\n\t{e3:Posso fare poco per te, disse piano una voce femminile nella sua mente. Questo, e niente di piu...}\n\tD'un tratto la sensazione di calore crebbe, si propagò dal pilastro come una brezza calda, spostando la sabbia sotto i loro piedi e spingendosi nei deserti al di là. In un attimo il vento sparì, lasciando il pilastro freddo e silenzioso...
+@ 150922
+> \tIl pilastro era di cristallo.\n\tIn condizioni migliori degli altri del cerchio, la sua superficie riflettente non era butterata dalla sabbia come quella degli altri. Accarezzandone la superficie, @4 si meravigliò della quantità di lavoro che doveva essere costato agli artigiani.\n\t"Chissà che cos'era in origine questo posto," disse @4, senza aspettarsi la risposta mentale che gli inondò i sensi.\n\t{e3:Ti trovi tra le rovine di Karzeen Mauk, un tempo il tempio maggiore dei sette dei di Timirianya. Un tempo queste colonne erano solo simboli degli dei, fatte dagli artigiani savani che servivano Dhatsavan. Ora sono i ricettacoli in cui ci siamo rifugiati.}\n\t"Rifugiati? Che cosa costringe un {f3:dio} a cercare rifugio?" chiese @4. "Non lo crederei possibile."\n\t{e3:I Valheru}, disse la voce. Anche se senza una vera voce era impossibile per @4 dirlo con certezza, c'erano sfumature che sembravano un misto d'odio e di dolore. {e3:Coloro che erano noti come Valheru spensero ogni vita come la conoscevamo, usando questo mondo come campo di battaglia contro chiunque osasse sfidare il loro dominio universale. Solo quando Dhatsavan ci mostro che le nostre lotte erano vane creammo un piano con cui scacciare le loro orde di Pantathiani, di Kada e di Xekka'mati...}\n\t"Che cosa avete fatto?" chiese @4. Un lungo silenzio lo accolse prima che gli giungesse una risposta lontana. {e3:Dei Sette Che Regnavano, solo sei di noi sono sopravvissuti alla Desolazione. Due si sono allontanati tanto dal mondo che non possono piu dare voce ai loro pensieri, e ormai sono poco piu che forze coscienti della natura. Solo Dhatsavan restera, in attesa del tempo del Risveglio. Lui ci chiamera quando verra il bisogno...Non parleremo piu, savani...}
+@ 153699
+> \tIl cristallo era freddo.\n\tTurbato dal gelo innaturale dell'oggetto nel calore rovente del deserto, @4 se ne allontanò, accorgendosi di sentirsi d'un tratto molto male e notando che anche @5 sembrava altrettanto sconvolto.\n\t"Non giochiamo più con quel manufatto," lo rimproverò @5. "Quel pilastro mi dà una pessima sensazione."
+@ 154040
+> \tLa porta si spalancò.\n\tLe creature che ne uscirono si disposero in una curiosa formazione, come se cercassero di proteggere qualcosa dentro quella strana casetta. Incerto su come affrontare la situazione, @3 lanciò un'occhiata a @5. Un battito di cuore dopo, la battaglia era cominciata.
+@ 154380
+> \tIl loro avvicinamento passò inosservato.\n\tCaricando in avanti, @5 vide finalmente bene il suo avversario e avrebbe preferito non vederlo. Quella stranezza gli tolse il fiato, e lanciando un'occhiata a @3 alle sue spalle, ansimò: "Forse abbiamo fatto un {f1}grave errore..."
+@ 154637
+> \tUn odore nauseabondo riempì l'aria.\n\tIn qualche modo la creatura davanti a loro aveva percepito la loro presenza, e ora si voltava per attaccare.\n\t@4 rimase senza fiato davanti a quella stranezza, e voltandosi verso @0 gridò: "Forse abbiamo fatto un {f1}grave errore..."
+@ 154905
+> \tIl loro avvicinamento passò inosservato.\n\tPer un momento Pug si immobilizzò, sussurrando: "{f3:Gamina!}{f3:"} Anche se lo scontro sarebbe stato difficile, era un momento che aspettava da tempo...\n\t"Questi bastardi servi di Makala devono {f1}morire," pensò mentre avanzava in battaglia.
+@ 155174
+> \tLa creatura si voltò per attaccare.\n\tPer un momento Pug si immobilizzò, sussurrando: "{f3:Gamina!}{f3:"} Anche se lo scontro sarebbe stato difficile, era un momento atteso da tempo...\n\t"Questi bastardi servi di Makala devono {f1}morire," gridò mentre avanzava in battaglia.
+@ 155436
+> \t@4 rimase senza fiato.\n\tStringendosi i muscoli annodati del ventre, guardò disperato @5, che sembrava nelle stesse condizioni...
+@ 155623
+> \t"Dobbiamo esserci imbattuti in un altro perimetro magico, come quello intorno alla tenda. Ho la sensazione che non vogliano che attraversiamo questa zona."

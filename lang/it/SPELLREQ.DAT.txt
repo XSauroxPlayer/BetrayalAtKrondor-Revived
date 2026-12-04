@@ -1,0 +1,17 @@
+# SPELLREQ.DAT
+
+@ 0
+< Martial
+> Marziali
+
+@ 8
+< Conventional
+> Comuni
+
+@ 21
+< Select
+> Scegli
+
+@ 28
+< Cancel
+> Annulla

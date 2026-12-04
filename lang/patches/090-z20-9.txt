@@ -1,0 +1,101 @@
+# DIAL_Z20.DDX
+@ 74251
+> \tI miei soldati sono più affamati. Avete nuovi ordini. Dovete fermarvi a Harlech con il carico prima di proseguire verso nord. Prenderemo ciò che serve.
+@ 74418
+> \tNon credo che Delekhan ne sarà molto contento.
+@ 74484
+> \tAl diavolo Delekhan! Se vuole, può venire qui a riprendersi le merci di persona, ma io me le prendo!\n\tDite agli uomini del ponte che siete un Ammazzaserpi. Mi aspetto le provviste immediatamente.
+@ 74749
+> \tVostro padre ha manifestato la preoccupazione di non essere informato a sufficienza sulle attività dei Sei. Esige un rapporto immediato.
+@ 74907
+> \tMio padre sa bene quanto me come i Sei conducono i loro affari! A me non riferiscono niente oltre alle lamentele che i loro alloggi sono troppo freddi e che il cibo non è di loro gradimento! Non mi fido dei loro moventi. Parlano solo con il loro capo, e lui viene solo quando gli fa comodo. Se dipendesse da me, li caccerei tutti nella neve e li lascerei congelare.
+@ 75297
+> \tMa sono fondamentali per l'attacco a Northwarden, no?
+@ 75382
+> \tNorthwarden ha poca importanza. È l'obiettivo più in là che mi preoccupa. Che cosa succederà se riavremo Murmandamus tra le nostre file?
+@ 75545
+> \tCome sarebbe possibile? Murmandamus è morto.
+@ 75614
+> \tRisponderò alle domande di mio padre, messaggero, ma non sono qui per la tua curiosità.
+@ 75771
+> \tNon siamo riusciti a trovare cibo. Anche altri della nostra compagnia stanno morendo di fame. Sarà difficile per noi mantenere la fedeltà di decine di mercenari affamati...
+@ 75954
+> \tDobbiamo trovarlo! I soldati del Regno hanno trovato i nostri depositi qui. Devono aver...sospettato...che ci stavamo avvicinando.
+@ 76221
+> \tTi accompagni a un mostro, Liallan. Indicaci una via e lo uccideremo nel sonno. Mostraci un passaggio segreto e berremo il suo sangue e riscatteremo i moredhel dal loro patto di sangue.
+@ 76433
+> \tE che ne sarà di noi? Moraeulf prenderà allora il posto di suo padre e userà il nostro tradimento per accendere il fuoco sotto chi ci dà la caccia. Delekhan deve combattere questa battaglia e la nostra gente deve morire con lui in terra straniera per una causa inutile. Solo allora gli altri clan che aspettano di unirsi a lui sapranno che non possiamo unirci sotto un vessillo di morte.
+@ 76785
+> \tIl loro fallimento non ha insegnato loro nulla dopo che Murmandamus ci tradì sul campo, e anche questo non porterà a una conclusione nuova!
+@ 76926
+> \tVogliamo le stesse cose, Gorath, anche se io intendo prendermi ciò che tu temi. Prenderò il trono delle Nazioni del Nord quando Delekhan sarà caduto sotto le lame del Regno. Sarò io a guidare.
+@ 77127
+> \tNon so se ridere o piangere a questa idea, Liallan, ma preferisco te a quel bastardo di suo figlio Moraeulf.
+@ 77314
+> \tSono state poche le occasioni in cui sono dovuto andare alla Costola di Nalar. Ho dimenticato dov'è.
+@ 77420
+> \tSi trova a sud di qui, in linea d'aria, a pochi minuti dalle porte di Sar-Sargoth. Non ci vado da molto tempo.
+@ 77629
+> \tDi nuovo, devo cercare aiuto nel Regno. L'esercito del Principe Arutha deve essere lì ad affrontare Delekhan.
+@ 77742
+> \tPotrebbe rivelarsi più difficile di quanto immagini. Delekhan ha chiesto la testa di Narab.
+@ 77846
+> \tPerché? Se non fosse per Narab, sarei ancora libero nel Regno.
+@ 77943
+> \tNon so quali fuochi gli brucino nella mente, ma a me il loro fumo sa di follia. Narab ha chiamato il suo clan a circondarci, anche se qui per noi possono essere ben poca minaccia. I Sei li schiacceranno senza speranza, ma per un po' possono bloccarci.
+@ 78204
+> \tPiù Narab fa lo sciocco, più tempo ci farà guadagnare, anche se vorrei che lo facesse altrove. Non c'è modo di superare il suo clan?
+@ 78370
+> \tA meno che tu non sappia come far scendere l'ira del dio oscuro dalla Costola di Nalar, non riesco a immaginare un modo finché non arrivano i Sei.
+@ 78562
+> \tA che scopo Delekhan fa tutto questo? Non c'è niente da guadagnare attaccando un solo castello sulla frontiera del Regno.
+@ 78708
+> \tA quelli che si radunano intorno a lui dice che Murmandamus vive, che è prigioniero nel Regno e che intende liberarlo dalla prigionia. Nessuno l'ha visto morire a Sethanon.
+@ 78900
+> \tE che vantaggio ne avrebbe Delekhan? Farsi da parte e lasciare che Murmandamus riprenda il suo posto sul trono? Crederei più facilmente che tu sia la signora della morte che Delekhan uno che anela al suo antico padrone.
+@ 79134
+> \tPare dunque che tra i moredhel ci sia qualcuno che pensa. Anch'io mi sono chiesta che cosa voglia ottenere, e posso solo concludere che trama per avere qualcosa da Murmandamus in cambio della liberazione. Aveva grandi poteri, più grandi perfino dei Sei che ora lavorano per Delekhan. Forse crede di poter imparare i segreti dei poteri del nostro antico capo.
+@ 79556
+> \tDa dove vengono i maghi di Delekhan? Se ne parlava a Harlech prima che lasciassi per la prima volta le Terre del Nord. Fanno da consiglieri?
+@ 79697
+> \tE di più. Ordiscono con lui grandi trame fino a notte, riunioni a cui nemmeno io sono più ammessa. Sono loro che hanno consigliato lo sterminio della tua tribù. Parlano della gente di umili origini come se le loro vite non avessero valore. È come se vivessero per le complicazioni dell'intrigo. Poco altro sembra importare loro.
+@ 80045
+> \tQuando comprano il vino, con che monete pagano?
+@ 80124
+> \tNessuna. Portano solo gemme, rubini di bassa qualità. Li gettano qua e là come se fossero comuni come semi.
+@ 80252
+> \tDimorano a Sar-Sargoth?
+@ 80299
+> \tQuando sono con Delekhan. Al momento sono andati a sud con Moraeulf, a Harlech. Credo che intendano radunare altri della tua tribù che sono stati restii a unirsi alla folla di Delekhan.
+@ 80719
+> \tVi sembro familiare?
+@ 80766
+> \tNon direi. Dovrei conoscervi?
+@ 80823
+> \tNon me, la mia faccia. Voglio che mi guardiate bene. Siete sicuro di non conoscere nessuno con una faccia come la mia?
+@ 80960
+> \tNon ho detto di non aver mai visto nessuno con una faccia come la vostra, ho solo detto che voi non vi ho mai visto prima.\n\tL'uomo che cercate si chiama Lysle Rigger. È vostro parente?
+@ 81145
+> \tNon lo so. Non so niente di mio padre e mia madre è morta quando ero piccolo. È possibile che uno dei due abbia avuto un altro figlio. Voglio solo parlargli, scoprire se abbiamo una storia in comune.
+@ 81382
+> \tPuò bastare.\n\tStava sbrigando una specie di commissione, anche se non mi ha detto di che cosa si trattasse né chi l'avesse ingaggiato. Ha detto che se fosse sparito per un po', si sarebbe nascosto a Darkmoor, probabilmente nei depositi comuni. Se capitate da quelle parti, gridate che vi manda Ivan. Si farà vedere. Vi avverto però che i guai spesso gli vanno dietro. Io sarei pronto a una rissa.
+@ 81821
+> \tMi suona familiare. Se non è mio fratello, è almeno un cugino stretto.
+@ 81963
+> \tC'è modo di mangiare qualcosa da queste parti?
+@ 82035
+> \tNon sarebbe una gran locanda se non si potesse. Da mangiare qui o cercate qualcosa per la strada?
+@ 82163
+> \tPer la strada. Se il vostro cuoco può prepararci un po' di razioni, andrebbe bene.
+@ 82257
+> \tAffare fatto, allora, se tirate fuori sette monete d'oro a pacco. Le volete ancora?
+@ 82395
+> \tNon vedo perché no. È un prezzo ragionevole.
+@ 82475
+> \tBene, allora. Accendo un fuoco sotto i piedi a Daphne. Ve le preparerà in un attimo.
+@ 82609
+> \tVolere e avere sembrano stare a crocevia diversi, al momento. Ho perso i miei soldi.
+@ 82719
+> \tSe è uno scherzo da studenti, non ci casco. La cena gratis non ve la do.
+@ 82835
+> \tSul serio, nessuno scherzo. Dovremo tornare a prenderle un'altra volta.
