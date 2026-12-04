@@ -1,0 +1,17 @@
+# The game, the GOG installer and everything taken from them: never commit them.
+# The playable game is published as a release asset instead.
+Betrayal_at_Krondor/
+gog/
+krondorz setup.exe
+game/
+decomp/
+ghidra_project/
+
+# downloaded dependencies, build output, test runs and scratch files
+deps/
+launcher/build/
+dist/
+logs/
+scratch/
+*.zip
+__pycache__/
